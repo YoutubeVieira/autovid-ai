@@ -172,13 +172,21 @@ far = anon("loin")
 t4 = c4["start"] + 0.2
 bk.key_obj(far, fr(t4) - 1, scale=0.0001, loc=(6.5, 45.0, Z0))
 bk.key_obj(far, fr(t4), scale=1.0, loc=(6.5, 45.0, Z0))
-bk.walk(far, fr(t4), fr(t4 + 2.2), (6.5, 45.0, Z0), (5.0, 9.5, Z0), speed_cycle=8)
+bk.walk(far, fr(t4), fr(t4 + 2.2), (6.5, 45.0, Z0), (0.7, 10.0, Z0), speed_cycle=8)
 bk.wave(far, fr(t4 + 2.3), fr(END), side="R")
 mem = anon("souvenir")
-pop(mem, c4["start"] + 1.4, -5.0, 9.5, rot=10)
+pop(mem, c4["start"] + 1.4, -0.7, 10.0, rot=10)
 bk.idle(mem, fr(c4["start"] + 1.4) + 1, fr(END), 12)
 events += [{"t": round(c4["start"] + 1.4, 2), "type": "sfx", "name": "sparkle", "gain": 0.6},
            {"t": round(c4["start"], 2), "type": "badge", "text": "AJOUTE UN PROCHE", "color": "yellow"}]
+# la cue 4 est pour les proches: l'investisseur et le graphique s'effacent
+bk.key_obj(inv, fr(c4["start"]) - 1, scale=1.0)
+bk.key_obj(inv, fr(c4["start"]), scale=0.0001)
+for o in bpy.data.objects:
+    if o.name.startswith("barre"):
+        o.keyframe_insert("scale", frame=fr(c4["start"]) - 1)
+        o.scale = (0.0001,) * 3
+        o.keyframe_insert("scale", frame=fr(c4["start"]))
 # cue 5-6: la foule arrive, tout le monde fete
 for j in range(16):
     x, y = -5.0 + (j % 8) * 1.4, 26.0 + (j // 8) * 1.6

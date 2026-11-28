@@ -33,8 +33,8 @@
   "plan": "insert",
   "camera": "push_in_lent",
   "zoom": [
-   0.8,
-   0.9
+   0.7,
+   0.8
   ],
   "sujet": "decor",
   "parle": false,
@@ -43,9 +43,9 @@
   "son": "tick",
   "texte_ecran": "Des terrains vides attendent leur propriétaire.",
   "cible": [
-   -3.8,
-   12.5,
-   0.8
+   0,
+   17,
+   1.0
   ],
   "punch_in": {
    "mot": "vides",
@@ -70,9 +70,9 @@
   "son": null,
   "texte_ecran": null,
   "cible": [
-   -3.8,
-   12.5,
-   0.8
+   0,
+   17,
+   1.0
   ],
   "punch_in": null
  },
@@ -172,7 +172,7 @@
   "cible": [
    0,
    10,
-   1.2
+   1.0
   ],
   "punch_in": {
    "mot": "proche",
@@ -199,7 +199,7 @@
   "cible": [
    0,
    10,
-   1.2
+   1.0
   ],
   "punch_in": null
  },
