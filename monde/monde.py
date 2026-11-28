@@ -163,7 +163,7 @@ def ajouter(args):
             continue
         exist.add(sig)
         hid = len(st["habitants"]) + len(new) + 1
-        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": r["metier_brut"] + (" " + (args.de_pays.replace(" de la ", " de ") if key in ("roi", "empereur") else args.de_pays) if args.de_pays and cfg.get("de_pays") and " de " not in r["metier_brut"] else ""), "look": look_for(r["prenom"], key, hid), "episode": args.episode})
+        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": r["metier_brut"] + (" " + (args.de_pays.replace("de la ", "de ") if key in ("roi", "empereur") else args.de_pays) if args.de_pays and cfg.get("de_pays") and " de " not in r["metier_brut"] else ""), "look": look_for(r["prenom"], key, hid), "episode": args.episode})
     if args.max and len(new) > args.max:
         rejected += [{"ligne": c["prenom"], "motif": "au-delà du maximum de l'épisode (reporté)"} for c in new[args.max:]]
         new = new[:args.max]
