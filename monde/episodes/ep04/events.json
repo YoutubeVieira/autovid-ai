@@ -1,0 +1,202 @@
+{
+  "fps": 24,
+  "content_duration": 22.79,
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hud_sub",
+      "text": "TERRAINS GRATUITS À GAGNER"
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "fond",
+      "file": "music_aventure.mp3",
+      "gain": 0.3,
+      "dur": 22.79
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "ambiance",
+      "file": "music_gen/oiseaux_1.mp3",
+      "gain": 0.2,
+      "dur": 22.79
+    },
+    {
+      "t": 0.15,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 2.69,
+      "type": "sfx",
+      "name": "tick",
+      "gain": 0.6
+    },
+    {
+      "t": 2.69,
+      "type": "cut"
+    },
+    {
+      "t": 3.79,
+      "type": "punch"
+    },
+    {
+      "t": 4.33,
+      "type": "punch"
+    },
+    {
+      "t": 4.35,
+      "type": "cut"
+    },
+    {
+      "t": 6.22,
+      "type": "sfx",
+      "name": "oh_surprise",
+      "gain": 0.6
+    },
+    {
+      "t": 6.22,
+      "type": "flash"
+    },
+    {
+      "t": 6.22,
+      "type": "cut"
+    },
+    {
+      "t": 7.82,
+      "type": "badge",
+      "text": "TERRAIN GRATUIT",
+      "color": "yellow"
+    },
+    {
+      "t": 7.82,
+      "type": "sfx",
+      "name": "level_up",
+      "gain": 0.7
+    },
+    {
+      "t": 9.51,
+      "type": "hud_sub",
+      "text": "MONNAIE FICTIVE · JEU"
+    },
+    {
+      "t": 9.51,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 9.51,
+      "type": "cut"
+    },
+    {
+      "t": 9.81,
+      "type": "sfx",
+      "name": "coin",
+      "gain": 0.5
+    },
+    {
+      "t": 10.16,
+      "type": "sfx",
+      "name": "coin",
+      "gain": 0.5
+    },
+    {
+      "t": 10.51,
+      "type": "sfx",
+      "name": "coin",
+      "gain": 0.5
+    },
+    {
+      "t": 10.86,
+      "type": "sfx",
+      "name": "coin",
+      "gain": 0.5
+    },
+    {
+      "t": 11.16,
+      "type": "cut"
+    },
+    {
+      "t": 11.21,
+      "type": "sfx",
+      "name": "coin",
+      "gain": 0.5
+    },
+    {
+      "t": 12.33,
+      "type": "punch"
+    },
+    {
+      "t": 12.82,
+      "type": "punch"
+    },
+    {
+      "t": 13.04,
+      "type": "badge",
+      "text": "AJOUTE UN PROCHE",
+      "color": "yellow"
+    },
+    {
+      "t": 13.04,
+      "type": "sfx",
+      "name": "sparkle",
+      "gain": 0.6
+    },
+    {
+      "t": 13.04,
+      "type": "cut"
+    },
+    {
+      "t": 13.95,
+      "type": "punch"
+    },
+    {
+      "t": 14.44,
+      "type": "sfx",
+      "name": "sparkle",
+      "gain": 0.6
+    },
+    {
+      "t": 15.23,
+      "type": "cut"
+    },
+    {
+      "t": 17.64,
+      "type": "sfx",
+      "name": "crowd_cheer",
+      "gain": 0.6
+    },
+    {
+      "t": 17.64,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 17.64,
+      "type": "cut"
+    },
+    {
+      "t": 20.13,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 20.13,
+      "type": "cut"
+    },
+    {
+      "t": 21.73,
+      "type": "punch"
+    },
+    {
+      "t": 23.02,
+      "type": "punch"
+    }
+  ]
+}
