@@ -1,0 +1,198 @@
+{
+  "fps": 24,
+  "content_duration": 25.78,
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hud_sub",
+      "text": "ÉPISODE 2 · LES PREMIERS HABITANTS"
+    },
+    {
+      "t": 0.0,
+      "type": "counter",
+      "value": 0
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "fond",
+      "file": "music_gen/calme_2.mp3",
+      "gain": 0.3,
+      "dur": 25.78
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "ambiance",
+      "file": "music_gen/vent_1.mp3",
+      "gain": 0.22,
+      "dur": 25.78
+    },
+    {
+      "t": 0.15,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 2.12,
+      "type": "cut"
+    },
+    {
+      "t": 4.09,
+      "type": "punch"
+    },
+    {
+      "t": 4.31,
+      "type": "sfx",
+      "name": "sparkle",
+      "gain": 0.6
+    },
+    {
+      "t": 4.31,
+      "type": "cut"
+    },
+    {
+      "t": 6.95,
+      "type": "sfx",
+      "name": "riser",
+      "gain": 0.6
+    },
+    {
+      "t": 6.95,
+      "type": "cut"
+    },
+    {
+      "t": 7.2,
+      "type": "punch"
+    },
+    {
+      "t": 7.4,
+      "type": "punch"
+    },
+    {
+      "t": 9.98,
+      "type": "counter",
+      "value": 1
+    },
+    {
+      "t": 9.98,
+      "type": "badge",
+      "text": "MAMIE · CUISINIÈRE FAIT MA",
+      "color": "yellow"
+    },
+    {
+      "t": 9.98,
+      "type": "sfx",
+      "name": "pop"
+    },
+    {
+      "t": 9.98,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 9.98,
+      "type": "cut"
+    },
+    {
+      "t": 11.26,
+      "type": "punch"
+    },
+    {
+      "t": 12.49,
+      "type": "counter",
+      "value": 2
+    },
+    {
+      "t": 12.49,
+      "type": "badge",
+      "text": "ROBIN · T-REX SINGE",
+      "color": "yellow"
+    },
+    {
+      "t": 12.49,
+      "type": "sfx",
+      "name": "pop"
+    },
+    {
+      "t": 12.49,
+      "type": "sfx",
+      "name": "oh_surprise",
+      "gain": 0.6
+    },
+    {
+      "t": 12.49,
+      "type": "flash"
+    },
+    {
+      "t": 12.49,
+      "type": "cut"
+    },
+    {
+      "t": 14.1,
+      "type": "punch"
+    },
+    {
+      "t": 14.53,
+      "type": "hud_sub",
+      "text": "2 HABITANTS"
+    },
+    {
+      "t": 14.53,
+      "type": "sfx",
+      "name": "ding"
+    },
+    {
+      "t": 14.53,
+      "type": "sfx",
+      "name": "boom",
+      "gain": 0.6
+    },
+    {
+      "t": 14.53,
+      "type": "cut"
+    },
+    {
+      "t": 17.67,
+      "type": "sfx",
+      "name": "fanfare",
+      "gain": 0.6
+    },
+    {
+      "t": 17.67,
+      "type": "cut"
+    },
+    {
+      "t": 18.22,
+      "type": "punch"
+    },
+    {
+      "t": 19.54,
+      "type": "cut"
+    },
+    {
+      "t": 19.74,
+      "type": "punch"
+    },
+    {
+      "t": 21.62,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 21.62,
+      "type": "cut"
+    },
+    {
+      "t": 23.58,
+      "type": "cut"
+    },
+    {
+      "t": 24.73,
+      "type": "punch"
+    }
+  ]
+}
