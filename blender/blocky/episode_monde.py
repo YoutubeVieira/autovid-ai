@@ -161,7 +161,7 @@ if args.decoupage:                                      # --- plans de camera, e
             (sx, sy, _z), arm_ = who
             tgt = (sx, sy, tz)
         else:
-            arm_, tgt = None, (0.0, 14.0, tz + 0.3)
+            arm_, tgt = None, (tuple(d["cible"]) if d.get("cible") else (0.0, 14.0, tz + 0.3))
         side_ = 0.5 if n_ % 2 else -0.5
         cam = d["camera"]
         c0 = [tgt[0] + side_, tgt[1] - dist, hz]

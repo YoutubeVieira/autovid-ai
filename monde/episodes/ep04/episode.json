@@ -1,0 +1,26 @@
+{
+ "episode": 4,
+ "titre": "Ton terrain gratuit",
+ "nouveaux": [],
+ "anciens": [],
+ "mis_en_avant": [],
+ "total_avant": 0,
+ "total_apres": 0,
+ "musique": [
+  {
+   "episode": 4,
+   "mood": "aventure",
+   "file": "music_aventure.mp3",
+   "gain": 0.3,
+   "role": "fond"
+  },
+  {
+   "episode": 4,
+   "ambiance": "oiseaux",
+   "file": "music_gen/oiseaux_1.mp3",
+   "gain": 0.2,
+   "role": "ambiance"
+  }
+ ],
+ "decalage_cues": 0
+}

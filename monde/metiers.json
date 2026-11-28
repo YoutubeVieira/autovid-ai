@@ -244,6 +244,73 @@
   "hat": "cap",
   "hat_color": "bleu_profond"
  },
+ "proprietaire_terrain": {
+  "alias": [
+   "terrain"
+  ],
+  "shirt": "vert",
+  "pants": "brun",
+  "hat": "cap",
+  "hat_color": "or",
+  "accessory": "bag",
+  "terrain": true
+ },
+ "investisseur": {
+  "alias": [
+   "investisseur",
+   "investisseuse",
+   "actions",
+   "action",
+   "bourse",
+   "riche",
+   "trader"
+  ],
+  "shirt": "quasi_noir",
+  "pants": "quasi_noir",
+  "hat": "tophat",
+  "hat_color": "or",
+  "accessory": "bag"
+ },
+ "souvenir": {
+  "alias": [
+   "parti",
+   "partie",
+   "partis",
+   "decede",
+   "decedee",
+   "disparu",
+   "disparue",
+   "au ciel",
+   "en souvenir",
+   "souvenir"
+  ],
+  "shirt": "blanc",
+  "pants": "creme",
+  "accessory": "flower",
+  "hat": "halo",
+  "hat_color": "or",
+  "hair": "grey",
+  "souvenir": true,
+  "dit": "parti, mais jamais oublié"
+ },
+ "loin": {
+  "alias": [
+   "loin",
+   "lointain",
+   "a l'etranger",
+   "etranger",
+   "expatrie",
+   "expatriee",
+   "distance"
+  ],
+  "shirt": "bleu_ciel",
+  "pants": "brun_fonce",
+  "accessory": "bag",
+  "hat": "cap",
+  "hat_color": "rouge",
+  "loin": true,
+  "dit": "loin d'ici, mais avec nous"
+ },
  "president": {
   "alias": [
    "president",

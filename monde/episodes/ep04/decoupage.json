@@ -1,0 +1,260 @@
+[
+ {
+  "debut": 0.15,
+  "fin": 2.47,
+  "replique": 0,
+  "plan": "large",
+  "camera": "push_in_lent",
+  "zoom": [
+   0.6,
+   0.7
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "surprise",
+  "effet": null,
+  "son": "whoosh_fast",
+  "texte_ecran": "Qui va posséder la tour Eiffel ?",
+  "cible": [
+   0,
+   16,
+   1.0
+  ],
+  "punch_in": {
+   "mot": "Eiffel",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 2.69,
+  "fin": 4.35,
+  "replique": 1,
+  "plan": "insert",
+  "camera": "push_in_lent",
+  "zoom": [
+   0.8,
+   0.9
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "surprise",
+  "effet": null,
+  "son": "tick",
+  "texte_ecran": "Des terrains vides attendent leur propriétaire.",
+  "cible": [
+   -3.8,
+   12.5,
+   0.8
+  ],
+  "punch_in": {
+   "mot": "vides",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 4.35,
+  "fin": 6.0,
+  "replique": 1,
+  "plan": "contre_plongee",
+  "camera": "push_in_lent",
+  "zoom": [
+   1.0,
+   1.04
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "surprise",
+  "effet": null,
+  "son": null,
+  "texte_ecran": null,
+  "cible": [
+   -3.8,
+   12.5,
+   0.8
+  ],
+  "punch_in": null
+ },
+ {
+  "debut": 6.22,
+  "fin": 9.29,
+  "replique": 2,
+  "plan": "gros_plan",
+  "camera": "punch_in",
+  "zoom": [
+   1.0,
+   1.18
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "surprise",
+  "effet": "flash",
+  "son": "oh_surprise",
+  "texte_ecran": "Le premier qui commente gagne le sien, gratuit.",
+  "cible": [
+   -3.8,
+   12.5,
+   1.0
+  ],
+  "punch_in": {
+   "mot": "gratuit",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 9.51,
+  "fin": 11.16,
+  "replique": 3,
+  "plan": "moyen",
+  "camera": "orbite_legere",
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": "giggle",
+  "texte_ecran": "Dans notre monde, deviens riche avec des actions.",
+  "cible": [
+   0,
+   11,
+   0.9
+  ],
+  "punch_in": {
+   "mot": "actions",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 11.16,
+  "fin": 12.81,
+  "replique": 3,
+  "plan": "gros_plan",
+  "camera": "push_in_lent",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": null,
+  "texte_ecran": null,
+  "cible": [
+   0,
+   11,
+   0.9
+  ],
+  "punch_in": null
+ },
+ {
+  "debut": 13.04,
+  "fin": 15.23,
+  "replique": 4,
+  "plan": "insert",
+  "camera": "hold_doux",
+  "zoom": [
+   0.8,
+   0.85
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "love",
+  "effet": null,
+  "son": "sparkle",
+  "texte_ecran": "Ajoute un proche, loin de toi ou parti : il aura sa place.",
+  "cible": [
+   0,
+   10,
+   1.2
+  ],
+  "punch_in": {
+   "mot": "proche",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 15.23,
+  "fin": 17.42,
+  "replique": 4,
+  "plan": "contre_plongee",
+  "camera": "push_in_lent",
+  "zoom": [
+   1.0,
+   1.04
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "love",
+  "effet": null,
+  "son": null,
+  "texte_ecran": null,
+  "cible": [
+   0,
+   10,
+   1.2
+  ],
+  "punch_in": null
+ },
+ {
+  "debut": 17.64,
+  "fin": 19.91,
+  "replique": 5,
+  "plan": "moyen",
+  "camera": "orbite_legere",
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": "pop",
+  "texte_ecran": "Écris ton prénom et ton terrain.",
+  "cible": [
+   0,
+   20,
+   1.2
+  ],
+  "punch_in": {
+   "mot": "terrain",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 20.13,
+  "fin": 22.54,
+  "replique": 6,
+  "plan": "gros_plan",
+  "camera": "hold_doux",
+  "zoom": [
+   1.0,
+   1.05
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "love",
+  "effet": null,
+  "son": "pop",
+  "texte_ecran": "Partage avec un ami ou une amie.",
+  "cible": [
+   0,
+   14,
+   1.2
+  ],
+  "punch_in": {
+   "mot": "ami",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ }
+]

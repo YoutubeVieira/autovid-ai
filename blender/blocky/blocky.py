@@ -270,6 +270,9 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
             a_ = i * 2 * math.pi / 5
             b.box((0.15 * math.cos(a_), 0.15 * math.sin(a_), 1.14), (0.045, 0.045, 0.11), "head", HT)
             b.sphere((0.15 * math.cos(a_), 0.15 * math.sin(a_), 1.2), 0.025, "head", mat("crown_gem", (0.85, 0.1, 0.15)))
+    elif hat == "halo":
+        b.cyl((0, 0, 1.2), 0.15, 0.15, 0.025, "head", mat("halo_gold", (1.0, 0.8, 0.2), 0.2))
+        b.cyl((0, 0, 1.2), 0.1, 0.1, 0.03, "head", mat("halo_hole", (0.55, 0.78, 0.98)))
     elif hat == "chef":
         b.cyl((0, 0, 1.14), 0.16, 0.2, 0.22, "head", mat("chefhat", (0.97, 0.97, 0.97)))
     # bras (os: epaule = haut du bloc)
@@ -306,6 +309,9 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
         b.box((0, 0.17, 0.2), (0.12, 0.18, 0.12), "spine", TL)
         b.box((0, 0.3, 0.17), (0.09, 0.16, 0.09), "spine", TL)
         b.box((0, 0.42, 0.15), (0.06, 0.12, 0.06), "spine", mat("singe_tail", (0.45, 0.28, 0.14)))
+    elif accessory == "flower":
+        b.box((0.07, -0.1, 0.62), (0.03, 0.02, 0.1), "spine", mat("stem", (0.2, 0.55, 0.2)))
+        b.sphere((0.07, -0.105, 0.69), 0.05, "spine", mat("petal", (0.95, 0.35, 0.5)))
     elif accessory == "bag":
         b.box((0.0, 0.1, 0.5), (0.2, 0.1, 0.22), "spine", mat("bag", (0.45, 0.25, 0.12)))
 

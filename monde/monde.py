@@ -22,6 +22,9 @@ FACES = ["smile", "happy", "laugh", "love", "tongue", "wink", "surprise"]
 SPEECH_WPS = 1.85                      # mots par seconde mesurés sur la voix (vitesse 1,05; prénoms et métiers = débit plus lent)
 TARGET = (25.0, 30.0)
 OUTRO = 2.2
+TERRAINS = {"tour eiffel": ["eiffel", "tour eiffel"], "louvre": ["louvre", "le louvre"], "arc de triomphe": ["arc de triomphe", "arc"],
+            "champs-elysees": ["champs", "champs elysees"], "notre-dame": ["notre dame", "notre-dame"], "mont saint-michel": ["mont saint michel", "saint michel"],
+            "versailles": ["versailles", "chateau"], "sacre-coeur": ["sacre coeur", "montmartre"]}       # parcelles vides a gagner (premier arrive, premier servi)
 MOOD_CYCLE = ["aventure", "joyeux", "calme", "melancolique"]      # le fond change a chaque episode (jamais deux fois de suite le meme)
 AMBIANCE_CYCLE = ["oiseaux", "foule", "vent", "riviere", "grillons", "pluie"]
 MILESTONES = [(15, "les 15 premiers conseillers"), (100, "l'élection du maire")]
@@ -136,6 +139,7 @@ def ajouter(args):
     txt = open(args.commentaires, encoding="utf-8").read().splitlines()
     exist = {strip(h["prenom"]) + "|" + h["look"]["metier"] for h in st["habitants"]}
     regime = st.get("regime")
+    terrains = dict(st.get("terrains", {}))
     new, rejected = [], []
     for ln in txt:
         r = parse_line(ln)
@@ -155,6 +159,17 @@ def ajouter(args):
         if cfg.get("max") and sum(1 for h in st["habitants"] + new if h["look"]["metier"] == key) >= cfg["max"]:
             rejected.append({"ligne": ln[:40], "motif": "poste déjà pris (premier arrivé, premier servi)"})
             continue
+        if cfg.get("terrain"):
+            w = strip(r["metier_brut"])
+            lieu = next((k for k, v in TERRAINS.items() if any(a in w for a in v)), None)
+            if not lieu:
+                rejected.append({"ligne": ln[:40], "motif": "terrain inconnu (choisis: " + ", ".join(TERRAINS) + ")"})
+                continue
+            if lieu in terrains:
+                rejected.append({"ligne": ln[:40], "motif": f"terrain « {lieu} » déjà gagné par {terrains[lieu]}"})
+                continue
+            terrains[lieu] = r["prenom"]
+            r["metier_brut"] = f"propriétaire du terrain {lieu}"
         if cfg.get("tete"):
             regime = cfg["regime"]
         sig = strip(r["prenom"]) + "|" + key
@@ -163,7 +178,7 @@ def ajouter(args):
             continue
         exist.add(sig)
         hid = len(st["habitants"]) + len(new) + 1
-        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": r["metier_brut"] + (" " + (args.de_pays.replace("de la ", "de ") if key in ("roi", "empereur") else args.de_pays) if args.de_pays and cfg.get("de_pays") and " de " not in r["metier_brut"] else ""), "look": look_for(r["prenom"], key, hid), "episode": args.episode})
+        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": cfg.get("dit") or r["metier_brut"] + (" " + (args.de_pays.replace("de la ", "de ") if key in ("roi", "empereur") else args.de_pays) if args.de_pays and cfg.get("de_pays") and " de " not in r["metier_brut"] else ""), "look": look_for(r["prenom"], key, hid), "episode": args.episode})
     if args.max and len(new) > args.max:
         rejected += [{"ligne": c["prenom"], "motif": "au-delà du maximum de l'épisode (reporté)"} for c in new[args.max:]]
         new = new[:args.max]
@@ -185,11 +200,12 @@ def ajouter(args):
             f.write(("0.15" if i == 0 else "+0.22") + f" | {l}\n")
     spec = {"episode": args.episode, "titre": args.titre, "nouveaux": new, "mis_en_avant": [c["id"] for c in featured],
             "anciens": st["habitants"], "musique": musique, "total_avant": before, "total_apres": before + len(new), "duree_estimee_s": round(dur, 1),
-            "ecartes": rejected, "regime": regime, "pays": args.pays}
+            "ecartes": rejected, "regime": regime, "pays": args.pays, "terrains": terrains}
     json.dump(spec, open(os.path.join(out, "episode.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     if not args.simuler:
         st["habitants"] += new
         st["regime"] = regime
+        st["terrains"] = terrains
         if args.pays:
             st["pays"] = args.pays
         st["episodes"] = [e for e in st["episodes"] if e["numero"] != args.episode] + [

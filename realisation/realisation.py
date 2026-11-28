@@ -54,12 +54,12 @@ def decouper(beats, cues):
             serre = plan in ("gros_plan", "insert")
             shots.append({"debut": round(a, 2), "fin": round(z, 2), "replique": k,
                           "plan": plan, "camera": e["cam"] if i == 0 else "push_in_lent",
-                          "zoom": list(e["zoom"] if i == 0 else (1.0, 1.08 if serre else 1.04)),
+                          "zoom": list(b["zoom"] if (b.get("zoom") and i == 0) else e["zoom"] if i == 0 else (1.0, 1.08 if serre else 1.04)),
                           "sujet": b.get("sujet") or (parle if parle != "narrateur" else "decor"),
                           "parle": parle != "narrateur" and i < n,
                           "visage": e["face"], "effet": e["fx"] if i == 0 else None,
                           "son": (ROLE_SFX.get(b.get("role")) or e["sfx"]) if i == 0 else None,
-                          "texte_ecran": c["text"] if i == 0 else None,
+                          "texte_ecran": c["text"] if i == 0 else None, "cible": b.get("cible"),
                           "punch_in": {"mot": b["mot_fort"], "zoom": 1.2, "duree": 0.18} if b.get("mot_fort") and i == 0 else None})
         if b.get("ecoute") and k + 1 <= len(cues):
             fin = t1
