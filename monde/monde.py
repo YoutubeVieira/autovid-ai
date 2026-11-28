@@ -17,7 +17,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "etat.json")
 METIERS = {k: v for k, v in json.load(open(os.path.join(HERE, "metiers.json"), encoding="utf-8")).items() if not k.startswith("_")}
-BLOCK = {"con", "connard", "connasse", "pute", "salope", "merde", "nazi", "hitler", "viol", "pedo", "nique", "fdp", "ntm", "tg"}
+BLOCK = {"macron", "poutine", "putin", "trump", "biden", "lepen", "zelensky", "melenchon", "bardella", "con", "connard", "connasse", "pute", "salope", "merde", "nazi", "hitler", "viol", "pedo", "nique", "fdp", "ntm", "tg"}
 FACES = ["smile", "happy", "laugh", "love", "tongue", "wink", "surprise"]
 SPEECH_WPS = 1.85                      # mots par seconde mesurés sur la voix (vitesse 1,05; prénoms et métiers = débit plus lent)
 TARGET = (25.0, 30.0)
@@ -135,6 +135,7 @@ def ajouter(args):
     st = load()
     txt = open(args.commentaires, encoding="utf-8").read().splitlines()
     exist = {strip(h["prenom"]) + "|" + h["look"]["metier"] for h in st["habitants"]}
+    regime = st.get("regime")
     new, rejected = [], []
     for ln in txt:
         r = parse_line(ln)
@@ -144,13 +145,25 @@ def ajouter(args):
             rejected.append(r)
             continue
         key = metier_key(r["metier_brut"])
+        cfg = METIERS[key]
+        if cfg.get("besoin_chef") and not regime:                       # le gouvernement vient apres le chef de l'Etat
+            rejected.append({"ligne": ln[:40], "motif": "pas encore de chef de l'État (président, roi ou empereur)"})
+            continue
+        if cfg.get("tete") and regime and regime != cfg["regime"]:     # le premier qui parle choisit le regime
+            rejected.append({"ligne": ln[:40], "motif": f"le régime est déjà « {regime} »"})
+            continue
+        if cfg.get("max") and sum(1 for h in st["habitants"] + new if h["look"]["metier"] == key) >= cfg["max"]:
+            rejected.append({"ligne": ln[:40], "motif": "poste déjà pris (premier arrivé, premier servi)"})
+            continue
+        if cfg.get("tete"):
+            regime = cfg["regime"]
         sig = strip(r["prenom"]) + "|" + key
         if sig in exist:
             rejected.append({"ligne": ln[:40], "motif": "déjà habitant"})
             continue
         exist.add(sig)
         hid = len(st["habitants"]) + len(new) + 1
-        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": r["metier_brut"], "look": look_for(r["prenom"], key, hid), "episode": args.episode})
+        new.append({"id": hid, "prenom": r["prenom"], "metier_dit": r["metier_brut"] + (" " + (args.de_pays.replace(" de la ", " de ") if key in ("roi", "empereur") else args.de_pays) if args.de_pays and cfg.get("de_pays") and " de " not in r["metier_brut"] else ""), "look": look_for(r["prenom"], key, hid), "episode": args.episode})
     if args.max and len(new) > args.max:
         rejected += [{"ligne": c["prenom"], "motif": "au-delà du maximum de l'épisode (reporté)"} for c in new[args.max:]]
         new = new[:args.max]
@@ -172,10 +185,13 @@ def ajouter(args):
             f.write(("0.15" if i == 0 else "+0.22") + f" | {l}\n")
     spec = {"episode": args.episode, "titre": args.titre, "nouveaux": new, "mis_en_avant": [c["id"] for c in featured],
             "anciens": st["habitants"], "musique": musique, "total_avant": before, "total_apres": before + len(new), "duree_estimee_s": round(dur, 1),
-            "ecartes": rejected}
+            "ecartes": rejected, "regime": regime, "pays": args.pays}
     json.dump(spec, open(os.path.join(out, "episode.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     if not args.simuler:
         st["habitants"] += new
+        st["regime"] = regime
+        if args.pays:
+            st["pays"] = args.pays
         st["episodes"] = [e for e in st["episodes"] if e["numero"] != args.episode] + [
             {"numero": args.episode, "titre": args.titre, "arrivees": [h["id"] for h in new]}]
         save(st)
@@ -260,6 +276,8 @@ if __name__ == "__main__":
     pa.add_argument("--titre", required=True)
     pa.add_argument("--commentaires", required=True)
     pa.add_argument("--max", type=int, default=30, help="habitants max par épisode")
+    pa.add_argument("--pays", help="ex. France: le premier à commenter un poste l'obtient")
+    pa.add_argument("--de-pays", help="ex. « de la France »: ajouté après le poste du chef d'État, des ministres, etc.")
     pa.add_argument("--simuler", action="store_true", help="ne pas enregistrer dans etat.json")
     pa.set_defaults(fn=ajouter)
     ph = sub.add_parser("hook", help="ajoute un hook en première réplique")

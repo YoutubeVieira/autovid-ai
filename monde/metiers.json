@@ -244,6 +244,92 @@
   "hat": "cap",
   "hat_color": "bleu_profond"
  },
+ "president": {
+  "alias": [
+   "president",
+   "presidente"
+  ],
+  "shirt": "bleu_profond",
+  "pants": "quasi_noir",
+  "accessory": "sash",
+  "hair": "grey",
+  "max": 1,
+  "tete": true,
+  "regime": "république",
+  "de_pays": true
+ },
+ "roi": {
+  "alias": [
+   "roi",
+   "reine"
+  ],
+  "shirt": "rouge",
+  "pants": "brun_fonce",
+  "hat": "crown",
+  "hat_color": "or",
+  "hair": "grey",
+  "max": 1,
+  "tete": true,
+  "regime": "royaume",
+  "de_pays": true
+ },
+ "empereur": {
+  "alias": [
+   "empereur",
+   "imperatrice"
+  ],
+  "shirt": "or",
+  "pants": "rouge",
+  "hat": "crown",
+  "hat_color": "rouge",
+  "max": 1,
+  "tete": true,
+  "regime": "empire",
+  "de_pays": true
+ },
+ "premier_ministre": {
+  "alias": [
+   "premier ministre",
+   "premiere ministre",
+   "chef du gouvernement"
+  ],
+  "shirt": "quasi_noir",
+  "pants": "quasi_noir",
+  "hat": "tophat",
+  "hat_color": "quasi_noir",
+  "accessory": "bag",
+  "max": 1,
+  "besoin_chef": true,
+  "de_pays": true
+ },
+ "ministre": {
+  "alias": [
+   "ministre"
+  ],
+  "shirt": "gris",
+  "pants": "quasi_noir",
+  "accessory": "bag",
+  "max": 15,
+  "besoin_chef": true,
+  "de_pays": true
+ },
+ "patron": {
+  "alias": [
+   "patron",
+   "patronne",
+   "proprietaire",
+   "pdg",
+   "entrepreneur",
+   "chef d'entreprise",
+   "directeur",
+   "directrice"
+  ],
+  "shirt": "blanc",
+  "pants": "quasi_noir",
+  "hat": "cap",
+  "hat_color": "bleu_ciel",
+  "accessory": "bag"
+ },
  "maire": {
   "alias": [
    "maire"

@@ -264,6 +264,12 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
             b.sphere((sx * 0.2, 0.0, 1.0), 0.07, "head", mat("singe_ear", (0.45, 0.28, 0.14)))   # oreilles de singe
         for i in range(3):
             b.box((0, 0.02 - i * 0.07, 1.14 - i * 0.012), (0.04, 0.05, 0.05), "head", G)
+    elif hat == "crown":
+        b.cyl((0, 0, 1.06), 0.17, 0.17, 0.07, "head", HT)
+        for i in range(5):
+            a_ = i * 2 * math.pi / 5
+            b.box((0.15 * math.cos(a_), 0.15 * math.sin(a_), 1.14), (0.045, 0.045, 0.11), "head", HT)
+            b.sphere((0.15 * math.cos(a_), 0.15 * math.sin(a_), 1.2), 0.025, "head", mat("crown_gem", (0.85, 0.1, 0.15)))
     elif hat == "chef":
         b.cyl((0, 0, 1.14), 0.16, 0.2, 0.22, "head", mat("chefhat", (0.97, 0.97, 0.97)))
     # bras (os: epaule = haut du bloc)
