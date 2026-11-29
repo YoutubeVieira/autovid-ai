@@ -4,7 +4,7 @@
 | 1 | La fin des dinosaures | 28 s | **Terminé** (publié, source des 1ers commentaires) | `monde/episodes/ep01/episode01_la_fin_des_dinosaures.mp4` | voix synthèse (Supertonic) |
 | 0 | Bienvenue au paradis (à épingler) | 27,5 s | **Terminé** | `monde/episodes/ep00/episode00_bienvenue_au_paradis.mp4` | synthèse (à refaire sur PC si besoin) |
 | 2 | Les premiers habitants (Mamie, Robin) | 28 s | **Terminé** | `monde/episodes/ep02/episode02_les_premiers_habitants.mp4` | synthèse |
-| 3 | Qui va gouverner la France ? (Léo au centre) | 25,8 s | **Terminé, avec narration** (voix n°3) | `monde/episodes/ep03/episode03_qui_va_gouverner_la_france_AVEC_VOIX.mp4` | voix n°3 contrôlée Whisper : 5 phrases sur 7 claires |
+| 3 | Qui va gouverner la France ? (Léo au centre) | 25,8 s | **Terminé, avec narration** (voix n°3) | `monde/episodes/ep03/episode03_qui_va_gouverner_la_france_AVEC_VOIX.mp4` | voix n°1 : 4 phrases sur 8 claires (à écouter / refaire sur PC) |
 | 4 | Ton terrain gratuit | 25 s | **Terminé** | `monde/episodes/ep04/episode04_ton_terrain_gratuit.mp4` | synthèse |
 | 5 | La danse du monde (star originale, chats, chiens, souris, mannequins) | 40 s | **Plan et script prêts, pas encore rendu** | `monde/episodes/ep05/PLAN.md`, `script.txt` | à générer (voix n°3 conseillée) |
 | 6 | La carte du monde (vue type Google Earth, domaines, nombre d'habitants) | ~28 s | **Script, lieux et timings prêts ; scène en construction** | `monde/episodes/ep06/` | à générer |

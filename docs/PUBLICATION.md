@@ -16,7 +16,7 @@ Rappels : cocher « contenu généré par IA » ; 5-6 hashtags ; heure conseill�
 - **Hashtags** : #lemondesepeuple #roblox #robloxstories #animation3d #histoire #pourtoi
 - **Texte à épingler** : Écris ton prénom + ton métier 👇 Il manque 13 habitants pour les 15 premiers conseillers !
 
-## Épisode 3 – Qui va gouverner la France ? (Léo, Mamie, Robin, Kenzo) — `monde/episodes/ep03/` (version finale après le rendu en cours)
+## Épisode 3 – Qui va gouverner la France ? (Léo, Mamie, Robin, Kenzo) — `monde/episodes/ep03/episode03_qui_va_gouverner_la_france.mp4`
 - **Description** : Qui va gouverner la France ? 🇫🇷 Dans ce monde, le premier à écrire choisit : président, roi ou empereur. Léo l'agriculteur, Mamie, Robin et Kenzo sont déjà là ! Écris ton prénom + ton poste 👇 (jeu, personnages fictifs)
 - **Hashtags** : #lemondesepeuple #roblox #animation3d #france #histoire #pourtoi
 - **Texte à épingler** : Premier arrivé, premier servi 👇 Écris ton prénom + ton poste (président, roi, empereur, ministre, maire, patron…) !
