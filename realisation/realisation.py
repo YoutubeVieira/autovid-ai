@@ -46,10 +46,12 @@ def decouper(beats, cues):
         for i in range(n):
             a = t0 + dur * i / n
             z = t0 + dur * (i + 1) / n
-            prefere = e["plan"] if i == 0 else VARIETE[(VARIETE.index(e["plan"]) + i) % len(VARIETE)] if e["plan"] in VARIETE else "moyen"
-            if b.get("role") == "hook" and i == 0:
+            prefere = b["plan"] if b.get("plan") else e["plan"] if i == 0 else VARIETE[(VARIETE.index(e["plan"]) + i) % len(VARIETE)] if e["plan"] in VARIETE else "moyen"
+            if b.get("plan") and i > 0:
+                prefere = "moyen" if b["plan"] == "large" else b["plan"]
+            if b.get("role") == "hook" and i == 0 and not b.get("plan"):
                 prefere = "large"                          # le hook montre le decor / l'enjeu, puis on serre
-            plan = next_plan(prefere, last)
+            plan = prefere if b.get("plan") else next_plan(prefere, last)
             last = plan
             serre = plan in ("gros_plan", "insert")
             shots.append({"debut": round(a, 2), "fin": round(z, 2), "replique": k,

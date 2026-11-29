@@ -1,0 +1,24 @@
+1
+00:00:00,150 --> 00:00:02,089
+Qui va gouverner la France ?
+
+2
+00:00:02,900 --> 00:00:06,980
+Le premier qui commente choisit : président, roi ou empereur.
+
+3
+00:00:07,500 --> 00:00:11,567
+Ensuite : premier ministre, ministres, maires et patrons.
+
+4
+00:00:12,200 --> 00:00:14,398
+Premier arrivé, premier servi.
+
+5
+00:00:14,900 --> 00:00:17,082
+Écris ton prénom et ton poste.
+
+6
+00:00:17,700 --> 00:00:20,538
+Invite un ami : il peut être ton ministre.
+

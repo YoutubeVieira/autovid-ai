@@ -1,0 +1,40 @@
+{
+  "voice": "siwis",
+  "credit": "Voix: Supertonic 3 (Supertone), voix n°6",
+  "license": "code MIT (LICENSE du modele); modele OpenRAIL-M d'apres les notes de l'utilisateur: usage commercial permis, a reverifier sur la fiche du modele",
+  "duration": 20.84,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 2.089,
+      "text": "Qui va gouverner la France ?"
+    },
+    {
+      "start": 2.9,
+      "end": 6.98,
+      "text": "Le premier qui commente choisit : président, roi ou empereur."
+    },
+    {
+      "start": 7.5,
+      "end": 11.567,
+      "text": "Ensuite : premier ministre, ministres, maires et patrons."
+    },
+    {
+      "start": 12.2,
+      "end": 14.398,
+      "text": "Premier arrivé, premier servi."
+    },
+    {
+      "start": 14.9,
+      "end": 17.082,
+      "text": "Écris ton prénom et ton poste."
+    },
+    {
+      "start": 17.7,
+      "end": 20.538,
+      "text": "Invite un ami : il peut être ton ministre."
+    }
+  ],
+  "warnings": [],
+  "verification": []
+}

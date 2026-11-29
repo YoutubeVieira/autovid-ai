@@ -1,0 +1,131 @@
+{
+  "voice": "siwis",
+  "credit": "Voix: Supertonic 3 (Supertone), voix n°9",
+  "license": "code MIT (LICENSE du modele); modele OpenRAIL-M d'apres les notes de l'utilisateur: usage commercial permis, a reverifier sur la fiche du modele",
+  "duration": 30.68,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 3.806,
+      "text": "Qui vient de s'installer, tout seul, aux États-Unis ?"
+    },
+    {
+      "start": 4.106,
+      "end": 7.711,
+      "text": "Une star. Un parc immense. Personne autour."
+    },
+    {
+      "start": 8.011,
+      "end": 10.107,
+      "text": "Et en France ? Deux habitants."
+    },
+    {
+      "start": 10.407,
+      "end": 13.154,
+      "text": "Robin, à Paris. Mamie, à Nantes."
+    },
+    {
+      "start": 13.554,
+      "end": 15.391,
+      "text": "Puis la musique commence."
+    },
+    {
+      "start": 15.691,
+      "end": 19.374,
+      "text": "Les chats dansent. Les chiens dansent. Même les souris."
+    },
+    {
+      "start": 19.674,
+      "end": 22.573,
+      "text": "Les mannequins se réveillent, dans la nuit."
+    },
+    {
+      "start": 22.873,
+      "end": 24.924,
+      "text": "Mamie et Robin mènent la danse."
+    },
+    {
+      "start": 25.324,
+      "end": 27.22,
+      "text": "La star n'est plus seule."
+    },
+    {
+      "start": 27.52,
+      "end": 30.38,
+      "text": "Invite un ami, et dis-nous ton prénom."
+    }
+  ],
+  "warnings": [],
+  "verification": [
+    {
+      "phrase": "Qui vient de s'installer, tout seul, aux États-Unis ?",
+      "variante": "brut",
+      "texte_envoye": "Qui vient de s'installer, tout seul, aux États-Unis ?",
+      "entendu": "qui vient de s'installer tout seul aux États-Unis,",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Une star. Un parc immense. Personne autour.",
+      "variante": "brut",
+      "texte_envoye": "Une star. Un parc immense. Personne autour.",
+      "entendu": "Un Star, un Park & Meltz, personnal tour.",
+      "erreur_mots": 0.714
+    },
+    {
+      "phrase": "Et en France ? Deux habitants.",
+      "variante": "brut",
+      "texte_envoye": "Et en France ? Deux abitan.",
+      "entendu": "et en France de deux habitants.",
+      "erreur_mots": 0.2
+    },
+    {
+      "phrase": "Robin, à Paris. Mamie, à Nantes.",
+      "variante": "brut",
+      "texte_envoye": "Robin, à Paris. Mamie, à Nantes.",
+      "entendu": "Robin a Paris m'a m'enantais.",
+      "erreur_mots": 0.5
+    },
+    {
+      "phrase": "Puis la musique commence.",
+      "variante": "brut",
+      "texte_envoye": "Puis la musique commence.",
+      "entendu": "Puis la musique commence.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Les chats dansent. Les chiens dansent. Même les souris.",
+      "variante": "complet",
+      "texte_envoye": "Les cha danse. Les chien danse. Même les souri.",
+      "entendu": "Les chats dansent, les chiens dansent, même les souris.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Les mannequins se réveillent, dans la nuit.",
+      "variante": "brut",
+      "texte_envoye": "Les mannequins se réveillent, dans la nuit.",
+      "entendu": "Les mannequins se réveillent dans la nuit.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Mamie et Robin mènent la danse.",
+      "variante": "leger",
+      "texte_envoye": "Mamie et Robin mène la danse.",
+      "entendu": "Mamy et Robin mènent la danse.",
+      "erreur_mots": 0.167
+    },
+    {
+      "phrase": "La star n'est plus seule.",
+      "variante": "brut",
+      "texte_envoye": "La star n'est plus seule.",
+      "entendu": "La star n'est plus seule.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Invite un ami, et dis-nous ton prénom.",
+      "variante": "brut",
+      "texte_envoye": "Invite un ami, et dis-nous ton prénom.",
+      "entendu": "Inviton, amie et dis-nous ton prénom.",
+      "erreur_mots": 0.375
+    }
+  ]
+}

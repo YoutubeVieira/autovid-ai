@@ -61,6 +61,11 @@ def fx_chain(plan, preset, events, W, H):
         if ft:
             b = "+".join(f"between(t,{t:.3f},{t + fl['dur']:.3f})*{fl['amount']}*(1-(t-{t:.3f})/{fl['dur']})" for t in ft)
             parts.append(f"eq=brightness='{b}':eval=frame")
+    gr = fx.get("grade")
+    if gr:                                                      # etalonnage: plus de contraste/saturation + vignette (look des references)
+        parts.append(f"eq=saturation={gr.get('saturation', 1.2)}:contrast={gr.get('contrast', 1.08)}:gamma={gr.get('gamma', 0.95)}")
+        if gr.get("vignette", True):
+            parts.append("vignette=PI/5")
     parts.append("setsar=1")
     return ",".join(parts)
 

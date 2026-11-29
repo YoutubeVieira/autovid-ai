@@ -14,6 +14,7 @@ ap.add_argument("--titre", required=True)
 ap.add_argument("--cta", default="COMMENTE TON PRENOM ET TON METIER")
 ap.add_argument("--objectif", type=int)
 ap.add_argument("--label")
+ap.add_argument("--grade", action="store_true", help="etalonnage plus contraste/sature (look des references)")
 ap.add_argument("--hook-secondes", type=float, default=2.8)
 a = ap.parse_args()
 p = json.load(open(os.path.join(HERE, "..", "editor", "presets", "monde_tiktok.json"), encoding="utf-8"))
@@ -23,6 +24,8 @@ p["hook"]["seconds"] = a.hook_secondes
 p["episode"]["seconds"] = 0     # le HUD affiche deja « EPISODE N » ; la pastille masquerait le hook
 if a.objectif:
     p["hud"].update(counter_max=a.objectif, counter_label=sa(a.label or "AMIS"), default_sub=sa(f"OBJECTIF {a.objectif:,}".replace(",", " ")))
+if a.grade:
+    p["fx"]["grade"] = {"saturation": 1.28, "contrast": 1.1, "gamma": 0.93, "vignette": True}
 out = os.path.join(HERE, "..", "editor", "presets", f"monde_ep{a.episode:02d}.json")
 json.dump(p, open(out, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 print(out)

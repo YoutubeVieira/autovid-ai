@@ -1,0 +1,11 @@
+# Épisode 5 - La danse du monde (≈ 40 s). <début | +pause> | texte dit  (voix n°1 Narrateur viral grave, cast20.json)
+0.15 | Qui vient de s'installer, tout seul, aux États-Unis ? || Qui vient de s'installer, tout seul, aux États-Unis ? // Qui vient de s'installer tout seul, aux États Unis ?
++0.30 | Une star. Un parc immense. Personne autour.
++0.30 | Et en France ? Deux habitants.
++0.30 | Robin, à Paris. Mamie, à Nantes. || Robin, à Paris. Mamie, à Nantes. // Robin à Paris. Mamie à Nantes.
++0.40 | Puis la musique commence.
++0.30 | Les chats dansent. Les chiens dansent. Même les souris. || Les chats dansent. Les chiens dansent. Même les souris. // Les chats dansent, les chiens dansent, même les souris.
++0.30 | Les mannequins se réveillent, dans la nuit.
++0.30 | Mamie et Robin mènent la danse.
++0.40 | La star n'est plus seule.
++0.30 | Invite un ami, et dis-nous ton prénom. || Invite un ami, et dis-nous ton prénom. // Invite un ami et dis-nous ton prénom.
