@@ -1,0 +1,169 @@
+{
+  "fps": 24,
+  "content_duration": 26.16,
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hud_sub",
+      "text": "OÙ VIVENT-ILS ?"
+    },
+    {
+      "t": 0.15,
+      "type": "hud_sub",
+      "text": "OÙ VIVENT-ILS ?"
+    },
+    {
+      "t": 2.9,
+      "type": "hud_sub",
+      "text": "LA FRANCE : 3 HABITANTS"
+    },
+    {
+      "t": 2.9,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 2.9,
+      "type": "cut"
+    },
+    {
+      "t": 7.6,
+      "type": "hud_sub",
+      "text": "PARIS · NANTES · CENTRE"
+    },
+    {
+      "t": 7.6,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 7.6,
+      "type": "cut"
+    },
+    {
+      "t": 8.1,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 8.1,
+      "type": "counter",
+      "value": 1
+    },
+    {
+      "t": 9.3,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 9.3,
+      "type": "counter",
+      "value": 2
+    },
+    {
+      "t": 10.5,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 10.5,
+      "type": "counter",
+      "value": 3
+    },
+    {
+      "t": 12.3,
+      "type": "hud_sub",
+      "text": "ÉTATS-UNIS : 1 PERSONNAGE"
+    },
+    {
+      "t": 12.3,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 12.3,
+      "type": "cut"
+    },
+    {
+      "t": 12.6,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 16.6,
+      "type": "hud_sub",
+      "text": "LES DOMAINES"
+    },
+    {
+      "t": 16.6,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 16.6,
+      "type": "cut"
+    },
+    {
+      "t": 16.85,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 17.15,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 17.45,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 19.8,
+      "type": "hud_sub",
+      "text": "TA VILLE · TON DOMAINE"
+    },
+    {
+      "t": 19.8,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 19.8,
+      "type": "cut"
+    },
+    {
+      "t": 20.1,
+      "type": "badge",
+      "text": "4 HABITANTS · 3 PLACÉS",
+      "color": "yellow"
+    },
+    {
+      "t": 22.6,
+      "type": "hud_sub",
+      "text": "INVITE UN AMI"
+    },
+    {
+      "t": 22.6,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 22.6,
+      "type": "cut"
+    }
+  ]
+}
