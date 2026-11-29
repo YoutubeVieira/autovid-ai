@@ -26,16 +26,23 @@
     ]
   },
   "captions": {
-    "font": "Press Start 2P",
+    "font": "Poppins ExtraBold",
     "fonts_dir": "../../packs/fonts",
-    "size": 46,
+    "size": 56,
     "max_words": 2,
-    "uppercase": true,
+    "uppercase": false,
     "primary": "FFFFFF",
     "highlight": "FFD400",
     "outline_color": "000000",
     "outline": 7,
-    "margin_v": 470
+    "margin_v": 470,
+    "noms": [
+      "Mamie",
+      "Robin",
+      "Léo",
+      "Kenzo"
+    ],
+    "couleur_noms": "00E5FF"
   },
   "hook": {
     "seconds": 2.8,
@@ -49,16 +56,16 @@
     "title": "LE MONDE SE PEUPLE",
     "counter_label": "HABITANTS",
     "counter_max": 100,
-    "bar_height": 150,
-    "title_size": 26,
-    "counter_size": 34,
+    "bar_height": 130,
+    "title_size": 32,
+    "counter_size": 40,
     "top_offset": 130,
     "default_sub": "0 HABITANT"
   },
   "badge": {
-    "size": 46,
-    "y": 520,
-    "seconds": 0.7,
+    "size": 36,
+    "y": 700,
+    "seconds": 1.5,
     "colors": {
       "yellow": "FFD400",
       "green": "3DDC6E",
@@ -68,9 +75,9 @@
   "outro": {
     "seconds": 2.2,
     "title": "LE MONDE SE PEUPLE",
-    "subtitle": "EPISODE 2|LES PREMIERS HABITANTS|COMMENTE TON PRENOM ET TON METIER",
-    "title_size": 46,
-    "subtitle_size": 26
+    "subtitle": "EPISODE 2|LES PREMIERS HABITANTS|ÉCRIS TON PRÉNOM ET TON MÉTIER",
+    "title_size": 58,
+    "subtitle_size": 32
   },
   "sfx": {
     "enabled": true,
@@ -94,7 +101,7 @@
   "episode": {
     "label": "EPISODE 2",
     "seconds": 0,
-    "size": 30
+    "size": 34
   },
   "fx": {
     "punch": {
@@ -131,6 +138,12 @@
       ],
       "dur": 0.12,
       "amount": 0.35
+    },
+    "grade": {
+      "saturation": 1.18,
+      "contrast": 1.06,
+      "gamma": 0.97,
+      "vignette": true
     }
   }
 }
