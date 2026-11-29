@@ -7,8 +7,11 @@ import os
 import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sa = lambda t: "".join(c for c in unicodedata.normalize("NFKD", t.upper()) if not unicodedata.combining(c))
+def sa(t):
+    return "".join(c for c in unicodedata.normalize("NFKD", t.upper()) if not unicodedata.combining(c)) if POLICE == "pixel" else t.upper()
+
 ap = argparse.ArgumentParser()
+ap.add_argument("--police", choices=["lilita", "pixel"], default="lilita", help="lilita = police ronde lisible avec accents (defaut) ; pixel = Press Start 2P")
 ap.add_argument("--episode", type=int, required=True)
 ap.add_argument("--titre", required=True)
 ap.add_argument("--cta", default="COMMENTE TON PRENOM ET TON METIER")
@@ -17,7 +20,14 @@ ap.add_argument("--label")
 ap.add_argument("--grade", action="store_true", help="etalonnage plus contraste/sature (look des references)")
 ap.add_argument("--hook-secondes", type=float, default=2.8)
 a = ap.parse_args()
+POLICE = a.police
 p = json.load(open(os.path.join(HERE, "..", "editor", "presets", "monde_tiktok.json"), encoding="utf-8"))
+if a.police == "lilita":                     # typographie lisible: grosse, ronde, accentuee
+    p["captions"].update(font="Lilita One", size=84, outline=9, margin_v=430)
+    p["hook"].update(size=62, margin_v=330)
+    p["hud"].update(title_size=44, counter_size=54, bar_height=160)
+    p["outro"].update(title_size=84, subtitle_size=46)
+    p["episode"].update(size=46)
 p["episode"]["label"] = sa(f"EPISODE {a.episode}")
 p["outro"]["subtitle"] = "|".join([sa(f"EPISODE {a.episode}"), sa(a.titre), sa(a.cta)])
 p["hook"]["seconds"] = a.hook_secondes

@@ -1,0 +1,48 @@
+{
+ "episode": 6,
+ "titre": "La carte du monde",
+ "lieux": [
+  {
+   "nom": "Robin",
+   "metier": "T-rex singe",
+   "ville": "Paris",
+   "pays": "France",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "type": "habitant"
+  },
+  {
+   "nom": "Mamie",
+   "metier": "cuisinière",
+   "ville": "Nantes",
+   "pays": "France",
+   "lat": 47.2184,
+   "lon": -1.5536,
+   "type": "habitant"
+  },
+  {
+   "nom": "Léo",
+   "metier": "agriculteur",
+   "ville": "Centre de la France",
+   "pays": "France",
+   "lat": 46.7,
+   "lon": 2.5,
+   "type": "habitant",
+   "domaine": "DOMAINE DE LÉO"
+  },
+  {
+   "nom": "La star",
+   "metier": "personnage original",
+   "ville": "Orlando",
+   "pays": "États-Unis",
+   "lat": 28.54,
+   "lon": -81.38,
+   "type": "personnage",
+   "domaine": "SON PARC"
+  }
+ ],
+ "ambiance": "golden",
+ "musique": [],
+ "decalage_cues": 0,
+ "note": "Les lieux de Robin/Mamie/Léo viennent du plan (Paris/Nantes) et du commentaire de Léo (centre de la France, demandé). Aucun habitant inventé."
+}

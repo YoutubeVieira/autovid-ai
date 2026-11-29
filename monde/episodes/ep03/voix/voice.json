@@ -1,0 +1,95 @@
+{
+  "voice": "siwis",
+  "credit": "Voix: Supertonic 3 (Supertone), voix n°6",
+  "license": "code MIT (LICENSE du modele); modele OpenRAIL-M d'apres les notes de l'utilisateur: usage commercial permis, a reverifier sur la fiche du modele",
+  "duration": 23.64,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 2.089,
+      "text": "Qui va gouverner la France ?"
+    },
+    {
+      "start": 2.6,
+      "end": 5.476,
+      "text": "Au centre, Léo l'agriculteur est déjà là."
+    },
+    {
+      "start": 5.9,
+      "end": 9.98,
+      "text": "Le premier à écrire choisit : président, roi ou empereur."
+    },
+    {
+      "start": 10.5,
+      "end": 14.567,
+      "text": "Ensuite : premier ministre, ministres, maires et patrons."
+    },
+    {
+      "start": 15.1,
+      "end": 17.27,
+      "text": "Premier arrivé, premier servi."
+    },
+    {
+      "start": 17.8,
+      "end": 20.128,
+      "text": "Écris ton prénom et ton poste."
+    },
+    {
+      "start": 20.5,
+      "end": 23.338,
+      "text": "Invite un ami : il peut être ton ministre."
+    }
+  ],
+  "warnings": [],
+  "verification": [
+    {
+      "phrase": "Qui va gouverner la France ?",
+      "variante": "brut",
+      "texte_envoye": "Qui va gouverner la France ?",
+      "entendu": "qui va gouverner la France.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Au centre, Léo l'agriculteur est déjà là.",
+      "variante": "variante1",
+      "texte_envoye": "Au centre, Léo, l'agriculteur, est déjà là.",
+      "entendu": "Au centre, Léo l'agriculteur est déjà là.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Le premier à écrire choisit : président, roi ou empereur.",
+      "variante": "brut",
+      "texte_envoye": "Le premier qui commante choisit : président, roi ou empereur.",
+      "entendu": "Le premier qui commente choisit, président roi ou empereur.",
+      "erreur_mots": 0.222
+    },
+    {
+      "phrase": "Ensuite : premier ministre, ministres, maires et patrons.",
+      "variante": "brut",
+      "texte_envoye": "Ensuite : premier ministre, ministres, maires et patrons.",
+      "entendu": "Ensuite, Premier ministre, Ministres, Mairs et Patrons.",
+      "erreur_mots": 0.143
+    },
+    {
+      "phrase": "Premier arrivé, premier servi.",
+      "variante": "complet",
+      "texte_envoye": "Premié arrivé, premié servi.",
+      "entendu": "Premier Arrivé, Premier Service",
+      "erreur_mots": 0.25
+    },
+    {
+      "phrase": "Écris ton prénom et ton poste.",
+      "variante": "variante1",
+      "texte_envoye": "Écris ton prénom, et ton poste.",
+      "entendu": "Écrit ton prénom et ton poste.",
+      "erreur_mots": 0.167
+    },
+    {
+      "phrase": "Invite un ami : il peut être ton ministre.",
+      "variante": "brut",
+      "texte_envoye": "Invite un ami : il peut être ton ministre.",
+      "entendu": "Invite un ami, il peut être ton ministre.",
+      "erreur_mots": 0.0
+    }
+  ]
+}

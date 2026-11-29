@@ -70,6 +70,26 @@
       },
       "episode": 0,
       "source": "1er commentaire épisode 0 (prénom + métier)"
+    },
+    {
+      "id": 4,
+      "prenom": "Kenzo",
+      "metier_dit": "chanteur",
+      "look": {
+        "metier": "artiste",
+        "shirt": "rouge",
+        "pants": "quasi_noir",
+        "accessory": "bag",
+        "hat": "beret",
+        "hat_color": "rouge",
+        "hair": "spiky",
+        "skin": 3,
+        "hair_color": 0,
+        "face": "wink"
+      },
+      "episode": 3,
+      "source": "commentaire épisode 3 (prénom + métier)",
+      "lieu": "à préciser (ville demandée en réponse)"
     }
   ]
 }
