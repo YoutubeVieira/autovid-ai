@@ -46,7 +46,7 @@ Sous-titres 1-3 mots (mot clé jaune) ; étiquettes de chapitre en haut ; compte
 ## Personnages à créer (Blender)
 STAR originale ; chat, chien, souris (figurines en blocs, oreilles/queue/museau) ; mannequin (figurine neutre sans visage, couleurs unies) ; cartes USA et France (blocs) ; parc (grande roue, montagnes russes, lanternes) ; brume et lune.
 ## Questions à valider
-1. ✅ Robin à Paris, Mamie à Nantes (validé). 2. Chanson finale choisie parmi les 3 propositions ? 3. ✅ La star originale (pull violet à paillettes, lunettes). 4. Valider ce plan avant tout rendu.
+1. ✅ Robin à Paris, Mamie à Nantes (validé). 2. ✅ Chanson choisie : n°1 « SYNTHETIC » – moshc0re (ajoutée dans TikTok ; BPM ou extrait audio de 10 s à fournir pour caler les plans). 3. ✅ La star originale (pull violet à paillettes, lunettes). 4. Valider ce plan avant tout rendu.
 
 ## Chansons proposées (tendance TikTok du 14 au 27/11/2026 – à ajouter dans l'appli, pas dans le fichier)
 | # | Chanson | Pourquoi |
