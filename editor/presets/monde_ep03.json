@@ -133,9 +133,9 @@
       "amount": 0.35
     },
     "grade": {
-      "saturation": 1.28,
-      "contrast": 1.1,
-      "gamma": 0.93,
+      "saturation": 1.18,
+      "contrast": 1.06,
+      "gamma": 0.97,
       "vignette": true
     }
   }
