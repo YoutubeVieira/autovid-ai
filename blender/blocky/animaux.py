@@ -182,3 +182,34 @@ def sleep(a, f0, f1):
     t = bpy.data.objects[a["queue"]]
     for i, f in enumerate(range(f0, f1, 40)):
         kf(t, f, rot=(0, 0, 12 if i % 2 else -12))
+
+
+def mouse(col, name, pos, yaw=0.0, s=1.0):
+    r = pivot(col, None, name, pos)
+    r.rotation_euler.z = math.radians(yaw)
+    r.scale = (s, s, s)
+    G, P, K = H("#A8A8B0"), H("#F2A7B0"), H("#111111")
+    part(col, r, name + "_corps", (0, 0, 0.18), (0.32, 0.2, 0.2), G)
+    hp = pivot(col, r, name + "_tete", (0.2, 0, 0.24))
+    part(col, hp, name + "_t", (0.04, 0, 0), (0.16, 0.16, 0.15), G)
+    part(col, hp, name + "_nez", (0.14, 0, 0.0), (0.04, 0.05, 0.04), P)
+    part(col, hp, name + "_oreille1", (-0.01, 0.1, 0.1), (0.1, 0.03, 0.1), P)
+    part(col, hp, name + "_oreille2", (-0.01, -0.1, 0.1), (0.1, 0.03, 0.1), P)
+    part(col, hp, name + "_oeil1", (0.11, 0.05, 0.04), (0.025, 0.025, 0.03), K)
+    part(col, hp, name + "_oeil2", (0.11, -0.05, 0.04), (0.025, 0.025, 0.03), K)
+    for i, (x, y) in enumerate(((0.1, 0.07), (0.1, -0.07), (-0.1, 0.07), (-0.1, -0.07))):
+        part(col, r, f"{name}_patte{i}", (x, y, 0.05), (0.05, 0.05, 0.1), G)
+    tp = pivot(col, r, name + "_queue", (-0.18, 0, 0.2))
+    part(col, tp, name + "_qb", (-0.15, 0, 0), (0.32, 0.025, 0.025), P)
+    r["tete"], r["queue"] = hp.name, tp.name
+    return r
+
+
+def hop(o, f0, f1, period=12, amp=0.3, sway=12):
+    """Danse d'un animal / figurine: rebonds et balancement, calés sur la période (images)."""
+    z0, ry = o.location.z, o.rotation_euler.z
+    for i, f in enumerate(range(f0, f1, period)):
+        o.location.z = z0 + (amp if i % 2 == 0 else 0.0)
+        o.keyframe_insert("location", index=2, frame=f)
+        o.rotation_euler.z = ry + math.radians(sway if i % 2 == 0 else -sway)
+        o.keyframe_insert("rotation_euler", index=2, frame=f)
