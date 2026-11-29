@@ -1,8 +1,9 @@
-# Épisode 3 - Qui va gouverner la France ? <début_s | +pause> | texte dit (instants FIXES: la voix refaite sur PC doit tenir dans chaque créneau)
+# Épisode 3 - Qui va gouverner la France ? <début_s | +pause> | texte dit (voix n°1; instants FIXES: la voix refaite sur PC doit tenir dans chaque créneau)
 0.15 | Qui va gouverner la France ?
 2.60 | Au centre, Léo l'agriculteur est déjà là.
-5.90 | Le premier à écrire choisit : président, roi ou empereur.
-10.50 | Ensuite : premier ministre, ministres, maires et patrons.
-15.10 | Premier arrivé, premier servi.
-17.80 | Écris ton prénom et ton poste.
-20.50 | Invite un ami : il peut être ton ministre.
+5.90 | Avec Mamie, Robin le T-rex et Kenzo le chanteur.
+10.00 | Le premier à écrire choisit : président, roi ou empereur.
+14.60 | Ensuite : premier ministre, ministres, maires et patrons.
+19.20 | Premier arrivé, premier servi.
+21.90 | Écris ton prénom et ton poste.
+24.60 | Invite un ami : il peut être ton ministre.

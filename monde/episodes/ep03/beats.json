@@ -32,6 +32,21 @@
  },
  {
   "role": "contexte",
+  "emotion": "joie",
+  "mot_fort": "Kenzo",
+  "cible": [
+   0,
+   20.0,
+   1.0
+  ],
+  "zoom": [
+   0.5,
+   0.55
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "contexte",
   "emotion": "surprise",
   "mot_fort": "empereur",
   "cible": [

@@ -166,7 +166,27 @@ bk.idle(leo, 1, fr(END), 12)
 bk.set_face(leo, 1, "happy")
 spots["Léo"] = ((0.0, 19.8, Z0), leo)
 tg_leo.data.materials[0] = bk.mat("tag_leo_ink", city.H("#0B1E4A"), 0.4)   # encre marine: lisible sur le batiment orange
-tg_leo.scale = (1.5,) * 3
+tg_leo.scale = (1.0,) * 3
+# --- les autres habitants (Mamie, Robin le T-rex, Kenzo le chanteur): meme histoire, a leur place, etiquettes lisibles et espacees
+_st = M.load()
+for nom_, (x_, y_), rot_ in (("Mamie", (-2.5, 17.6), 12), ("Robin", (2.5, 17.6), -12), ("Kenzo", (0.0, 22.9), 0)):
+    h_ = next((h for h in _st["habitants"] if h["prenom"] == nom_), None)
+    if not h_:
+        continue
+    a_ = spawn(h_)
+    tg_ = name_tag(a_, h_)
+    tg_.data.materials[0] = bk.mat("tag_ink_" + nom_, city.H("#0B1E4A"), 0.4)
+    t_ = cues[2]["start"] + 0.35 * ["Mamie", "Robin", "Kenzo"].index(nom_)
+    bk.key_obj(a_, fr(t_) - 1, scale=0.0001, loc=(x_, y_, Z0), rot_z=rot_)
+    bk.key_obj(a_, fr(t_), scale=1.0, loc=(x_, y_, Z0), rot_z=rot_)
+    bk.idle(a_, fr(t_) + 1, fr(END), 12)
+    tg_.scale = (0.0001,) * 3
+    tg_.keyframe_insert("scale", frame=1)
+    tg_.keyframe_insert("scale", frame=fr(t_) + 2)
+    tg_.scale = (1.0,) * 3
+    tg_.keyframe_insert("scale", frame=fr(t_) + 8)
+    spots[nom_] = ((x_, y_, Z0), a_)
+    events.append({"t": round(t_, 2), "type": "sfx", "name": "pop", "gain": 0.5})
 # trois estrades (president / roi / empereur)
 EST = [("PRESIDENT", "president", -2.6, BLUE), ("ROI", "roi", 0.0, RED), ("EMPEREUR", "empereur", 2.6, city.H(PAL["primaires"]["or"]))]
 for nom, _k, x, colr in EST:

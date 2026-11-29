@@ -1,7 +1,7 @@
 [
  {
   "debut": 0.15,
-  "fin": 2.09,
+  "fin": 2.17,
   "replique": 0,
   "plan": "large",
   "camera": "push_in_lent",
@@ -28,7 +28,7 @@
  },
  {
   "debut": 2.6,
-  "fin": 5.24,
+  "fin": 5.59,
   "replique": 1,
   "plan": "moyen",
   "camera": "orbite_legere",
@@ -55,8 +55,58 @@
  },
  {
   "debut": 5.9,
-  "fin": 7.94,
+  "fin": 7.75,
   "replique": 2,
+  "plan": "large",
+  "camera": "orbite_legere",
+  "zoom": [
+   0.5,
+   0.55
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": "giggle",
+  "texte_ecran": "Avec Mamie, Robin le T-rex et Kenzo le chanteur.",
+  "cible": [
+   0,
+   20.0,
+   1.0
+  ],
+  "punch_in": {
+   "mot": "Kenzo",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 7.75,
+  "fin": 9.59,
+  "replique": 2,
+  "plan": "moyen",
+  "camera": "push_in_lent",
+  "zoom": [
+   1.0,
+   1.04
+  ],
+  "sujet": "decor",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": null,
+  "texte_ecran": null,
+  "cible": [
+   0,
+   20.0,
+   1.0
+  ],
+  "punch_in": null
+ },
+ {
+  "debut": 10.0,
+  "fin": 12.09,
+  "replique": 3,
   "plan": "large",
   "camera": "punch_in",
   "zoom": [
@@ -68,7 +118,7 @@
   "visage": "surprise",
   "effet": "flash",
   "son": "oh_surprise",
-  "texte_ecran": "Le premier qui commente choisit : président, roi ou empereur.",
+  "texte_ecran": "Le premier à écrire choisit : président, roi ou empereur.",
   "cible": [
    0,
    11.5,
@@ -81,9 +131,9 @@
   }
  },
  {
-  "debut": 7.94,
-  "fin": 9.98,
-  "replique": 2,
+  "debut": 12.09,
+  "fin": 14.19,
+  "replique": 3,
   "plan": "moyen",
   "camera": "push_in_lent",
   "zoom": [
@@ -104,9 +154,9 @@
   "punch_in": null
  },
  {
-  "debut": 10.5,
-  "fin": 12.53,
-  "replique": 3,
+  "debut": 14.6,
+  "fin": 16.72,
+  "replique": 4,
   "plan": "large",
   "camera": "orbite_legere",
   "zoom": [
@@ -131,9 +181,9 @@
   }
  },
  {
-  "debut": 12.53,
-  "fin": 14.57,
-  "replique": 3,
+  "debut": 16.72,
+  "fin": 18.83,
+  "replique": 4,
   "plan": "moyen",
   "camera": "push_in_lent",
   "zoom": [
@@ -154,9 +204,9 @@
   "punch_in": null
  },
  {
-  "debut": 15.1,
-  "fin": 17.3,
-  "replique": 4,
+  "debut": 19.2,
+  "fin": 21.49,
+  "replique": 5,
   "plan": "gros_plan",
   "camera": "punch_in",
   "zoom": [
@@ -182,9 +232,9 @@
   "note": "silence 0,3 s de la voix avant la replique + riser; musique baisse (ducking)"
  },
  {
-  "debut": 17.8,
-  "fin": 19.98,
-  "replique": 5,
+  "debut": 21.9,
+  "fin": 24.17,
+  "replique": 6,
   "plan": "large",
   "camera": "orbite_legere",
   "zoom": [
@@ -209,9 +259,9 @@
   }
  },
  {
-  "debut": 20.5,
-  "fin": 23.34,
-  "replique": 6,
+  "debut": 24.6,
+  "fin": 27.53,
+  "replique": 7,
   "plan": "moyen",
   "camera": "hold_doux",
   "zoom": [

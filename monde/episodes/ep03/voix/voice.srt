@@ -1,28 +1,32 @@
 1
-00:00:00,150 --> 00:00:02,089
+00:00:00,150 --> 00:00:02,166
 Qui va gouverner la France ?
 
 2
-00:00:02,600 --> 00:00:05,476
+00:00:02,600 --> 00:00:05,592
 Au centre, Léo l'agriculteur est déjà là.
 
 3
-00:00:05,900 --> 00:00:09,980
-Le premier à écrire choisit : président, roi ou empereur.
+00:00:05,900 --> 00:00:09,591
+Avec Mamie, Robin le T-rex et Kenzo le chanteur.
 
 4
-00:00:10,500 --> 00:00:14,567
-Ensuite : premier ministre, ministres, maires et patrons.
+00:00:10,000 --> 00:00:14,186
+Le premier à écrire choisit : président, roi ou empereur.
 
 5
-00:00:15,100 --> 00:00:17,270
-Premier arrivé, premier servi.
+00:00:14,600 --> 00:00:18,832
+Ensuite : premier ministre, ministres, maires et patrons.
 
 6
-00:00:17,800 --> 00:00:20,128
-Écris ton prénom et ton poste.
+00:00:19,200 --> 00:00:21,486
+Premier arrivé, premier servi.
 
 7
-00:00:20,500 --> 00:00:23,338
+00:00:21,900 --> 00:00:24,169
+Écris ton prénom et ton poste.
+
+8
+00:00:24,600 --> 00:00:27,532
 Invite un ami : il peut être ton ministre.
 
