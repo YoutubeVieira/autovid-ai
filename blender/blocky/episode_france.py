@@ -163,7 +163,8 @@ bk.key_obj(leo, 1, loc=(0.0, 19.8, Z0), rot_z=0, scale=1.0)
 bk.idle(leo, 1, fr(END), 12)
 bk.set_face(leo, 1, "happy")
 spots["Léo"] = ((0.0, 19.8, Z0), leo)
-tg_leo.scale = (1.0,) * 3
+tg_leo.data.materials[0] = bk.mat("tag_leo_ink", city.H("#0B1E4A"), 0.4)   # encre marine: lisible sur le batiment orange
+tg_leo.scale = (1.5,) * 3
 # trois estrades (president / roi / empereur)
 EST = [("PRESIDENT", "president", -2.6, BLUE), ("ROI", "roi", 0.0, RED), ("EMPEREUR", "empereur", 2.6, city.H(PAL["primaires"]["or"]))]
 for nom, _k, x, colr in EST:
