@@ -51,6 +51,25 @@
         "face": "love"
       },
       "episode": 2
+    },
+    {
+      "id": 3,
+      "prenom": "Léo",
+      "metier_dit": "agriculteur",
+      "look": {
+        "metier": "agriculteur",
+        "shirt": "vert",
+        "pants": "brun",
+        "accessory": "vest",
+        "hat": "cap",
+        "hat_color": "creme",
+        "hair": "cap",
+        "skin": 0,
+        "hair_color": 1,
+        "face": "happy"
+      },
+      "episode": 0,
+      "source": "1er commentaire épisode 0 (prénom + métier)"
     }
   ]
 }

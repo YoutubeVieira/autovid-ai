@@ -27,9 +27,36 @@
   }
  },
  {
-  "debut": 2.9,
-  "fin": 4.94,
+  "debut": 2.6,
+  "fin": 5.24,
   "replique": 1,
+  "plan": "moyen",
+  "camera": "orbite_legere",
+  "zoom": [
+   0.7,
+   0.8
+  ],
+  "sujet": "Léo",
+  "parle": false,
+  "visage": "happy",
+  "effet": null,
+  "son": "giggle",
+  "texte_ecran": "Au centre, Léo l'agriculteur est déjà là.",
+  "cible": [
+   0,
+   19.5,
+   1.0
+  ],
+  "punch_in": {
+   "mot": "Léo",
+   "zoom": 1.2,
+   "duree": 0.18
+  }
+ },
+ {
+  "debut": 5.9,
+  "fin": 7.94,
+  "replique": 2,
   "plan": "large",
   "camera": "punch_in",
   "zoom": [
@@ -54,9 +81,9 @@
   }
  },
  {
-  "debut": 4.94,
-  "fin": 6.98,
-  "replique": 1,
+  "debut": 7.94,
+  "fin": 9.98,
+  "replique": 2,
   "plan": "moyen",
   "camera": "push_in_lent",
   "zoom": [
@@ -77,9 +104,9 @@
   "punch_in": null
  },
  {
-  "debut": 7.5,
-  "fin": 9.53,
-  "replique": 2,
+  "debut": 10.5,
+  "fin": 12.53,
+  "replique": 3,
   "plan": "large",
   "camera": "orbite_legere",
   "zoom": [
@@ -104,9 +131,9 @@
   }
  },
  {
-  "debut": 9.53,
-  "fin": 11.57,
-  "replique": 2,
+  "debut": 12.53,
+  "fin": 14.57,
+  "replique": 3,
   "plan": "moyen",
   "camera": "push_in_lent",
   "zoom": [
@@ -127,9 +154,9 @@
   "punch_in": null
  },
  {
-  "debut": 12.2,
-  "fin": 14.4,
-  "replique": 3,
+  "debut": 15.1,
+  "fin": 17.3,
+  "replique": 4,
   "plan": "gros_plan",
   "camera": "punch_in",
   "zoom": [
@@ -155,9 +182,9 @@
   "note": "silence 0,3 s de la voix avant la replique + riser; musique baisse (ducking)"
  },
  {
-  "debut": 14.9,
-  "fin": 17.08,
-  "replique": 4,
+  "debut": 17.8,
+  "fin": 19.98,
+  "replique": 5,
   "plan": "large",
   "camera": "orbite_legere",
   "zoom": [
@@ -182,9 +209,9 @@
   }
  },
  {
-  "debut": 17.7,
-  "fin": 20.54,
-  "replique": 5,
+  "debut": 20.5,
+  "fin": 23.34,
+  "replique": 6,
   "plan": "moyen",
   "camera": "hold_doux",
   "zoom": [

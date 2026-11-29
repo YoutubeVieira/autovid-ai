@@ -16,6 +16,22 @@
  },
  {
   "role": "contexte",
+  "emotion": "joie",
+  "mot_fort": "Léo",
+  "sujet": "Léo",
+  "cible": [
+   0,
+   19.5,
+   1.0
+  ],
+  "zoom": [
+   0.7,
+   0.8
+  ],
+  "plan": "moyen"
+ },
+ {
+  "role": "contexte",
   "emotion": "surprise",
   "mot_fort": "empereur",
   "cible": [

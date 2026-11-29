@@ -3,22 +3,26 @@
 Qui va gouverner la France ?
 
 2
-00:00:02,900 --> 00:00:06,980
-Le premier qui commente choisit : président, roi ou empereur.
+00:00:02,600 --> 00:00:05,235
+Au centre, Léo l'agriculteur est déjà là.
 
 3
-00:00:07,500 --> 00:00:11,567
-Ensuite : premier ministre, ministres, maires et patrons.
+00:00:05,900 --> 00:00:09,980
+Le premier qui commente choisit : président, roi ou empereur.
 
 4
-00:00:12,200 --> 00:00:14,398
-Premier arrivé, premier servi.
+00:00:10,500 --> 00:00:14,567
+Ensuite : premier ministre, ministres, maires et patrons.
 
 5
-00:00:14,900 --> 00:00:17,082
-Écris ton prénom et ton poste.
+00:00:15,100 --> 00:00:17,298
+Premier arrivé, premier servi.
 
 6
-00:00:17,700 --> 00:00:20,538
+00:00:17,800 --> 00:00:19,982
+Écris ton prénom et ton poste.
+
+7
+00:00:20,500 --> 00:00:23,338
 Invite un ami : il peut être ton ministre.
 

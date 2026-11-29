@@ -144,6 +144,26 @@ for c_ in list(hexb.users_collection):
     c_.objects.unlink(hexb)
 col.objects.link(hexb)
 tag("FRANCE", (0, 25.0, Z0 + 2.2), 0.9, GOLD)
+# --- Leo l'agriculteur (vrai commentateur, prenom seulement) au CENTRE de la France: champ, cloture, deux vaches
+LEO = {"id": 7001, "prenom": "Léo", "metier_dit": "agriculteur", "look": M.look_for("Léo", "agriculteur", 7001)}
+WHEAT, FENCE, COWW, COWB = city.H("#D9B24A"), city.H("#8A5A2B"), city.H("#F4F4F2"), city.H("#222222")
+for i_ in range(5):                                      # rangees de ble
+    block(f"ble{i_}", (-1.2 + i_ * 0.6, 20.6, Z0 + 0.1), (0.35, 1.8, 0.2), WHEAT)
+for x_, y_, w_, d_ in ((0, 18.0, 3.4, 0.08), (0, 21.7, 3.4, 0.08), (-1.7, 19.85, 0.08, 3.7), (1.7, 19.85, 0.08, 3.7)):
+    block("cloture", (x_, y_, Z0 + 0.3), (w_, d_, 0.08), FENCE)
+for k_, (cx, cy, rot) in enumerate(((-2.7, 19.0, 15), (2.8, 20.3, -20))):   # vaches en blocs
+    block(f"vache{k_}_corps", (cx, cy, Z0 + 0.55), (0.9, 0.5, 0.5), COWW).rotation_euler.z = math.radians(rot)
+    block(f"vache{k_}_tache", (cx + 0.1, cy, Z0 + 0.82), (0.4, 0.3, 0.05), COWB).rotation_euler.z = math.radians(rot)
+    block(f"vache{k_}_tete", (cx + 0.55 * math.cos(math.radians(rot)), cy + 0.55 * math.sin(math.radians(rot)), Z0 + 0.7), (0.35, 0.35, 0.35), COWW)
+    for dx, dy in ((-0.3, -0.15), (-0.3, 0.15), (0.3, -0.15), (0.3, 0.15)):
+        block(f"vache{k_}_patte", (cx + dx, cy + dy, Z0 + 0.15), (0.12, 0.12, 0.3), COWB)
+leo = spawn(LEO)
+tg_leo = name_tag(leo, LEO)
+bk.key_obj(leo, 1, loc=(0.0, 19.8, Z0), rot_z=0, scale=1.0)
+bk.idle(leo, 1, fr(END), 12)
+bk.set_face(leo, 1, "happy")
+spots["Léo"] = ((0.0, 19.8, Z0), leo)
+tg_leo.scale = (1.0,) * 3
 # trois estrades (president / roi / empereur)
 EST = [("PRESIDENT", "president", -2.6, BLUE), ("ROI", "roi", 0.0, RED), ("EMPEREUR", "empereur", 2.6, city.H(PAL["primaires"]["or"]))]
 for nom, _k, x, colr in EST:

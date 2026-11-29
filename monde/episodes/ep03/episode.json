@@ -7,5 +7,6 @@
  "total_avant": 0,
  "total_apres": 0,
  "musique": [],
- "decalage_cues": 0
+ "decalage_cues": 1,
+ "leo": true
 }
