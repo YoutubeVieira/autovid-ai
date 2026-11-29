@@ -1,0 +1,7 @@
+{
+ "_note": "Où vit chaque habitant (prénom -> ville/pays/coordonnées + place dans le village). Ajouter une ligne dès qu'un habitant donne sa ville. Pas de lieu = compté mais non placé sur la carte. Aucun lieu inventé: ceux-ci viennent du plan de la série et des commentaires.",
+ "Robin": {"ville": "Paris", "pays": "France", "lat": 48.8566, "lon": 2.3522, "village": [-3.8, 12.5]},
+ "Mamie": {"ville": "Nantes", "pays": "France", "lat": 47.2184, "lon": -1.5536, "village": [3.8, 12.5]},
+ "Léo": {"ville": "Centre de la France", "pays": "France", "lat": 46.7, "lon": 2.5, "village": [0.0, 19.8], "domaine": "Domaine de Léo"},
+ "Kenzo": null
+}
