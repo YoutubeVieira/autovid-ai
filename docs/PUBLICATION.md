@@ -38,3 +38,8 @@ Rappels : cocher « contenu généré par IA » ; 5-6 hashtags ; heure conseill�
 
 ## Hors série (non publiés)
 Caragua pixel (`pixel/caragua_fr/caragua_pixel_fr.mp4`), ancien pilote (`blender/blocky/episode01/episode01_tiktok.mp4`).
+
+## Épisode 7 – ALERTE INFO : la terre tremble (plan + script prêts, pas rendu) — `monde/episodes/ep07/PLAN.md`
+- **Description** : 🚨 ALERTE INFO : un séisme de magnitude 5 secoue la Californie… et chez nous, à New York, seuls les animaux ont tremblé 🐄🐔🐶🐱 Veux-tu être le premier habitant ? Écris ton prénom + ton métier ! (Source des faits : Libération/AFP)
+- **Hashtags** : #alerteinfo #breakingnews #lemondesepeuple #roblox #animation3d #pourtoi
+- **Texte à épingler** : Qui sera le premier habitant de New York ? 👇 Écris ton prénom + ton métier !

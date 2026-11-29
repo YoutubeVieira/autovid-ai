@@ -8,6 +8,7 @@
 | 4 | Ton terrain gratuit | 25 s | **Terminé** | `monde/episodes/ep04/episode04_ton_terrain_gratuit.mp4` | synthèse |
 | 5 | La danse du monde (star originale, chats, chiens, souris, mannequins) | 40 s | **Plan et script prêts, pas encore rendu** | `monde/episodes/ep05/PLAN.md`, `script.txt` | à générer (voix n°3 conseillée) |
 | 6 | La carte du monde (vue type Google Earth, domaines, nombre d'habitants) | ~28 s | **Script, lieux et timings prêts ; scène en construction** | `monde/episodes/ep06/` | à générer |
+| 7 | ALERTE INFO : la terre tremble (présentatrice originale Camille, New York, animaux) | 50 s | **Plan et script prêts, pas encore rendu** | `monde/episodes/ep07/PLAN.md`, `script.txt` | à générer |
 | – | Caragua pixel (version française) | – | Terminé (exercice de style) | `pixel/caragua_fr/caragua_pixel_fr.mp4` | Piper |
 | – | Ville peuplée « ép. 1 » (ancien pilote) | 22 s | Terminé (ancien pilote) | `blender/blocky/episode01/episode01_tiktok.mp4` | Piper (tom) |
 
