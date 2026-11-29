@@ -218,25 +218,32 @@ def pin(x, y, z, color, s, nom, sous, t, vue):
     appear(objs, t)
     events.append({"t": round(t, 2), "type": "sfx", "name": "pop", "gain": 0.5})
 RED_, BLUE_, GOLD_ = city.H("#E0301E"), city.H("#1C86E0"), city.H("#FFC21A")
-events = [{"t": 0.0, "type": "hud_sub", "text": "OÙ HABITENT-ILS ?"}]
+LONG = len(cues) >= 7
+T_US = cues[3]["start"] + 0.3 if LONG else 0.5
+T_FR = (cues[2]["start"] + 0.5) if LONG else 2.2
+STEP = 1.2 if LONG else 0.5
+T_FRL = cues[1]["start"] + 0.3 if LONG else 1.95
+events = [{"t": 0.0, "type": "hud_sub", "text": "OÙ VIVENT-ILS ?" if LONG else "OÙ HABITENT-ILS ?"}]
 compte = 0
+if LONG:
+    cs["pins"].sort(key=lambda p_: ["Robin", "Mamie", "Léo"].index(p_["nom"]) if p_["nom"] in ("Robin", "Mamie", "Léo") else 9)
 # vue 1: le monde -- la star (personnage) en Floride, puis les habitants en France
 for p_ in cs["personnages"]:
     x, y = P(p_["lon"], p_["lat"])
-    pin(x, y, 0.3, GOLD_, 4.5, p_["nom"], p_["ville"] + " · " + p_["pays"], 0.5, "monde")
+    pin(x, y, 0.3, GOLD_, 4.5, p_["nom"], p_["ville"] + " · " + p_["pays"], T_US, "monde")
 for i, p_ in enumerate(cs["pins"]):
     x, y = P(p_["lon"], p_["lat"])
-    pin(x, y, 0.5, RED_ if p_["nom"] != "Léo" else city.H("#F2A413"), 1.5, p_["nom"], p_["ville"] + " · " + p_["metier"], 2.2 + 0.5 * i, "france")
+    pin(x, y, 0.5, RED_ if p_["nom"] != "Léo" else city.H("#F2A413"), 1.5, p_["nom"], p_["ville"] + " · " + p_["metier"], T_FR + STEP * i, "france")
     compte += 1
-    events.append({"t": round(2.2 + 0.5 * i, 2), "type": "counter", "value": compte})
+    events.append({"t": round(T_FR + STEP * i, 2), "type": "counter", "value": compte})
 fx_, fy_ = P(2.5, 53.2)
 fr_lbl = txt(f"FRANCE · {cs['par_pays'].get('France', 0)} HABITANTS", (fx_ + 0.4, fy_ - 1.2, 4.5), 1.05, WHITE, rot=(62, 0, 0))
-appear([fr_lbl], 1.95)
+appear([fr_lbl], T_FRL)
 ux, uy = P(-81.38, 36)
 us_lbl = txt("ÉTATS-UNIS · 1 PERSONNAGE", (ux + 6, uy - 4, 5.5), 2.0, WHITE)
-appear([us_lbl], 0.4)
+appear([us_lbl], T_US)
 # vue 3: le village vu du ciel (position de chaque habitant dans la ville)
-V_T = cues[2]["start"]
+V_T = cues[4]["start"] if len(cues) >= 7 else cues[2]["start"]
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 19.8, Z0 + 0.04))
 dom = bpy.context.object
 dom.scale = (3.4, 3.4, 1)
@@ -248,15 +255,31 @@ appear([dom], V_T)
 for i, p_ in enumerate(cs["pins"]):
     vx, vy = p_["village"]
     pin(vx, vy, Z0, RED_ if p_["nom"] != "Léo" else city.H("#F2A413"), 1.7, p_["nom"], p_.get("domaine", p_["metier"]), V_T + 0.25 + 0.3 * i, "village")
-events += [{"t": round(cues[1]["start"], 2), "type": "hud_sub", "text": "LA FRANCE"}, {"t": round(V_T, 2), "type": "hud_sub", "text": "LE VILLAGE"},
-           {"t": round(cues[0]["start"] + 0.05, 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7}, {"t": round(cues[1]["start"], 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7},
-           {"t": round(V_T, 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7},
-           {"t": round(V_T + 0.9, 2), "type": "badge", "text": f"{cs['total']} HABITANTS · {cs['places']} PLACÉS", "color": "yellow"}]
+if not LONG:
+  events += [{"t": round(cues[1]["start"], 2), "type": "hud_sub", "text": "LA FRANCE"}, {"t": round(V_T, 2), "type": "hud_sub", "text": "LE VILLAGE"},
+             {"t": round(cues[0]["start"] + 0.05, 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7}, {"t": round(cues[1]["start"], 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7},
+             {"t": round(V_T, 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.7},
+             {"t": round(V_T + 0.9, 2), "type": "badge", "text": f"{cs['total']} HABITANTS · {cs['places']} PLACÉS", "color": "yellow"}]
 mx, my = P(-28, 38)
 fx, fy = P(1.7, 46.6)
-shots = [(cues[0]["start"], cues[0]["end"], (mx - 14, -8.0, 62.0), (mx + 4, 6.0, 46.0), (mx - 16, 34.0, 0), (mx + 12, 40.0, 0), 20),
-         (cues[1]["start"], cues[1]["end"], (fx - 2.0, 30.0, 17.0), (fx + 2.5, 36.0, 10.0), (fx, 46.2, 0), (fx + 0.2, 47.2, 0), 28),
-         (cues[2]["start"], cues[2]["end"] + 0.2, (0.0, 3.0, 24.0), (0.0, 9.0, 31.0), (0.0, 17.0, 0), (0.0, 18.0, 0), 30)]
+ux_, uy_ = P(-81.38, 28.54)
+if len(cues) >= 7:
+    shots = [(cues[0]["start"], cues[0]["end"], (mx - 14, -8.0, 62.0), (mx + 4, 6.0, 46.0), (mx - 16, 34.0, 0), (mx + 12, 40.0, 0), 20),
+             (cues[1]["start"], cues[1]["end"], (fx - 2.0, 30.0, 17.0), (fx + 2.5, 36.0, 10.0), (fx, 46.2, 0), (fx + 0.2, 47.2, 0), 28),
+             (cues[2]["start"], cues[2]["end"], (fx - 3.0, 36.5, 9.0), (fx + 3.0, 38.5, 7.5), (fx, 47.4, 0.5), (fx + 0.4, 47.6, 0.5), 28),
+             (cues[3]["start"], cues[3]["end"], (ux_ - 12, uy_ - 12, 20), (ux_ + 3, uy_ - 6, 10), (ux_ - 4, uy_ + 4, 0), (ux_, uy_, 1), 26),
+             (cues[4]["start"], cues[4]["end"], (0.0, 3.0, 24.0), (0.0, 9.0, 31.0), (0.0, 17.0, 0), (0.0, 18.0, 0), 30),
+             (cues[5]["start"], cues[5]["end"], (fx, 26.0, 20.0), (fx + 1.0, 32.0, 15.0), (fx, 47.0, 0), (fx, 47.2, 0), 26),
+             (cues[6]["start"], END, (mx, -10.0, 60.0), (mx + 6, 0.0, 50.0), (mx, 38.0, 0), (mx + 4, 38.0, 0), 22)]
+    for k_, lab in enumerate(("OÙ VIVENT-ILS ?", "LA FRANCE : 3 HABITANTS", "PARIS · NANTES · CENTRE", "ÉTATS-UNIS : 1 PERSONNAGE", "LES DOMAINES", "TA VILLE · TON DOMAINE", "INVITE UN AMI")):
+        events.append({"t": round(cues[k_]["start"], 2), "type": "hud_sub", "text": lab})
+        if k_ > 0:
+            events.append({"t": round(cues[k_]["start"], 2), "type": "sfx", "name": "whoosh_fast", "gain": 0.6})
+    events.append({"t": round(cues[5]["start"] + 0.3, 2), "type": "badge", "text": f"{cs['total']} HABITANTS · {cs['places']} PLACÉS", "color": "yellow"})
+else:
+    shots = [(cues[0]["start"], cues[0]["end"], (mx - 14, -8.0, 62.0), (mx + 4, 6.0, 46.0), (mx - 16, 34.0, 0), (mx + 12, 40.0, 0), 20),
+             (cues[1]["start"], cues[1]["end"], (fx - 2.0, 30.0, 17.0), (fx + 2.5, 36.0, 10.0), (fx, 46.2, 0), (fx + 0.2, 47.2, 0), 28),
+             (cues[2]["start"], cues[2]["end"] + 0.2, (0.0, 3.0, 24.0), (0.0, 9.0, 31.0), (0.0, 17.0, 0), (0.0, 18.0, 0), 30)]
 ci = 2
 total = 0
 
