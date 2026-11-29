@@ -24,6 +24,7 @@ ap.add_argument("--engine", default="piper", choices=["piper", "supertonic", "ko
 ap.add_argument("--kokoro-model", help="dossier kokoro-multi-lang-v1_0 extrait (voix francaise: --speaker 30 = ff_siwis)")
 ap.add_argument("--st-model", help="dossier du modele supertonic extrait")
 ap.add_argument("--lang", default="fr")
+ap.add_argument("--cast-file", default="cast.json", help="fichier de casting (cast.json = 15 voix, cast20.json = 20 voix)")
 ap.add_argument("--cast", type=int, help="numero de voix (1-15) de cast.json: moteur, voix, vitesse, hauteur et effets predefinis")
 ap.add_argument("--verify", action="store_true", help="controle Whisper: teste plusieurs ecritures de chaque phrase et garde la mieux comprise")
 ap.add_argument("--asr-model", help="dossier sherpa-onnx-whisper-base extrait")
@@ -37,11 +38,13 @@ ap.add_argument("--total", type=float, help="duree totale de la piste (s); sinon
 a = ap.parse_args()
 a.formant, a.cast_fx = "preserved", ""
 if a.cast:
-    _c = next(v for v in json.load(open(os.path.join(here, "cast.json"), encoding="utf-8"))["voices"] if v["id"] == a.cast)
+    _c = next(v for v in json.load(open(os.path.join(here, a.cast_file), encoding="utf-8"))["voices"] if v["id"] == a.cast)
     a.engine, a.speaker, a.speed = _c["engine"], _c.get("speaker", 0), _c.get("speed", 1.0)
     a.voice = _c.get("voice", a.voice)
     a.pitch = _c.get("pitch", a.pitch)
     a.formant, a.cast_fx = _c.get("formant", "preserved"), _c.get("fx", "")
+    if _c.get("viral"):
+        a.fx = "viral"
 
 meta = json.load(open(os.path.join(here, "voices.json"), encoding="utf-8"))
 if a.engine == "kokoro":

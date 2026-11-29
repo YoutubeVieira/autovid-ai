@@ -1,0 +1,198 @@
+{
+ "note": "20 voix ORIGINALES (profils de voix: moteur + hauteur + effets), pas des copies de personnes réelles. Chaque profil peut être remplacé par la voix d'un volontaire consentant avec cloner.py. 'viral' = égaliseur/compression de narrateur TikTok.",
+ "voices": [
+  {
+   "id": 1,
+   "groupe": "homme",
+   "nom": "Narrateur viral grave",
+   "engine": "supertonic",
+   "speaker": 9,
+   "speed": 1.08,
+   "viral": true
+  },
+  {
+   "id": 2,
+   "groupe": "homme",
+   "nom": "Homme posé",
+   "engine": "supertonic",
+   "speaker": 8,
+   "speed": 1.05
+  },
+  {
+   "id": 3,
+   "groupe": "homme",
+   "nom": "Jeune homme",
+   "engine": "supertonic",
+   "speaker": 6,
+   "speed": 1.1
+  },
+  {
+   "id": 4,
+   "groupe": "homme",
+   "nom": "Voix chaude (Tom)",
+   "engine": "piper",
+   "voice": "tom",
+   "speed": 1.05,
+   "licence": "AGPLv3 - à vérifier avant monétisation"
+  },
+  {
+   "id": 5,
+   "groupe": "homme",
+   "nom": "Animateur énergique",
+   "engine": "supertonic",
+   "speaker": 7,
+   "speed": 1.15,
+   "viral": true
+  },
+  {
+   "id": 6,
+   "groupe": "femme",
+   "nom": "Narratrice douce",
+   "engine": "supertonic",
+   "speaker": 0,
+   "speed": 1.05
+  },
+  {
+   "id": 7,
+   "groupe": "femme",
+   "nom": "Femme dynamique",
+   "engine": "supertonic",
+   "speaker": 2,
+   "speed": 1.12
+  },
+  {
+   "id": 8,
+   "groupe": "femme",
+   "nom": "Voix claire (Kokoro)",
+   "engine": "kokoro",
+   "speaker": 30,
+   "speed": 1.05,
+   "licence": "CC BY 4.0 (SIWIS) - mention requise"
+  },
+  {
+   "id": 9,
+   "groupe": "femme",
+   "nom": "Présentatrice TV",
+   "engine": "supertonic",
+   "speaker": 3,
+   "speed": 1.1,
+   "viral": true
+  },
+  {
+   "id": 10,
+   "groupe": "femme",
+   "nom": "Voix de pub chaleureuse",
+   "engine": "supertonic",
+   "speaker": 0,
+   "speed": 1.0,
+   "pitch": -0.5,
+   "formant": "preserved"
+  },
+  {
+   "id": 11,
+   "groupe": "ado",
+   "nom": "Ado garçon",
+   "engine": "supertonic",
+   "speaker": 6,
+   "speed": 1.15,
+   "pitch": 2.0,
+   "formant": "shifted"
+  },
+  {
+   "id": 12,
+   "groupe": "ado",
+   "nom": "Ado fille",
+   "engine": "supertonic",
+   "speaker": 1,
+   "speed": 1.15,
+   "pitch": 1.5,
+   "formant": "shifted"
+  },
+  {
+   "id": 13,
+   "groupe": "ado",
+   "nom": "Ado streamer",
+   "engine": "supertonic",
+   "speaker": 5,
+   "speed": 1.2,
+   "pitch": 1.5,
+   "formant": "shifted",
+   "viral": true
+  },
+  {
+   "id": 14,
+   "groupe": "enfant",
+   "nom": "Petit garçon",
+   "engine": "supertonic",
+   "speaker": 5,
+   "speed": 1.1,
+   "pitch": 5,
+   "formant": "shifted"
+  },
+  {
+   "id": 15,
+   "groupe": "enfant",
+   "nom": "Petite fille",
+   "engine": "supertonic",
+   "speaker": 1,
+   "speed": 1.05,
+   "pitch": 3.0,
+   "formant": "shifted"
+  },
+  {
+   "id": 16,
+   "groupe": "enfant",
+   "nom": "Enfant rigolo",
+   "engine": "supertonic",
+   "speaker": 3,
+   "speed": 1.15,
+   "pitch": 4.0,
+   "formant": "shifted",
+   "fx": "vibrato=f=6:d=0.1"
+  },
+  {
+   "id": 17,
+   "groupe": "bébé",
+   "nom": "Bébé",
+   "engine": "supertonic",
+   "speaker": 1,
+   "speed": 0.85,
+   "pitch": 9,
+   "formant": "shifted",
+   "fx": "vibrato=f=7:d=0.25"
+  },
+  {
+   "id": 18,
+   "groupe": "âgé",
+   "nom": "Mamie",
+   "engine": "supertonic",
+   "speaker": 4,
+   "speed": 0.92,
+   "pitch": -1.5,
+   "formant": "preserved",
+   "fx": "vibrato=f=5:d=0.12"
+  },
+  {
+   "id": 19,
+   "groupe": "âgé",
+   "nom": "Papy",
+   "engine": "supertonic",
+   "speaker": 8,
+   "speed": 0.9,
+   "pitch": -1.0,
+   "formant": "preserved",
+   "fx": "vibrato=f=4.5:d=0.1"
+  },
+  {
+   "id": 20,
+   "groupe": "âgé",
+   "nom": "Vieux sage",
+   "engine": "supertonic",
+   "speaker": 9,
+   "speed": 0.88,
+   "pitch": -2.0,
+   "formant": "preserved",
+   "fx": "lowpass=f=4500"
+  }
+ ]
+}
