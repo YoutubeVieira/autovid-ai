@@ -1,0 +1,155 @@
+{
+  "voice": "siwis",
+  "credit": "Voix: Supertonic 3 (Supertone), voix n°6",
+  "license": "code MIT (LICENSE du modele); modele OpenRAIL-M d'apres les notes de l'utilisateur: usage commercial permis, a reverifier sur la fiche du modele",
+  "duration": 48.68,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 3.329,
+      "text": "Alerte info : un séisme secoue la Californie."
+    },
+    {
+      "start": 3.8,
+      "end": 6.938,
+      "text": "Magnitude cinq, samedi matin, près de Los Angeles."
+    },
+    {
+      "start": 8.0,
+      "end": 10.965,
+      "text": "À l'aéroport, un avion a renoncé à se poser."
+    },
+    {
+      "start": 12.0,
+      "end": 16.257,
+      "text": "Aucune victime, aucun dégât important, annoncent les pompiers."
+    },
+    {
+      "start": 17.0,
+      "end": 20.692,
+      "text": "Et chez nous, à New York ? La terre a tremblé aussi."
+    },
+    {
+      "start": 21.5,
+      "end": 24.231,
+      "text": "Ici, pour l'instant, il n'y a que des animaux."
+    },
+    {
+      "start": 25.5,
+      "end": 27.788,
+      "text": "Les vaches ont arrêté de brouter."
+    },
+    {
+      "start": 29.0,
+      "end": 31.67,
+      "text": "Les poules ont couru dans tous les sens."
+    },
+    {
+      "start": 33.0,
+      "end": 35.995,
+      "text": "Les chiens ont aboyé, les chats n'ont pas bougé."
+    },
+    {
+      "start": 37.5,
+      "end": 40.352,
+      "text": "Aucun habitant n'est blessé : il n'y a personne."
+    },
+    {
+      "start": 42.0,
+      "end": 44.749,
+      "text": "Veux-tu être le premier habitant de New York ?"
+    },
+    {
+      "start": 46.0,
+      "end": 48.375,
+      "text": "Écris ton prénom et ton métier."
+    }
+  ],
+  "warnings": [],
+  "verification": [
+    {
+      "phrase": "Alerte info : un séisme secoue la Californie.",
+      "variante": "brut",
+      "texte_envoye": "Alerte info : un séisme secoue la Californie.",
+      "entendu": "Alert info, une saisime secours la Californie.",
+      "erreur_mots": 0.571
+    },
+    {
+      "phrase": "Magnitude cinq, samedi matin, près de Los Angeles.",
+      "variante": "complet",
+      "texte_envoye": "Magnitude cinq, samedi matin, prè de Los Angeles.",
+      "entendu": "Magnitude Sink, Semity Matin, Pred de Los Angeles.",
+      "erreur_mots": 0.375
+    },
+    {
+      "phrase": "À l'aéroport, un avion a renoncé à se poser.",
+      "variante": "complet",
+      "texte_envoye": "À l'aéropor, un avion a renoncé à se posé.",
+      "entendu": "A l'aéroport, un avion a renoncé à se poser",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Aucune victime, aucun dégât important, annoncent les pompiers.",
+      "variante": "brut",
+      "texte_envoye": "Aucune victime, aucun dégât important, annoncent les pompiers.",
+      "entendu": "Aucune victime, aucun dégâts important annonce les pompiers.",
+      "erreur_mots": 0.25
+    },
+    {
+      "phrase": "Et chez nous, à New York ? La terre a tremblé aussi.",
+      "variante": "brut",
+      "texte_envoye": "Et chez nous, à New York ? La terre a tremblé aussi.",
+      "entendu": "Et chez nous, à New York, la Terre a tremblé aussi.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Ici, pour l'instant, il n'y a que des animaux.",
+      "variante": "brut",
+      "texte_envoye": "Ici, pour l'instant, il n'y a que des animaux.",
+      "entendu": "Ici pour l'instant il n'y a que des animaux.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Les vaches ont arrêté de brouter.",
+      "variante": "brut",
+      "texte_envoye": "Les vaches ont arrêté de brouter.",
+      "entendu": "Les vaches ont arrêté de brouter.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Les poules ont couru dans tous les sens.",
+      "variante": "complet",
+      "texte_envoye": "Les poule ont couru dans tous les sens.",
+      "entendu": "Les poules ont couru dans tous les sens.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Les chiens ont aboyé, les chats n'ont pas bougé.",
+      "variante": "brut",
+      "texte_envoye": "Les chiens ont aboyé, les chats n'ont pas bougé.",
+      "entendu": "Les chiens ont aboyé les chats n'ont pas bougé.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Aucun habitant n'est blessé : il n'y a personne.",
+      "variante": "brut",
+      "texte_envoye": "Aucun abitan n'est blessé : il n'y a personne.",
+      "entendu": "Aucun habitant n'est blessé et n'y a personne.",
+      "erreur_mots": 0.1
+    },
+    {
+      "phrase": "Veux-tu être le premier habitant de New York ?",
+      "variante": "brut",
+      "texte_envoye": "Veux-tu être le premier abitan de New York ?",
+      "entendu": "Veux-tu être le premier habitant de New York?",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Écris ton prénom et ton métier.",
+      "variante": "variante1",
+      "texte_envoye": "Dis-nous ton prénom et ton métier.",
+      "entendu": "Dis-nous ton prénom et ton métier.",
+      "erreur_mots": 0.333
+    }
+  ]
+}
