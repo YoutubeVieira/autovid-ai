@@ -1,0 +1,202 @@
+[
+ {
+  "id": 1,
+  "nom": "Narrateur viral grave",
+  "groupe": "homme",
+  "wer": 0.32,
+  "mots_par_s": 2.22,
+  "f0_hz": 91,
+  "variation": 0.63,
+  "licence": ""
+ },
+ {
+  "id": 2,
+  "nom": "Homme posé",
+  "groupe": "homme",
+  "wer": 0.53,
+  "mots_par_s": 2.3,
+  "f0_hz": 117,
+  "variation": 0.39,
+  "licence": ""
+ },
+ {
+  "id": 3,
+  "nom": "Jeune homme",
+  "groupe": "homme",
+  "wer": 0.14,
+  "mots_par_s": 2.3,
+  "f0_hz": 95,
+  "variation": 0.86,
+  "licence": ""
+ },
+ {
+  "id": 4,
+  "nom": "Voix chaude (Tom)",
+  "groupe": "homme",
+  "wer": 0.14,
+  "mots_par_s": 2.42,
+  "f0_hz": 137,
+  "variation": 0.32,
+  "licence": "AGPLv3 - à vérifier avant monétisation"
+ },
+ {
+  "id": 5,
+  "nom": "Animateur énergique",
+  "groupe": "homme",
+  "wer": 0.31,
+  "mots_par_s": 2.76,
+  "f0_hz": 100,
+  "variation": 0.28,
+  "licence": ""
+ },
+ {
+  "id": 6,
+  "nom": "Narratrice douce",
+  "groupe": "femme",
+  "wer": 0.14,
+  "mots_par_s": 2.16,
+  "f0_hz": 193,
+  "variation": 0.3,
+  "licence": ""
+ },
+ {
+  "id": 7,
+  "nom": "Femme dynamique",
+  "groupe": "femme",
+  "wer": 0.35,
+  "mots_par_s": 2.23,
+  "f0_hz": 170,
+  "variation": 0.28,
+  "licence": ""
+ },
+ {
+  "id": 8,
+  "nom": "Voix claire (Kokoro)",
+  "groupe": "femme",
+  "wer": 0.14,
+  "mots_par_s": 2.34,
+  "f0_hz": 216,
+  "variation": 0.19,
+  "licence": "CC BY 4.0 (SIWIS) - mention requise"
+ },
+ {
+  "id": 9,
+  "nom": "Présentatrice TV",
+  "groupe": "femme",
+  "wer": 0.3,
+  "mots_par_s": 2.59,
+  "f0_hz": 198,
+  "variation": 0.18,
+  "licence": ""
+ },
+ {
+  "id": 10,
+  "nom": "Voix de pub chaleureuse",
+  "groupe": "femme",
+  "wer": 0.24,
+  "mots_par_s": 2.06,
+  "f0_hz": 190,
+  "variation": 0.29,
+  "licence": ""
+ },
+ {
+  "id": 11,
+  "nom": "Ado garçon",
+  "groupe": "ado",
+  "wer": 0.11,
+  "mots_par_s": 2.4,
+  "f0_hz": 105,
+  "variation": 0.76,
+  "licence": ""
+ },
+ {
+  "id": 12,
+  "nom": "Ado fille",
+  "groupe": "ado",
+  "wer": 0.33,
+  "mots_par_s": 2.5,
+  "f0_hz": 222,
+  "variation": 0.28,
+  "licence": ""
+ },
+ {
+  "id": 13,
+  "nom": "Ado streamer",
+  "groupe": "ado",
+  "wer": 0.46,
+  "mots_par_s": 2.45,
+  "f0_hz": 145,
+  "variation": 0.32,
+  "licence": ""
+ },
+ {
+  "id": 14,
+  "nom": "Petit garçon",
+  "groupe": "enfant",
+  "wer": 0.31,
+  "mots_par_s": 2.25,
+  "f0_hz": 176,
+  "variation": 0.31,
+  "licence": ""
+ },
+ {
+  "id": 15,
+  "nom": "Petite fille",
+  "groupe": "enfant",
+  "wer": 0.19,
+  "mots_par_s": 2.3,
+  "f0_hz": 258,
+  "variation": 0.23,
+  "licence": ""
+ },
+ {
+  "id": 16,
+  "nom": "Enfant rigolo",
+  "groupe": "enfant",
+  "wer": 0.33,
+  "mots_par_s": 2.7,
+  "f0_hz": 250,
+  "variation": 0.12,
+  "licence": ""
+ },
+ {
+  "id": 17,
+  "nom": "Bébé",
+  "groupe": "bébé",
+  "wer": 0.21,
+  "mots_par_s": 1.88,
+  "f0_hz": 364,
+  "variation": 0.2,
+  "licence": ""
+ },
+ {
+  "id": 18,
+  "nom": "Mamie",
+  "groupe": "âgé",
+  "wer": 0.24,
+  "mots_par_s": 1.97,
+  "f0_hz": 155,
+  "variation": 0.29,
+  "licence": ""
+ },
+ {
+  "id": 19,
+  "nom": "Papy",
+  "groupe": "âgé",
+  "wer": 0.07,
+  "mots_par_s": 1.99,
+  "f0_hz": 115,
+  "variation": 0.55,
+  "licence": ""
+ },
+ {
+  "id": 20,
+  "nom": "Vieux sage",
+  "groupe": "âgé",
+  "wer": 0.09,
+  "mots_par_s": 1.83,
+  "f0_hz": 85,
+  "variation": 0.94,
+  "licence": ""
+ }
+]
