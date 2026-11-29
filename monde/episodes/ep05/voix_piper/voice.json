@@ -1,0 +1,60 @@
+{
+  "voice": "tom",
+  "credit": "Voix: Tjiho (French-tts-model-piper), AGPLv3",
+  "license": "AGPLv3",
+  "duration": 36.81,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 3.198,
+      "text": "Qui vient de s'installer, tout seul, aux États-Unis ?"
+    },
+    {
+      "start": 3.8,
+      "end": 7.353,
+      "text": "Une star. Un parc immense. Personne autour."
+    },
+    {
+      "start": 7.6,
+      "end": 9.725,
+      "text": "Et en France ? Deux habitants."
+    },
+    {
+      "start": 10.6,
+      "end": 13.502,
+      "text": "Robin vit à Paris. Mamie vit à Nantes."
+    },
+    {
+      "start": 14.6,
+      "end": 16.591,
+      "text": "Puis la musique commence."
+    },
+    {
+      "start": 17.4,
+      "end": 21.266,
+      "text": "Les chats dansent. Les chiens dansent. Même les souris."
+    },
+    {
+      "start": 22.6,
+      "end": 25.102,
+      "text": "Les mannequins se réveillent, dans la nuit."
+    },
+    {
+      "start": 26.6,
+      "end": 29.026,
+      "text": "Mamie et Robin mènent la danse."
+    },
+    {
+      "start": 30.4,
+      "end": 32.002,
+      "text": "La star n'est plus seule."
+    },
+    {
+      "start": 34.0,
+      "end": 36.514,
+      "text": "Invite un ami, et dis-nous ton prénom."
+    }
+  ],
+  "warnings": [],
+  "verification": []
+}
