@@ -8,5 +8,6 @@
  "total_apres": 0,
  "musique": [],
  "decalage_cues": 1,
- "leo": true
+ "leo": true,
+ "ambiance": "dusk"
 }

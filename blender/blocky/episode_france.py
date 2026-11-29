@@ -41,6 +41,9 @@ col = bpy.data.collections.new("Monde")
 sc.collection.children.link(col)
 city.build_city(col)
 city.build_world(sc)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import look  # noqa: E402
+look.relight(sc, os.environ.get("AMBIANCE", spec.get("ambiance", "golden")))
 
 PAL = city.PAL
 COLORS = {"bleu_ciel": PAL["primaires"]["bleu_ciel"], "bleu_profond": PAL["primaires"]["bleu_profond"], "rouge": PAL["primaires"]["rouge"],
@@ -143,7 +146,6 @@ hexb.data.materials.append(bk.mat("hex_sol", GREEN, 0.7))
 for c_ in list(hexb.users_collection):
     c_.objects.unlink(hexb)
 col.objects.link(hexb)
-tag("FRANCE", (0, 25.0, Z0 + 2.2), 0.9, GOLD)
 # --- Leo l'agriculteur (vrai commentateur, prenom seulement) au CENTRE de la France: champ, cloture, deux vaches
 LEO = {"id": 7001, "prenom": "Léo", "metier_dit": "agriculteur", "look": M.look_for("Léo", "agriculteur", 7001)}
 WHEAT, FENCE, COWW, COWB = city.H("#D9B24A"), city.H("#8A5A2B"), city.H("#F4F4F2"), city.H("#222222")
@@ -307,7 +309,7 @@ for n, (t0, t1, l0, l1, g0, g1, lens) in enumerate(shots, 1):
     cd = bpy.data.cameras.new(f"Cam{n}")
     cd.lens = lens
     cd.dof.use_dof = True
-    cd.dof.aperture_fstop = 3.2
+    cd.dof.aperture_fstop = 1.8
     co = bpy.data.objects.new(f"Cam{n}", cd)
     col.objects.link(co)
     tgt = bpy.data.objects.new(f"Tgt{n}", None)
@@ -341,7 +343,7 @@ sc.cycles.use_denoising = True
 sc.render.resolution_x, sc.render.resolution_y = args.res
 sc.render.image_settings.file_format = 'PNG'
 sc.view_settings.view_transform = 'Khronos PBR Neutral'
-sc.view_settings.exposure = -0.75
+sc.view_settings.exposure = sc.view_settings.exposure - 0.35
 if args.blend:
     bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(args.blend))
 if not args.no_render:
