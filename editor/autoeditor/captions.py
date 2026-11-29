@@ -84,9 +84,14 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
             if ob - oa < 0.08:
                 continue
             ws = [(_esc(w.upper() if c["uppercase"] else w)) for w in words]
+            noms = {n.casefold() for n in c.get("noms", [])}
+            is_nom = [("".join(ch for ch in w if ch.isalpha()).casefold() in noms) for w in words]
             k = _emphasis(ws)
-            if k is not None:
+            if k is not None and not any(is_nom):
                 ws[k] = "{\\c%s}%s{\\c%s}" % (_bgr(c["highlight"]), ws[k], _bgr(c["primary"]))
+            for i_, nm_ in enumerate(is_nom):             # les PRENOMS ressortent: cyan, plus gros, contour epais
+                if nm_:
+                    ws[i_] = "{\\c%s\\fscx125\\fscy125\\bord%d}%s{\\c%s\\fscx100\\fscy100\\bord%d}" % (_bgr(c.get("couleur_noms", "00E5FF")), c["outline"] + 4, ws[i_], _bgr(c["primary"]), c["outline"])
             out_ev.append(f"Dialogue: 0,{_t(oa)},{_t(ob)},Cap,,0,0,0,,{' '.join(ws)}")
     return head + "\n".join(out_ev) + "\n"
 

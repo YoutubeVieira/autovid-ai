@@ -11,7 +11,7 @@ def sa(t):
     return "".join(c for c in unicodedata.normalize("NFKD", t.upper()) if not unicodedata.combining(c)) if POLICE == "pixel" else t.upper()
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--police", choices=["lilita", "pixel"], default="lilita", help="lilita = police ronde lisible avec accents (defaut) ; pixel = Press Start 2P")
+ap.add_argument("--police", choices=["poppins", "lilita", "pixel"], default="poppins", help="lilita = police ronde lisible avec accents (defaut) ; pixel = Press Start 2P")
 ap.add_argument("--episode", type=int, required=True)
 ap.add_argument("--titre", required=True)
 ap.add_argument("--cta", default="COMMENTE TON PRENOM ET TON METIER")
@@ -22,7 +22,13 @@ ap.add_argument("--hook-secondes", type=float, default=2.8)
 a = ap.parse_args()
 POLICE = a.police
 p = json.load(open(os.path.join(HERE, "..", "editor", "presets", "monde_tiktok.json"), encoding="utf-8"))
-if a.police == "lilita":                     # typographie lisible: grosse, ronde, accentuee
+if a.police == "poppins":                    # la police la plus utilisee en sous-titres (Montserrat/Poppins gras), lisible, accents
+    p["captions"].update(font="Poppins ExtraBold", size=74, outline=9, margin_v=430, uppercase=False)
+    p["hook"].update(size=56, margin_v=330)
+    p["hud"].update(title_size=40, counter_size=50, bar_height=160)
+    p["outro"].update(title_size=76, subtitle_size=42)
+    p["episode"].update(size=42)
+elif a.police == "lilita":                     # typographie lisible: grosse, ronde, accentuee
     p["captions"].update(font="Lilita One", size=84, outline=9, margin_v=430)
     p["hook"].update(size=62, margin_v=330)
     p["hud"].update(title_size=44, counter_size=54, bar_height=160)
@@ -34,6 +40,10 @@ p["hook"]["seconds"] = a.hook_secondes
 p["episode"]["seconds"] = 0     # le HUD affiche deja « EPISODE N » ; la pastille masquerait le hook
 if a.objectif:
     p["hud"].update(counter_max=a.objectif, counter_label=sa(a.label or "AMIS"), default_sub=sa(f"OBJECTIF {a.objectif:,}".replace(",", " ")))
+_etat = os.path.join(HERE, "etat.json")
+if os.path.exists(_etat):
+    p["captions"]["noms"] = [h["prenom"] for h in json.load(open(_etat, encoding="utf-8"))["habitants"]]   # prenoms mis en valeur
+    p["captions"]["couleur_noms"] = "00E5FF"
 if a.grade:
     p["fx"]["grade"] = {"saturation": 1.28, "contrast": 1.1, "gamma": 0.93, "vignette": True}
 out = os.path.join(HERE, "..", "editor", "presets", f"monde_ep{a.episode:02d}.json")

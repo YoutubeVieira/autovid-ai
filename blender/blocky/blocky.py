@@ -273,6 +273,10 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
     elif hat == "halo":
         b.cyl((0, 0, 1.2), 0.15, 0.15, 0.025, "head", mat("halo_gold", (1.0, 0.8, 0.2), 0.2))
         b.cyl((0, 0, 1.2), 0.1, 0.1, 0.03, "head", mat("halo_hole", (0.55, 0.78, 0.98)))
+    elif hat == "antenna":
+        for sx in (-1, 1):
+            b.cyl((sx * 0.07, 0, 1.12), 0.012, 0.012, 0.18, "head", HT)
+            b.sphere((sx * 0.07, 0, 1.23), 0.035, "head", mat("antenna_ball", (0.95, 0.9, 0.2)))
     elif hat == "chef":
         b.cyl((0, 0, 1.14), 0.16, 0.2, 0.22, "head", mat("chefhat", (0.97, 0.97, 0.97)))
     # bras (os: epaule = haut du bloc)

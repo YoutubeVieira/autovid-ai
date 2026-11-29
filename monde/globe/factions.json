@@ -1,0 +1,150 @@
+{
+ "exemple": true,
+ "note": "DONNÉES D'EXEMPLE (camp tiré au hasard) pour tester l'animation. Les vraies maisons viendront des commentaires (prénom + camp + ville). Ne pas présenter comme réel, ne pas associer un pays à une idéologie.",
+ "maisons": [
+  {
+   "ville": "Paris",
+   "lon": 2.35,
+   "lat": 48.86,
+   "camp": "capi"
+  },
+  {
+   "ville": "Londres",
+   "lon": -0.13,
+   "lat": 51.51,
+   "camp": "capi"
+  },
+  {
+   "ville": "Madrid",
+   "lon": -3.7,
+   "lat": 40.42,
+   "camp": "eco"
+  },
+  {
+   "ville": "Rome",
+   "lon": 12.5,
+   "lat": 41.9,
+   "camp": "capi"
+  },
+  {
+   "ville": "Berlin",
+   "lon": 13.4,
+   "lat": 52.52,
+   "camp": "eco"
+  },
+  {
+   "ville": "Washington",
+   "lon": -77.04,
+   "lat": 38.9,
+   "camp": "eco"
+  },
+  {
+   "ville": "New York",
+   "lon": -74.0,
+   "lat": 40.71,
+   "camp": "eco"
+  },
+  {
+   "ville": "Mexico",
+   "lon": -99.13,
+   "lat": 19.43,
+   "camp": "capi"
+  },
+  {
+   "ville": "Brasilia",
+   "lon": -47.93,
+   "lat": -15.78,
+   "camp": "eco"
+  },
+  {
+   "ville": "Buenos Aires",
+   "lon": -58.38,
+   "lat": -34.6,
+   "camp": "capi"
+  },
+  {
+   "ville": "Ottawa",
+   "lon": -75.7,
+   "lat": 45.42,
+   "camp": "capi"
+  },
+  {
+   "ville": "Le Caire",
+   "lon": 31.24,
+   "lat": 30.04,
+   "camp": "eco"
+  },
+  {
+   "ville": "Nairobi",
+   "lon": 36.82,
+   "lat": -1.29,
+   "camp": "eco"
+  },
+  {
+   "ville": "Pretoria",
+   "lon": 28.19,
+   "lat": -25.75,
+   "camp": "capi"
+  },
+  {
+   "ville": "Moscou",
+   "lon": 37.62,
+   "lat": 55.75,
+   "camp": "eco"
+  },
+  {
+   "ville": "Pékin",
+   "lon": 116.4,
+   "lat": 39.9,
+   "camp": "capi"
+  },
+  {
+   "ville": "Tokyo",
+   "lon": 139.69,
+   "lat": 35.69,
+   "camp": "capi"
+  },
+  {
+   "ville": "New Delhi",
+   "lon": 77.21,
+   "lat": 28.61,
+   "camp": "eco"
+  },
+  {
+   "ville": "Jakarta",
+   "lon": 106.85,
+   "lat": -6.21,
+   "camp": "eco"
+  },
+  {
+   "ville": "Canberra",
+   "lon": 149.13,
+   "lat": -35.28,
+   "camp": "eco"
+  },
+  {
+   "ville": "Riyad",
+   "lon": 46.68,
+   "lat": 24.71,
+   "camp": "capi"
+  },
+  {
+   "ville": "Ankara",
+   "lon": 32.85,
+   "lat": 39.93,
+   "camp": "capi"
+  },
+  {
+   "ville": "Lima",
+   "lon": -77.04,
+   "lat": -12.05,
+   "camp": "capi"
+  },
+  {
+   "ville": "Dakar",
+   "lon": -17.47,
+   "lat": 14.72,
+   "camp": "eco"
+  }
+ ]
+}

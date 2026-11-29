@@ -26,20 +26,27 @@
     ]
   },
   "captions": {
-    "font": "Lilita One",
+    "font": "Poppins ExtraBold",
     "fonts_dir": "../../packs/fonts",
-    "size": 84,
+    "size": 74,
     "max_words": 2,
-    "uppercase": true,
+    "uppercase": false,
     "primary": "FFFFFF",
     "highlight": "FFD400",
     "outline_color": "000000",
     "outline": 9,
-    "margin_v": 430
+    "margin_v": 430,
+    "noms": [
+      "Mamie",
+      "Robin",
+      "Léo",
+      "Kenzo"
+    ],
+    "couleur_noms": "00E5FF"
   },
   "hook": {
     "seconds": 2.8,
-    "size": 62,
+    "size": 56,
     "margin_v": 330,
     "text_color": "111111",
     "box_color": "FFFFFF"
@@ -50,8 +57,8 @@
     "counter_label": "POSTES",
     "counter_max": 17,
     "bar_height": 160,
-    "title_size": 44,
-    "counter_size": 54,
+    "title_size": 40,
+    "counter_size": 50,
     "top_offset": 130,
     "default_sub": "OBJECTIF 17"
   },
@@ -69,8 +76,8 @@
     "seconds": 2.2,
     "title": "LE MONDE SE PEUPLE",
     "subtitle": "EPISODE 3|QUI VA GOUVERNER LA FRANCE ?|ÉCRIS TON PRÉNOM ET TON POSTE",
-    "title_size": 84,
-    "subtitle_size": 46
+    "title_size": 76,
+    "subtitle_size": 42
   },
   "sfx": {
     "enabled": true,
@@ -94,7 +101,7 @@
   "episode": {
     "label": "EPISODE 3",
     "seconds": 0,
-    "size": 46
+    "size": 42
   },
   "fx": {
     "punch": {
