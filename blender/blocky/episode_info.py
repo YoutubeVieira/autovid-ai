@@ -267,7 +267,7 @@ cx = lambda x, y, z: (x, y, z)
 SHOTS = [  # (t0, t1, cam0, cam1, cible0, cible1, focale)
     (cues[0]["start"], cues[1]["start"], (0, -9.0, 2.4), (0, -6.0, 2.0), (0, 0.6, 1.9), (0, 0.6, 1.9), 30),
     (cues[1]["start"], cues[2]["start"], (LA[0] + 30, LA[1] - 24, 26), (LA[0] + 7, LA[1] - 8, 11), (LA[0] + 14, LA[1] + 4, 0), (LA[0], LA[1], 1), 26),
-    (cues[2]["start"], cues[3]["start"], tuple(AIR + Vector((-14, -15, 6))), tuple(AIR + Vector((4, -13, 5))), tuple(AIR + Vector((-8, 0, 3))), tuple(AIR + Vector((0, 0, 2.5))), 28),
+    (cues[2]["start"], cues[3]["start"], tuple(AIR + Vector((-6, -18, 7))), tuple(AIR + Vector((6, -14, 4))), tuple(AIR + Vector((-24, 3, 8))), tuple(AIR + Vector((2, 0, 2.5))), 26),
     (cues[3]["start"], cues[4]["start"], (0, -4.6, 2.0), (0, -3.6, 2.0), (0, 0.6, 1.9), (0, 0.6, 1.9), 40),
     (cues[4]["start"], cues[5]["start"], (NY[0] - 22, NY[1] - 22, 26), (NY[0] - 5, NY[1] - 7, 11), (NY[0] - 12, NY[1] + 2, 0), (NY[0], NY[1], 1), 26),
     (cues[5]["start"], cues[6]["start"], tuple(FARM + Vector((0, -14, 15))), tuple(FARM + Vector((0, -7, 9))), tuple(FARM + Vector((0, 7, 0))), tuple(FARM + Vector((0, 8, 0.5))), 28),
