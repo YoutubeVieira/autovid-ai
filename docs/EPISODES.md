@@ -6,9 +6,9 @@
 | 2 | Les premiers habitants (Mamie, Robin) | 28 s | **Terminé** | `monde/episodes/ep02/episode02_les_premiers_habitants.mp4` | synthèse |
 | 3 | Qui va gouverner la France ? (Léo au centre) | 25,8 s | **Terminé, avec narration** (voix n°3) | `monde/episodes/ep03/episode03_qui_va_gouverner_la_france_AVEC_VOIX.mp4` | voix n°1 : 4 phrases sur 8 claires (à écouter / refaire sur PC) |
 | 4 | Ton terrain gratuit | 25 s | **Terminé** | `monde/episodes/ep04/episode04_ton_terrain_gratuit.mp4` | synthèse |
-| 5 | La danse du monde (star originale, chats, chiens, souris, mannequins) | 40 s | **Plan et script prêts, pas encore rendu** | `monde/episodes/ep05/PLAN.md`, `script.txt` | à générer (voix n°3 conseillée) |
-| 6 | La carte du monde (vue type Google Earth, domaines, nombre d'habitants) | ~28 s | **Script, lieux et timings prêts ; scène en construction** | `monde/episodes/ep06/` | à générer |
-| 7 | ALERTE INFO : la terre tremble (présentatrice originale Camille, New York, animaux) | 50 s | **Plan et script prêts, pas encore rendu** | `monde/episodes/ep07/PLAN.md`, `script.txt` | à générer |
+| 5 | La danse du monde (star originale, chats, chiens, souris, mannequins) | 40 s | **Terminé** | `monde/episodes/ep05/PLAN.md`, `script.txt` | `monde/episodes/ep05/episode05_la_danse_du_village.mp4` |
+| 6 | La carte du monde (vue type Google Earth, domaines, nombre d'habitants) | ~28 s | **Terminé** | `monde/episodes/ep06/` | `monde/episodes/ep06/episode06_la_carte_du_monde_voix_fr.mp4` |
+| 7 | ALERTE INFO : la terre tremble (présentatrice originale Camille, New York, animaux) | 50 s | **Terminé** | `monde/episodes/ep07/PLAN.md`, `script.txt` | `monde/episodes/ep07/episode07_alerte_info.mp4` |
 | – | Caragua pixel (version française) | – | Terminé (exercice de style) | `pixel/caragua_fr/caragua_pixel_fr.mp4` | Piper |
 | – | Ville peuplée « ép. 1 » (ancien pilote) | 22 s | Terminé (ancien pilote) | `blender/blocky/episode01/episode01_tiktok.mp4` | Piper (tom) |
 
