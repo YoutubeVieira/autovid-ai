@@ -18,3 +18,5 @@ Personnage original (pas un habitant) : la STAR, États-Unis (ép. 5 et 6).
 
 ## Idées d'épisodes à venir
 Résultat de la course aux postes (qui devient président/roi/empereur) · autre pays · domaines et animaux de Léo · concert de Kenzo.
+
+- Épisode 8 – Le cours de Léa : Terminé (voix provisoire) → monde/episodes/ep08/episode08_le_cours_de_lea.mp4

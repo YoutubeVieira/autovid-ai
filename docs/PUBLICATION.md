@@ -43,3 +43,8 @@ Caragua pixel (`pixel/caragua_fr/caragua_pixel_fr.mp4`), ancien pilote (`blender
 - **Description** : 🚨 ALERTE INFO : un séisme de magnitude 5 secoue la Californie… et chez nous, à New York, seuls les animaux ont tremblé 🐄🐔🐶🐱 Veux-tu être le premier habitant ? Écris ton prénom + ton métier ! (Source des faits : Libération/AFP)
 - **Hashtags** : #alerteinfo #breakingnews #lemondesepeuple #roblox #animation3d #pourtoi
 - **Texte à épingler** : Qui sera le premier habitant de New York ? 👇 Écris ton prénom + ton métier !
+
+## Épisode 8 – Le cours de Léa — `monde/episodes/ep08/episode08_le_cours_de_lea.mp4` (voix provisoire Piper ; à refaire sur PC, voir docs/LEA_COURS.md)
+- **Description** : Cours de sport avec Léa, ta prof 💪 30 jours, 4 exercices : squats, planche, fentes, sauts étoiles. Écoute ton corps : si tu as mal, arrête, et au moindre doute demande à un médecin. Personnage fictif, vidéo créée avec l'IA (animation 3D). Écris ton prénom + ton sport, Léa t'ajoute au monde !
+- **Hashtags** : #lemondesepeuple #coursdesport #sport #fitness #animation3d #pourtoi
+- **Texte à épingler** : Prêt(e) pour les 30 jours ? 👇 Écris ton prénom + ton sport (et si tu as mal, tu arrêtes !)
