@@ -424,5 +424,24 @@
   "alias": [],
   "shirt": "or",
   "pants": "bleu_profond"
+ },
+ "prof_sport": {
+  "alias": [
+   "prof de sport",
+   "professeur de sport",
+   "prof sport",
+   "coach sportif",
+   "coach sportive",
+   "coach",
+   "entraineuse",
+   "entraîneuse"
+  ],
+  "shirt": "vert",
+  "pants": "or",
+  "accessory": "whistle",
+  "hat": "cap",
+  "hat_color": "or",
+  "hair": "long",
+  "dit": "professeure de sport"
  }
 }

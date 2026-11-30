@@ -90,6 +90,26 @@
       "episode": 3,
       "source": "commentaire épisode 3 (prénom + métier)",
       "lieu": "à préciser (ville demandée en réponse)"
+    },
+    {
+      "id": 5,
+      "prenom": "Léa",
+      "metier_dit": "professeure de sport",
+      "look": {
+        "metier": "prof_sport",
+        "shirt": "vert",
+        "pants": "or",
+        "accessory": "whistle",
+        "hat": "cap",
+        "hat_color": "or",
+        "hair": "long",
+        "skin": 2,
+        "hair_color": 0,
+        "face": "happy"
+      },
+      "episode": 8,
+      "source": "demande de l'auteur (Brésil)",
+      "lieu": "Brésil (ville à préciser)"
     }
   ]
 }

@@ -36,10 +36,12 @@ def strip(s):
 
 def metier_key(raw):
     w = strip(raw)
+    best, blen = "habitant", 0                                         # l'alias le plus long gagne (« prof de sport » avant « prof »)
     for k, v in METIERS.items():
-        if any(re.search(rf"\b{re.escape(a)}\b", w) for a in v["alias"]):
-            return k
-    return "habitant"
+        for a in v["alias"]:
+            if len(a) > blen and re.search(rf"\b{re.escape(a)}\b", w):
+                best, blen = k, len(a)
+    return best
 
 
 def safe(text):
