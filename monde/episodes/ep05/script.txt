@@ -1,0 +1,11 @@
+# Épisode 5 - La danse du monde (≈ 40 s) <début_s | +pause> | texte dit (instants FIXES; voix n°1 ou n°3)
+0.15 | Qui vient de s'installer, tout seul, aux États-Unis ?
+3.80 | Une star. Un parc immense. Personne autour.
+7.60 | Et en France ? Deux habitants.
+10.60 | Robin vit à Paris. Mamie vit à Nantes.
+14.60 | Puis la musique commence.
+17.40 | Les chats dansent. Les chiens dansent. Même les souris.
+22.60 | Les mannequins se réveillent, dans la nuit.
+26.60 | Mamie et Robin mènent la danse.
+30.40 | La star n'est plus seule.
+34.00 | Invite un ami, et dis-nous ton prénom.

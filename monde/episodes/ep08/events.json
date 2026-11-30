@@ -1,0 +1,221 @@
+{
+ "fps": 24,
+ "content_duration": 55.18,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "hud_sub",
+   "text": "COACH LÉA"
+  },
+  {
+   "t": 4.7,
+   "type": "hud_sub",
+   "text": "30 JOURS · 4 EXERCICES"
+  },
+  {
+   "t": 4.7,
+   "type": "cut"
+  },
+  {
+   "t": 9.0,
+   "type": "hud_sub",
+   "text": "ÉCHAUFFEMENT"
+  },
+  {
+   "t": 9.0,
+   "type": "cut"
+  },
+  {
+   "t": 13.0,
+   "type": "hud_sub",
+   "text": "1 · SQUATS"
+  },
+  {
+   "t": 13.0,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 13.0,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 13.0,
+   "type": "cut"
+  },
+  {
+   "t": 13.96,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 15.21,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 16.46,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 17.71,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 18.96,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 20.21,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 21.46,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 22.71,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 23.96,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 25.21,
+   "type": "sfx",
+   "name": "coin",
+   "gain": 0.35
+  },
+  {
+   "t": 26.2,
+   "type": "hud_sub",
+   "text": "2 · PLANCHE"
+  },
+  {
+   "t": 26.2,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 26.2,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 26.2,
+   "type": "cut"
+  },
+  {
+   "t": 30.8,
+   "type": "sfx",
+   "name": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 32.1,
+   "type": "sfx",
+   "name": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 33.4,
+   "type": "sfx",
+   "name": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 35.0,
+   "type": "hud_sub",
+   "text": "3 · FENTES"
+  },
+  {
+   "t": 35.0,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 35.0,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 35.0,
+   "type": "cut"
+  },
+  {
+   "t": 40.0,
+   "type": "hud_sub",
+   "text": "4 · SAUTS ÉTOILES"
+  },
+  {
+   "t": 40.0,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 40.0,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 40.0,
+   "type": "cut"
+  },
+  {
+   "t": 44.6,
+   "type": "hud_sub",
+   "text": "ÉTIREMENTS"
+  },
+  {
+   "t": 44.6,
+   "type": "cut"
+  },
+  {
+   "t": 49.2,
+   "type": "hud_sub",
+   "text": "TON PRÉNOM + TON SPORT"
+  },
+  {
+   "t": 49.2,
+   "type": "badge",
+   "text": "+1 HABITANT",
+   "color": "yellow"
+  },
+  {
+   "t": 49.2,
+   "type": "cut"
+  },
+  {
+   "t": 52.6,
+   "type": "sfx",
+   "name": "level_up",
+   "gain": 0.5
+  }
+ ]
+}

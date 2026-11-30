@@ -1,0 +1,84 @@
+[
+ {
+  "role": "hook",
+  "emotion": "curiosite",
+  "mot_fort": "Eiffel",
+  "cible": [
+   0,
+   16,
+   1.0
+  ],
+  "zoom": [
+   0.6,
+   0.7
+  ]
+ },
+ {
+  "role": "contexte",
+  "emotion": "curiosite",
+  "mot_fort": "vides",
+  "cible": [
+   0,
+   17,
+   1.0
+  ],
+  "zoom": [
+   0.7,
+   0.8
+  ]
+ },
+ {
+  "role": "montee",
+  "emotion": "surprise",
+  "mot_fort": "gratuit",
+  "cible": [
+   -3.8,
+   12.5,
+   1.0
+  ]
+ },
+ {
+  "role": "montee",
+  "emotion": "joie",
+  "mot_fort": "actions",
+  "cible": [
+   0,
+   11,
+   0.9
+  ]
+ },
+ {
+  "role": "montee",
+  "emotion": "amour",
+  "mot_fort": "proche",
+  "cible": [
+   0,
+   10,
+   1.0
+  ],
+  "zoom": [
+   0.8,
+   0.85
+  ]
+ },
+ {
+  "role": "cta",
+  "emotion": "joie",
+  "mot_fort": "terrain",
+  "cible": [
+   0,
+   20,
+   1.2
+  ]
+ },
+ {
+  "role": "cta",
+  "emotion": "amour",
+  "mot_fort": "ami",
+  "cible": [
+   0,
+   14,
+   1.2
+  ]
+ }
+]

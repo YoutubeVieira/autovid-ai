@@ -1,0 +1,123 @@
+[
+ {
+  "role": "hook",
+  "emotion": "curiosite",
+  "mot_fort": "gouverner",
+  "cible": [
+   0,
+   17,
+   0.8
+  ],
+  "zoom": [
+   0.5,
+   0.55
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "contexte",
+  "emotion": "joie",
+  "mot_fort": "Léo",
+  "sujet": "Léo",
+  "cible": [
+   0,
+   19.5,
+   1.0
+  ],
+  "zoom": [
+   0.7,
+   0.8
+  ],
+  "plan": "moyen"
+ },
+ {
+  "role": "contexte",
+  "emotion": "joie",
+  "mot_fort": "Kenzo",
+  "cible": [
+   0,
+   20.0,
+   1.0
+  ],
+  "zoom": [
+   0.5,
+   0.55
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "contexte",
+  "emotion": "surprise",
+  "mot_fort": "empereur",
+  "cible": [
+   0,
+   11.5,
+   1.3
+  ],
+  "zoom": [
+   0.42,
+   0.5
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "montee",
+  "emotion": "joie",
+  "mot_fort": "ministres",
+  "cible": [
+   0,
+   18,
+   1.0
+  ],
+  "zoom": [
+   0.5,
+   0.56
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "climax",
+  "emotion": "surprise",
+  "mot_fort": "premier",
+  "cible": [
+   0,
+   10.5,
+   1.0
+  ],
+  "zoom": [
+   0.8,
+   0.9
+  ],
+  "plan": "gros_plan"
+ },
+ {
+  "role": "cta",
+  "emotion": "joie",
+  "mot_fort": "poste",
+  "cible": [
+   0,
+   14.5,
+   1.2
+  ],
+  "zoom": [
+   0.45,
+   0.5
+  ],
+  "plan": "large"
+ },
+ {
+  "role": "cta",
+  "emotion": "amour",
+  "mot_fort": "ministre",
+  "cible": [
+   0,
+   13,
+   1.1
+  ],
+  "zoom": [
+   0.7,
+   0.8
+  ],
+  "plan": "moyen"
+ }
+]

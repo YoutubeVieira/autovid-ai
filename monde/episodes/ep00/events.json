@@ -1,0 +1,189 @@
+{
+  "fps": 24,
+  "content_duration": 25.22,
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hud_sub",
+      "text": "OBJECTIF : 10 000 HABITANTS"
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "fond",
+      "file": "music_gen/joyeux_1.mp3",
+      "gain": 0.3,
+      "dur": 25.22
+    },
+    {
+      "t": 0.0,
+      "type": "sfx",
+      "name": "ambiance",
+      "file": "music_gen/foule_1.mp3",
+      "gain": 0.2,
+      "dur": 25.22
+    },
+    {
+      "t": 0.15,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 2.96,
+      "type": "sfx",
+      "name": "sparkle",
+      "gain": 0.6
+    },
+    {
+      "t": 2.96,
+      "type": "cut"
+    },
+    {
+      "t": 3.26,
+      "type": "punch"
+    },
+    {
+      "t": 5.69,
+      "type": "sfx",
+      "name": "pop"
+    },
+    {
+      "t": 5.69,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 5.69,
+      "type": "cut"
+    },
+    {
+      "t": 5.94,
+      "type": "punch"
+    },
+    {
+      "t": 6.04,
+      "type": "sfx",
+      "name": "pop"
+    },
+    {
+      "t": 6.39,
+      "type": "sfx",
+      "name": "pop"
+    },
+    {
+      "t": 9.13,
+      "type": "cut"
+    },
+    {
+      "t": 11.25,
+      "type": "punch"
+    },
+    {
+      "t": 11.33,
+      "type": "sfx",
+      "name": "pop_double"
+    },
+    {
+      "t": 11.33,
+      "type": "sfx",
+      "name": "riser",
+      "gain": 0.6
+    },
+    {
+      "t": 11.33,
+      "type": "cut"
+    },
+    {
+      "t": 12.79,
+      "type": "punch"
+    },
+    {
+      "t": 13.71,
+      "type": "punch"
+    },
+    {
+      "t": 13.79,
+      "type": "sfx",
+      "name": "pop_double"
+    },
+    {
+      "t": 13.79,
+      "type": "sfx",
+      "name": "oh_surprise",
+      "gain": 0.6
+    },
+    {
+      "t": 13.79,
+      "type": "flash"
+    },
+    {
+      "t": 13.79,
+      "type": "cut"
+    },
+    {
+      "t": 16.25,
+      "type": "sfx",
+      "name": "pop_double"
+    },
+    {
+      "t": 16.25,
+      "type": "badge",
+      "text": "OBJECTIF · 10 000 AMIS",
+      "color": "yellow"
+    },
+    {
+      "t": 16.25,
+      "type": "sfx",
+      "name": "crowd_cheer",
+      "gain": 0.7
+    },
+    {
+      "t": 16.25,
+      "type": "sfx",
+      "name": "boom",
+      "gain": 0.6
+    },
+    {
+      "t": 16.25,
+      "type": "punch"
+    },
+    {
+      "t": 16.25,
+      "type": "cut"
+    },
+    {
+      "t": 17.53,
+      "type": "punch"
+    },
+    {
+      "t": 19.34,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 19.34,
+      "type": "cut"
+    },
+    {
+      "t": 21.2,
+      "type": "punch"
+    },
+    {
+      "t": 21.94,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 21.94,
+      "type": "cut"
+    },
+    {
+      "t": 27.72,
+      "type": "punch"
+    }
+  ]
+}

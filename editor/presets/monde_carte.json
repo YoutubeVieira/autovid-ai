@@ -1,0 +1,149 @@
+{
+  "name": "monde_tiktok",
+  "description": "Serie 'Le monde se peuple' (TikTok 1080x1920, episodes de 25 a 30 s): HUD, pastille d'episode, coupes rapides, voix + bruitages + musique.",
+  "target": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "audio": {
+    "lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "music_gain": 0.14
+  },
+  "cut_silences": false,
+  "silence": {
+    "noise_db": -35,
+    "min_silence": 0.35,
+    "keep_pad": 0.08,
+    "min_keep": 0.25
+  },
+  "pacing": {
+    "max_shot": 99,
+    "zoom_cycle": [
+      1.0
+    ]
+  },
+  "captions": {
+    "font": "Poppins ExtraBold",
+    "fonts_dir": "../../packs/fonts",
+    "size": 74,
+    "max_words": 2,
+    "uppercase": false,
+    "primary": "FFFFFF",
+    "highlight": "FFD400",
+    "outline_color": "000000",
+    "outline": 9,
+    "margin_v": 430,
+    "noms": [
+      "Mamie",
+      "Robin",
+      "Léo",
+      "Kenzo"
+    ],
+    "couleur_noms": "00E5FF"
+  },
+  "hook": {
+    "seconds": 0,
+    "size": 56,
+    "margin_v": 330,
+    "text_color": "111111",
+    "box_color": "FFFFFF"
+  },
+  "hud": {
+    "enabled": true,
+    "title": "LE MONDE SE PEUPLE",
+    "counter_label": "HABITANTS",
+    "counter_max": 100,
+    "bar_height": 160,
+    "title_size": 40,
+    "counter_size": 50,
+    "top_offset": 130,
+    "default_sub": "OÙ HABITENT-ILS ?"
+  },
+  "badge": {
+    "size": 46,
+    "y": 520,
+    "seconds": 0.7,
+    "colors": {
+      "yellow": "FFD400",
+      "green": "3DDC6E",
+      "red": "E5484D"
+    }
+  },
+  "outro": {
+    "seconds": 0,
+    "title": "LE MONDE SE PEUPLE",
+    "subtitle": "EPISODE 3|QUI VA GOUVERNER LA FRANCE ?|ÉCRIS TON PRÉNOM ET TON POSTE",
+    "title_size": 76,
+    "subtitle_size": 42
+  },
+  "sfx": {
+    "enabled": true,
+    "gain": 0.55,
+    "map": {
+      "badge:yellow": "ding",
+      "badge:green": "coin",
+      "badge:red": "error_buzz",
+      "counter": "tick",
+      "cut": "swipe",
+      "outro": "stamp",
+      "milestone": [
+        "level_up",
+        "boom"
+      ],
+      "pop": "pop_double",
+      "impact": "boom",
+      "riser": "riser"
+    }
+  },
+  "episode": {
+    "label": "EPISODE 3",
+    "seconds": 0,
+    "size": 42
+  },
+  "fx": {
+    "punch": {
+      "on": [
+        "impact",
+        "milestone",
+        "punch"
+      ],
+      "zoom": 0.17,
+      "tau": 0.11,
+      "dur": 0.5
+    },
+    "shake": {
+      "on": [
+        "impact",
+        "shake"
+      ],
+      "amp": 16,
+      "dur": 0.32,
+      "freq": 70
+    },
+    "whip": {
+      "on": [
+        "cut"
+      ],
+      "sigma": 18,
+      "pre": 0.04,
+      "post": 0.07
+    },
+    "flash": {
+      "on": [
+        "flash",
+        "impact"
+      ],
+      "dur": 0.12,
+      "amount": 0.35
+    },
+    "grade": {
+      "saturation": 1.18,
+      "contrast": 1.06,
+      "gamma": 0.97,
+      "vignette": true
+    }
+  }
+}

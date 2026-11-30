@@ -1,0 +1,95 @@
+{
+  "voice": "siwis",
+  "credit": "Voix: Supertonic 3 (Supertone), voix n°9",
+  "license": "code MIT (LICENSE du modele); modele OpenRAIL-M d'apres les notes de l'utilisateur: usage commercial permis, a reverifier sur la fiche du modele",
+  "duration": 22.84,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 2.47,
+      "text": "Qui va posséder la tour Eiffel ?"
+    },
+    {
+      "start": 2.69,
+      "end": 6.003,
+      "text": "Des terrains vides attendent leur propriétaire."
+    },
+    {
+      "start": 6.223,
+      "end": 9.29,
+      "text": "Le premier qui commente gagne le sien, gratuit."
+    },
+    {
+      "start": 9.51,
+      "end": 12.815,
+      "text": "Dans notre monde, deviens riche avec des actions."
+    },
+    {
+      "start": 13.035,
+      "end": 17.416,
+      "text": "Ajoute un proche, loin de toi ou parti : il aura sa place."
+    },
+    {
+      "start": 17.636,
+      "end": 19.909,
+      "text": "Écris ton prénom et ton terrain."
+    },
+    {
+      "start": 20.129,
+      "end": 22.54,
+      "text": "Partage avec un ami ou une amie."
+    }
+  ],
+  "warnings": [],
+  "verification": [
+    {
+      "phrase": "Qui va posséder la tour Eiffel ?",
+      "variante": "brut",
+      "texte_envoye": "Qui va posséder la tour Eiffel ?",
+      "entendu": "qui va posséder la tour Eiffel",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Des terrains vides attendent leur propriétaire.",
+      "variante": "brut",
+      "texte_envoye": "Des terrains vides attendent leur propriétaire.",
+      "entendu": "Des terrains vides attendent leurs propriétaires.",
+      "erreur_mots": 0.333
+    },
+    {
+      "phrase": "Le premier qui commente gagne le sien, gratuit.",
+      "variante": "complet",
+      "texte_envoye": "Le premié qui commante gagne le sien, gratui.",
+      "entendu": "Le premier qui commente gagne le sien gratuit.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Dans notre monde, deviens riche avec des actions.",
+      "variante": "complet",
+      "texte_envoye": "Dans notre monde, devien riche avec des action.",
+      "entendu": "Dans notre monde, devient riche avec des actions.",
+      "erreur_mots": 0.125
+    },
+    {
+      "phrase": "Ajoute un proche, loin de toi ou parti : il aura sa place.",
+      "variante": "brut",
+      "texte_envoye": "Ajoute un proche, loin de toi ou parti : il aura sa place.",
+      "entendu": "Ajoute un proche, loin de toi ou parti, il aura sa place.",
+      "erreur_mots": 0.0
+    },
+    {
+      "phrase": "Écris ton prénom et ton terrain.",
+      "variante": "complet",
+      "texte_envoye": "Écri ton prénom et ton terrin.",
+      "entendu": "Écrit ton prénom et ton terrain.",
+      "erreur_mots": 0.167
+    },
+    {
+      "phrase": "Partage avec un ami ou une amie.",
+      "variante": "brut",
+      "texte_envoye": "Partage avec un ami ou une amie.",
+      "entendu": "Partage avec un ami ou une amie.",
+      "erreur_mots": 0.0
+    }
+  ]
+}

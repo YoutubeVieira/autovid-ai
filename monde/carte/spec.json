@@ -1,0 +1,60 @@
+{
+ "total": 4,
+ "places": 3,
+ "sans_lieu": [
+  "Kenzo"
+ ],
+ "par_pays": {
+  "France": 3
+ },
+ "pins": [
+  {
+   "nom": "Mamie",
+   "metier": "cuisinière fait maison",
+   "ville": "Nantes",
+   "pays": "France",
+   "lat": 47.2184,
+   "lon": -1.5536,
+   "village": [
+    3.8,
+    12.5
+   ]
+  },
+  {
+   "nom": "Robin",
+   "metier": "T-rex singe",
+   "ville": "Paris",
+   "pays": "France",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "village": [
+    -3.8,
+    12.5
+   ]
+  },
+  {
+   "nom": "Léo",
+   "metier": "agriculteur",
+   "ville": "Centre de la France",
+   "pays": "France",
+   "lat": 46.7,
+   "lon": 2.5,
+   "village": [
+    0.0,
+    19.8
+   ],
+   "domaine": "Domaine de Léo"
+  }
+ ],
+ "personnages": [
+  {
+   "nom": "La star",
+   "metier": "personnage",
+   "ville": "Orlando",
+   "pays": "États-Unis",
+   "lat": 28.54,
+   "lon": -81.38,
+   "type": "personnage"
+  }
+ ]
+}

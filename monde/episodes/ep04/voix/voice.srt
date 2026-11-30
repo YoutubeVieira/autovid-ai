@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:02,470
+Qui va posséder la tour Eiffel ?
+
+2
+00:00:02,690 --> 00:00:06,003
+Des terrains vides attendent leur propriétaire.
+
+3
+00:00:06,223 --> 00:00:09,290
+Le premier qui commente gagne le sien, gratuit.
+
+4
+00:00:09,510 --> 00:00:12,815
+Dans notre monde, deviens riche avec des actions.
+
+5
+00:00:13,035 --> 00:00:17,416
+Ajoute un proche, loin de toi ou parti : il aura sa place.
+
+6
+00:00:17,636 --> 00:00:19,909
+Écris ton prénom et ton terrain.
+
+7
+00:00:20,129 --> 00:00:22,540
+Partage avec un ami ou une amie.
+

@@ -1,0 +1,223 @@
+{
+ "fps": 24,
+ "content_duration": 37.0,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "hud_sub",
+   "text": "ÉTATS-UNIS"
+  },
+  {
+   "t": 0.15,
+   "type": "hud_sub",
+   "text": "ÉTATS-UNIS"
+  },
+  {
+   "t": 3.8,
+   "type": "hud_sub",
+   "text": "LA STAR EST SEULE"
+  },
+  {
+   "t": 3.8,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 3.8,
+   "type": "cut"
+  },
+  {
+   "t": 7.6,
+   "type": "hud_sub",
+   "text": "FRANCE : 2 HABITANTS"
+  },
+  {
+   "t": 7.6,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 7.6,
+   "type": "cut"
+  },
+  {
+   "t": 10.6,
+   "type": "hud_sub",
+   "text": "PARIS · NANTES"
+  },
+  {
+   "t": 10.6,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 10.6,
+   "type": "cut"
+  },
+  {
+   "t": 10.9,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 12.2,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 14.6,
+   "type": "hud_sub",
+   "text": "LA MUSIQUE COMMENCE"
+  },
+  {
+   "t": 14.6,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 14.6,
+   "type": "cut"
+  },
+  {
+   "t": 17.4,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 17.4,
+   "type": "hud_sub",
+   "text": "ILS DANSENT"
+  },
+  {
+   "t": 17.4,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 17.4,
+   "type": "cut"
+  },
+  {
+   "t": 17.65,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 17.9,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 18.15,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 18.4,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 18.65,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 18.9,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 22.6,
+   "type": "hud_sub",
+   "text": "LA NUIT"
+  },
+  {
+   "t": 22.6,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 22.6,
+   "type": "sfx",
+   "name": "rumble",
+   "gain": 0.6
+  },
+  {
+   "t": 22.6,
+   "type": "cut"
+  },
+  {
+   "t": 26.6,
+   "type": "hud_sub",
+   "text": "ILS MÈNENT LA DANSE"
+  },
+  {
+   "t": 26.6,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 26.6,
+   "type": "cut"
+  },
+  {
+   "t": 30.4,
+   "type": "hud_sub",
+   "text": "LA STAR N'EST PLUS SEULE"
+  },
+  {
+   "t": 30.4,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 30.4,
+   "type": "sfx",
+   "name": "fanfare",
+   "gain": 0.4
+  },
+  {
+   "t": 30.4,
+   "type": "cut"
+  },
+  {
+   "t": 34.0,
+   "type": "hud_sub",
+   "text": "INVITE UN AMI"
+  },
+  {
+   "t": 34.0,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.5
+  },
+  {
+   "t": 34.0,
+   "type": "badge",
+   "text": "INVITE UN AMI",
+   "color": "yellow"
+  },
+  {
+   "t": 34.0,
+   "type": "cut"
+  }
+ ]
+}

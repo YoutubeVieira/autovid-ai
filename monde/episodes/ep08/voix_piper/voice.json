@@ -1,0 +1,77 @@
+{
+  "voice": "tom",
+  "credit": "Voix: Tjiho (French-tts-model-piper), AGPLv3",
+  "license": "AGPLv3",
+  "duration": 55.23,
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 4.701,
+      "text": "Oi, ma chérie ! Moi, c'est Léa, ta prof de sport."
+    },
+    {
+      "start": 4.7,
+      "end": 8.613,
+      "text": "Trente jours, quatre exercices. Tu es prête ?"
+    },
+    {
+      "start": 9.0,
+      "end": 11.815,
+      "text": "D'abord, l'échauffement : les bras en grand."
+    },
+    {
+      "start": 13.0,
+      "end": 15.694,
+      "text": "Exercice un : les squats. Dix fois !"
+    },
+    {
+      "start": 17.0,
+      "end": 21.11,
+      "text": "Un, deux, trois, quatre, cinq. Encore !"
+    },
+    {
+      "start": 21.8,
+      "end": 26.31,
+      "text": "Six, sept, huit, neuf, dix ! Bravo, ma chérie !"
+    },
+    {
+      "start": 26.2,
+      "end": 29.358,
+      "text": "Exercice deux : la planche. Tu respires."
+    },
+    {
+      "start": 30.6,
+      "end": 33.868,
+      "text": "Tiens bon ! Vingt, trente, quarante."
+    },
+    {
+      "start": 35.0,
+      "end": 38.889,
+      "text": "Exercice trois : les fentes. Une jambe, puis l'autre."
+    },
+    {
+      "start": 40.0,
+      "end": 43.245,
+      "text": "Exercice quatre : les sauts étoiles. Vite !"
+    },
+    {
+      "start": 44.6,
+      "end": 48.28,
+      "text": "On respire, on s'étire. Bien joué, ma belle !"
+    },
+    {
+      "start": 49.2,
+      "end": 51.087,
+      "text": "Écris ton prénom et ton sport."
+    },
+    {
+      "start": 52.6,
+      "end": 54.928,
+      "text": "Léa t'ajoute au monde. Bisous !"
+    }
+  ],
+  "warnings": [
+    "ligne 6 deborde sur la suivante de 0.11s: raccourcir le texte ou decaler"
+  ],
+  "verification": []
+}

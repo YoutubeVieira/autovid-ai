@@ -1,0 +1,8 @@
+# Épisode 4 - Ton terrain gratuit (appel, ≈ 25 s). <début | +pause> | texte dit
+0.15 | Qui va posséder la tour Eiffel ? || Qui va posséder la tour Eiffel ? // Qui va posséder la tour Eiffèle ?
++0.22 | Des terrains vides attendent leur propriétaire.
++0.22 | Le premier qui commente gagne le sien, gratuit.
++0.22 | Dans notre monde, deviens riche avec des actions.
++0.22 | Ajoute un proche, loin de toi ou parti : il aura sa place. || Ajoute un proche, loin de toi ou parti : il aura sa place. // Ajoute un proche, loin de toi, ou parti : il aura sa place.
++0.22 | Écris ton prénom et ton terrain.
++0.22 | Partage avec un ami ou une amie.

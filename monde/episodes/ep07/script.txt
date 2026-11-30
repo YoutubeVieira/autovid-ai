@@ -1,0 +1,13 @@
+# Épisode 7 - ALERTE INFO : la terre tremble (≈ 50 s) <début_s | +pause> | texte dit (voix n°3 ou n°1 ; instants FIXES)
+0.15 | Alerte info : un séisme secoue la Californie.
+3.80 | Magnitude cinq, samedi matin, près de Los Angeles.
+8.00 | À l'aéroport, un avion a renoncé à se poser.
+12.00 | Aucune victime, aucun dégât important, annoncent les pompiers.
+17.00 | Et chez nous, à New York ? La terre a tremblé aussi.
+21.50 | Ici, pour l'instant, il n'y a que des animaux.
+25.50 | Les vaches ont arrêté de brouter.
+29.00 | Les poules ont couru dans tous les sens.
+33.00 | Les chiens ont aboyé, les chats n'ont pas bougé.
+37.50 | Aucun habitant n'est blessé : il n'y a personne.
+42.00 | Veux-tu être le premier habitant de New York ?
+46.00 | Écris ton prénom et ton métier.

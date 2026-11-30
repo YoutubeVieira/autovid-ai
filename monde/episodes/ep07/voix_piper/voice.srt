@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:03,354
+Alerte info : un séisme secoue la Californie.
+
+2
+00:00:03,800 --> 00:00:07,887
+Magnitude cinq, samedi matin, près de Los Angeles.
+
+3
+00:00:08,000 --> 00:00:10,943
+À l'aéroport, un avion a renoncé à se poser.
+
+4
+00:00:12,000 --> 00:00:15,738
+Aucune victime, aucun dégât important, annoncent les pompiers.
+
+5
+00:00:17,000 --> 00:00:20,698
+Et chez nous, à New York ? La terre a tremblé aussi.
+
+6
+00:00:21,500 --> 00:00:24,548
+Ici, pour l'instant, il n'y a que des animaux.
+
+7
+00:00:25,500 --> 00:00:27,485
+Les vaches ont arrêté de brouter.
+
+8
+00:00:29,000 --> 00:00:31,438
+Les poules ont couru dans tous les sens.
+
+9
+00:00:33,000 --> 00:00:36,094
+Les chiens ont aboyé, les chats n'ont pas bougé.
+
+10
+00:00:37,500 --> 00:00:40,164
+Aucun habitant n'est blessé : il n'y a personne.
+
+11
+00:00:42,000 --> 00:00:45,251
+Veux-tu être le premier habitant de New York ?
+
+12
+00:00:46,000 --> 00:00:47,898
+Écris ton prénom et ton métier.
+

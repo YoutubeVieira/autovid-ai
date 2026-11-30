@@ -1,0 +1,116 @@
+{
+  "monde": "Le monde se peuple",
+  "episodes": [
+    {
+      "numero": 1,
+      "titre": "La fin des dinosaures",
+      "arrivees": []
+    },
+    {
+      "numero": 2,
+      "titre": "Les premiers habitants",
+      "arrivees": [
+        1,
+        2
+      ]
+    }
+  ],
+  "habitants": [
+    {
+      "id": 1,
+      "prenom": "Mamie",
+      "metier_dit": "cuisinière fait maison",
+      "look": {
+        "metier": "mamie",
+        "shirt": "creme",
+        "pants": "brun",
+        "accessory": "apron",
+        "hat": null,
+        "hat_color": null,
+        "hair": "grey",
+        "skin": 2,
+        "hair_color": 1,
+        "face": "wink"
+      },
+      "episode": 2
+    },
+    {
+      "id": 2,
+      "prenom": "Robin",
+      "metier_dit": "T-rex singe",
+      "look": {
+        "metier": "trexsinge",
+        "shirt": "vert",
+        "pants": "brun_fonce",
+        "accessory": "tail",
+        "hat": "trexsinge",
+        "hat_color": "vert",
+        "hair": "bun",
+        "skin": 0,
+        "hair_color": 0,
+        "face": "love"
+      },
+      "episode": 2
+    },
+    {
+      "id": 3,
+      "prenom": "Léo",
+      "metier_dit": "agriculteur",
+      "look": {
+        "metier": "agriculteur",
+        "shirt": "vert",
+        "pants": "brun",
+        "accessory": "vest",
+        "hat": "cap",
+        "hat_color": "creme",
+        "hair": "cap",
+        "skin": 0,
+        "hair_color": 1,
+        "face": "happy"
+      },
+      "episode": 0,
+      "source": "1er commentaire épisode 0 (prénom + métier)"
+    },
+    {
+      "id": 4,
+      "prenom": "Kenzo",
+      "metier_dit": "chanteur",
+      "look": {
+        "metier": "artiste",
+        "shirt": "rouge",
+        "pants": "quasi_noir",
+        "accessory": "bag",
+        "hat": "beret",
+        "hat_color": "rouge",
+        "hair": "spiky",
+        "skin": 3,
+        "hair_color": 0,
+        "face": "wink"
+      },
+      "episode": 3,
+      "source": "commentaire épisode 3 (prénom + métier)",
+      "lieu": "à préciser (ville demandée en réponse)"
+    },
+    {
+      "id": 5,
+      "prenom": "Léa",
+      "metier_dit": "professeure de sport",
+      "look": {
+        "metier": "prof_sport",
+        "shirt": "bleu_profond",
+        "pants": "creme",
+        "accessory": "whistle",
+        "hat": "cap",
+        "hat_color": "rouge",
+        "hair": "long",
+        "skin": 2,
+        "hair_color": 0,
+        "face": "happy"
+      },
+      "episode": 8,
+      "source": "demande de l'auteur (Brésil)",
+      "lieu": "Brésil (ville à préciser)",
+      "tenue": "France (bleu, blanc, rouge)"
+    }
+  ]
+}

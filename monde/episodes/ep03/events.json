@@ -1,0 +1,252 @@
+{
+  "fps": 24,
+  "content_duration": 27.78,
+  "events": [
+    {
+      "t": 0.0,
+      "type": "hud_sub",
+      "text": "LA FRANCE A UN CHEF A CHOISIR"
+    },
+    {
+      "t": 0.15,
+      "type": "sfx",
+      "name": "whoosh_fast",
+      "gain": 0.6
+    },
+    {
+      "t": 1.36,
+      "type": "punch"
+    },
+    {
+      "t": 2.6,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 2.6,
+      "type": "cut"
+    },
+    {
+      "t": 4.53,
+      "type": "punch"
+    },
+    {
+      "t": 5.9,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 5.9,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 5.9,
+      "type": "cut"
+    },
+    {
+      "t": 6.25,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 6.6,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.5
+    },
+    {
+      "t": 7.75,
+      "type": "cut"
+    },
+    {
+      "t": 8.68,
+      "type": "punch"
+    },
+    {
+      "t": 10.0,
+      "type": "hud_sub",
+      "text": "LE CHEF DE LETAT"
+    },
+    {
+      "t": 10.0,
+      "type": "sfx",
+      "name": "oh_surprise",
+      "gain": 0.6
+    },
+    {
+      "t": 10.0,
+      "type": "flash"
+    },
+    {
+      "t": 10.0,
+      "type": "cut"
+    },
+    {
+      "t": 10.5,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 10.5,
+      "type": "badge",
+      "text": "1 CHEF DE LA FRANCE",
+      "color": "yellow"
+    },
+    {
+      "t": 11.4,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 12.09,
+      "type": "cut"
+    },
+    {
+      "t": 12.3,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 14.22,
+      "type": "punch"
+    },
+    {
+      "t": 14.6,
+      "type": "hud_sub",
+      "text": "LE GOUVERNEMENT"
+    },
+    {
+      "t": 14.6,
+      "type": "sfx",
+      "name": "giggle",
+      "gain": 0.6
+    },
+    {
+      "t": 14.6,
+      "type": "cut"
+    },
+    {
+      "t": 14.9,
+      "type": "sfx",
+      "name": "pop_double",
+      "gain": 0.6
+    },
+    {
+      "t": 16.1,
+      "type": "badge",
+      "text": "15 MINISTRES A GAGNER",
+      "color": "yellow"
+    },
+    {
+      "t": 16.72,
+      "type": "cut"
+    },
+    {
+      "t": 17.1,
+      "type": "punch"
+    },
+    {
+      "t": 19.2,
+      "type": "hud_sub",
+      "text": "PREMIER ARRIVE, PREMIER SERVI"
+    },
+    {
+      "t": 19.2,
+      "type": "sfx",
+      "name": "boom",
+      "gain": 0.6
+    },
+    {
+      "t": 19.2,
+      "type": "flash"
+    },
+    {
+      "t": 19.2,
+      "type": "punch"
+    },
+    {
+      "t": 19.2,
+      "type": "cut"
+    },
+    {
+      "t": 19.3,
+      "type": "sfx",
+      "name": "riser",
+      "gain": 0.6
+    },
+    {
+      "t": 20.7,
+      "type": "sfx",
+      "name": "stamp",
+      "gain": 0.8
+    },
+    {
+      "t": 20.7,
+      "type": "impact"
+    },
+    {
+      "t": 21.9,
+      "type": "hud_sub",
+      "text": "TON POSTE"
+    },
+    {
+      "t": 21.9,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 21.9,
+      "type": "cut"
+    },
+    {
+      "t": 22.1,
+      "type": "sfx",
+      "name": "crowd_cheer",
+      "gain": 0.6
+    },
+    {
+      "t": 24.6,
+      "type": "hud_sub",
+      "text": "INVITE UN AMI"
+    },
+    {
+      "t": 24.6,
+      "type": "sfx",
+      "name": "pop",
+      "gain": 0.6
+    },
+    {
+      "t": 24.6,
+      "type": "cut"
+    },
+    {
+      "t": 25.1,
+      "type": "sfx",
+      "name": "fanfare",
+      "gain": 0.5
+    },
+    {
+      "t": 25.2,
+      "type": "badge",
+      "text": "TON AMI = TON MINISTRE",
+      "color": "yellow"
+    },
+    {
+      "t": 26.26,
+      "type": "punch"
+    },
+    {
+      "t": 30.13,
+      "type": "punch"
+    }
+  ]
+}

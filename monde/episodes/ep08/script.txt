@@ -1,0 +1,15 @@
+# Épisode 8 - Le cours de Léa (≈ 56 s) <début_s | texte dit> (instants FIXES: la voix refaite sur PC tient dans chaque créneau)
+# Léa = personnage ORIGINAL, prof de sport brésilienne, chaleureuse: « ma chérie », « bora », « linda ». Accent: voir docs/LEA_COURS.md
+0.15 | Oi, ma chérie ! Moi, c'est Léa, ta prof de sport.
+4.70 | Trente jours, quatre exercices. Tu es prête ?
+9.00 | D'abord, l'échauffement : les bras en grand.
+13.00 | Exercice un : les squats. Dix fois !
+17.00 | Un, deux, trois, quatre, cinq. Encore !
+21.80 | Six, sept, huit, neuf, dix ! Bravo, ma chérie !
+26.20 | Exercice deux : la planche. Tu respires.
+30.60 | Tiens bon ! Vingt, trente, quarante.
+35.00 | Exercice trois : les fentes. Une jambe, puis l'autre.
+40.00 | Exercice quatre : les sauts étoiles. Vite !
+44.60 | On respire, on s'étire. Bien joué, ma belle !
+49.20 | Écris ton prénom et ton sport.
+52.60 | Léa t'ajoute au monde. Bisous !

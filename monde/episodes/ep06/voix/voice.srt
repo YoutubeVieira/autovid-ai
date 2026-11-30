@@ -1,0 +1,28 @@
+1
+00:00:00,150 --> 00:00:02,064
+Où vivent tous nos habitants ?
+
+2
+00:00:02,900 --> 00:00:06,242
+Voici la France : trois habitants déjà installés.
+
+3
+00:00:07,600 --> 00:00:11,852
+Robin vit à Paris. Mamie vit à Nantes. Léo vit au centre.
+
+4
+00:00:12,300 --> 00:00:16,206
+Et très loin, aux États-Unis, une star, toute seule.
+
+5
+00:00:16,600 --> 00:00:18,479
+Chaque domaine est à gagner.
+
+6
+00:00:19,800 --> 00:00:22,051
+Dis-nous ta ville et ton domaine.
+
+7
+00:00:22,600 --> 00:00:25,914
+Invite un ami : il aura sa place sur la carte.
+

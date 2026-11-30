@@ -1,0 +1,173 @@
+{
+ "fps": 24,
+ "content_duration": 48.62,
+ "events": [
+  {
+   "t": 0.0,
+   "type": "hud_sub",
+   "text": "ALERTE INFO · SÉISME EN CALIFORNIE"
+  },
+  {
+   "t": 0.2,
+   "type": "sfx",
+   "name": "riser",
+   "gain": 0.8
+  },
+  {
+   "t": 3.8,
+   "type": "hud_sub",
+   "text": "LOS ANGELES · MAGNITUDE 5"
+  },
+  {
+   "t": 3.8,
+   "type": "cut"
+  },
+  {
+   "t": 4.0,
+   "type": "sfx",
+   "name": "rumble",
+   "gain": 0.7
+  },
+  {
+   "t": 8.0,
+   "type": "hud_sub",
+   "text": "AÉROPORT : UN AVION RENONCE À ATTERRIR"
+  },
+  {
+   "t": 8.0,
+   "type": "cut"
+  },
+  {
+   "t": 8.5,
+   "type": "sfx",
+   "name": "whoosh_fast",
+   "gain": 0.6
+  },
+  {
+   "t": 12.0,
+   "type": "hud_sub",
+   "text": "AUCUNE VICTIME · ALERTE LEVÉE"
+  },
+  {
+   "t": 12.0,
+   "type": "badge",
+   "text": "AUCUNE VICTIME",
+   "color": "green"
+  },
+  {
+   "t": 12.0,
+   "type": "sfx",
+   "name": "ding",
+   "gain": 0.7
+  },
+  {
+   "t": 12.0,
+   "type": "cut"
+  },
+  {
+   "t": 17.0,
+   "type": "hud_sub",
+   "text": "NEW YORK"
+  },
+  {
+   "t": 17.0,
+   "type": "cut"
+  },
+  {
+   "t": 17.2,
+   "type": "sfx",
+   "name": "rumble",
+   "gain": 0.5
+  },
+  {
+   "t": 21.5,
+   "type": "hud_sub",
+   "text": "NEW YORK : 0 HABITANT · 12 ANIMAUX"
+  },
+  {
+   "t": 21.5,
+   "type": "badge",
+   "text": "0 HABITANT · 12 ANIMAUX",
+   "color": "yellow"
+  },
+  {
+   "t": 21.5,
+   "type": "cut"
+  },
+  {
+   "t": 22.0,
+   "type": "sfx",
+   "name": "wind_ash",
+   "gain": 0.4
+  },
+  {
+   "t": 25.5,
+   "type": "sfx",
+   "name": "gasp",
+   "gain": 0.3
+  },
+  {
+   "t": 25.5,
+   "type": "cut"
+  },
+  {
+   "t": 29.0,
+   "type": "sfx",
+   "name": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 29.0,
+   "type": "cut"
+  },
+  {
+   "t": 33.0,
+   "type": "sfx",
+   "name": "pop",
+   "gain": 0.6
+  },
+  {
+   "t": 33.0,
+   "type": "cut"
+  },
+  {
+   "t": 35.0,
+   "type": "cut"
+  },
+  {
+   "t": 37.5,
+   "type": "hud_sub",
+   "text": "AUCUN BLESSÉ"
+  },
+  {
+   "t": 37.5,
+   "type": "cut"
+  },
+  {
+   "t": 42.0,
+   "type": "hud_sub",
+   "text": "NEW YORK ATTEND SON 1ER HABITANT"
+  },
+  {
+   "t": 42.0,
+   "type": "cut"
+  },
+  {
+   "t": 42.2,
+   "type": "badge",
+   "text": "1ER HABITANT ?",
+   "color": "yellow"
+  },
+  {
+   "t": 42.3,
+   "type": "sfx",
+   "name": "fanfare",
+   "gain": 0.4
+  },
+  {
+   "t": 46.0,
+   "type": "hud_sub",
+   "text": "ÉCRIS TON PRÉNOM + TON MÉTIER"
+  }
+ ]
+}
