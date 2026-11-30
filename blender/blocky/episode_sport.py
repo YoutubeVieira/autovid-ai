@@ -104,7 +104,7 @@ ev = lambda t, k, **kw: events.append({"t": round(t, 2), "type": k, **kw})
 
 # --- Léa: tenue de la France
 lea, _ = bk.make_character("Lea", col, shirt=hexc("#1D3F9E"), pants=hexc("#F4F4F2"), shoes=hexc("#F4F4F2"), hair="long", hair_color=hexc("#2A1810"),
-                           skin=bk.SKINS[2], hat="cap", hat_color=hexc("#E0301E"), accessory="whistle", face="happy",
+                           skin=bk.SKINS[2], hat="bandana", hat_color=hexc("#E0301E"), accessory="whistle", face="happy", style="mannequin",
                            faces=["happy", "wink", "laugh", "surprise", "smile"], seed=8)
 Z0 = 0.05
 lea.location = (0, 0, Z0)

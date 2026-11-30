@@ -84,7 +84,7 @@ class _Builder:
         self._tag(v, bone, material)
         return v
 
-    def finish(self, collection, bevel=0.012):
+    def finish(self, collection, bevel=0.012, smooth=False):
         me = bpy.data.meshes.new(self.name)
         self.bm.to_mesh(me)
         self.bm.free()
@@ -94,6 +94,9 @@ class _Builder:
         collection.objects.link(ob)
         for b in BONES:
             ob.vertex_groups.new(name=b)
+        if smooth:
+            for pl in me.polygons:
+                pl.use_smooth = True
         bev = ob.modifiers.new("Bevel", 'BEVEL')
         bev.width, bev.segments, bev.limit_method = bevel, 2, 'ANGLE'
         return ob
@@ -199,7 +202,7 @@ def set_face(arm, frame, expr):
 # ------------------------------------------------------------------ personnage
 def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.5), shoes=(0.15, 0.1, 0.1),
                    skin=None, hair="cap", hair_color=(0.25, 0.15, 0.08), hat=None, hat_color=(0.1, 0.1, 0.1),
-                   accessory=None, face="smile", faces=None, scale=1.0, seed=0):
+                   accessory=None, face="smile", faces=None, scale=1.0, seed=0, style="block"):
     rnd = random.Random(seed)
     skin = skin or rnd.choice(SKINS)
     S, P, SH = mat(f"{name}_shirt", shirt), mat(f"{name}_pants", pants), mat(f"{name}_shoes", shoes, 0.7)
@@ -208,10 +211,17 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
     b = _Builder(name + "_mesh")
 
     # torse, hanches
-    b.box((0, 0, 0.545), (0.32, 0.17, 0.31), "spine", S)
-    b.box((0, 0, 0.375), (0.32, 0.17, 0.07), "hips", P)
-    # tete
-    b.box((0, 0, 0.85), (0.30, 0.30, 0.30), "head", SK)
+    if style == "mannequin":
+        b.sphere((0, 0, 0.57), 0.165, "spine", S, squash=(0.95, 0.62, 1.0))       # buste arrondi
+        b.cyl((0, 0, 0.47), 0.1, 0.115, 0.2, "spine", S)                          # taille
+        b.sphere((0, 0, 0.385), 0.16, "hips", P, squash=(1.05, 0.72, 0.5))        # hanches pleines (short)
+        b.cyl((0, 0, 0.69), 0.045, 0.05, 0.08, "head", SK)                          # cou
+        b.sphere((0, 0, 0.85), 0.165, "head", SK, squash=(0.97, 0.93, 1.0))         # tete ronde
+    else:
+        b.box((0, 0, 0.545), (0.32, 0.17, 0.31), "spine", S)
+        b.box((0, 0, 0.375), (0.32, 0.17, 0.07), "hips", P)
+        # tete
+        b.box((0, 0, 0.85), (0.30, 0.30, 0.30), "head", SK)
     # cheveux
     if hair == "cap":
         b.box((0, 0, 1.03), (0.32, 0.32, 0.07), "head", HR)
@@ -229,6 +239,9 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
         b.box((0, 0.14, 0.90), (0.32, 0.05, 0.22), "head", HR)
         b.box((0, -0.135, 0.98), (0.32, 0.05, 0.07), "head", HR)
         b.sphere((0, 0.05, 1.13), 0.09, "head", HR)
+    elif hair == "long" and style == "mannequin":
+        b.sphere((0, 0.03, 0.9), 0.185, "head", HR, squash=(1.0, 0.95, 1.0))
+        b.sphere((0, 0.1, 0.74), 0.15, "head", HR, squash=(1.1, 0.8, 1.7))
     elif hair == "long":
         b.box((0, 0, 1.03), (0.32, 0.32, 0.07), "head", HR)
         b.box((0, 0.14, 0.78), (0.34, 0.06, 0.52), "head", HR)
@@ -241,6 +254,12 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
         b.box((0, -0.14, 0.98), (0.31, 0.04, 0.06), "head", mat("grey_hair", (0.8, 0.8, 0.84), 0.4))
     # chapeaux
     HT = mat(f"{name}_hat", hat_color, 0.45)
+    if hat == "bandana":
+        b.sphere((0, -0.005, 0.965), 0.172, "head", HT, squash=(1.0, 0.97, 0.62))
+        b.sphere((-0.13, 0.12, 0.93), 0.05, "head", HT)
+        b.sphere((-0.17, 0.14, 0.89), 0.04, "head", HT)
+        for sx in (-1, 1):
+            b.sphere((sx * 0.165, -0.01, 0.80), 0.03, "head", mat("hoop", (1.0, 0.8, 0.15), 0.3))   # creoles
     if hat == "tophat":
         b.cyl((0, 0, 1.045), 0.22, 0.22, 0.025, "head", HT)
         b.cyl((0, 0, 1.17), 0.13, 0.13, 0.23, "head", HT)
@@ -280,17 +299,34 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
     elif hat == "chef":
         b.cyl((0, 0, 1.14), 0.16, 0.2, 0.22, "head", mat("chefhat", (0.97, 0.97, 0.97)))
     # bras (os: epaule = haut du bloc)
-    for sx, side in ((-1, "R"), (1, "L")):
-        x = sx * 0.225
-        b.box((x, 0, 0.575), (0.12, 0.12, 0.17), f"upper_arm.{side}", S)
-        b.box((x, 0, 0.415), (0.115, 0.115, 0.15), f"forearm.{side}", SK)
-        b.sphere((x, 0, 0.31), 0.058, f"hand.{side}", SK)
-    # jambes
-    for sx, side in ((-1, "R"), (1, "L")):
-        x = sx * 0.08
-        b.box((x, 0, 0.26), (0.15, 0.15, 0.18), f"thigh.{side}", P)
-        b.box((x, 0, 0.13), (0.14, 0.14, 0.17), f"shin.{side}", P)
-        b.box((x, -0.025, 0.035), (0.15, 0.22, 0.07), f"foot.{side}", SH)
+    if style == "mannequin":
+        for sx, side in ((-1, "R"), (1, "L")):
+            x = sx * 0.225
+            b.sphere((x, 0, 0.655), 0.058, f"upper_arm.{side}", SK)                 # epaule articulee
+            b.cyl((x, 0, 0.575), 0.042, 0.036, 0.17, f"upper_arm.{side}", SK)
+            b.sphere((x, 0, 0.49), 0.045, f"forearm.{side}", SK)                    # coude
+            b.cyl((x, 0, 0.415), 0.036, 0.03, 0.15, f"forearm.{side}", SK)
+            b.sphere((x, 0, 0.32), 0.05, f"hand.{side}", SK)                        # main
+        for sx, side in ((-1, "R"), (1, "L")):
+            x = sx * 0.085
+            b.sphere((x, 0, 0.36), 0.075, f"thigh.{side}", SK)                      # hanche
+            b.cyl((x, 0, 0.31), 0.083, 0.078, 0.11, f"thigh.{side}", P)            # jambe du short
+            b.cyl((x, 0, 0.27), 0.072, 0.052, 0.18, f"thigh.{side}", SK)           # cuisse galbee
+            b.sphere((x, 0, 0.18), 0.052, f"shin.{side}", SK)                       # genou
+            b.cyl((x, 0, 0.12), 0.05, 0.034, 0.12, f"shin.{side}", SK)             # mollet
+            b.sphere((x, -0.03, 0.045), 0.062, f"foot.{side}", SH, squash=(0.95, 1.6, 0.7))   # basket
+    else:
+        for sx, side in ((-1, "R"), (1, "L")):
+            x = sx * 0.225
+            b.box((x, 0, 0.575), (0.12, 0.12, 0.17), f"upper_arm.{side}", S)
+            b.box((x, 0, 0.415), (0.115, 0.115, 0.15), f"forearm.{side}", SK)
+            b.sphere((x, 0, 0.31), 0.058, f"hand.{side}", SK)
+        # jambes
+        for sx, side in ((-1, "R"), (1, "L")):
+            x = sx * 0.08
+            b.box((x, 0, 0.26), (0.15, 0.15, 0.18), f"thigh.{side}", P)
+            b.box((x, 0, 0.13), (0.14, 0.14, 0.17), f"shin.{side}", P)
+            b.box((x, -0.025, 0.035), (0.15, 0.22, 0.07), f"foot.{side}", SH)
     # accessoires
     if accessory == "sash":
         flag = [(0.1, 0.25, 0.75), (0.97, 0.97, 0.97), (0.85, 0.12, 0.15)]
@@ -319,7 +355,7 @@ def make_character(name, collection, shirt=(0.9, 0.2, 0.2), pants=(0.15, 0.2, 0.
     elif accessory == "bag":
         b.box((0.0, 0.1, 0.5), (0.2, 0.1, 0.22), "spine", mat("bag", (0.45, 0.25, 0.12)))
 
-    ob = b.finish(collection)
+    ob = b.finish(collection, smooth=(style == "mannequin"))
     ob.scale = (scale, scale, scale)
     arm = _make_armature(name, collection)
     ob.parent = arm
