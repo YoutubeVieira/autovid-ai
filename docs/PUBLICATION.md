@@ -26,10 +26,10 @@ Rappels : cocher « contenu généré par IA » ; 5-6 hashtags ; heure conseill�
 - **Hashtags** : #lemondesepeuple #roblox #animation3d #terrain #histoire #pourtoi
 - **Texte à épingler** : Premier arrivé, premier servi 👇 Écris ton prénom + ton terrain (Tour Eiffel, Louvre…) !
 
-## Épisode 5 – La danse du monde (pas encore rendu)
+## Épisode 5 – La danse du monde — `monde/episodes/ep05/episode05_la_danse_du_village.mp4`
 - **Description** : Une star toute seule aux États-Unis… et en France, Robin à Paris et Mamie à Nantes lancent la danse 🕺 Chats, chiens, souris et mannequins s'y mettent ! Invite un ami et dis-nous ton prénom.
-- **Hashtags** : #lemondesepeuple #roblox #danse #animation3d #pourtoi #fyp
-- **Texte à épingler** : Quelle chanson pour la danse ? 👇 + ton prénom et ton animal préféré !
+- **Hashtags** : #lemondesepeuple #danse #animation3d #minimonde #pourtoi #fyp
+- **Texte à épingler** : Quelle chanson pour la danse ? 👇 + ton prénom et ton animal préféré ! Vidéo créée avec l'IA (animation 3D).
 
 ## Épisode 6 – La carte du monde (script prêt, scène en cours)
 - **Description** : Où habitent tous nos habitants ? 🌍 La France, le village, les domaines : tout est sur la carte ! Écris ta ville et ton domaine 👇
