@@ -103,7 +103,7 @@ events = [{"t": 0.0, "type": "hud_sub", "text": "COACH LÉA"}]
 ev = lambda t, k, **kw: events.append({"t": round(t, 2), "type": k, **kw})
 
 # --- Léa: tenue de la France
-lea, _ = bk.make_character("Lea", col, shirt=hexc("#1D3F9E"), pants=hexc("#F4F4F2"), shoes=hexc("#F4F4F2"), hair="long", hair_color=hexc("#2A1810"),
+lea, _ = bk.make_character("Lea", col, shirt=hexc("#1D3F9E"), pants=hexc("#F4F4F2"), shoes=hexc("#F4F4F2"), hair="long", hair_color=hexc("#E9C46A"),
                            skin=bk.SKINS[2], hat="bandana", hat_color=hexc("#E0301E"), accessory="whistle", face="happy", style="mannequin",
                            faces=["happy", "wink", "laugh", "surprise", "smile"], seed=8)
 Z0 = 0.05
