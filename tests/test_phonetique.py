@@ -21,7 +21,7 @@ class EcrireTest(unittest.TestCase):
         self.assertIn("dize-neuf", said)
         self.assertIn("disse", said)
         self.assertIn("sisse", said)
-        self.assertIn("diz ans", said)
+        self.assertIn("Diz ans", said)            # liaison devant voyelle, majuscule gardée
         self.assertEqual(len(shown.split()), len(said.split()))
 
     def test_foreign_words_get_their_country_accent(self):

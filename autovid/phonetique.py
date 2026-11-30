@@ -55,6 +55,9 @@ def ecrire(texte, langue="fr"):
         de = " de " if langue == "pt" else " "
         return f"{jour}{de}{mois[mo - 1]}{de}{_annee(a, langue)}"
     t = re.sub(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", date, t)
+    if langue == "en":                     # « February 25 » se dit « February twenty-fifth »
+        t = re.sub(rf"\b({'|'.join(mois)})\s+(\d{{1,2}})\b",
+                   lambda m: f"{m.group(1)} {_n2w(int(m.group(2)), langue, 'ordinal')}", t)
     # heures 14h30 / 14:30
     def heure(m):
         h, mi = int(m.group(1)), int(m.group(2) or 0)
