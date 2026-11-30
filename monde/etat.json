@@ -97,11 +97,11 @@
       "metier_dit": "professeure de sport",
       "look": {
         "metier": "prof_sport",
-        "shirt": "vert",
-        "pants": "or",
+        "shirt": "bleu_profond",
+        "pants": "creme",
         "accessory": "whistle",
         "hat": "cap",
-        "hat_color": "or",
+        "hat_color": "rouge",
         "hair": "long",
         "skin": 2,
         "hair_color": 0,
@@ -109,7 +109,8 @@
       },
       "episode": 8,
       "source": "demande de l'auteur (Brésil)",
-      "lieu": "Brésil (ville à préciser)"
+      "lieu": "Brésil (ville à préciser)",
+      "tenue": "France (bleu, blanc, rouge)"
     }
   ]
 }
