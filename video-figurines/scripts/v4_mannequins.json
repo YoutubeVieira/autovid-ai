@@ -1,0 +1,82 @@
+{
+  "titre": "La ville où tout le monde se fige quand la musique passe",
+  "music": "dance",
+  "voices": {
+    "NARR": { "engine": "fr1", "speed": 168, "pitch": 46 },
+    "MAIRE": { "engine": "fr1", "speed": 150, "pitch": 30, "k": 0.9 },
+    "MAMIE": { "engine": "fr4", "speed": 150, "pitch": 70, "k": 1.04 },
+    "LEO": { "engine": "pico", "k": 1.18, "tempo": 1.22 }
+  },
+  "scenes": [
+    { "id": "s01_fige", "pre": 0.3, "post": 0.2, "music": 1.0, "lines": [
+      { "who": "NARR", "say": "Chez nous, dès que cette chanson démarre,", "cap": "Chez nous, dès que cette chanson démarre" },
+      { "who": "NARR", "say": "plus un seul habitant ne bouge. Pas un seul.", "cap": "plus un seul habitant ne bouge. Pas un seul.", "gap": 0.15 }
+    ]},
+    { "id": "s02_boulanger", "pre": 0.1, "post": 0.35, "sfx": [["stamp", 0.35]], "lines": [
+      { "who": "NARR", "say": "Ni le boulanger,", "cap": "Ni le boulanger" }
+    ]},
+    { "id": "s03_maire", "pre": 0.05, "post": 0.2, "lines": [
+      { "who": "NARR", "say": "ni le maire, en plein milieu de son discours,", "cap": "ni le maire, en plein milieu de son discours" }
+    ]},
+    { "id": "s04_chien", "pre": 0.05, "post": 0.5, "lines": [
+      { "who": "NARR", "say": "et même pas le chien.", "cap": "et même pas le chien." }
+    ]},
+    { "id": "s05_pouf", "pre": 1.3, "post": 0.4, "sfx": [["boom", 0.55]], "music": 0.6, "lines": [
+      { "who": "NARR", "say": "Parce qu'ici, celui qui bouge termine en mannequin de vitrine.", "cap": "Parce qu'ici, celui qui bouge termine en vitrine." }
+    ]},
+    { "id": "s06_mamie", "pre": 0.2, "post": 0.4, "sfx": [["sneeze", 0.6], ["cash", 2.6]], "music": 0.7, "lines": [
+      { "who": "NARR", "say": "Hier, Mamie a éternué.", "cap": "Hier, Mamie a éternué." },
+      { "who": "NARR", "say": "Résultat : elle est en promo chez Léo.", "cap": "Résultat : elle est en promo chez Léo.", "gap": 0.5 }
+    ]},
+    { "id": "s07_regle", "pre": 0.2, "post": 0.2, "music": 0.7, "lines": [
+      { "who": "NARR", "say": "Pour la délivrer, il n'existe qu'une règle.", "cap": "Pour la délivrer, il n'existe qu'une règle." },
+      { "who": "MAIRE", "say": "Tu lui tiens la main jusqu'à la fin de la chanson.", "cap": "Tu lui tiens la main jusqu'à la fin de la chanson.", "gap": 0.2 },
+      { "who": "MAIRE", "say": "Sans bouger d'un millimètre.", "cap": "Sans bouger d'un millimètre." },
+      { "who": "MAIRE", "say": "Trois minutes.", "cap": "Trois minutes.", "gap": 0.2 }
+    ]},
+    { "id": "s08_essais", "pre": 0.2, "post": 0.4, "music": 0.6, "lines": [
+      { "who": "NARR", "say": "Personne n'y est jamais arrivé.", "cap": "Personne n'y est jamais arrivé." }
+    ]},
+    { "id": "s09_bernard", "pre": 0.1, "post": 0.4, "music": 0.6, "lines": [
+      { "who": "NARR", "say": "Moi, c'est Bernard.", "cap": "Moi, c'est Bernard." },
+      { "who": "NARR", "say": "Et trois minutes sans bouger ? Les doigts dans le nez.", "cap": "Et trois minutes sans bouger ? Les doigts dans le nez.", "gap": 0.3 }
+    ]},
+    { "id": "s10_depart", "pre": 0.3, "post": 1.2, "sfx": [["bell", 1.6]], "music": 0.5, "lines": [
+      { "who": "MAIRE", "say": "Bonne chance, Bernard.", "cap": "Bonne chance, Bernard." }
+    ]},
+    { "id": "s11_chrono", "pre": 0.2, "post": 0.4, "music": 0.55, "lines": [
+      { "who": "NARR", "say": "Trente secondes. Tranquille.", "cap": "30 secondes. Tranquille." },
+      { "who": "NARR", "say": "Une minute.", "cap": "Une minute.", "gap": 0.4 },
+      { "who": "NARR", "say": "Une mouche.", "cap": "Une mouche.", "gap": 0.3 },
+      { "who": "NARR", "say": "Deux minutes.", "cap": "Deux minutes.", "gap": 0.9 },
+      { "who": "NARR", "say": "Un pigeon.", "cap": "Un pigeon.", "gap": 0.3 },
+      { "who": "NARR", "say": "Les pigeons, eux, n'ont aucune règle.", "cap": "Les pigeons, eux, n'ont aucune règle.", "gap": 0.3 },
+      { "who": "NARR", "say": "Deux minutes cinquante.", "cap": "2 minutes 50.", "gap": 0.4 }
+    ]},
+    { "id": "s12_telephone", "pre": 0.2, "post": 0.2, "sfx": [["scratch", 0.1], ["glitch", 2.2]], "music": 0.3, "lines": [
+      { "who": "NARR", "say": "Et là, la vidéo sur le téléphone de Léo a changé.", "cap": "Et là, la vidéo sur le téléphone de Léo a changé." },
+      { "who": "NARR", "say": "Et chez nous, quand Bisou Banane passe, tout le monde se met à danser.", "cap": "Et chez nous, quand Bisou Banane passe… tout le monde danse.", "gap": 0.4 }
+    ]},
+    { "id": "s13_danse", "pre": 0.3, "post": 0.4, "sfx": [["boom", 1.9], ["boom", 3.3]], "music": 1.3, "lines": [
+      { "who": "NARR", "say": "Le boulanger a lâché.", "cap": "Le boulanger a lâché." },
+      { "who": "NARR", "say": "Le maire aussi.", "cap": "Le maire aussi.", "gap": 0.7 }
+    ]},
+    { "id": "s14_genoux", "pre": 0.2, "post": 0.2, "music": 1.1, "lines": [
+      { "who": "NARR", "say": "Mes genoux commençaient à plier.", "cap": "Mes genoux commençaient à plier…" },
+      { "who": "NARR", "say": "Mais moi, je me suis entraîné : trente jours attaché à une chaise.", "cap": "Mais moi, je me suis entraîné : 30 jours attaché à une chaise.", "gap": 0.3 }
+    ]},
+    { "id": "s15_leo", "pre": 0.2, "post": 0.4, "sfx": [["boom", 1.75]], "music": 1.2, "lines": [
+      { "who": "LEO", "say": "Non, non, non, non, non !", "cap": "Non non non non non !" },
+      { "who": "NARR", "say": "Même Léo.", "cap": "Même Léo.", "gap": 0.6 }
+    ]},
+    { "id": "s16_fin", "pre": 0.3, "post": 0.4, "sfx": [["bell", 0.2], ["pop", 2.2]], "music": 0.4, "lines": [
+      { "who": "NARR", "say": "Trois minutes. Pile.", "cap": "3 minutes. Pile." },
+      { "who": "MAMIE", "say": "Bernard ? Mais pourquoi le maire est en plastique ?", "cap": "Bernard ? Mais pourquoi le maire est en plastique ?", "gap": 0.9 },
+      { "who": "NARR", "say": "J'ai sauvé Mamie.", "cap": "J'ai sauvé Mamie.", "gap": 0.3 }
+    ]},
+    { "id": "s17_312", "pre": 0.2, "post": 2.2, "sfx": [["riser", 3.6]], "music": 0.6, "lines": [
+      { "who": "NARR", "say": "Mais il reste trois cent douze mannequins.", "cap": "Mais il reste 312 mannequins." },
+      { "who": "NARR", "say": "Une chanson chacun.", "cap": "Une chanson chacun.", "gap": 0.3 }
+    ]}
+  ]
+}
