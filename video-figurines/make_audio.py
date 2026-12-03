@@ -26,6 +26,8 @@ VOICES = {
     "LEA": dict(engine="pico", k=1.02, tempo=1.08),
 }
 rng = np.random.default_rng(7)
+# respirations minimales (en s) : avant la 1re réplique d'une scène, entre deux répliques, après la dernière
+PRE_MIN, GAP_MIN, POST_MIN = 0.2, 0.35, 0.3
 
 # ---------------------------------------------------------------- script
 # speaker: PAPA / EMMA / LEA ; say = texte prononcé ; cap = sous-titre affiché
@@ -106,9 +108,46 @@ def run(cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
+KOKORO = None
+
+
+def kokoro_style(spec):
+    """spec = "ff_siwis" ou {"ff_siwis": 0.4, "am_michael": 0.6} (mélange de timbres)."""
+    if isinstance(spec, str):
+        return KOKORO.get_voice_style(spec)
+    tot = sum(spec.values())
+    return sum(KOKORO.get_voice_style(n) * (w / tot) for n, w in spec.items())
+
+
+def tts_kokoro(v, text, raw):
+    # voix neuronale Kokoro-82M (hors ligne) ; seule ff_siwis est native française,
+    # les autres timbres sont des mélanges avec elle (accent quasi nul, timbre différent)
+    global KOKORO
+    if KOKORO is None:
+        from kokoro_onnx import Kokoro
+        KOKORO = Kokoro(os.path.join(HERE, "tts", "kokoro-quantized.onnx"), os.path.join(HERE, "tts", "voices.npz"))
+    sig, sr = KOKORO.create(text, voice=kokoro_style(v.get("voice", "ff_siwis")),
+                            speed=v.get("speed", 0.95), lang="fr-fr")
+    with wave.open(raw, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(sig, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
 def tts(who, text, out):
     raw = out + ".raw.wav"
     v = VOICES[who]
+    if v["engine"] == "kokoro":
+        tts_kokoro(v, text, raw)
+        semi = v.get("pitch", 0)  # hauteur en demi-tons, sans changer la vitesse
+        filt = (f"rubberband=pitch={2 ** (semi / 12):.4f}:formant=preserved," if semi else "") + \
+            "aresample=44100,highpass=f=70"
+        if v.get("fx") == "radio":  # effet télé/téléphone léger, qui reste compréhensible
+            filt += ",highpass=f=220,lowpass=f=5000,acompressor=threshold=-18dB:ratio=3"
+        filt += ",loudnorm=I=-18:TP=-2:LRA=7"
+        run(["ffmpeg", "-y", "-i", raw, "-af", filt + ",silenceremove=start_periods=1:start_threshold=-45dB,"
+             "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", "-ac", "1", "-ar", str(SR), out])
+        os.remove(raw)
+        return read_wav(out)
     if v["engine"] in ("fr1", "fr4"):
         # voix MBROLA (fr1 = homme, fr4 = femme) ; k = transposition, tempo = vitesse
         run(["espeak-ng", "-v", "mb-" + v["engine"], "-s", str(v.get("speed", 160)), "-p", str(v.get("pitch", 50)), "-w", raw, text])
@@ -325,10 +364,6 @@ def music_dark(total):
             p = pluck(midi(x), 1.6, 0.9) * 0.12
             s2 = st + int(k2 * bar / 4 * SR)
             out[s2:s2 + len(p)] += p[: max(0, n - s2)]
-        hb = tone(48, 0.4, 0.12, 0.002) * 0.25
-        for k2 in (0, 0.35):
-            s2 = st + int(k2 * SR)
-            out[s2:s2 + len(hb)] += hb[: max(0, n - s2)]
         t += bar
         b += 1
     return out[: int(total * SR)]
@@ -394,9 +429,9 @@ def main():
     li = 0
     for sc in SCENES:
         start = t
-        cur = start + sc.get("pre", 0)
-        for ln in sc["lines"]:
-            cur += ln.get("gap", 0)
+        cur = start + max(PRE_MIN, sc.get("pre", 0))
+        for j, ln in enumerate(sc["lines"]):
+            cur += max(GAP_MIN, ln.get("gap", 0)) if j else ln.get("gap", 0)
             path = os.path.join(VOX, f"{li:02d}_{ln['who'].lower()}.wav")
             sig = tts(ln["who"], ln["say"], path)
             d = len(sig) / SR
@@ -413,7 +448,7 @@ def main():
                 timeline["lines"][-1]["nocap"] = True
             cur += d
             li += 1
-        end = max(cur + sc.get("post", 0), start + sc.get("min", 0))
+        end = max(cur + max(POST_MIN, sc.get("post", 0)), start + sc.get("min", 0))
         for name, off in sc.get("sfx", []):
             timeline["sfx"].append(dict(name=name, t=round(start + off if off >= 0 else end + off, 3)))
         timeline["scenes"].append(dict(id=sc["id"], start=round(start, 3), dur=round(end - start, 3),
@@ -438,7 +473,7 @@ def main():
     mus[: len(m)] = m
     # ducking : la musique baisse quand quelqu'un parle
     act = np.convolve(np.abs(vtrack), np.ones(2205) / 2205, mode="same") > 0.01
-    duck = np.where(act, 0.35, 1.0).astype(np.float32)
+    duck = np.where(act, 0.22, 1.0).astype(np.float32)
     duck = np.convolve(duck, np.ones(8820) / 8820, mode="same")
     # musique coupée net pendant la panique (effet comique) puis reprise
     gain = np.ones(n, dtype=np.float32)
@@ -447,13 +482,18 @@ def main():
         a, b = int(sc["start"] * SR), int((sc["start"] + sc["dur"]) * SR)
         gain[a:b] = g
     duck *= np.convolve(gain, np.ones(4410) / 4410, mode="same")
-    mix = 0.95 * vtrack + 0.8 * ftrack + 0.42 * mus * duck
+    mix = 0.95 * vtrack + 0.55 * ftrack + 0.36 * mus * duck
     fade = int(1.2 * SR)
     end = int(total * SR)
     mix[end - fade:end] *= np.linspace(1, 0, fade)
     mix = mix[:end]
     mix /= max(1e-6, np.abs(mix).max()) / 0.92
-    write_wav(os.path.join(BUILD, "soundtrack.wav"), mix)
+    # volume final au standard des plateformes (TikTok/YouTube ≈ -14 LUFS)
+    tmp = os.path.join(BUILD, "mix_raw.wav")
+    write_wav(tmp, mix)
+    run(["ffmpeg", "-y", "-i", tmp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "1",
+         os.path.join(BUILD, "soundtrack.wav")])
+    os.remove(tmp)
     with open(os.path.join(BUILD, "timeline.json"), "w") as f:
         json.dump(timeline, f, ensure_ascii=False, indent=1)
     print(f"durée totale : {total:.2f} s, {len(timeline['lines'])} répliques")
