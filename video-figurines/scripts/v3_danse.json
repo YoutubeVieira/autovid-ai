@@ -2,70 +2,373 @@
   "titre": "Dans ma ville, tout le monde danse (Bernard cherche quelqu'un qui ne danse pas)",
   "music": "dance",
   "voices": {
-    "BERNARD": { "engine": "fr1", "speed": 160, "pitch": 45 },
-    "CHOEUR": { "engine": "pico", "k": 1.32, "tempo": 1.3 },
-    "FOOT": { "engine": "fr1", "speed": 170, "pitch": 62, "k": 1.08, "tempo": 1.05 },
-    "BANQUIER": { "engine": "fr1", "speed": 150, "pitch": 35, "k": 0.94, "fx": "radio" },
-    "CANDIDATE": { "engine": "fr4", "speed": 158, "pitch": 55, "fx": "radio" },
-    "RAPPEUR": { "engine": "fr1", "speed": 175, "pitch": 30, "k": 0.9, "tempo": 1.12 }
+    "BERNARD": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.4,
+        "em_alex": 0.6
+      },
+      "speed": 0.84,
+      "pitch": -1
+    },
+    "CHOEUR": {
+      "engine": "kokoro",
+      "voice": "ff_siwis",
+      "speed": 1.0,
+      "pitch": 4
+    },
+    "FOOT": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.4,
+        "im_nicola": 0.6
+      },
+      "speed": 0.86
+    },
+    "BANQUIER": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.44999999999999996,
+        "bm_george": 0.55
+      },
+      "speed": 0.82,
+      "pitch": -3,
+      "fx": "radio"
+    },
+    "CANDIDATE": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.7,
+        "ef_dora": 0.3
+      },
+      "speed": 0.85,
+      "fx": "radio"
+    },
+    "RAPPEUR": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.4,
+        "am_puck": 0.6
+      },
+      "speed": 0.88
+    }
   },
   "scenes": [
-    { "id": "s1_intro", "pre": 0.3, "post": 0.3, "sfx": [["boom", 5.2]], "lines": [
-      { "who": "BERNARD", "say": "Dans ma ville...", "cap": "Dans ma ville…" },
-      { "who": "CHOEUR", "say": "Papadou !", "cap": "♪ PAPADOU ♪", "gap": 0.4 },
-      { "who": "BERNARD", "say": "Dans ma ville, tout le monde...", "cap": "Dans ma ville, tout le monde…", "gap": 0.3 },
-      { "who": "CHOEUR", "say": "Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU ♪", "gap": 0.3 },
-      { "who": "BERNARD", "say": "Dans ma ville, absolument tout le monde danse.", "cap": "Dans ma ville, ABSOLUMENT tout le monde danse 🕺", "gap": 0.6 },
-      { "who": "BERNARD", "say": "Bon. Bref.", "cap": "Bon. Bref.", "gap": 0.4 }
-    ]},
-    { "id": "s2_bernard", "pre": 0.2, "post": 0.3, "sfx": [["pop", 0.1]], "lines": [
-      { "who": "BERNARD", "say": "Moi, c'est Bernard. Comptable.", "cap": "Moi c'est Bernard. Comptable." },
-      { "who": "BERNARD", "say": "Et je cherche une seule personne, ici, qui ne danse pas.", "cap": "Et je cherche UNE personne ici qui ne danse pas 🧐", "gap": 0.3 }
-    ]},
-    { "id": "s3_foot", "pre": 0.2, "post": 0.6, "sfx": [["scratch", -1.6]], "lines": [
-      { "who": "BERNARD", "say": "Lui, au moins, il a l'air sérieux.", "cap": "Lui au moins, il a l'air sérieux" },
-      { "who": "FOOT", "say": "Salut à tous. Je voulais vous dire un truc important.", "cap": "Salut à tous. Je voulais vous dire un truc important", "gap": 0.4 },
-      { "who": "FOOT", "say": "Le ballon rond, ce n'est plus ce que c'était.", "cap": "Le ballon rond, c'est plus ce que c'était ⚽", "gap": 0.2 },
-      { "who": "FOOT", "say": "Et ça, vous le savez aussi bien que moi.", "cap": "Et ça, vous le savez aussi bien que moi", "gap": 0.2 },
-      { "who": "CHOEUR", "say": "Papadou !", "cap": "♪ PAPADOU ♪", "gap": 0.3 },
-      { "who": "BERNARD", "say": "Bon.", "cap": "Bon.", "gap": 1.4 }
-    ]},
-    { "id": "s4_banquier", "pre": 0.2, "post": 0.4, "lines": [
-      { "who": "BERNARD", "say": "Le banquier, lui, allait forcément m'expliquer.", "cap": "Le banquier, lui, allait forcément m'expliquer" },
-      { "who": "BANQUIER", "say": "Je vais être très clair sur la situation.", "cap": "Je vais être très clair sur la situation", "gap": 0.4 },
-      { "who": "BANQUIER", "say": "Les marchés ne veulent pas de moi. Et moi, je ne veux pas d'eux.", "cap": "Les marchés ne veulent pas de moi. Et moi je veux pas d'eux 📉", "gap": 0.2 },
-      { "who": "CHOEUR", "say": "Papadou !", "cap": "♪ PAPADOU ♪", "gap": 0.3 }
-    ]},
-    { "id": "s5_candidate", "pre": 1.4, "post": 0.4, "lines": [
-      { "who": "BERNARD", "say": "La candidate, elle, allait sûrement interdire cette chanson.", "cap": "La candidate, elle, allait sûrement INTERDIRE cette chanson" },
-      { "who": "CANDIDATE", "say": "Je suis candidate à la prochaine élection.", "cap": "Je suis candidate à la prochaine élection 🗳️", "gap": 0.4 },
-      { "who": "CANDIDATE", "say": "Et ma toute première mesure sera...", "cap": "Et ma toute première mesure sera…", "gap": 0.2 },
-      { "who": "CHOEUR", "say": "Papadou !", "cap": "♪ PAPADOU ♪", "gap": 0.2 }
-    ]},
-    { "id": "s6_rappeur", "pre": 1.6, "post": 0.3, "lines": [
-      { "who": "RAPPEUR", "say": "Yo. C'est moi, le rappeur du quartier.", "cap": "Yo. C'est moi, le rappeur du quartier 🎤" },
-      { "who": "CHOEUR", "say": "Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU ♪", "gap": 0.3 }
-    ]},
-    { "id": "s7_personne", "pre": 1.0, "post": 1.0, "lines": [
-      { "who": "BERNARD", "say": "Personne.", "cap": "Personne." },
-      { "who": "BERNARD", "say": "Absolument personne.", "cap": "ABSOLUMENT personne.", "gap": 0.5 },
-      { "who": "BERNARD", "say": "Alors, j'ai fait comme tout le monde.", "cap": "Alors j'ai fait comme tout le monde…", "gap": 0.5 },
-      { "who": "CHOEUR", "say": "Papadou ! Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU PAPADOU ♪", "gap": 0.3 }
-    ]},
-    { "id": "s8_ippon", "pre": 0.2, "post": 0.4, "sfx": [["whoosh", 1.9], ["boom", 2.35]], "lines": [
-      { "who": "BERNARD", "say": "Le judoka, lui, n'a pas du tout apprécié.", "cap": "Le judoka, lui, n'a pas DU TOUT apprécié 🥋" },
-      { "who": "BERNARD", "say": "Dans ma ville, tout le monde danse sur Papadou.", "cap": "Dans ma ville, tout le monde danse sur Papadou", "gap": 1.6 },
-      { "who": "CHOEUR", "say": "Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU ♪", "gap": 0.3 }
-    ]},
-    { "id": "s9_boum", "pre": 0.1, "post": 1.6, "sfx": [["boom", 0.25]], "lines": [] },
-    { "id": "s10_maison", "pre": 0.4, "post": 0.4, "lines": [
-      { "who": "BERNARD", "say": "Le soir, je suis rentré chez moi.", "cap": "Le soir, je suis rentré chez moi 🏠" },
-      { "who": "BERNARD", "say": "Et le pire, dans tout ça...", "cap": "Et le pire dans tout ça…", "gap": 0.5 },
-      { "who": "BERNARD", "say": "c'est que j'adore cette chanson.", "cap": "c'est que j'ADORE cette chanson 😭", "gap": 0.3 },
-      { "who": "CHOEUR", "say": "Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU ♪", "gap": 0.3 }
-    ]},
-    { "id": "s11_final", "pre": 0.4, "post": 2.4, "lines": [
-      { "who": "CHOEUR", "say": "Papadou ! Papadou ! Papadou !", "cap": "♪ PAPADOU PAPADOU PAPADOU ♪" }
-    ]}
+    {
+      "id": "s1_intro",
+      "pre": 0.3,
+      "post": 0.3,
+      "sfx": [
+        [
+          "boom",
+          5.2
+        ]
+      ],
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Dans ma ville...",
+          "cap": "Dans ma ville…"
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou !",
+          "cap": "♪ PAPADOU ♪",
+          "gap": 0.4
+        },
+        {
+          "who": "BERNARD",
+          "say": "Dans ma ville, tout le monde...",
+          "cap": "Dans ma ville, tout le monde…",
+          "gap": 0.3
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU ♪",
+          "gap": 0.3
+        },
+        {
+          "who": "BERNARD",
+          "say": "Dans ma ville, absolument tout le monde danse.",
+          "cap": "Dans ma ville, ABSOLUMENT tout le monde danse 🕺",
+          "gap": 0.6
+        },
+        {
+          "who": "BERNARD",
+          "say": "Bon. Bref.",
+          "cap": "Bon. Bref.",
+          "gap": 0.4
+        }
+      ]
+    },
+    {
+      "id": "s2_bernard",
+      "pre": 0.2,
+      "post": 0.3,
+      "sfx": [
+        [
+          "pop",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Moi, c'est Bernard. Comptable.",
+          "cap": "Moi c'est Bernard. Comptable."
+        },
+        {
+          "who": "BERNARD",
+          "say": "Et je cherche une seule personne, ici, qui ne danse pas.",
+          "cap": "Et je cherche UNE personne ici qui ne danse pas 🧐",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s3_foot",
+      "pre": 0.2,
+      "post": 0.6,
+      "sfx": [
+        [
+          "scratch",
+          -1.6
+        ]
+      ],
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Lui, au moins, il a l'air sérieux.",
+          "cap": "Lui au moins, il a l'air sérieux"
+        },
+        {
+          "who": "FOOT",
+          "say": "Salut à tous. Je voulais vous dire un truc important.",
+          "cap": "Salut à tous. Je voulais vous dire un truc important",
+          "gap": 0.4
+        },
+        {
+          "who": "FOOT",
+          "say": "Le ballon rond, ce n'est plus ce que c'était.",
+          "cap": "Le ballon rond, c'est plus ce que c'était ⚽",
+          "gap": 0.2
+        },
+        {
+          "who": "FOOT",
+          "say": "Et ça, vous le savez aussi bien que moi.",
+          "cap": "Et ça, vous le savez aussi bien que moi",
+          "gap": 0.2
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou !",
+          "cap": "♪ PAPADOU ♪",
+          "gap": 0.3
+        },
+        {
+          "who": "BERNARD",
+          "say": "Bon.",
+          "cap": "Bon.",
+          "gap": 1.4
+        }
+      ]
+    },
+    {
+      "id": "s4_banquier",
+      "pre": 0.2,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Le banquier, lui, allait forcément m'expliquer.",
+          "cap": "Le banquier, lui, allait forcément m'expliquer"
+        },
+        {
+          "who": "BANQUIER",
+          "say": "Je vais être très clair sur la situation.",
+          "cap": "Je vais être très clair sur la situation",
+          "gap": 0.4
+        },
+        {
+          "who": "BANQUIER",
+          "say": "Les marchés ne veulent pas de moi. Et moi, je ne veux pas d'eux.",
+          "cap": "Les marchés ne veulent pas de moi. Et moi je veux pas d'eux 📉",
+          "gap": 0.2
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou !",
+          "cap": "♪ PAPADOU ♪",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s5_candidate",
+      "pre": 1.4,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "La candidate, elle, allait sûrement interdire cette chanson.",
+          "cap": "La candidate, elle, allait sûrement INTERDIRE cette chanson"
+        },
+        {
+          "who": "CANDIDATE",
+          "say": "Je suis candidate à la prochaine élection.",
+          "cap": "Je suis candidate à la prochaine élection 🗳️",
+          "gap": 0.4
+        },
+        {
+          "who": "CANDIDATE",
+          "say": "Et ma toute première mesure sera...",
+          "cap": "Et ma toute première mesure sera…",
+          "gap": 0.2
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou !",
+          "cap": "♪ PAPADOU ♪",
+          "gap": 0.2
+        }
+      ]
+    },
+    {
+      "id": "s6_rappeur",
+      "pre": 1.6,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "RAPPEUR",
+          "say": "Yo. C'est moi, le rappeur du quartier.",
+          "cap": "Yo. C'est moi, le rappeur du quartier 🎤"
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU ♪",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s7_personne",
+      "pre": 1.0,
+      "post": 1.0,
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Personne.",
+          "cap": "Personne."
+        },
+        {
+          "who": "BERNARD",
+          "say": "Absolument personne.",
+          "cap": "ABSOLUMENT personne.",
+          "gap": 0.5
+        },
+        {
+          "who": "BERNARD",
+          "say": "Alors, j'ai fait comme tout le monde.",
+          "cap": "Alors j'ai fait comme tout le monde…",
+          "gap": 0.5
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU PAPADOU ♪",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s8_ippon",
+      "pre": 0.2,
+      "post": 0.4,
+      "sfx": [
+        [
+          "whoosh",
+          1.9
+        ],
+        [
+          "boom",
+          2.35
+        ]
+      ],
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Le judoka, lui, n'a pas du tout apprécié.",
+          "cap": "Le judoka, lui, n'a pas DU TOUT apprécié 🥋"
+        },
+        {
+          "who": "BERNARD",
+          "say": "Dans ma ville, tout le monde danse sur Papadou.",
+          "cap": "Dans ma ville, tout le monde danse sur Papadou",
+          "gap": 1.6
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU ♪",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s9_boum",
+      "pre": 0.1,
+      "post": 1.6,
+      "sfx": [
+        [
+          "boom",
+          0.25
+        ]
+      ],
+      "lines": []
+    },
+    {
+      "id": "s10_maison",
+      "pre": 0.4,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "BERNARD",
+          "say": "Le soir, je suis rentré chez moi.",
+          "cap": "Le soir, je suis rentré chez moi 🏠"
+        },
+        {
+          "who": "BERNARD",
+          "say": "Et le pire, dans tout ça...",
+          "cap": "Et le pire dans tout ça…",
+          "gap": 0.5
+        },
+        {
+          "who": "BERNARD",
+          "say": "c'est que j'adore cette chanson.",
+          "cap": "c'est que j'ADORE cette chanson 😭",
+          "gap": 0.3
+        },
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU ♪",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "s11_final",
+      "pre": 0.4,
+      "post": 2.4,
+      "lines": [
+        {
+          "who": "CHOEUR",
+          "say": "Papadou ! Papadou ! Papadou !",
+          "cap": "♪ PAPADOU PAPADOU PAPADOU ♪"
+        }
+      ]
+    }
   ]
 }

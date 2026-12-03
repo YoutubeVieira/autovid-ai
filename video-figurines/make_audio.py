@@ -21,9 +21,9 @@ BUILD = os.path.join(HERE, "build")
 VOX = os.path.join(BUILD, "voix")
 MUSIC = "pop"
 VOICES = {
-    "PAPA": dict(engine="fr1", speed=166, pitch=42),
-    "EMMA": dict(engine="pico", k=1.13, tempo=1.12),
-    "LEA": dict(engine="pico", k=1.02, tempo=1.08),
+    "PAPA": {'engine': 'kokoro', 'voice': {'ff_siwis': 0.4, 'am_michael': 0.6}, 'speed': 0.84, 'pitch': -2},
+    "EMMA": {'engine': 'kokoro', 'voice': 'ff_siwis', 'speed': 0.86, 'pitch': 2},
+    "LEA": {'engine': 'kokoro', 'voice': {'ff_siwis': 0.7, 'bf_emma': 0.3}, 'speed': 0.86, 'pitch': 1},
 }
 rng = np.random.default_rng(7)
 # respirations minimales (en s) : avant la 1re réplique d'une scène, entre deux répliques, après la dernière

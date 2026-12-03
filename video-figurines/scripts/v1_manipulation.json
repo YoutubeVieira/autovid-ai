@@ -2,157 +2,819 @@
   "titre": "Les 7 niveaux de manipulation — partie 1 (niveaux 1 à 4)",
   "music": "dark",
   "voices": {
-    "NARR": { "engine": "pico", "k": 0.98, "tempo": 1.1 },
-    "MANIP": { "engine": "fr1", "speed": 150, "pitch": 34, "k": 0.97 }
+    "NARR": {
+      "engine": "kokoro",
+      "voice": "ff_siwis",
+      "speed": 0.82
+    },
+    "MANIP": {
+      "engine": "kokoro",
+      "voice": {
+        "ff_siwis": 0.4,
+        "am_onyx": 0.6
+      },
+      "speed": 0.82,
+      "pitch": -1
+    }
   },
   "scenes": [
-    { "id": "intro1", "pre": 0.3, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Il existe sept niveaux de manipulation.", "cap": "Il existe 7 niveaux de manipulation." },
-      { "who": "NARR", "say": "Et la plupart des gens n'en repèrent que les deux premiers.", "cap": "Et la plupart des gens n'en repèrent que les 2 premiers.", "gap": 0.35 }
-    ]},
-    { "id": "intro2", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Au-delà, ça ne ressemble même plus à de la manipulation.", "cap": "Au-delà, ça ne ressemble même plus à de la manipulation." },
-      { "who": "NARR", "say": "On dirait de l'amitié. On dirait de l'amour.", "cap": "On dirait de l'amitié. On dirait de l'amour.", "gap": 0.3 },
-      { "who": "NARR", "say": "Et parfois, on dirait même que l'idée vient de toi.", "cap": "Et parfois, on dirait même que l'idée vient de toi.", "gap": 0.3 }
-    ]},
-    { "id": "intro3", "pre": 0.1, "post": 0.3, "sfx": [["heart", 0.2]], "lines": [
-      { "who": "NARR", "say": "C'est pour ça que les niveaux du haut sont si dangereux.", "cap": "C'est pour ça que les niveaux du haut sont si dangereux." },
-      { "who": "NARR", "say": "Le jour où tu t'en aperçois, ça fait déjà des mois qu'on agit sur toi.", "cap": "Le jour où tu t'en aperçois, ça fait déjà des mois qu'on agit sur toi.", "gap": 0.3 }
-    ]},
-    { "id": "intro4", "pre": 0.1, "post": 0.3, "sfx": [["bell", 0.1]], "lines": [
-      { "who": "NARR", "say": "Dans cette série, tu vas apprendre à reconnaître les sept niveaux,", "cap": "Dans cette série, tu vas apprendre à reconnaître les 7 niveaux," },
-      { "who": "NARR", "say": "et la seule question qui te protège de chacun d'eux.", "cap": "et la seule question qui te protège de chacun d'eux." },
-      { "who": "NARR", "say": "On commence par le plus facile à repérer.", "cap": "On commence par le plus facile à repérer.", "gap": 0.4 }
-    ]},
-
-    { "id": "n1_titre", "pre": 0.2, "post": 0.5, "sfx": [["boom", 0.1]], "lines": [
-      { "who": "NARR", "say": "Niveau un : la flatterie.", "cap": "Niveau 1 : la flatterie." }
-    ]},
-    { "id": "n1_ex", "pre": 0.2, "post": 0.3, "lines": [
-      { "who": "MANIP", "say": "T'es tellement intelligent, je savais que tu comprendrais.", "cap": "« T'es tellement intelligent, je savais que tu comprendrais. »" },
-      { "who": "MANIP", "say": "Sérieux, il n'y a qu'à toi que je peux en parler.", "cap": "« Sérieux, il n'y a qu'à toi que je peux en parler. »", "gap": 0.35 },
-      { "who": "MANIP", "say": "Quelqu'un d'aussi doué que toi, il règle ça en cinq minutes.", "cap": "« Quelqu'un d'aussi doué que toi règle ça en 5 minutes. »", "gap": 0.35 }
-    ]},
-    { "id": "n1_def", "pre": 0.2, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Voilà le niveau un : manipuler à coups de compliments.", "cap": "Voilà le niveau 1 : manipuler à coups de compliments." },
-      { "who": "NARR", "say": "C'est la ruse la plus ancienne qui soit, et presque tout le monde s'en croit protégé.", "cap": "C'est la ruse la plus ancienne qui soit, et presque tout le monde s'en croit protégé.", "gap": 0.3 },
-      { "who": "NARR", "say": "Un compliment trop gros ? Tu lèves les yeux au ciel, et tu passes ton chemin.", "cap": "Un compliment trop gros ? Tu lèves les yeux au ciel, et tu passes ton chemin.", "gap": 0.3 }
-    ]},
-    { "id": "n1_etude", "pre": 0.1, "post": 0.3, "sfx": [["stamp", 4.6]], "lines": [
-      { "who": "NARR", "say": "Pourtant, une étude publiée en deux mille dix a mis au jour quelque chose de troublant.", "cap": "Pourtant, une étude publiée en 2010 a mis au jour quelque chose de troublant." },
-      { "who": "NARR", "say": "Des chercheurs ont montré à des volontaires des messages flatteurs, qu'ils savaient clairement pas sincères :", "cap": "Des chercheurs ont montré à des volontaires des messages flatteurs qu'ils savaient clairement pas sincères :", "gap": 0.3 },
-      { "who": "NARR", "say": "des argumentaires de vente qui cherchaient ouvertement à les amadouer.", "cap": "des argumentaires de vente qui cherchaient ouvertement à les amadouer." }
-    ]},
-    { "id": "n1_res", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Consciemment, les participants rejetaient ces flatteries.", "cap": "Consciemment, les participants rejetaient ces flatteries." },
-      { "who": "NARR", "say": "Mais plus en profondeur, leur opinion sur le flatteur s'améliorait quand même.", "cap": "Mais plus en profondeur, leur opinion sur le flatteur s'améliorait quand même.", "gap": 0.3 },
-      { "who": "NARR", "say": "Et cet effet caché durait plus longtemps que le rejet conscient.", "cap": "Et cet effet caché durait plus longtemps que le rejet conscient.", "gap": 0.3 }
-    ]},
-    { "id": "n1_concl", "pre": 0.1, "post": 0.3, "sfx": [["door", 5.0]], "lines": [
-      { "who": "NARR", "say": "Autrement dit, tu peux voir parfaitement clair dans le jeu d'un flatteur, et te faire influencer malgré tout.", "cap": "Autrement dit, tu peux voir clair dans le jeu d'un flatteur… et te faire influencer malgré tout." },
-      { "who": "NARR", "say": "Si la flatterie est au niveau un, c'est qu'elle reste plutôt inoffensive.", "cap": "Si la flatterie est au niveau 1, c'est qu'elle reste plutôt inoffensive.", "gap": 0.3 },
-      { "who": "NARR", "say": "Elle abaisse juste ta garde d'un cran. Rien de plus.", "cap": "Elle abaisse juste ta garde d'un cran. Rien de plus.", "gap": 0.2 }
-    ]},
-    { "id": "n1_trans", "pre": 0.1, "post": 0.4, "lines": [
-      { "who": "NARR", "say": "Mais une garde un tout petit peu baissée, c'est précisément ce dont le niveau deux a besoin.", "cap": "Mais une garde un tout petit peu baissée, c'est précisément ce dont le niveau 2 a besoin." }
-    ]},
-
-    { "id": "n2_titre", "pre": 0.2, "post": 0.5, "sfx": [["boom", 0.1]], "lines": [
-      { "who": "NARR", "say": "Niveau deux : la faveur.", "cap": "Niveau 2 : la faveur." }
-    ]},
-    { "id": "n2_ex", "pre": 0.1, "post": 0.3, "sfx": [["pop", 3.3], ["pop", 4.3], ["pop", 5.3]], "lines": [
-      { "who": "NARR", "say": "Quelqu'un fait un geste sympa pour toi, sans que tu n'aies rien demandé.", "cap": "Quelqu'un fait un geste sympa pour toi, sans que tu n'aies rien demandé." },
-      { "who": "NARR", "say": "On te paie un café, on t'aide à porter un carton, on t'envoie un petit cadeau.", "cap": "On te paie un café, on t'aide à porter un carton, on t'envoie un petit cadeau.", "gap": 0.3 },
-      { "who": "NARR", "say": "Et quelques jours plus tard, cette même personne te demande un service beaucoup plus gros.", "cap": "Et quelques jours plus tard, cette personne te demande un service beaucoup plus gros.", "gap": 0.3 }
-    ]},
-    { "id": "n2_regan", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "En mille neuf cent soixante et onze, le psychologue Dennis Regan a monté une expérience toute simple.", "cap": "En 1971, le psychologue Dennis Regan a monté une expérience toute simple." },
-      { "who": "NARR", "say": "Chaque participant faisait équipe avec un inconnu, qui était en réalité complice des chercheurs.", "cap": "Chaque participant faisait équipe avec un inconnu… en réalité complice des chercheurs.", "gap": 0.3 },
-      { "who": "NARR", "say": "Pendant une pause, le complice sortait, puis revenait avec un Coca pour le participant, sans qu'on lui ait rien demandé.", "cap": "Pendant une pause, le complice revenait avec un Coca pour le participant, sans qu'on lui ait rien demandé.", "gap": 0.3 },
-      { "who": "NARR", "say": "Un peu plus tard, il lui proposait d'acheter des billets de tombola.", "cap": "Un peu plus tard, il lui proposait d'acheter des billets de tombola.", "gap": 0.3 }
-    ]},
-    { "id": "n2_res", "pre": 0.1, "post": 0.3, "sfx": [["cash", 0.6]], "lines": [
-      { "who": "NARR", "say": "Ceux qui avaient reçu le Coca ont acheté à peu près deux fois plus de billets.", "cap": "Ceux qui avaient reçu le Coca ont acheté à peu près 2 fois plus de billets." },
-      { "who": "NARR", "say": "Et le détail qui compte le plus : que le complice leur soit sympathique ou non, ça n'a presque rien changé.", "cap": "Et le détail qui compte : que le complice soit sympathique ou non n'a presque rien changé.", "gap": 0.3 }
-    ]},
-    { "id": "n2_recip", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "C'est toute la force de la réciprocité.", "cap": "C'est toute la force de la réciprocité." },
-      { "who": "NARR", "say": "Une petite faveur qu'on n'a pas demandée crée un sentiment de dette,", "cap": "Une petite faveur qu'on n'a pas demandée crée un sentiment de dette,", "gap": 0.3 },
-      { "who": "NARR", "say": "et ce sentiment se moque bien de savoir si l'échange est équitable.", "cap": "et ce sentiment se moque bien de savoir si l'échange est équitable." }
-    ]},
-    { "id": "n2_concl", "pre": 0.1, "post": 0.4, "lines": [
-      { "who": "NARR", "say": "Au niveau deux, on ne te piège pas. On te donne l'impression de devoir quelque chose.", "cap": "Au niveau 2, on ne te piège pas. On te donne l'impression de devoir quelque chose." },
-      { "who": "NARR", "say": "Et une fois que tu as rendu un petit service, il devient bien plus facile de t'en réclamer d'autres.", "cap": "Et une fois un petit service rendu, il devient bien plus facile de t'en réclamer d'autres.", "gap": 0.3 }
-    ]},
-
-    { "id": "n3_titre", "pre": 0.2, "post": 0.5, "sfx": [["boom", 0.1]], "lines": [
-      { "who": "NARR", "say": "Niveau trois : le petit oui.", "cap": "Niveau 3 : le petit « oui »." }
-    ]},
-    { "id": "n3_ex", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Ici, personne ne te demande d'emblée quelque chose d'énorme. On te demande un tout petit truc.", "cap": "Ici, personne ne te demande d'emblée quelque chose d'énorme. Juste un tout petit truc." },
-      { "who": "MANIP", "say": "Juste un petit service vite fait. Juste pour cette fois.", "cap": "« Juste un petit service vite fait. Juste pour cette fois. »", "gap": 0.35 },
-      { "who": "MANIP", "say": "Juste une petite exception.", "cap": "« Juste une petite exception. »", "gap": 0.3 }
-    ]},
-    { "id": "n3_etude", "pre": 0.1, "post": 0.3, "sfx": [["glitch", 0.0]], "lines": [
-      { "who": "NARR", "say": "En mille neuf cent soixante-six, les chercheurs Jonathan Freedman et Scott Fraser ont sollicité des propriétaires en Californie.", "cap": "En 1966, les chercheurs Jonathan Freedman et Scott Fraser ont sollicité des propriétaires en Californie." },
-      { "who": "NARR", "say": "La demande : planter dans leur jardin un énorme panneau, très moche, avec écrit : Conduisez prudemment.", "cap": "La demande : planter dans leur jardin un énorme panneau très moche : « Conduisez prudemment ».", "gap": 0.3 },
-      { "who": "NARR", "say": "L'immense majorité a refusé.", "cap": "L'immense majorité a refusé.", "gap": 0.3 }
-    ]},
-    { "id": "n3_etude2", "pre": 0.1, "post": 0.3, "sfx": [["cash", 9.0]], "lines": [
-      { "who": "NARR", "say": "Mais un autre groupe avait reçu, deux semaines plus tôt, une demande minuscule :", "cap": "Mais un autre groupe avait reçu, deux semaines plus tôt, une demande minuscule :" },
-      { "who": "NARR", "say": "coller à sa fenêtre un tout petit autocollant sur la sécurité routière, presque invisible. La plupart avaient accepté.", "cap": "coller à sa fenêtre un minuscule autocollant sur la sécurité routière. La plupart avaient accepté.", "gap": 0.2 },
-      { "who": "NARR", "say": "Et quand on leur a ensuite demandé d'installer le grand panneau moche, une large majorité a dit oui.", "cap": "Et pour le grand panneau moche ensuite ? Une large majorité a dit oui.", "gap": 0.3 }
-    ]},
-    { "id": "n3_pied", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Les psychologues appellent ça la technique du pied dans la porte.", "cap": "Les psychologues appellent ça la technique du pied-dans-la-porte." },
-      { "who": "NARR", "say": "Dès que tu acceptes une petite chose, tu commences à te voir comme quelqu'un qui dit oui.", "cap": "Dès que tu acceptes une petite chose, tu te vois comme quelqu'un qui dit oui.", "gap": 0.3 },
-      { "who": "NARR", "say": "Refuser l'étape suivante, c'est alors comme aller contre toi-même.", "cap": "Refuser l'étape suivante, c'est alors comme aller contre toi-même.", "gap": 0.3 }
-    ]},
-    { "id": "n3_direction", "pre": 0.1, "post": 0.5, "sfx": [["riser", 11.5]], "lines": [
-      { "who": "NARR", "say": "C'est là que la manipulation n'est plus un moment isolé, mais une direction.", "cap": "C'est là que la manipulation n'est plus un moment isolé, mais une direction." },
-      { "who": "NARR", "say": "Chaque petit oui repousse ta limite un peu plus loin,", "cap": "Chaque petit « oui » repousse ta limite un peu plus loin,", "gap": 0.3 },
-      { "who": "NARR", "say": "et tu ne la vois jamais bouger, parce que chaque pas, pris tout seul, paraît sans importance.", "cap": "et tu ne la vois jamais bouger, parce que chaque pas, pris seul, paraît sans importance." },
-      { "who": "NARR", "say": "Et c'est pile là que commencent les niveaux dangereux.", "cap": "Et c'est pile là que commencent les niveaux dangereux.", "gap": 0.4 }
-    ]},
-
-    { "id": "n4_titre", "pre": 0.2, "post": 0.5, "sfx": [["boom", 0.1]], "lines": [
-      { "who": "NARR", "say": "Niveau quatre : le love bombing.", "cap": "Niveau 4 : le love bombing." }
-    ]},
-    { "id": "n4_reve", "pre": 0.1, "post": 0.3, "sfx": [["pop", 4.0], ["pop", 4.4], ["pop", 4.8], ["pop", 5.2], ["pop", 5.6]], "lines": [
-      { "who": "NARR", "say": "Au début, c'est un rêve.", "cap": "Au début, c'est un rêve." },
-      { "who": "NARR", "say": "Quelqu'un débarque dans ta vie et semble complètement obsédé par toi.", "cap": "Quelqu'un débarque dans ta vie et semble complètement obsédé par toi.", "gap": 0.3 },
-      { "who": "NARR", "say": "Des messages sans arrêt, des compliments intenses, des projets d'avenir au bout de deux semaines.", "cap": "Des messages sans arrêt, des compliments intenses, des projets d'avenir au bout de 2 semaines.", "gap": 0.3 },
-      { "who": "NARR", "say": "Tu ne t'es jamais senti aussi compris.", "cap": "Tu ne t'es jamais senti aussi compris.", "gap": 0.3 }
-    ]},
-    { "id": "n4_froid", "pre": 0.1, "post": 0.3, "music": 0.3, "sfx": [["glitch", 0.1]], "lines": [
-      { "who": "NARR", "say": "Et puis, d'un coup, tout bascule.", "cap": "Et puis, d'un coup, tout bascule." },
-      { "who": "NARR", "say": "La personne devient froide. Distante.", "cap": "La personne devient froide. Distante.", "gap": 0.3 },
-      { "who": "NARR", "say": "Tu ne comprends pas ce que tu as fait de travers.", "cap": "Tu ne comprends pas ce que tu as fait de travers.", "gap": 0.3 }
-    ]},
-    { "id": "n4_retour", "pre": 0.1, "post": 0.4, "lines": [
-      { "who": "NARR", "say": "Et puis, tout aussi soudainement, la chaleur revient.", "cap": "Et puis, tout aussi soudainement, la chaleur revient." },
-      { "who": "NARR", "say": "Et le soulagement est immense.", "cap": "Et le soulagement est immense.", "gap": 0.3 }
-    ]},
-    { "id": "n4_meca", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "C'est ça, le niveau quatre. Et il s'appuie sur l'un des mécanismes les plus puissants de toute la psychologie.", "cap": "C'est ça, le niveau 4. Et il s'appuie sur l'un des mécanismes les plus puissants de la psychologie." }
-    ]},
-    { "id": "n4_skinner", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Dans les années cinquante, le psychologue B. F. Skinner a étudié la façon dont les animaux apprennent.", "cap": "Dans les années 50, le psychologue B. F. Skinner a étudié la façon dont les animaux apprennent." },
-      { "who": "NARR", "say": "Quand la récompense tombait à chaque fois, l'animal apprenait vite,", "cap": "Quand la récompense tombait à chaque fois, l'animal apprenait vite,", "gap": 0.3 },
-      { "who": "NARR", "say": "mais il laissait tomber tout aussi vite dès qu'elle s'arrêtait.", "cap": "mais il laissait tomber tout aussi vite dès qu'elle s'arrêtait." }
-    ]},
-    { "id": "n4_skinner2", "pre": 0.1, "post": 0.4, "lines": [
-      { "who": "NARR", "say": "En revanche, quand la récompense arrivait au hasard, parfois oui, parfois non,", "cap": "En revanche, quand la récompense arrivait au hasard, parfois oui, parfois non," },
-      { "who": "NARR", "say": "le comportement devenait incroyablement tenace.", "cap": "le comportement devenait incroyablement tenace.", "gap": 0.2 }
-    ]},
-    { "id": "n4_slot", "pre": 0.1, "post": 0.5, "sfx": [["cash", 1.2]], "lines": [
-      { "who": "NARR", "say": "C'est exactement ce qui pousse les gens à tirer, encore et encore, sur le levier d'une machine à sous.", "cap": "C'est exactement ce qui pousse à tirer, encore et encore, sur le levier d'une machine à sous." },
-      { "who": "NARR", "say": "Au niveau quatre, l'affection devient la récompense.", "cap": "Au niveau 4, l'affection devient la récompense.", "gap": 0.4 },
-      { "who": "NARR", "say": "Et c'est le manipulateur qui décide quand elle tombe.", "cap": "Et c'est le manipulateur qui décide quand elle tombe.", "gap": 0.3 }
-    ]},
-    { "id": "outro", "pre": 0.4, "post": 2.2, "sfx": [["riser", 0.0], ["boom", 1.0]], "lines": [
-      { "who": "NARR", "say": "Les niveaux cinq, six et sept, et la question qui te protège de tous : c'est dans la partie deux.", "cap": "Les niveaux 5, 6 et 7, et la question qui te protège : c'est dans la partie 2." },
-      { "who": "NARR", "say": "Abonne-toi pour ne pas la rater.", "cap": "Abonne-toi pour ne pas la rater.", "gap": 0.3 }
-    ]}
+    {
+      "id": "intro1",
+      "pre": 0.3,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Il existe sept niveaux de manipulation.",
+          "cap": "Il existe 7 niveaux de manipulation."
+        },
+        {
+          "who": "NARR",
+          "say": "Et la plupart des gens n'en repèrent que les deux premiers.",
+          "cap": "Et la plupart des gens n'en repèrent que les 2 premiers.",
+          "gap": 0.35
+        }
+      ]
+    },
+    {
+      "id": "intro2",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Au-delà, ça ne ressemble même plus à de la manipulation.",
+          "cap": "Au-delà, ça ne ressemble même plus à de la manipulation."
+        },
+        {
+          "who": "NARR",
+          "say": "On dirait de l'amitié. On dirait de l'amour.",
+          "cap": "On dirait de l'amitié. On dirait de l'amour.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Et parfois, on dirait même que l'idée vient de toi.",
+          "cap": "Et parfois, on dirait même que l'idée vient de toi.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "intro3",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "heart",
+          0.2
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "C'est pour ça que les niveaux du haut sont si dangereux.",
+          "cap": "C'est pour ça que les niveaux du haut sont si dangereux."
+        },
+        {
+          "who": "NARR",
+          "say": "Le jour où tu t'en aperçois, ça fait déjà des mois qu'on agit sur toi.",
+          "cap": "Le jour où tu t'en aperçois, ça fait déjà des mois qu'on agit sur toi.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "intro4",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "bell",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Dans cette série, tu vas apprendre à reconnaître les sept niveaux,",
+          "cap": "Dans cette série, tu vas apprendre à reconnaître les 7 niveaux,"
+        },
+        {
+          "who": "NARR",
+          "say": "et la seule question qui te protège de chacun d'eux.",
+          "cap": "et la seule question qui te protège de chacun d'eux."
+        },
+        {
+          "who": "NARR",
+          "say": "On commence par le plus facile à repérer.",
+          "cap": "On commence par le plus facile à repérer.",
+          "gap": 0.4
+        }
+      ]
+    },
+    {
+      "id": "n1_titre",
+      "pre": 0.2,
+      "post": 0.5,
+      "sfx": [
+        [
+          "boom",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Niveau un : la flatterie.",
+          "cap": "Niveau 1 : la flatterie."
+        }
+      ]
+    },
+    {
+      "id": "n1_ex",
+      "pre": 0.2,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "MANIP",
+          "say": "T'es tellement intelligent, je savais que tu comprendrais.",
+          "cap": "« T'es tellement intelligent, je savais que tu comprendrais. »"
+        },
+        {
+          "who": "MANIP",
+          "say": "Sérieux, il n'y a qu'à toi que je peux en parler.",
+          "cap": "« Sérieux, il n'y a qu'à toi que je peux en parler. »",
+          "gap": 0.35
+        },
+        {
+          "who": "MANIP",
+          "say": "Quelqu'un d'aussi doué que toi, il règle ça en cinq minutes.",
+          "cap": "« Quelqu'un d'aussi doué que toi règle ça en 5 minutes. »",
+          "gap": 0.35
+        }
+      ]
+    },
+    {
+      "id": "n1_def",
+      "pre": 0.2,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Voilà le niveau un : manipuler à coups de compliments.",
+          "cap": "Voilà le niveau 1 : manipuler à coups de compliments."
+        },
+        {
+          "who": "NARR",
+          "say": "C'est la ruse la plus ancienne qui soit, et presque tout le monde s'en croit protégé.",
+          "cap": "C'est la ruse la plus ancienne qui soit, et presque tout le monde s'en croit protégé.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Un compliment trop gros ? Tu lèves les yeux au ciel, et tu passes ton chemin.",
+          "cap": "Un compliment trop gros ? Tu lèves les yeux au ciel, et tu passes ton chemin.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n1_etude",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "stamp",
+          4.6
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Pourtant, une étude publiée en deux mille dix a mis au jour quelque chose de troublant.",
+          "cap": "Pourtant, une étude publiée en 2010 a mis au jour quelque chose de troublant."
+        },
+        {
+          "who": "NARR",
+          "say": "Des chercheurs ont montré à des volontaires des messages flatteurs, qu'ils savaient clairement pas sincères :",
+          "cap": "Des chercheurs ont montré à des volontaires des messages flatteurs qu'ils savaient clairement pas sincères :",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "des argumentaires de vente qui cherchaient ouvertement à les amadouer.",
+          "cap": "des argumentaires de vente qui cherchaient ouvertement à les amadouer."
+        }
+      ]
+    },
+    {
+      "id": "n1_res",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Consciemment, les participants rejetaient ces flatteries.",
+          "cap": "Consciemment, les participants rejetaient ces flatteries."
+        },
+        {
+          "who": "NARR",
+          "say": "Mais plus en profondeur, leur opinion sur le flatteur s'améliorait quand même.",
+          "cap": "Mais plus en profondeur, leur opinion sur le flatteur s'améliorait quand même.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Et cet effet caché durait plus longtemps que le rejet conscient.",
+          "cap": "Et cet effet caché durait plus longtemps que le rejet conscient.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n1_concl",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "door",
+          5.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Autrement dit, tu peux voir parfaitement clair dans le jeu d'un flatteur, et te faire influencer malgré tout.",
+          "cap": "Autrement dit, tu peux voir clair dans le jeu d'un flatteur… et te faire influencer malgré tout."
+        },
+        {
+          "who": "NARR",
+          "say": "Si la flatterie est au niveau un, c'est qu'elle reste plutôt inoffensive.",
+          "cap": "Si la flatterie est au niveau 1, c'est qu'elle reste plutôt inoffensive.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Elle abaisse juste ta garde d'un cran. Rien de plus.",
+          "cap": "Elle abaisse juste ta garde d'un cran. Rien de plus.",
+          "gap": 0.2
+        }
+      ]
+    },
+    {
+      "id": "n1_trans",
+      "pre": 0.1,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Mais une garde un tout petit peu baissée, c'est précisément ce dont le niveau deux a besoin.",
+          "cap": "Mais une garde un tout petit peu baissée, c'est précisément ce dont le niveau 2 a besoin."
+        }
+      ]
+    },
+    {
+      "id": "n2_titre",
+      "pre": 0.2,
+      "post": 0.5,
+      "sfx": [
+        [
+          "boom",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Niveau deux : la faveur.",
+          "cap": "Niveau 2 : la faveur."
+        }
+      ]
+    },
+    {
+      "id": "n2_ex",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "pop",
+          3.3
+        ],
+        [
+          "pop",
+          4.3
+        ],
+        [
+          "pop",
+          5.3
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Quelqu'un fait un geste sympa pour toi, sans que tu n'aies rien demandé.",
+          "cap": "Quelqu'un fait un geste sympa pour toi, sans que tu n'aies rien demandé."
+        },
+        {
+          "who": "NARR",
+          "say": "On te paie un café, on t'aide à porter un carton, on t'envoie un petit cadeau.",
+          "cap": "On te paie un café, on t'aide à porter un carton, on t'envoie un petit cadeau.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Et quelques jours plus tard, cette même personne te demande un service beaucoup plus gros.",
+          "cap": "Et quelques jours plus tard, cette personne te demande un service beaucoup plus gros.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n2_regan",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "En mille neuf cent soixante et onze, le psychologue Dennis Regan a monté une expérience toute simple.",
+          "cap": "En 1971, le psychologue Dennis Regan a monté une expérience toute simple."
+        },
+        {
+          "who": "NARR",
+          "say": "Chaque participant faisait équipe avec un inconnu, qui était en réalité complice des chercheurs.",
+          "cap": "Chaque participant faisait équipe avec un inconnu… en réalité complice des chercheurs.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Pendant une pause, le complice sortait, puis revenait avec un Coca pour le participant, sans qu'on lui ait rien demandé.",
+          "cap": "Pendant une pause, le complice revenait avec un Coca pour le participant, sans qu'on lui ait rien demandé.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Un peu plus tard, il lui proposait d'acheter des billets de tombola.",
+          "cap": "Un peu plus tard, il lui proposait d'acheter des billets de tombola.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n2_res",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "cash",
+          0.6
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Ceux qui avaient reçu le Coca ont acheté à peu près deux fois plus de billets.",
+          "cap": "Ceux qui avaient reçu le Coca ont acheté à peu près 2 fois plus de billets."
+        },
+        {
+          "who": "NARR",
+          "say": "Et le détail qui compte le plus : que le complice leur soit sympathique ou non, ça n'a presque rien changé.",
+          "cap": "Et le détail qui compte : que le complice soit sympathique ou non n'a presque rien changé.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n2_recip",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "C'est toute la force de la réciprocité.",
+          "cap": "C'est toute la force de la réciprocité."
+        },
+        {
+          "who": "NARR",
+          "say": "Une petite faveur qu'on n'a pas demandée crée un sentiment de dette,",
+          "cap": "Une petite faveur qu'on n'a pas demandée crée un sentiment de dette,",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "et ce sentiment se moque bien de savoir si l'échange est équitable.",
+          "cap": "et ce sentiment se moque bien de savoir si l'échange est équitable."
+        }
+      ]
+    },
+    {
+      "id": "n2_concl",
+      "pre": 0.1,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Au niveau deux, on ne te piège pas. On te donne l'impression de devoir quelque chose.",
+          "cap": "Au niveau 2, on ne te piège pas. On te donne l'impression de devoir quelque chose."
+        },
+        {
+          "who": "NARR",
+          "say": "Et une fois que tu as rendu un petit service, il devient bien plus facile de t'en réclamer d'autres.",
+          "cap": "Et une fois un petit service rendu, il devient bien plus facile de t'en réclamer d'autres.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n3_titre",
+      "pre": 0.2,
+      "post": 0.5,
+      "sfx": [
+        [
+          "boom",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Niveau trois : le petit oui.",
+          "cap": "Niveau 3 : le petit « oui »."
+        }
+      ]
+    },
+    {
+      "id": "n3_ex",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Ici, personne ne te demande d'emblée quelque chose d'énorme. On te demande un tout petit truc.",
+          "cap": "Ici, personne ne te demande d'emblée quelque chose d'énorme. Juste un tout petit truc."
+        },
+        {
+          "who": "MANIP",
+          "say": "Juste un petit service vite fait. Juste pour cette fois.",
+          "cap": "« Juste un petit service vite fait. Juste pour cette fois. »",
+          "gap": 0.35
+        },
+        {
+          "who": "MANIP",
+          "say": "Juste une petite exception.",
+          "cap": "« Juste une petite exception. »",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n3_etude",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "glitch",
+          0.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "En mille neuf cent soixante-six, les chercheurs Jonathan Freedman et Scott Fraser ont sollicité des propriétaires en Californie.",
+          "cap": "En 1966, les chercheurs Jonathan Freedman et Scott Fraser ont sollicité des propriétaires en Californie."
+        },
+        {
+          "who": "NARR",
+          "say": "La demande : planter dans leur jardin un énorme panneau, très moche, avec écrit : Conduisez prudemment.",
+          "cap": "La demande : planter dans leur jardin un énorme panneau très moche : « Conduisez prudemment ».",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "L'immense majorité a refusé.",
+          "cap": "L'immense majorité a refusé.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n3_etude2",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "cash",
+          9.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Mais un autre groupe avait reçu, deux semaines plus tôt, une demande minuscule :",
+          "cap": "Mais un autre groupe avait reçu, deux semaines plus tôt, une demande minuscule :"
+        },
+        {
+          "who": "NARR",
+          "say": "coller à sa fenêtre un tout petit autocollant sur la sécurité routière, presque invisible. La plupart avaient accepté.",
+          "cap": "coller à sa fenêtre un minuscule autocollant sur la sécurité routière. La plupart avaient accepté.",
+          "gap": 0.2
+        },
+        {
+          "who": "NARR",
+          "say": "Et quand on leur a ensuite demandé d'installer le grand panneau moche, une large majorité a dit oui.",
+          "cap": "Et pour le grand panneau moche ensuite ? Une large majorité a dit oui.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n3_pied",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Les psychologues appellent ça la technique du pied dans la porte.",
+          "cap": "Les psychologues appellent ça la technique du pied-dans-la-porte."
+        },
+        {
+          "who": "NARR",
+          "say": "Dès que tu acceptes une petite chose, tu commences à te voir comme quelqu'un qui dit oui.",
+          "cap": "Dès que tu acceptes une petite chose, tu te vois comme quelqu'un qui dit oui.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Refuser l'étape suivante, c'est alors comme aller contre toi-même.",
+          "cap": "Refuser l'étape suivante, c'est alors comme aller contre toi-même.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n3_direction",
+      "pre": 0.1,
+      "post": 0.5,
+      "sfx": [
+        [
+          "riser",
+          11.5
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "C'est là que la manipulation n'est plus un moment isolé, mais une direction.",
+          "cap": "C'est là que la manipulation n'est plus un moment isolé, mais une direction."
+        },
+        {
+          "who": "NARR",
+          "say": "Chaque petit oui repousse ta limite un peu plus loin,",
+          "cap": "Chaque petit « oui » repousse ta limite un peu plus loin,",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "et tu ne la vois jamais bouger, parce que chaque pas, pris tout seul, paraît sans importance.",
+          "cap": "et tu ne la vois jamais bouger, parce que chaque pas, pris seul, paraît sans importance."
+        },
+        {
+          "who": "NARR",
+          "say": "Et c'est pile là que commencent les niveaux dangereux.",
+          "cap": "Et c'est pile là que commencent les niveaux dangereux.",
+          "gap": 0.4
+        }
+      ]
+    },
+    {
+      "id": "n4_titre",
+      "pre": 0.2,
+      "post": 0.5,
+      "sfx": [
+        [
+          "boom",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Niveau quatre : le love bombing.",
+          "cap": "Niveau 4 : le love bombing."
+        }
+      ]
+    },
+    {
+      "id": "n4_reve",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "pop",
+          4.0
+        ],
+        [
+          "pop",
+          4.4
+        ],
+        [
+          "pop",
+          4.8
+        ],
+        [
+          "pop",
+          5.2
+        ],
+        [
+          "pop",
+          5.6
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Au début, c'est un rêve.",
+          "cap": "Au début, c'est un rêve."
+        },
+        {
+          "who": "NARR",
+          "say": "Quelqu'un débarque dans ta vie et semble complètement obsédé par toi.",
+          "cap": "Quelqu'un débarque dans ta vie et semble complètement obsédé par toi.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Des messages sans arrêt, des compliments intenses, des projets d'avenir au bout de deux semaines.",
+          "cap": "Des messages sans arrêt, des compliments intenses, des projets d'avenir au bout de 2 semaines.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Tu ne t'es jamais senti aussi compris.",
+          "cap": "Tu ne t'es jamais senti aussi compris.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n4_froid",
+      "pre": 0.1,
+      "post": 0.3,
+      "music": 0.3,
+      "sfx": [
+        [
+          "glitch",
+          0.1
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Et puis, d'un coup, tout bascule.",
+          "cap": "Et puis, d'un coup, tout bascule."
+        },
+        {
+          "who": "NARR",
+          "say": "La personne devient froide. Distante.",
+          "cap": "La personne devient froide. Distante.",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "Tu ne comprends pas ce que tu as fait de travers.",
+          "cap": "Tu ne comprends pas ce que tu as fait de travers.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n4_retour",
+      "pre": 0.1,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Et puis, tout aussi soudainement, la chaleur revient.",
+          "cap": "Et puis, tout aussi soudainement, la chaleur revient."
+        },
+        {
+          "who": "NARR",
+          "say": "Et le soulagement est immense.",
+          "cap": "Et le soulagement est immense.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "n4_meca",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "C'est ça, le niveau quatre. Et il s'appuie sur l'un des mécanismes les plus puissants de toute la psychologie.",
+          "cap": "C'est ça, le niveau 4. Et il s'appuie sur l'un des mécanismes les plus puissants de la psychologie."
+        }
+      ]
+    },
+    {
+      "id": "n4_skinner",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Dans les années cinquante, le psychologue B. F. Skinner a étudié la façon dont les animaux apprennent.",
+          "cap": "Dans les années 50, le psychologue B. F. Skinner a étudié la façon dont les animaux apprennent."
+        },
+        {
+          "who": "NARR",
+          "say": "Quand la récompense tombait à chaque fois, l'animal apprenait vite,",
+          "cap": "Quand la récompense tombait à chaque fois, l'animal apprenait vite,",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "mais il laissait tomber tout aussi vite dès qu'elle s'arrêtait.",
+          "cap": "mais il laissait tomber tout aussi vite dès qu'elle s'arrêtait."
+        }
+      ]
+    },
+    {
+      "id": "n4_skinner2",
+      "pre": 0.1,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "En revanche, quand la récompense arrivait au hasard, parfois oui, parfois non,",
+          "cap": "En revanche, quand la récompense arrivait au hasard, parfois oui, parfois non,"
+        },
+        {
+          "who": "NARR",
+          "say": "le comportement devenait incroyablement tenace.",
+          "cap": "le comportement devenait incroyablement tenace.",
+          "gap": 0.2
+        }
+      ]
+    },
+    {
+      "id": "n4_slot",
+      "pre": 0.1,
+      "post": 0.5,
+      "sfx": [
+        [
+          "cash",
+          1.2
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "C'est exactement ce qui pousse les gens à tirer, encore et encore, sur le levier d'une machine à sous.",
+          "cap": "C'est exactement ce qui pousse à tirer, encore et encore, sur le levier d'une machine à sous."
+        },
+        {
+          "who": "NARR",
+          "say": "Au niveau quatre, l'affection devient la récompense.",
+          "cap": "Au niveau 4, l'affection devient la récompense.",
+          "gap": 0.4
+        },
+        {
+          "who": "NARR",
+          "say": "Et c'est le manipulateur qui décide quand elle tombe.",
+          "cap": "Et c'est le manipulateur qui décide quand elle tombe.",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "pre": 0.4,
+      "post": 2.2,
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ],
+        [
+          "boom",
+          1.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Les niveaux cinq, six et sept, et la question qui te protège de tous : c'est dans la partie deux.",
+          "cap": "Les niveaux 5, 6 et 7, et la question qui te protège : c'est dans la partie 2."
+        },
+        {
+          "who": "NARR",
+          "say": "Abonne-toi pour ne pas la rater.",
+          "cap": "Abonne-toi pour ne pas la rater.",
+          "gap": 0.3
+        }
+      ]
+    }
   ]
 }

@@ -2,58 +2,252 @@
   "titre": "Quand une femme reste célibataire longtemps (psycho)",
   "music": "dark",
   "voices": {
-    "NARR": { "engine": "pico", "k": 0.97, "tempo": 1.06 }
+    "NARR": {
+      "engine": "kokoro",
+      "voice": "ff_siwis",
+      "speed": 0.82
+    }
   },
   "scenes": [
-    { "id": "a_lit_seule", "pre": 0.3, "post": 0.15, "lines": [
-      { "who": "NARR", "say": "Quand une femme reste célibataire pendant des années,", "cap": "Quand une femme reste célibataire pendant des années" },
-      { "who": "NARR", "say": "elle peut s'habituer tellement à sa solitude", "cap": "elle peut s'habituer tellement à sa solitude", "gap": 0.1 }
-    ]},
-    { "id": "b_lit_deux", "pre": 0.05, "post": 0.35, "lines": [
-      { "who": "NARR", "say": "que l'idée de partager son quotidien finit par la mettre mal à l'aise.", "cap": "que partager son quotidien finit par la mettre mal à l'aise" }
-    ]},
-    { "id": "c_bain", "pre": 0.1, "post": 0.3, "sfx": [["whoosh", 0.0]], "lines": [
-      { "who": "NARR", "say": "Au départ, ce n'est qu'une parenthèse.", "cap": "Au départ, ce n'est qu'une parenthèse" },
-      { "who": "NARR", "say": "Puis, petit à petit, ça devient sa façon de vivre.", "cap": "Puis petit à petit, ça devient sa façon de vivre", "gap": 0.3 }
-    ]},
-    { "id": "d_balance", "pre": 0.1, "post": 0.4, "sfx": [["bell", 0.2]], "lines": [
-      { "who": "NARR", "say": "Les psychologues appellent ça l'homéostasie affective : un équilibre qu'on protège.", "cap": "Les psys appellent ça l'homéostasie affective : un équilibre qu'on protège" }
-    ]},
-    { "id": "e_cafe_seule", "pre": 0.1, "post": 0.2, "lines": [
-      { "who": "NARR", "say": "Elle apprend à s'endormir seule, à sortir seule,", "cap": "Elle apprend à s'endormir seule, à sortir seule" }
-    ]},
-    { "id": "f_evier", "pre": 0.05, "post": 0.3, "sfx": [["tick", 0.6], ["tick", 1.2], ["tick", 1.8]], "lines": [
-      { "who": "NARR", "say": "à régler ses soucis sans attendre qu'on vienne la consoler.", "cap": "à régler ses soucis sans attendre qu'on vienne la consoler" }
-    ]},
-    { "id": "g_peinture", "pre": 0.1, "post": 0.3, "lines": [
-      { "who": "NARR", "say": "Elle décide sans avoir à se justifier,", "cap": "Elle décide sans avoir à se justifier" },
-      { "who": "NARR", "say": "et se construit une routine dans laquelle elle se sent bien.", "cap": "et se construit une routine où elle se sent bien", "gap": 0.15 }
-    ]},
-    { "id": "h_main_vide", "pre": 0.1, "post": 0.3, "music": 0.6, "lines": [
-      { "who": "NARR", "say": "Au début, une présence lui manquait.", "cap": "Au début, une présence lui manquait" }
-    ]},
-    { "id": "i_liberte", "pre": 0.1, "post": 0.5, "sfx": [["riser", 0.0]], "lines": [
-      { "who": "NARR", "say": "Mais avec le temps, ce vide a laissé la place à une liberté", "cap": "Mais avec le temps, ce vide a laissé place à une liberté" },
-      { "who": "NARR", "say": "à laquelle elle tient plus que tout.", "cap": "à laquelle elle tient plus que tout" }
-    ]},
-    { "id": "j_cafe_rencontre", "pre": 0.2, "post": 0.3, "sfx": [["heart", 1.6]], "lines": [
-      { "who": "NARR", "say": "Alors, même quand un homme lui plaît, elle hésite.", "cap": "Alors même quand un homme lui plaît… elle hésite" },
-      { "who": "NARR", "say": "Saura-t-elle encore faire une place à quelqu'un", "cap": "Saura-t-elle encore faire une place à quelqu'un", "gap": 0.3 },
-      { "who": "NARR", "say": "dans cette vie qu'elle a bâtie toute seule ?", "cap": "dans cette vie qu'elle a bâtie toute seule ?" }
-    ]},
-    { "id": "k_brosse", "pre": 0.1, "post": 0.2, "lines": [
-      { "who": "NARR", "say": "Ce n'est pas qu'elle a peur d'aimer,", "cap": "Ce n'est pas qu'elle a peur d'aimer" },
-      { "who": "NARR", "say": "ni que son cœur s'est refroidi.", "cap": "ni que son cœur s'est refroidi", "gap": 0.2 }
-    ]},
-    { "id": "l_balcon", "pre": 0.1, "post": 0.4, "lines": [
-      { "who": "NARR", "say": "Elle a simplement compris qu'elle pouvait être heureuse sans être en couple.", "cap": "Elle a compris qu'elle pouvait être heureuse sans être en couple" }
-    ]},
-    { "id": "m_cuisine_deux", "pre": 0.2, "post": 0.2, "lines": [
-      { "who": "NARR", "say": "Désormais, elle ne cherche plus quelqu'un pour remplir un vide,", "cap": "Désormais, elle ne cherche plus quelqu'un pour remplir un vide" }
-    ]},
-    { "id": "n_lit_lecture", "pre": 0.1, "post": 2.0, "lines": [
-      { "who": "NARR", "say": "mais quelqu'un avec qui partager son bonheur,", "cap": "mais quelqu'un avec qui partager son bonheur" },
-      { "who": "NARR", "say": "sans renoncer à sa tranquillité.", "cap": "sans renoncer à sa tranquillité 🤍", "gap": 0.2 }
-    ]}
+    {
+      "id": "a_lit_seule",
+      "pre": 0.3,
+      "post": 0.15,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Quand une femme reste célibataire pendant des années,",
+          "cap": "Quand une femme reste célibataire pendant des années"
+        },
+        {
+          "who": "NARR",
+          "say": "elle peut s'habituer tellement à sa solitude",
+          "cap": "elle peut s'habituer tellement à sa solitude",
+          "gap": 0.1
+        }
+      ]
+    },
+    {
+      "id": "b_lit_deux",
+      "pre": 0.05,
+      "post": 0.35,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "que l'idée de partager son quotidien finit par la mettre mal à l'aise.",
+          "cap": "que partager son quotidien finit par la mettre mal à l'aise"
+        }
+      ]
+    },
+    {
+      "id": "c_bain",
+      "pre": 0.1,
+      "post": 0.3,
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Au départ, ce n'est qu'une parenthèse.",
+          "cap": "Au départ, ce n'est qu'une parenthèse"
+        },
+        {
+          "who": "NARR",
+          "say": "Puis, petit à petit, ça devient sa façon de vivre.",
+          "cap": "Puis petit à petit, ça devient sa façon de vivre",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "id": "d_balance",
+      "pre": 0.1,
+      "post": 0.4,
+      "sfx": [
+        [
+          "bell",
+          0.2
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Les psychologues appellent ça l'homéostasie affective : un équilibre qu'on protège.",
+          "cap": "Les psys appellent ça l'homéostasie affective : un équilibre qu'on protège"
+        }
+      ]
+    },
+    {
+      "id": "e_cafe_seule",
+      "pre": 0.1,
+      "post": 0.2,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Elle apprend à s'endormir seule, à sortir seule,",
+          "cap": "Elle apprend à s'endormir seule, à sortir seule"
+        }
+      ]
+    },
+    {
+      "id": "f_evier",
+      "pre": 0.05,
+      "post": 0.3,
+      "sfx": [],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "à régler ses soucis sans attendre qu'on vienne la consoler.",
+          "cap": "à régler ses soucis sans attendre qu'on vienne la consoler"
+        }
+      ]
+    },
+    {
+      "id": "g_peinture",
+      "pre": 0.1,
+      "post": 0.3,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Elle décide sans avoir à se justifier,",
+          "cap": "Elle décide sans avoir à se justifier"
+        },
+        {
+          "who": "NARR",
+          "say": "et se construit une routine dans laquelle elle se sent bien.",
+          "cap": "et se construit une routine où elle se sent bien",
+          "gap": 0.15
+        }
+      ]
+    },
+    {
+      "id": "h_main_vide",
+      "pre": 0.1,
+      "post": 0.3,
+      "music": 0.6,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Au début, une présence lui manquait.",
+          "cap": "Au début, une présence lui manquait"
+        }
+      ]
+    },
+    {
+      "id": "i_liberte",
+      "pre": 0.1,
+      "post": 0.5,
+      "sfx": [
+        [
+          "riser",
+          0.0
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Mais avec le temps, ce vide a laissé la place à une liberté",
+          "cap": "Mais avec le temps, ce vide a laissé place à une liberté"
+        },
+        {
+          "who": "NARR",
+          "say": "à laquelle elle tient plus que tout.",
+          "cap": "à laquelle elle tient plus que tout"
+        }
+      ]
+    },
+    {
+      "id": "j_cafe_rencontre",
+      "pre": 0.2,
+      "post": 0.3,
+      "sfx": [
+        [
+          "heart",
+          1.6
+        ]
+      ],
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Alors, même quand un homme lui plaît, elle hésite.",
+          "cap": "Alors même quand un homme lui plaît… elle hésite"
+        },
+        {
+          "who": "NARR",
+          "say": "Saura-t-elle encore faire une place à quelqu'un",
+          "cap": "Saura-t-elle encore faire une place à quelqu'un",
+          "gap": 0.3
+        },
+        {
+          "who": "NARR",
+          "say": "dans cette vie qu'elle a bâtie toute seule ?",
+          "cap": "dans cette vie qu'elle a bâtie toute seule ?"
+        }
+      ]
+    },
+    {
+      "id": "k_brosse",
+      "pre": 0.1,
+      "post": 0.2,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Ce n'est pas qu'elle a peur d'aimer,",
+          "cap": "Ce n'est pas qu'elle a peur d'aimer"
+        },
+        {
+          "who": "NARR",
+          "say": "ni que son cœur s'est refroidi.",
+          "cap": "ni que son cœur s'est refroidi",
+          "gap": 0.2
+        }
+      ]
+    },
+    {
+      "id": "l_balcon",
+      "pre": 0.1,
+      "post": 0.4,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Elle a simplement compris qu'elle pouvait être heureuse sans être en couple.",
+          "cap": "Elle a compris qu'elle pouvait être heureuse sans être en couple"
+        }
+      ]
+    },
+    {
+      "id": "m_cuisine_deux",
+      "pre": 0.2,
+      "post": 0.2,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "Désormais, elle ne cherche plus quelqu'un pour remplir un vide,",
+          "cap": "Désormais, elle ne cherche plus quelqu'un pour remplir un vide"
+        }
+      ]
+    },
+    {
+      "id": "n_lit_lecture",
+      "pre": 0.1,
+      "post": 2.0,
+      "lines": [
+        {
+          "who": "NARR",
+          "say": "mais quelqu'un avec qui partager son bonheur,",
+          "cap": "mais quelqu'un avec qui partager son bonheur"
+        },
+        {
+          "who": "NARR",
+          "say": "sans renoncer à sa tranquillité.",
+          "cap": "sans renoncer à sa tranquillité 🤍",
+          "gap": 0.2
+        }
+      ]
+    }
   ]
 }
