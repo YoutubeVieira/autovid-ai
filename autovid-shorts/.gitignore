@@ -13,3 +13,5 @@ externes/
 .env
 # Analyses de vidéos (images de vidéos tierces) : jamais versionnées
 analyses/
+# Résultats de veille (dates) : jamais versionnés ; bots.json l'est
+veille/20*/

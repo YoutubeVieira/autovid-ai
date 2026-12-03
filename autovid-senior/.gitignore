@@ -4,3 +4,9 @@ entrees/**/*.*
 !entrees/LISEZMOI.md
 !entrees/**/.gitkeep
 .venv-earshot/
+# Résultats de veille (dates) : jamais versionnés
+veille/20*/
+analyses/
+__pycache__/
+.env
+stock/

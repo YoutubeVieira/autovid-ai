@@ -94,3 +94,13 @@ Antigravity : les guides publics divergent sur le nom du dossier (`.agent/` ou `
 
 ## Charte
 Kit d'origine (français) : `docs/kit-gym-douce-senior.md` et `docs/kit-config-fr.json`. Version US : `config/brand.json` — couleurs, polices, positions, durées d'animation et tous les textes à l'écran (« REST », « Great job! », rappel de sécurité…) se changent là, sans toucher au code.
+
+## Veille virale : 30 bots
+Chaque projet a `outils/veille.py` et `veille/bots.json` (30 bots : 10 shorts, 10 senior, 10 apps ; 16 automatiques Google/YouTube, 14 « web » lancés par Claude ou Antigravity).
+- `python3 outils/veille.py themes --projet <shorts|senior|apps|tous>` : vidéos qui explosent (vues/jour, 🔥 ≥ 3× la médiane), mots qui portent les vues, mots-clés tapés sur Google et YouTube.
+- `python3 outils/veille.py mots-cles "<mot-clé>"` · `youtube "<sujet>" --periode mois` · `miniatures "<mot-clé>"` (classement des miniatures et ce qui corrèle avec les vues, façon vidIQ).
+- Skill `/veille` (Claude Code) ou workflow `veille` (Antigravity) : les 30 bots, puis **5 thèmes × 5 versions**, mots-clés vérifiés.
+- Règle de tous les projets : à chaque demande de contenu, thème choisi sur preuves, **5 versions** de chaque thème / hook / titre / miniature, mot-clé vérifié sur Google et YouTube.
+
+### Hooks seniors (Pexels, Pixabay)
+Agent `chasseur-hooks` : 5 intros par thème avec des vidéos libres (`outils/stock-videos.py`, clés gratuites dans `.env`), assemblées en plans courts (`outils/monter-hook.py`), analysées avec `outils/analyser-video.py --profil hook` et corrigées jusqu'à 100/100. Le mix est normalisé à -14 LUFS.

@@ -8,6 +8,9 @@
 | effets sonores doux, sons Openverse et leurs crédits | `designer-sonore` |
 | rendre la vidéo, les images de contrôle, le dossier CapCut | `monteur-senior` |
 | relire une séance ou une vidéo : sécurité, lisibilité, style | `controleur-senior` |
+| hooks / intros : 5 versions avec vidéos Pexels et Pixabay, analyse, améliorées jusqu'à 100/100 | `chasseur-hooks` |
+| veille virale (10 bots seniors sur 30), thèmes, mots-clés Google/YouTube, 5 versions | skill `/veille` (agents `bot-veille`) |
+| miniatures qui marchent sur YouTube et Google, 5 concepts | `analyste-miniatures` |
 
 Ordre : `redacteur-seance-us` → `controleur-senior` (séance) → `preparateur-medias` (dès que des fichiers arrivent) → `monteur-senior` → `controleur-senior` (images de contrôle).
 

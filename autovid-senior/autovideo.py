@@ -540,7 +540,9 @@ def build_audio(plan, total, brand, work, full_voice=None, music_file=None, sfx=
         labels.append("[m]")
     # Fondu final : la cloche de fin (≈ 4 s) dépasse souvent la dernière image ; pas de coupure sèche.
     fade_end = f"afade=t=out:st={max(0.0, total - 0.8):.3f}:d=0.8"
-    filt.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,{fade_end},alimiter=limit=0.95[out]")
+    # Volume perçu normalisé à -14 LUFS (cible de YouTube), crête ≤ -1,5 dBTP.
+    filt.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first,{fade_end},"
+                f"loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.89[out]")
     out = work / "audio.m4a"
     run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *args, "-filter_complex", ";".join(filt),
          "-map", "[out]", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)])

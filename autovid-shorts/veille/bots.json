@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "regles": {
+    "themes": "À chaque demande : lancer les bots du projet, retenir 5 thèmes viraux appuyés sur des preuves (vidéo 🔥 ≥ 3× la médiane, mot-clé proposé par Google ET YouTube, tendance en hausse).",
+    "versions": "Pour CHAQUE thème : 5 versions, toujours. Chaque version = angle + hook (formule différente) + titre ≤ 60 caractères + concept de miniature + format/durée + mot-clé principal.",
+    "mots_cles": "Vérifier le mot-clé principal de chaque version : python3 outils/veille.py mots-cles \"<mot-clé>\" --rapide (garder ceux proposés par Google et YouTube).",
+    "miniatures": "Pour le thème retenu : python3 outils/veille.py miniatures \"<mot-clé>\" puis lire miniatures.jpg ; en tirer 5 concepts de miniature.",
+    "preuves": "Chaque affirmation cite sa source (URL, date). Jamais de chiffre inventé ; « estimé » quand c'est une estimation."
+  },
+  "bots": [
+    {
+      "id": "S01",
+      "projet": "shorts",
+      "nom": "YouTube — Claude Code (mois)",
+      "source": "youtube",
+      "requetes": [
+        "claude code",
+        "claude ai tutorial"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "S02",
+      "projet": "shorts",
+      "nom": "YouTube FR — outils IA vidéo",
+      "source": "youtube",
+      "requetes": [
+        "outils ia vidéo",
+        "claude ia"
+      ],
+      "langue": "fr",
+      "pays": "FR",
+      "periode": "mois"
+    },
+    {
+      "id": "S03",
+      "projet": "shorts",
+      "nom": "YouTube — outils IA de la semaine",
+      "source": "youtube",
+      "requetes": [
+        "new ai tools",
+        "ai agents"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "semaine"
+    },
+    {
+      "id": "S04",
+      "projet": "shorts",
+      "nom": "Google FR — ce que les gens tapent sur l'IA",
+      "source": "google",
+      "requetes": [
+        "claude ia",
+        "ia pour créer des vidéos",
+        "intelligence artificielle gratuite"
+      ],
+      "langue": "fr",
+      "pays": "FR"
+    },
+    {
+      "id": "S05",
+      "projet": "shorts",
+      "nom": "Google US — AI tools",
+      "source": "google",
+      "requetes": [
+        "claude code",
+        "ai video generator",
+        "ai tools for"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "S06",
+      "projet": "shorts",
+      "nom": "TikTok Creative Center",
+      "source": "web",
+      "mission": "Hashtags et sons en hausse (7 jours) dans Tech/IA sur TikTok Creative Center (ads.tiktok.com/business/creativecenter) ; noter les 10 premiers, leur croissance, et 3 vidéos exemples."
+    },
+    {
+      "id": "S07",
+      "projet": "shorts",
+      "nom": "Instagram Reels — tendances IA",
+      "source": "web",
+      "mission": "Reels IA/outils qui explosent cette semaine (comptes FR et US) : sujet, hook des 3 premières secondes, appel à l'action (« commente MOT »)."
+    },
+    {
+      "id": "S08",
+      "projet": "shorts",
+      "nom": "Product Hunt + GitHub Trending",
+      "source": "web",
+      "mission": "Outils IA lancés ou en tête cette semaine (Product Hunt, GitHub Trending) qui feraient un bon « outil n°1/2/3 » en Short."
+    },
+    {
+      "id": "S09",
+      "projet": "shorts",
+      "nom": "Reddit IA",
+      "source": "web",
+      "mission": "Top de la semaine sur r/ClaudeAI, r/artificial, r/singularity, r/ChatGPT : sujets qui font réagir, questions récurrentes."
+    },
+    {
+      "id": "S10",
+      "projet": "shorts",
+      "nom": "Actualité IA",
+      "source": "web",
+      "mission": "Annonces IA des 7 derniers jours (Anthropic, OpenAI, Google, Meta, outils vidéo) avec date et source officielle ; jamais de rumeur présentée comme fait."
+    },
+    {
+      "id": "J01",
+      "projet": "senior",
+      "nom": "YouTube — chair exercises (mois)",
+      "source": "youtube",
+      "requetes": [
+        "chair exercises for seniors",
+        "seated workout for seniors"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "J02",
+      "projet": "senior",
+      "nom": "YouTube — seniors over 60 (mois)",
+      "source": "youtube",
+      "requetes": [
+        "exercises for seniors over 60",
+        "workout for seniors over 70"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "J03",
+      "projet": "senior",
+      "nom": "YouTube — équilibre et chutes",
+      "source": "youtube",
+      "requetes": [
+        "balance exercises for seniors",
+        "fall prevention exercises"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "J04",
+      "projet": "senior",
+      "nom": "YouTube — formats qui montent",
+      "source": "youtube",
+      "requetes": [
+        "wall pilates for seniors",
+        "chair yoga for seniors",
+        "walking workout for seniors"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "semaine"
+    },
+    {
+      "id": "J05",
+      "projet": "senior",
+      "nom": "Google US — chair exercises",
+      "source": "google",
+      "requetes": [
+        "chair exercises",
+        "seated exercises"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "J06",
+      "projet": "senior",
+      "nom": "Google US — exercises for seniors",
+      "source": "google",
+      "requetes": [
+        "exercises for seniors",
+        "balance exercises"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "J07",
+      "projet": "senior",
+      "nom": "Google US — douleurs et objectifs",
+      "source": "google",
+      "requetes": [
+        "exercises for knee pain seniors",
+        "exercises for back pain over 60",
+        "belly fat seniors"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "J08",
+      "projet": "senior",
+      "nom": "Google Trends US",
+      "source": "web",
+      "mission": "Google Trends (US, 90 jours) : « chair exercises », « wall pilates », « balance exercises », « senior workout » ; tendance, saisonnalité (fêtes, résolutions de janvier, hiver), requêtes associées en hausse."
+    },
+    {
+      "id": "J09",
+      "projet": "senior",
+      "nom": "Pinterest, AARP, Facebook",
+      "source": "web",
+      "mission": "Sujets fitness seniors populaires sur Pinterest, aarp.org (santé/fitness) et les groupes Facebook publics : formats demandés (imprimables, défis 28 jours, programmes en musique)."
+    },
+    {
+      "id": "J10",
+      "projet": "senior",
+      "nom": "Reddit + Amazon",
+      "source": "web",
+      "mission": "Questions récurrentes sur r/AskOldPeople, r/over60, r/fitness (seniors) et meilleures ventes Amazon « fitness for seniors » (bandes élastiques, pédaliers, poids légers) : besoins concrets à transformer en séances."
+    },
+    {
+      "id": "A01",
+      "projet": "apps",
+      "nom": "Product Hunt",
+      "source": "web",
+      "mission": "Top 10 Product Hunt de la semaine : catégorie, promesse, nombre de votes, avis négatifs (= opportunité)."
+    },
+    {
+      "id": "A02",
+      "projet": "apps",
+      "nom": "App Store — classements",
+      "source": "web",
+      "mission": "Top gratuit et top rentabilité App Store US et FR (Productivité, Santé, Photo/vidéo) : apps en forte hausse et leurs plaintes dans les avis 1–2 étoiles."
+    },
+    {
+      "id": "A03",
+      "projet": "apps",
+      "nom": "Google Play — tendances",
+      "source": "web",
+      "mission": "Apps en tendance sur Google Play (US, FR) et catégories qui montent ; noter les modèles de prix."
+    },
+    {
+      "id": "A04",
+      "projet": "apps",
+      "nom": "G2 / Capterra — plaintes",
+      "source": "web",
+      "mission": "Logiciels populaires avec beaucoup de plaintes récentes sur G2/Capterra (prix, complexité, support) : chaque plainte récurrente = une app à faire mieux."
+    },
+    {
+      "id": "A05",
+      "projet": "apps",
+      "nom": "Reddit — « is there an app »",
+      "source": "web",
+      "mission": "Fils « is there an app that… », r/SomebodyMakeThis, r/AppIdeas des 30 derniers jours : besoins demandés plusieurs fois."
+    },
+    {
+      "id": "A06",
+      "projet": "apps",
+      "nom": "Indie Hackers — revenus",
+      "source": "web",
+      "mission": "Petits logiciels/apps rentables cités récemment sur Indie Hackers et X (revenu mensuel annoncé, avec source) : niches à copier légalement."
+    },
+    {
+      "id": "A07",
+      "projet": "apps",
+      "nom": "Google FR — « application pour »",
+      "source": "google",
+      "requetes": [
+        "application pour",
+        "appli pour",
+        "logiciel pour"
+      ],
+      "langue": "fr",
+      "pays": "FR"
+    },
+    {
+      "id": "A08",
+      "projet": "apps",
+      "nom": "Google US — « app for »",
+      "source": "google",
+      "requetes": [
+        "app for",
+        "app to",
+        "best app for"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "A09",
+      "projet": "apps",
+      "nom": "YouTube — « I built an app »",
+      "source": "youtube",
+      "requetes": [
+        "i built an app",
+        "vibe coding app"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "A10",
+      "projet": "apps",
+      "nom": "YouTube — micro SaaS",
+      "source": "youtube",
+      "requetes": [
+        "micro saas ideas",
+        "ai app ideas"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    }
+  ]
+}

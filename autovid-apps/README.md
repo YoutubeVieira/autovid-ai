@@ -47,3 +47,10 @@ Claude enchaîne les agents ; chaque agent suit les skills ci-dessus. Enchaînem
 Tous les livrables intermédiaires sont écrits dans `replica/` (recon.md, reviews.md, plan.md, diff.md…), ce qui permet de reprendre le travail dans une nouvelle session.
 
 Le contenu de lancement se fait avec le [projet vidéo `autovid-shorts`](https://github.com/YoutubeVieira/autovid-shorts) (dépôt séparé) : l'agent `lanceur` prépare le brief, les agents `scenariste` et `monteur-video` produisent le Short.
+
+## Veille virale : 30 bots
+Chaque projet a `outils/veille.py` et `veille/bots.json` (30 bots : 10 shorts, 10 senior, 10 apps ; 16 automatiques Google/YouTube, 14 « web » lancés par Claude ou Antigravity).
+- `python3 outils/veille.py themes --projet <shorts|senior|apps|tous>` : vidéos qui explosent (vues/jour, 🔥 ≥ 3× la médiane), mots qui portent les vues, mots-clés tapés sur Google et YouTube.
+- `python3 outils/veille.py mots-cles "<mot-clé>"` · `youtube "<sujet>" --periode mois` · `miniatures "<mot-clé>"` (classement des miniatures et ce qui corrèle avec les vues, façon vidIQ).
+- Skill `/veille` (Claude Code) ou workflow `veille` (Antigravity) : les 30 bots, puis **5 thèmes × 5 versions**, mots-clés vérifiés.
+- Règle de tous les projets : à chaque demande de contenu, thème choisi sur preuves, **5 versions** de chaque thème / hook / titre / miniature, mot-clé vérifié sur Google et YouTube.

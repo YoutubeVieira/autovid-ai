@@ -92,3 +92,10 @@ npm run render:replica    # exemple « Replica » (thème sombre) → out/replic
 - Les deux exemples (`remotion/data/`) sont les adaptations françaises des deux vidéos analysées.
 - **Effets sonores** automatiques : whoosh à chaque nouveau visuel, impact sur les gros chiffres, pop sur les listes, clics sur les lignes de terminal (`src/sfx.ts`, sons dans `public/sfx/`). `"sfx": "off"` les coupe, `"sfxExtra"` en ajoute. Pour de vrais enregistrements libres : `python3 outils/chercher-sons.py` (Openverse, à lancer sur votre PC).
 - **Earshot** (outils 2 et 3 de la vidéo SFX) : `bash outils/installer-earshot.sh` sur votre PC (Windows : `outils\installer-earshot.ps1`) installe l'outil et déclare son serveur MCP à Claude Code ; les skills `earshot` (fabriquer / écouter un son) et `real-sound` (bande-son complète depuis de vrais enregistrements, compatible Remotion) sont dans `.claude/skills/`. Les sons par défaut en viennent (`remotion/public/sfx/SOURCES.md`).
+
+## Veille virale : 30 bots
+Chaque projet a `outils/veille.py` et `veille/bots.json` (30 bots : 10 shorts, 10 senior, 10 apps ; 16 automatiques Google/YouTube, 14 « web » lancés par Claude ou Antigravity).
+- `python3 outils/veille.py themes --projet <shorts|senior|apps|tous>` : vidéos qui explosent (vues/jour, 🔥 ≥ 3× la médiane), mots qui portent les vues, mots-clés tapés sur Google et YouTube.
+- `python3 outils/veille.py mots-cles "<mot-clé>"` · `youtube "<sujet>" --periode mois` · `miniatures "<mot-clé>"` (classement des miniatures et ce qui corrèle avec les vues, façon vidIQ).
+- Skill `/veille` (Claude Code) ou workflow `veille` (Antigravity) : les 30 bots, puis **5 thèmes × 5 versions**, mots-clés vérifiés.
+- Règle de tous les projets : à chaque demande de contenu, thème choisi sur preuves, **5 versions** de chaque thème / hook / titre / miniature, mot-clé vérifié sur Google et YouTube.

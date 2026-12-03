@@ -184,6 +184,8 @@ def criteres(m):
     f, p, a, t = m["fiche"], m["plans"], m["audio"], m.get("transcription", {})
     court = f["vertical"] or f["duree"] <= 90
     c = []
+    if m.get("profil") == "hook":
+        return criteres_hook(m)
 
     def add(nom, pts, ok, valeur, regle):
         c.append({"critere": nom, "points": pts if ok else 0, "max": pts, "ok": bool(ok), "valeur": valeur, "regle": regle})
@@ -216,6 +218,32 @@ def criteres(m):
         add("Hook parlé", 5, len(t["premiers_mots"].split()) >= 4, f'« {t["premiers_mots"][:60]} »', "≥ 4 mots dans les 3 premières s")
     total = sum(x["points"] for x in c)
     maxi = sum(x["max"] for x in c)
+    return c, round(total / maxi * 100)
+
+
+def criteres_hook(m):
+    """Profil « hook » : une intro de 3 à 10 s, jugée sur ce qui retient dans les toutes premières secondes."""
+    f, p, a, t = m["fiche"], m["plans"], m["audio"], m.get("transcription", {})
+    c = []
+
+    def add(nom, pts, ok, valeur, regle):
+        c.append({"critere": nom, "points": pts if ok else 0, "max": pts, "ok": bool(ok), "valeur": valeur, "regle": regle})
+
+    add("Durée de l'intro", 15, 3 <= f["duree"] <= 10, f'{f["duree"]:.1f} s', "3 à 10 s : la séance doit commencer vite")
+    pc = p["premiere_coupe"]
+    add("Mouvement immédiat", 20, pc is not None and pc <= 1.5, f"{pc:.1f} s" if pc else "aucun", "premier changement visuel ≤ 1,5 s")
+    add("Rythme", 15, p["plan_max"] <= 4.0, f'plus long moment figé {p["plan_max"]:.1f} s', "aucun moment figé > 4 s")
+    if a.get("present"):
+        add("Son immédiat", 20, a["premier_son"] <= 0.3, f'{a["premier_son"]:.1f} s', "voix ou musique dès 0,3 s")
+        lufs = a["lufs"]
+        add("Volume", 10, lufs is not None and -18 <= lufs <= -12, f"{lufs:.1f} LUFS" if lufs is not None else "?", "-18 à -12 LUFS (YouTube ≈ -14)")
+        add("Pas de blanc", 10, not [s for s in a["silences_longs"] if s[1] >= 0.7] and a["part_son"] >= 85,
+            f'{a["part_son"]} % sonore', "aucun silence ≥ 0,7 s")
+    else:
+        add("Son", 40, False, "aucune piste audio", "une intro muette perd le spectateur")
+    if t.get("fait"):
+        add("Promesse parlée", 10, len(t["premiers_mots"].split()) >= 5, f'« {t["premiers_mots"][:60]} »', "≥ 5 mots dans les 3 premières s")
+    total, maxi = sum(x["points"] for x in c), sum(x["max"] for x in c)
     return c, round(total / maxi * 100)
 
 
@@ -290,6 +318,7 @@ def main():
     ap.add_argument("--sortie", default=str(Path(__file__).resolve().parent.parent / "analyses"))
     ap.add_argument("--seuil", type=float, default=0.3, help="score de scène d'une coupe franche (défaut 0,3)")
     ap.add_argument("--seuil-visuel", type=float, default=0.06, help="score d'un changement visuel (défaut 0,06 ; plus bas = plus sensible)")
+    ap.add_argument("--profil", choices=["video", "hook"], default="video", help="hook : grille d'une intro de 3 à 10 s")
     a = ap.parse_args()
 
     resultats = []
@@ -298,7 +327,7 @@ def main():
         dossier = Path(a.sortie) / nom
         dossier.mkdir(parents=True, exist_ok=True)
         print(f"▶ {v}")
-        m = {"fichier": str(v)}
+        m = {"fichier": str(v), "profil": a.profil}
         print("  1/9 fiche technique");        m["fiche"] = fiche(v)
         print("  2/9 découpage en plans");     m["plans"] = plans(v, m["fiche"]["duree"], a.seuil, a.seuil_visuel)
         print("  3-6/9 images");               m["planches_texte"] = images(v, m["fiche"]["duree"], m["fiche"]["vertical"], dossier)

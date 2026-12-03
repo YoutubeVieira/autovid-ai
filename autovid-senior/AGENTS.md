@@ -46,6 +46,14 @@ python3 autovideo.py render sessions/<slug>.json [--preview] [--until S] [--alph
 - Sons par défaut générés avec earshot (`sons/SOURCES.md`). Earshot s'installe sur le PC avec `outils/installer-earshot.sh` (ou `.ps1`) ; son serveur MCP et ses deux skills (`earshot`, `real-sound`) sont alors disponibles. Dans Antigravity, utiliser la commande `.venv-earshot/bin/earshot make …` depuis le terminal.
 - Remplacement par séance : `entrees/<slug>/sons/<exercise_start|rest_start|outro>.*`. Sons libres : `outils/chercher-sons.py` (Openverse, sur le PC ; CC0 par défaut ; crédit obligatoire pour CC BY, repris automatiquement dans la description).
 
+## Veille et hooks (à chaque demande de contenu)
+- **Thème choisi sur preuves** : `python3 outils/veille.py themes --projet senior` (bots automatiques Google + YouTube), ou la skill `/veille` (30 bots, dont les bots web). Résultats dans `veille/<date>/` (non versionné).
+- **5 versions, toujours** : 5 versions de chaque thème, de chaque hook, de chaque titre et de chaque miniature.
+- **Mot-clé vérifié** sur Google et YouTube : `python3 outils/veille.py mots-cles "<mot-clé>" --rapide`.
+- **Hooks** : vidéos libres Pexels/Pixabay (`outils/stock-videos.py`, clés dans `.env`), assemblées avec `outils/monter-hook.py`, analysées avec `outils/analyser-video.py --profil hook` jusqu'à 100/100 (agent `chasseur-hooks`).
+- **Miniatures** : `python3 outils/veille.py miniatures "<mot-clé>"` puis lecture de la planche (agent `analyste-miniatures`).
+- Antigravity : utiliser sa recherche web pour les bots « web » de `veille/bots.json`.
+
 ## Avant de dire qu'une vidéo est prête
 1. `check` sans avertissement (ou chaque avertissement justifié).
 2. Images de contrôle (`still`) regardées : intro, un exercice avec flèche, un repos avec rappel de sécurité, la fin.
