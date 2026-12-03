@@ -1,0 +1,67 @@
+{
+  "titre": "Peut-on devenir gros dans un jeu ?? (parodie figurines)",
+  "music": "pop",
+  "voices": {
+    "STREAMER": { "engine": "fr1", "speed": 182, "pitch": 48, "tempo": 1.04 },
+    "VENDEUSE": { "engine": "pico", "k": 1.06, "tempo": 1.08 },
+    "NOTIF": { "engine": "pico", "k": 0.94, "tempo": 1.1, "fx": "radio" }
+  },
+  "scenes": [
+    { "id": "s01_intro", "pre": 0.3, "post": 0.2, "music": 0.8, "lines": [
+      { "who": "STREAMER", "say": "On dit toujours que si on mange trop, on grossit. Alors aujourd'hui, on vérifie ça... dans le jeu !", "cap": "Si on mange trop, on grossit… on vérifie ça DANS LE JEU 🎮" },
+      { "who": "STREAMER", "say": "Je suis devant le Taco Boum, le fast-food de la ville, et on va enchaîner les tacos jusqu'à ce que ma perso n'en puisse plus.", "cap": "Devant le Taco Boum 🌮 on enchaîne les tacos jusqu'à ce qu'elle n'en puisse plus", "gap": 0.25 }
+    ]},
+    { "id": "s02_commande", "pre": 0.3, "post": 0.3, "sfx": [["pop", 0.1]], "lines": [
+      { "who": "STREAMER", "say": "Bonjour madame ! Je vais vous prendre un menu taco classique, s'il vous plaît.", "cap": "Bonjour madame ! Un menu taco classique s'il vous plaît" },
+      { "who": "VENDEUSE", "say": "Et un taco classique, un !", "cap": "Et un taco classique, UN ! 🌮", "gap": 0.2, "sfx": "cash" },
+      { "who": "STREAMER", "say": "Merci beaucoup !", "cap": "Merci beaucoup !", "gap": 0.15 }
+    ]},
+    { "id": "s03_taco1", "pre": 0.2, "post": 0.3, "lines": [
+      { "who": "STREAMER", "say": "Premier taco, c'est parti ! Allez, pronostics en commentaires : combien de tacos elle peut avaler ?", "cap": "Premier taco ! Pronostics en commentaires : combien elle peut en avaler ?" },
+      { "who": "STREAMER", "say": "Moi, je dis huit. Huit tacos, minimum.", "cap": "Moi je dis 8. HUIT tacos minimum 😤", "gap": 0.2 },
+      { "who": "NOTIF", "say": "Bonus de santé.", "cap": "❤️ Bonus de santé", "gap": 0.2, "sfx": "ding", "nocap": true },
+      { "who": "STREAMER", "say": "Bonus de santé ! Pour l'instant, tout va bien.", "cap": "Bonus de santé ! Pour l'instant tout va bien", "gap": 0.1 }
+    ]},
+    { "id": "s04_taco23", "pre": 0.2, "post": 0.3, "lines": [
+      { "who": "STREAMER", "say": "Deuxième taco... et elle l'avale en deux secondes, regardez-moi ça !", "cap": "2ème taco… avalé en DEUX secondes, regardez-moi ça 😳" },
+      { "who": "STREAMER", "say": "Un troisième, s'il vous plaît ! Toujours rien, elle ne bronche pas.", "cap": "Un 3ème s'il vous plaît ! Toujours rien, elle bronche pas", "gap": 0.3, "sfx": "pop" },
+      { "who": "STREAMER", "say": "Les champions de food challenge peuvent commencer à trembler.", "cap": "Les champions de food challenge peuvent trembler 🏆", "gap": 0.15 }
+    ]},
+    { "id": "s05_taco4", "pre": 0.2, "post": 0.4, "lines": [
+      { "who": "STREAMER", "say": "Quatrième taco. Et la vendeuse n'est même pas choquée.", "cap": "4ème taco. Et la vendeuse est même pas choquée 💀" },
+      { "who": "NOTIF", "say": "Surplus calorique. Vous allez prendre du poids.", "cap": "🍔 Surplus calorique — Vous allez prendre du poids", "gap": 0.3, "sfx": "ding", "nocap": true },
+      { "who": "STREAMER", "say": "Ah ! Surplus calorique !", "cap": "AH ! Surplus calorique !!", "gap": 0.15 }
+    ]},
+    { "id": "s06_menu", "pre": 0.2, "post": 0.3, "sfx": [["pop", 0.05]], "lines": [
+      { "who": "STREAMER", "say": "Je vais dans Forme et Nutrition. Mince, muscles faibles, graisse faible... mais en surplus calorique.", "cap": "Forme & Nutrition : mince, muscles faibles, graisse faible… mais SURPLUS" },
+      { "who": "STREAMER", "say": "Donc, il faut juste laisser passer le temps.", "cap": "Donc faut juste laisser passer le temps ⏳", "gap": 0.2 }
+    ]},
+    { "id": "s07_dodo", "pre": 0.2, "post": 0.5, "sfx": [["whoosh", 0.1]], "lines": [
+      { "who": "STREAMER", "say": "Vous savez quoi ? Je vais dormir pour accélérer le temps. Et à chaque réveil, je remange.", "cap": "Je vais dormir pour accélérer le temps. Et à chaque réveil… je remange 😴" },
+      { "who": "STREAMER", "say": "Manger, dormir, manger, dormir... Franchement, la vie de rêve.", "cap": "Manger, dormir, manger, dormir… la vie de RÊVE 🤤", "gap": 0.3 }
+    ]},
+    { "id": "s08_reveil", "pre": 0.3, "post": 0.4, "sfx": [["bell", 0.0]], "lines": [
+      { "who": "STREAMER", "say": "Je me réveille. Alors ? Toujours en surplus... mais j'ai pas l'impression d'avoir beaucoup grossi.", "cap": "Réveil. Toujours en surplus… mais elle a pas trop grossi 🤔" },
+      { "who": "STREAMER", "say": "Je redors, je redors, je redors... Et maintenant, équilibre calorique. Toujours pas grosse.", "cap": "Je redors, je redors… équilibre calorique. Toujours pas grosse 😑", "gap": 0.3 }
+    ]},
+    { "id": "s09_compare", "pre": 0.2, "post": 0.3, "lines": [
+      { "who": "STREAMER", "say": "Bon, si on compare avec tout à l'heure, elle a peut-être un tout petit peu grossi. Mais moi, je veux qu'elle soit énorme, que ça se voie !", "cap": "Elle a peut-être un tout petit peu grossi… mais moi je veux qu'elle soit ÉNORME" },
+      { "who": "STREAMER", "say": "Retour au Taco Boum. Troisième tournée !", "cap": "Retour au Taco Boum. 3ème tournée ! 🌮🌮🌮", "gap": 0.2, "sfx": "whoosh" }
+    ]},
+    { "id": "s10_tournee", "pre": 0.2, "post": 0.3, "lines": [
+      { "who": "STREAMER", "say": "Encore un. Et je veux aussi celui de derrière, le super piquant.", "cap": "Encore un. Et je veux aussi celui de derrière, le super piquant 🌶️" },
+      { "who": "NOTIF", "say": "Surplus calorique.", "cap": "🍔 Surplus calorique", "gap": 0.2, "sfx": "ding", "nocap": true },
+      { "who": "STREAMER", "say": "Magnifique.", "cap": "Magnifique 🤌", "gap": 0.1 },
+      { "who": "STREAMER", "say": "Alors que dans la vraie vie, quand je mange autant, je culpabilise direct, et j'ai envie d'aller courir dix kilomètres.", "cap": "Dans la vraie vie, je culpabilise direct et je vais courir 10 km 🏃", "gap": 0.3 }
+    ]},
+    { "id": "s11_obese", "pre": 0.2, "post": 0.4, "lines": [
+      { "who": "NOTIF", "say": "Poids pris.", "cap": "⚖️ Poids pris", "sfx": "cash", "nocap": true },
+      { "who": "STREAMER", "say": "J'ai pris du poids ! Graisse au maximum... C'est écrit : surpoids. Ça y est, elle est obèse !", "cap": "Graisse au MAX… c'est écrit SURPOIDS. Ça y est, elle est obèse 😭", "gap": 0.2 },
+      { "who": "STREAMER", "say": "Et là, on voit vraiment la différence. Il y a même un petit double menton qui pousse.", "cap": "On voit vraiment la différence… y'a même un double menton qui pousse 😂", "gap": 0.3 }
+    ]},
+    { "id": "s12_course", "pre": 0.3, "post": 1.8, "sfx": [["riser", 0.0]], "lines": [
+      { "who": "STREAMER", "say": "Bon, et quand elle court, est-ce que ça change quelque chose ?", "cap": "Et quand elle court, ça change quelque chose ?" },
+      { "who": "STREAMER", "say": "Non. Elle court toujours aussi vite. Les contrôles, rien ne change !", "cap": "NON. Elle court toujours aussi vite 💨 rien ne change !", "gap": 0.6 }
+    ]}
+  ]
+}

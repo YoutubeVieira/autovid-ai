@@ -57,7 +57,7 @@
       { "who": "NARR", "say": "Et là, la vidéo sur le téléphone de Léo a changé.", "cap": "Et là, la vidéo sur le téléphone de Léo a changé." },
       { "who": "NARR", "say": "Et chez nous, quand Bisou Banane passe, tout le monde se met à danser.", "cap": "Et chez nous, quand Bisou Banane passe… tout le monde danse.", "gap": 0.4 }
     ]},
-    { "id": "s13_danse", "pre": 0.3, "post": 0.4, "sfx": [["boom", 1.9], ["boom", 3.3]], "music": 1.3, "lines": [
+    { "id": "s13_danse", "pre": 0.3, "post": 0.4, "sfx": [["boom", 1.1], ["boom", 2.45]], "music": 1.3, "lines": [
       { "who": "NARR", "say": "Le boulanger a lâché.", "cap": "Le boulanger a lâché." },
       { "who": "NARR", "say": "Le maire aussi.", "cap": "Le maire aussi.", "gap": 0.7 }
     ]},
@@ -65,7 +65,7 @@
       { "who": "NARR", "say": "Mes genoux commençaient à plier.", "cap": "Mes genoux commençaient à plier…" },
       { "who": "NARR", "say": "Mais moi, je me suis entraîné : trente jours attaché à une chaise.", "cap": "Mais moi, je me suis entraîné : 30 jours attaché à une chaise.", "gap": 0.3 }
     ]},
-    { "id": "s15_leo", "pre": 0.2, "post": 0.4, "sfx": [["boom", 1.75]], "music": 1.2, "lines": [
+    { "id": "s15_leo", "pre": 0.2, "post": 0.4, "sfx": [["boom", 2.25]], "music": 1.2, "lines": [
       { "who": "LEO", "say": "Non, non, non, non, non !", "cap": "Non non non non non !" },
       { "who": "NARR", "say": "Même Léo.", "cap": "Même Léo.", "gap": 0.6 }
     ]},
