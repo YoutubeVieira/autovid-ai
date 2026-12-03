@@ -111,7 +111,7 @@ Pourquoi une femme célibataire depuis longtemps hésite à se remettre en coupl
 ---
 
 ## 7. Les 7 niveaux de manipulation
-Fichier : `07_manipulation_figurines.mp4` (4 min 39 : format long pour YouTube ; pour TikTok/Reels, couper par niveau)
+Fichier : `07_manipulation_figurines.mp4` (6 min 07 : format long pour YouTube ; pour TikTok/Reels, couper par niveau)
 
 **Titre YouTube (vidéo longue)** : Les 7 niveaux de manipulation (la plupart n'en voient que 2)
 
@@ -128,12 +128,13 @@ Niveau 1 à 4 dans cette vidéo. Partie 2 bientôt 👇
 **Description YouTube** :
 Flatterie, faveur, « petit oui », love bombing : les 4 premiers niveaux de la manipulation, expliqués avec les études qui les prouvent (étude sur la flatterie de 2010, expérience du Coca de Regan en 1971, pied-dans-la-porte de Freedman et Fraser en 1966, récompenses imprévisibles de Skinner). Apprends à les reconnaître avant qu'ils agissent sur toi.
 
-**Chapitres** (à ajuster sur la vidéo finale) :
+**Chapitres** :
 00:00 Les 7 niveaux
-00:30 Niveau 1 : la flatterie
-01:37 Niveau 2 : la faveur
-02:49 Niveau 3 : le petit oui
-03:55 Niveau 4 : le love bombing
+00:35 Niveau 1 : la flatterie
+01:52 Niveau 2 : la faveur
+03:11 Niveau 3 : le petit oui
+04:39 Niveau 4 : le love bombing
+05:56 La suite
 
 **Hashtags** : #manipulation #psychologie #lovebombing #relationtoxique #developpementpersonnel
 
