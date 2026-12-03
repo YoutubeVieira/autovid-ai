@@ -14,8 +14,7 @@
     "CHOEUR": {
       "engine": "kokoro",
       "voice": "ff_siwis",
-      "speed": 1.0,
-      "pitch": 4
+      "speed": 0.9
     },
     "FOOT": {
       "engine": "kokoro",

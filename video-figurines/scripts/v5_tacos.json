@@ -24,8 +24,7 @@
         "ff_siwis": 0.7,
         "ef_dora": 0.3
       },
-      "speed": 0.9,
-      "fx": "radio"
+      "speed": 0.9
     }
   },
   "scenes": [
@@ -66,8 +65,8 @@
         },
         {
           "who": "VENDEUSE",
-          "say": "Et un taco classique, un !",
-          "cap": "Et un taco classique, UN ! 🌮",
+          "say": "Et voilà, un taco classique !",
+          "cap": "Et voilà, un taco classique ! 🌮",
           "gap": 0.2,
           "sfx": "cash"
         },
@@ -156,8 +155,8 @@
         },
         {
           "who": "STREAMER",
-          "say": "Ah ! Surplus calorique !",
-          "cap": "AH ! Surplus calorique !!",
+          "say": "Voilà ! Excès de calories !",
+          "cap": "VOILÀ ! Excès de calories !!",
           "gap": 0.15
         }
       ]
@@ -292,8 +291,8 @@
       "lines": [
         {
           "who": "NOTIF",
-          "say": "Poids pris.",
-          "cap": "⚖️ Poids pris",
+          "say": "Prise de poids.",
+          "cap": "⚖️ Prise de poids",
           "sfx": "cash",
           "nocap": true
         },
