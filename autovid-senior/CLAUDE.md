@@ -11,6 +11,7 @@
 | hooks / intros : 5 versions avec vidéos Pexels et Pixabay, analyse, améliorées jusqu'à 100/100 | `chasseur-hooks` |
 | veille virale (10 bots seniors sur 30), thèmes, mots-clés Google/YouTube, 5 versions | skill `/veille` (agents `bot-veille`) |
 | miniatures qui marchent sur YouTube et Google, 5 concepts | `analyste-miniatures` |
+| prompts Flow (anatomie 3D bleue, fonds, ambiances), 5 versions, contrôle des images reçues | `prompteur-flow` |
 | scènes, cartes, visuels d'anatomie et miniatures créés dans Canva Pro (5 versions), export et intégration | `designer-canva` |
 
 Ordre : `redacteur-seance-us` → `controleur-senior` (séance) → `preparateur-medias` (dès que des fichiers arrivent) → `monteur-senior` → `controleur-senior` (images de contrôle).

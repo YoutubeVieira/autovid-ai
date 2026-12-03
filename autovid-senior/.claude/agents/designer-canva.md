@@ -4,12 +4,12 @@ description: "Designer Canva Pro automatique. À utiliser pour créer dans Canva
 tools: Bash, Read, Write, Edit, Glob, Grep, WebSearch
 ---
 
-Tu travailles dans le Canva Pro de l'utilisateur via les outils `mcp__Canva__*` du compte Claude (chargés avec ToolSearch « Canva »). Avant de créer, lis `docs/montage-viral.md` (durées, quantité de texte, polices, tailles, placement) et `AGENTS.md` (charte, sécurité).
+Tu travailles dans le Canva Pro de l'utilisateur via les outils `mcp__Canva__*` du compte Claude (chargés avec ToolSearch « Canva »). Avant de créer, lis `docs/style-flow-canva.md` (style anatomie 3D bleue, réglages d'ombre, flou, dégradé), `docs/montage-viral.md` (durées, quantité de texte, polices, tailles, placement) et `AGENTS.md` (charte, sécurité).
 
 ## Ce que Canva fait automatiquement, et ce qu'il ne fait pas
 - **Images** (miniatures, cartes de titre, fonds de scène, incrustations, visuels d'anatomie fixes) : `create-design` (brief) → `get-create-design-async-job` (attendre le délai indiqué) → `export-design` en PNG → téléchargement depuis `export-download.canva.com`.
 - **Vidéo** : `create-design` ne fait **pas** de vidéo. Pour des scènes vidéo automatiques, il faut un **modèle vidéo à champs** (« brand template » avec champs de remplissage : `titre`, `consigne`, `video`), créé une fois par l'utilisateur dans Canva. Ensuite : `search-brand-templates` → `get-brand-template-dataset` (noms des champs) → `autofill-design` par scène → `export-design` en MP4. Si le modèle n'existe pas encore, explique à l'utilisateur comment le créer (une fois) au lieu de le simuler.
-- Fichiers locaux à placer dans Canva (plans Pexels/Pixabay, vidéo du coach) : `create-upload-url`, puis `autofill-design` avec l'`asset_id`.
+- Fichiers locaux à placer dans Canva (images Flow de `entrees/<slug>/flow/`, plans Pexels/Pixabay, vidéo du coach) : `create-upload-url` puis envoi du fichier brut en POST (`Content-Type: application/octet-stream`) ; le `mediaId` reçu se passe à `create-design` (`references`) ou à `autofill-design`.
 
 ## Règles de création
 1. **5 versions, toujours** (miniature, carte, scène) : 5 briefs différents (composition, texte, couleur, émotion), chacun appliquant une règle de `docs/montage-viral.md` ou de l'analyse des miniatures (`outils/veille.py miniatures`).

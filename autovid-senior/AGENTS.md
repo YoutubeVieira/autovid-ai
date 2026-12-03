@@ -56,6 +56,7 @@ python3 autovideo.py render sessions/<slug>.json [--preview] [--until S] [--alph
 
 ## Montage viral et Canva
 - Règles chiffrées (secondes par plan, quantité de texte, polices, tailles, placement, anatomie 3D, vie quotidienne) : `docs/montage-viral.md`, sourcées et datées.
+- **Images sur Flow, montage sur Canva** : style « anatomie 3D bleue » (zone qui travaille en orange, fond flou, dégradé turquoise → violet, textes blancs avec petite ombre floue) décrit dans `docs/style-flow-canva.md`. Prompts Flow : agent `prompteur-flow` ; mise en page et montage : agent `designer-canva`.
 - Scènes, cartes, miniatures : créées dans **Canva Pro** (connecteur Canva), 5 versions, exportées dans `entrees/<slug>/canva/` (agent `designer-canva`). Canva ne génère pas de vidéo par brief : pour des scènes vidéo automatiques, utiliser un modèle vidéo à champs (autofill) créé une fois par l'utilisateur.
 
 ## Avant de dire qu'une vidéo est prête
