@@ -1,0 +1,79 @@
+{
+ "168462": {
+  "dataType": "SR Legacy",
+  "description": "Spinach, raw",
+  "fdcId": 168462,
+  "pour_100g": {
+   "calories": 23.0,
+   "glucides": 3.63,
+   "lipides": 0.39,
+   "proteines": 2.86
+  }
+ },
+ "168878": {
+  "dataType": "SR Legacy",
+  "description": "Rice, white, long-grain, regular, enriched, cooked",
+  "fdcId": 168878,
+  "pour_100g": {
+   "calories": 130.0,
+   "glucides": 28.17,
+   "lipides": 0.28,
+   "proteines": 2.69
+  }
+ },
+ "169079": {
+  "dataType": "SR Legacy",
+  "description": "Cheese, cream, low fat",
+  "fdcId": 169079,
+  "pour_100g": {
+   "calories": 208.0,
+   "glucides": 6.73,
+   "lipides": 16.67,
+   "proteines": 7.85
+  }
+ },
+ "171247": {
+  "dataType": "SR Legacy",
+  "description": "Cheese, parmesan, grated",
+  "fdcId": 171247,
+  "pour_100g": {
+   "calories": 420.0,
+   "glucides": 13.91,
+   "lipides": 27.84,
+   "proteines": 28.42
+  }
+ },
+ "171413": {
+  "dataType": "SR Legacy",
+  "description": "Oil, olive, salad or cooking",
+  "fdcId": 171413,
+  "pour_100g": {
+   "calories": 884.0,
+   "glucides": 0.0,
+   "lipides": 100.0,
+   "proteines": 0.0
+  }
+ },
+ "174536": {
+  "dataType": "SR Legacy",
+  "description": "Soup, chicken broth, ready-to-serve",
+  "fdcId": 174536,
+  "pour_100g": {
+   "calories": 6.0,
+   "glucides": 0.44,
+   "lipides": 0.21,
+   "proteines": 0.64
+  }
+ },
+ "2646170": {
+  "dataType": "Foundation",
+  "description": "Chicken, breast, boneless, skinless, raw",
+  "fdcId": 2646170,
+  "pour_100g": {
+   "calories": 112.20227,
+   "glucides": 0.0,
+   "lipides": 1.934,
+   "proteines": 22.525
+  }
+ }
+}

@@ -1,4 +1,4 @@
-CRÉER LES 3 PROJETS INDÉPENDANTS — TOUT PAR COMMANDE (WINDOWS)
+CRÉER LES 4 PROJETS INDÉPENDANTS — TOUT PAR COMMANDE (WINDOWS)
 ================================================================
 
 Dans l'invite de commandes (touche Windows, cmd, Entrée) :
@@ -12,11 +12,12 @@ Ce que fait le fichier :
    Après une installation : fermez la fenêtre, rouvrez cmd et relancez CREER-DEPOTS.bat.
 2. Connexion GitHub (une seule fois) : une page s'ouvre, collez le code affiché dans la
    fenêtre noire, puis « Authorize ». Compte attendu : YoutubeVieira.
-3. Télécharge les 3 projets (depuis le dépôt autovid-ai).
-4. Crée sur GitHub les 3 dépôts PRIVÉS et envoie chaque projet :
+3. Télécharge les 4 projets (depuis le dépôt autovid-ai).
+4. Crée sur GitHub les 4 dépôts PRIVÉS et envoie chaque projet :
      autovid-shorts   → Documents\autovid-shorts
      autovid-senior   → Documents\autovid-senior
      autovid-apps     → Documents\autovid-apps
+     autovid-facebook → Documents\autovid-facebook
    Un projet déjà présent dans Documents n'est pas touché.
 5. Propose de lancer tout de suite l'installation d'un projet (son INSTALLER.bat).
 
@@ -24,6 +25,6 @@ Ensuite, chaque projet s'utilise seul : son INSTALLER.bat, ses agents Claude Cod
 ses workflows Antigravity (ouvrez son dossier dans Antigravity).
 
 Pour que Claude dans le cloud puisse aussi y travailler : autorisez l'application Claude
-sur les 3 nouveaux dépôts : https://github.com/apps/claude/installations/select_target
+sur les 4 nouveaux dépôts : https://github.com/apps/claude/installations/select_target
 
 EN CAS D'ERREUR : copiez le message affiché et envoyez-le à Claude.

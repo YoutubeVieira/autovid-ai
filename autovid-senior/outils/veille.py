@@ -366,7 +366,7 @@ def main():
         if nom == "mots-cles":
             s.add_argument("--rapide", action="store_true", help="sans l'expansion a–z")
     t = sub.add_parser("themes")
-    t.add_argument("--projet", choices=["shorts", "senior", "apps", "tous"], required=True)
+    t.add_argument("--projet", choices=["shorts", "senior", "apps", "facebook", "tous"], required=True)
     a = p.parse_args()
     {"mots-cles": cmd_mots_cles, "youtube": cmd_youtube, "miniatures": cmd_miniatures, "themes": cmd_themes}[a.cmd](a)
 

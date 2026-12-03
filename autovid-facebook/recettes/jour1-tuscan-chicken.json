@@ -1,0 +1,67 @@
+{
+  "slug": "jour1-tuscan-chicken",
+  "titre": "Creamy Tuscan Chicken Meal Prep",
+  "portions": 1,
+  "annonce": {
+    "proteines": 45,
+    "calories": 425
+  },
+  "ingredients": [
+    {
+      "nom": "chicken breast, raw",
+      "us": "6 oz",
+      "g": 170,
+      "usda": "chicken breast boneless skinless raw",
+      "fdc": 2646170
+    },
+    {
+      "nom": "light cream cheese",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "cream cheese low fat",
+      "fdc": 169079
+    },
+    {
+      "nom": "chicken broth",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "chicken broth",
+      "fdc": 174536
+    },
+    {
+      "nom": "fresh baby spinach",
+      "us": "1 cup",
+      "g": 30,
+      "usda": "spinach raw",
+      "fdc": 168462
+    },
+    {
+      "nom": "grated parmesan",
+      "us": "1 tbsp",
+      "g": 5,
+      "usda": "parmesan cheese grated",
+      "fdc": 171247
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/2 cup",
+      "g": 100,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp paprika, 1/2 tsp garlic powder, salt & black pepper",
+  "etapes": [
+    "Season diced chicken and cook in a sprayed non-stick pan over medium-high heat for 4–5 min until golden.",
+    "Lower heat, add cream cheese, broth, spinach and parmesan. Stir 2 min until creamy.",
+    "Pack into a glass container with the rice. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge"
+}

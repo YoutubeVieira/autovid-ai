@@ -1,0 +1,9 @@
+out/
+__pycache__/
+entrees/**/*.*
+!entrees/LISEZMOI.md
+!entrees/**/.gitkeep
+veille/20*/
+analyses/
+.env
+stock/

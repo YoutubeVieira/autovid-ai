@@ -2,7 +2,7 @@
 chcp 65001 >nul
 setlocal EnableDelayedExpansion
 title AutoVid - creation des 3 depots independants
-rem Cree sur GitHub les 3 depots prives autovid-shorts, autovid-senior, autovid-apps, les remplit et les place
+rem Cree sur GitHub les 4 depots prives autovid-shorts, autovid-senior, autovid-apps, autovid-facebook, les remplit et les place
 rem dans Documents. Tout par commande, avec l'outil officiel de GitHub (gh). Mode d'emploi : CREER-DEPOTS.txt
 
 set "COMPTE=YoutubeVieira"
@@ -60,22 +60,25 @@ call :projet autovid-senior "Gentle Senior Fitness US - seances de gym douce aut
 if errorlevel 1 goto erreur
 call :projet autovid-apps "Applications web et mobiles avec Claude Code et Antigravity"
 if errorlevel 1 goto erreur
+call :projet autovid-facebook "Page Facebook US 40g Protein Prep - Reels de recettes riches en proteines"
+if errorlevel 1 goto erreur
 rmdir /s /q "%TMPSRC%"
 
 echo.
 echo === 5/5 Termine ===
-echo Vos 3 projets :
+echo Vos 4 projets :
 echo   %DOCS%\autovid-shorts   https://github.com/%COMPTE%/autovid-shorts
 echo   %DOCS%\autovid-senior   https://github.com/%COMPTE%/autovid-senior
 echo   %DOCS%\autovid-apps     https://github.com/%COMPTE%/autovid-apps
+echo   %DOCS%\autovid-facebook https://github.com/%COMPTE%/autovid-facebook
 echo.
 echo Pour que Claude ^(dans le cloud^) puisse aussi y travailler, autorisez l'application Claude sur ces depots :
 echo   https://github.com/apps/claude/installations/select_target
 echo.
-echo Installer un projet maintenant ?  1 = autovid-shorts   2 = autovid-senior   3 = autovid-apps   0 = non
-choice /c 1230 /m "Votre choix"
-if errorlevel 4 goto fin
-if errorlevel 3 (set "P=autovid-apps") else if errorlevel 2 (set "P=autovid-senior") else (set "P=autovid-shorts")
+echo Installer un projet maintenant ?  1 = autovid-shorts   2 = autovid-senior   3 = autovid-apps   4 = autovid-facebook   0 = non
+choice /c 12340 /m "Votre choix"
+if errorlevel 5 goto fin
+if errorlevel 4 (set "P=autovid-facebook") else if errorlevel 3 (set "P=autovid-apps") else if errorlevel 2 (set "P=autovid-senior") else (set "P=autovid-shorts")
 call "%DOCS%\!P!\INSTALLER.bat"
 goto fin
 

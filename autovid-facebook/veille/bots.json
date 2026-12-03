@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "regles": {
+    "themes": "À chaque demande : lancer les bots du projet, retenir 5 thèmes viraux appuyés sur des preuves (vidéo 🔥 ≥ 3× la médiane, mot-clé proposé par Google ET YouTube, tendance en hausse).",
+    "versions": "Pour CHAQUE thème : 5 versions, toujours. Chaque version = angle + hook (formule différente) + titre ≤ 60 caractères + concept de miniature + format/durée + mot-clé principal.",
+    "mots_cles": "Vérifier le mot-clé principal de chaque version : python3 outils/veille.py mots-cles \"<mot-clé>\" --rapide (garder ceux proposés par Google et YouTube).",
+    "miniatures": "Pour le thème retenu : python3 outils/veille.py miniatures \"<mot-clé>\" puis lire miniatures.jpg ; en tirer 5 concepts de miniature.",
+    "preuves": "Chaque affirmation cite sa source (URL, date). Jamais de chiffre inventé ; « estimé » quand c'est une estimation.",
+    "originalite": "Facebook : la veille donne des motifs (formats, accroches, ingrédients), jamais un contenu à reprendre. Tout Reel est tourné ou monté de façon originale (règle Meta 2026 sur le contenu non original)."
+  },
+  "bots": [
+    {
+      "id": "F01",
+      "projet": "facebook",
+      "nom": "YouTube Shorts — high protein meal prep (semaine)",
+      "source": "youtube",
+      "requetes": [
+        "high protein meal prep",
+        "high protein meal prep shorts"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "semaine"
+    },
+    {
+      "id": "F02",
+      "projet": "facebook",
+      "nom": "YouTube — low calorie high protein (mois)",
+      "source": "youtube",
+      "requetes": [
+        "low calorie high protein recipes",
+        "high protein weight loss recipes"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "mois"
+    },
+    {
+      "id": "F03",
+      "projet": "facebook",
+      "nom": "YouTube — formats qui montent",
+      "source": "youtube",
+      "requetes": [
+        "protein cheesecake",
+        "air fryer high protein",
+        "cottage cheese recipes"
+      ],
+      "langue": "en",
+      "pays": "US",
+      "periode": "semaine"
+    },
+    {
+      "id": "F04",
+      "projet": "facebook",
+      "nom": "Google US — meal prep",
+      "source": "google",
+      "requetes": [
+        "high protein meal prep",
+        "meal prep for weight loss",
+        "easy meal prep"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "F05",
+      "projet": "facebook",
+      "nom": "Google US — protein recipes",
+      "source": "google",
+      "requetes": [
+        "high protein recipes",
+        "40g protein",
+        "low calorie high protein"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "F06",
+      "projet": "facebook",
+      "nom": "Google US — ingrédients tendance",
+      "source": "google",
+      "requetes": [
+        "cottage cheese",
+        "greek yogurt recipes",
+        "chicken breast recipes"
+      ],
+      "langue": "en",
+      "pays": "US"
+    },
+    {
+      "id": "F07",
+      "projet": "facebook",
+      "nom": "Facebook Reels — pages concurrentes",
+      "source": "web",
+      "mission": "Pages Facebook et Reels US de recettes riches en protéines / meal prep (recherche web, pages publiques) : formats, durées, accroches, nombre de vues visibles, fréquence de publication. Ne jamais copier un contenu : noter le motif."
+    },
+    {
+      "id": "F08",
+      "projet": "facebook",
+      "nom": "Google Trends US",
+      "source": "web",
+      "mission": "Google Trends (US, 90 jours) : « high protein », « meal prep », « cottage cheese », « protein cheesecake », « GLP-1 recipes » ; tendance, saisonnalité (janvier, été), requêtes associées en hausse."
+    },
+    {
+      "id": "F09",
+      "projet": "facebook",
+      "nom": "Reddit + Pinterest",
+      "source": "web",
+      "mission": "Questions et recettes populaires sur r/MealPrepSunday, r/1500isplenty, r/fitmeals, r/EatCheapAndHealthy et Pinterest « high protein meal prep » : besoins concrets (budget, temps, goût) à transformer en Reels."
+    },
+    {
+      "id": "F10",
+      "projet": "facebook",
+      "nom": "Amazon US — affiliation",
+      "source": "web",
+      "mission": "Meilleures ventes et nouveautés Amazon US des ustensiles de meal prep (boîtes en verre, balance, vaporisateur d'huile, air fryer, moules) : produits à montrer dans les Reels ; vérifier la note, le prix et la disponibilité, jamais de promesse santé."
+    }
+  ]
+}

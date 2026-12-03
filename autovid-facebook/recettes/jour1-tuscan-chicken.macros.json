@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 421.7,
+    "proteines": 45.8,
+    "glucides": 32.1,
+    "lipides": 11.1
+  },
+  "ecran": {
+    "proteines": 45,
+    "calories": 425
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "chicken breast, raw",
+      "g": 170,
+      "fdcId": 2646170,
+      "description": "Chicken, breast, boneless, skinless, raw"
+    },
+    {
+      "nom": "light cream cheese",
+      "g": 30,
+      "fdcId": 169079,
+      "description": "Cheese, cream, low fat"
+    },
+    {
+      "nom": "chicken broth",
+      "g": 30,
+      "fdcId": 174536,
+      "description": "Soup, chicken broth, ready-to-serve"
+    },
+    {
+      "nom": "fresh baby spinach",
+      "g": 30,
+      "fdcId": 168462,
+      "description": "Spinach, raw"
+    },
+    {
+      "nom": "grated parmesan",
+      "g": 5,
+      "fdcId": 171247,
+      "description": "Cheese, parmesan, grated"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 100,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}
