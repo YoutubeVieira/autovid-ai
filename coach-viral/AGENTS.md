@@ -7,6 +7,11 @@ Coach Viral : coach IA et studio vidéo pour vidéos courtes. Interface et texte
 Plusieurs assistants modifient ce projet. **Avant de commencer, lisez `JOURNAL.md`** (ce qui a été fait, ce qui reste à faire, qui fait quoi),
 faites `git pull` sur la branche `ccr-ee8a77f1-5c7kmx`, et **à la fin ajoutez une entrée dans `JOURNAL.md`** puis `git commit` et `git push`.
 
+### Antigravity : exécuter la mission en cours
+
+Les demandes de l'utilisateur sont préparées par Claude Code sous forme de **« Mission en cours pour Antigravity »** dans `JOURNAL.md`.
+Antigravity exécute la mission sur le PC, sans sortir de son périmètre, puis remplit le **compte rendu** juste en dessous et pousse le journal.
+
 ## Lancer
 
 ```bash

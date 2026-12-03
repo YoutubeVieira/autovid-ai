@@ -15,6 +15,27 @@ Les entrées les plus récentes sont en haut.
 
 ---
 
+## Mission en cours pour Antigravity
+
+*Préparée par Claude Code. Antigravity l'exécute sur le PC, puis écrit son compte rendu juste en dessous.*
+
+**Mission n°1 — essai réel sur le PC (2026-12-03)**
+1. `git pull` sur la branche `ccr-ee8a77f1-5c7kmx`, puis `cd coach-viral` et `npm install`.
+2. `npm test` : noter le nombre de tests réussis / échoués.
+3. Lancer l'application avec le raccourci « Coach Viral » du Bureau (ou `installer/lancer.ps1`).
+4. Dans l'application : Studio > Sujet « ce que la capoeira m'a appris sur la patience » > Écrire la vidéo > Fabriquer la vidéo (voix Kokoro).
+5. Puis « Tester plusieurs accroches » avec 5 variantes, fabriquer les 2 meilleures, puis « Référencement Google / YouTube ».
+6. Noter pour chaque étape : réussi ou échec, durée, et le message d'erreur exact s'il y en a un
+   (journaux : `%LOCALAPPDATA%\CoachViral\journaux\serveur-erreurs.txt`).
+7. Ne rien corriger soi-même dans le code pour cette mission : seulement constater et écrire le compte rendu.
+8. Écrire le compte rendu ci-dessous, puis `git commit` (fichier `JOURNAL.md` seulement) et `git push`.
+   Ne jamais écrire de clé API dans le journal.
+
+**Compte rendu d'Antigravity (mission n°1)**
+- *(à remplir par Antigravity)*
+
+---
+
 ## 2026-12-03 — Claude Code (cloud)
 
 **Fait**
