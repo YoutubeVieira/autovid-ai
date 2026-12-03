@@ -54,6 +54,10 @@ python3 autovideo.py render sessions/<slug>.json [--preview] [--until S] [--alph
 - **Miniatures** : `python3 outils/veille.py miniatures "<mot-clé>"` puis lecture de la planche (agent `analyste-miniatures`).
 - Antigravity : utiliser sa recherche web pour les bots « web » de `veille/bots.json`.
 
+## Montage viral et Canva
+- Règles chiffrées (secondes par plan, quantité de texte, polices, tailles, placement, anatomie 3D, vie quotidienne) : `docs/montage-viral.md`, sourcées et datées.
+- Scènes, cartes, miniatures : créées dans **Canva Pro** (connecteur Canva), 5 versions, exportées dans `entrees/<slug>/canva/` (agent `designer-canva`). Canva ne génère pas de vidéo par brief : pour des scènes vidéo automatiques, utiliser un modèle vidéo à champs (autofill) créé une fois par l'utilisateur.
+
 ## Avant de dire qu'une vidéo est prête
 1. `check` sans avertissement (ou chaque avertissement justifié).
 2. Images de contrôle (`still`) regardées : intro, un exercice avec flèche, un repos avec rappel de sécurité, la fin.

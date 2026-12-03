@@ -18,6 +18,7 @@ Production de vidéos YouTube et de Shorts au format décrit dans `docs/ANALYSE.
 | effets sonores (whoosh, pop, impact…), sons Openverse | `sound-designer` |
 | veille virale (30 bots), thèmes, mots-clés Google/YouTube, 5 versions | skill `/veille` (lance les agents `bot-veille`) |
 | miniatures qui marchent sur YouTube et Google, 5 concepts | `analyste-miniatures` |
+| visuels, cartes, incrustations et miniatures créés dans Canva Pro (5 versions) | `designer-canva` |
 
 ## Fichiers de l'utilisateur
 Prises brutes et voix off : `entrees/<slug>/` (voir `entrees/LISEZMOI.md`). Ne jamais les committer.
@@ -40,6 +41,9 @@ Catalogue, outils, clés et coûts : `styles/STYLES.md`. Installation sur le PC 
 - Super-analyse sans images (seconde par seconde, moments forts, mots qui accrochent, SEO, prompts, améliorations) : `python3 outils/superanalyse.py video.mp4 [--srt s.srt] [--retention r.csv]` → `analyses/<nom>/super.md`
 - Veille : `python3 outils/veille.py themes --projet shorts` · `mots-cles "<x>"` · `youtube "<x>" --periode mois` · `miniatures "<x>"`
 - Couper les silences : `python3 outils/couper-silences.py brut.mp4 remotion/public/facecam.mp4`
+
+## Montage viral
+Règles chiffrées (secondes par plan, texte, polices, tailles, zones sûres 9:16) : `docs/montage-viral.md`.
 
 ## Toujours, à chaque demande de contenu
 - **Veille d'abord** : thème choisi sur preuves (`/veille`, ou au minimum `python3 outils/veille.py youtube "<sujet>" --periode mois`).
