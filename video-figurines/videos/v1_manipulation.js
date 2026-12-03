@@ -31,7 +31,7 @@ css.textContent = `
 .barl{position:absolute;width:200px;text-align:center;font:800 22px Baloo;color:#ddd}
 .stamp{position:absolute;border:6px solid #e0243c;color:#e0243c;font:800 46px Baloo;padding:4px 18px 0;border-radius:10px;transform:rotate(-12deg)}
 #big{top:520px;left:0;right:0;font-size:260px;color:#ff3b55;text-shadow:0 0 40px #ff3b55,0 10px 0 #5a0c18}
-#end{justify-content:center}
+#end{justify-content:flex-start;padding-top:200px;box-sizing:border-box}
 #logo{margin-top:0;font-size:84px;line-height:1;-webkit-text-stroke:10px #12040a;text-shadow:0 10px 0 #12040a;color:#fff}
 #logo i{color:#ff3b55}
 #tag{background:#ff3b55;color:#fff;font-size:44px}
@@ -471,7 +471,7 @@ S.n3_direction = (u, d, t) => {
   const sxp = 360 + (cx / 9) * 360;
   add(at(sxp, 830, `<div style="background:#3fe3a4;color:#0c3a28;font:800 22px Baloo;padding:2px 12px 0;border-radius:10px">OUI</div>`, 1));
   const lim = 360 + ((cx + 1.5) / 9) * 360;
-  add(`<div style="position:absolute;left:${lim}px;top:760px;height:330px;border-left:4px dashed #ff3b55"></div><div style="position:absolute;left:${lim - 60}px;top:735px;width:120px;text-align:center;font:800 18px Baloo;color:#ff3b55">TA LIMITE</div>`);
+  add(`<div style="position:absolute;left:${lim}px;top:760px;height:330px;border-left:4px dashed #ff3b55"></div><div style="position:absolute;left:${lim - 60}px;top:1095px;width:120px;text-align:center;font:800 18px Baloo;color:#ff3b55">TA LIMITE</div>`);
   if (k === 3) { dom.flash.style.background = '#ff0022'; dom.flash.style.opacity = 0.18 * (1 - clamp((u - R('n3_direction', 3)) / 0.6)); }
   stdCam(t, 42, 10);
 };

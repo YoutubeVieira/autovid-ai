@@ -10,6 +10,7 @@ capOpts.upper = true; capOpts.words = 2;
 const st = document.createElement('style');
 st.textContent = `
 #cap{top:880px;font-size:62px}
+#title,#fx{top:0;height:100%}
 #cap span.on{color:#fff}
 #hook{top:110px;font-size:54px;color:#fff;-webkit-text-stroke:10px #111;paint-order:stroke fill}
 .timer{position:absolute;left:50%;top:95px;transform:translateX(-50%);padding:6px 34px 0;border-radius:40px;
@@ -35,7 +36,7 @@ const SKY = 0x8fd3ff;
 // ---------------------------------------------------------------- personnages
 const bernard = figure({ skin: 0xf3cba6, shirt: 0xffffff, pants: 0x4b4f5a, hair: 0x5a3820, style: 'short', tie: 0xd8262f, glasses: true, cheeks: true, shoes: 0x2b2b2b });
 const maire = figure({ skin: 0xf0c49a, shirt: 0x1f2a4a, pants: 0x1f2a4a, hair: 0xb9b9b9, style: 'short', tie: 0xd8262f, blazer: 0xffffff, shoes: 0x111111 });
-const mamie = figure({ skin: 0xf2cdb2, shirt: 0x8a5cd6, pants: 0x5a5f73, hair: 0xd7d7d7, style: 'bun', glasses: true, cheeks: true, shoes: 0x6a4a3a });
+const mamie = figure({ skin: 0xf2cdb2, shirt: 0x8a5cd6, pants: 0x5a5f73, hair: 0xc4c4cc, style: 'bun', glasses: true, cheeks: true, shoes: 0x6a4a3a });
 const leo = figure({ skin: 0xf3cba6, shirt: 0x2f8fe8, pants: 0xf2f2f2, hair: 0xf2cf4a, style: 'short', glasses: true, shoes: 0xffffff });
 const boulanger = figure({ skin: 0xf3cba6, shirt: 0xffffff, pants: 0xf4f4f4, hair: 0x3a2618, style: 'short', cheeks: true, shoes: 0x333333 });
 const gamin = figure({ skin: 0xc98d63, shirt: 0x37c45a, pants: 0x222222, hair: 0x1a1a1a, style: 'short', shoes: 0xff6a3d });
@@ -64,11 +65,10 @@ function mannequin(f, on) {
   f.root.traverse(m => {
     if (!m.isMesh) return;
     if (m.userData.orig === undefined) m.userData.orig = m.material;
-    if (on && m.material.type === 'MeshBasicMaterial' && !m.material.map) { m.visible = false; return; }
-    m.visible = true;
+    if (m.userData.hidByMan) { m.visible = true; m.userData.hidByMan = false; }
+    if (on && m.userData.orig.type === 'MeshBasicMaterial' && !m.userData.orig.map) { if (m.visible) { m.visible = false; m.userData.hidByMan = true; } return; }
     m.material = on ? MANNE : m.userData.orig;
   });
-  if (on) f.lenses && f.lenses.forEach(l => (l.visible = false));
 }
 const allFig = [bernard, maire, mamie, leo, boulanger, gamin, ...foule];
 
@@ -247,7 +247,7 @@ const place_ = newSet('place');
   mesh(new THREE.SphereGeometry(0.75, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), plastic(0xe3262f), 0, 3, 0, borne);
   [-1, 1].forEach(s => mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.6, 10), plastic(0xe3262f), s * 0.9, 2, 0, borne).rotation.z = Math.PI / 2);
   // panneau de la règle
-  const pan = new THREE.Group(); pan.position.set(-4, 0, 2); g.add(pan); sets.panneau = pan;
+  const pan = new THREE.Group(); pan.position.set(-10, 0, -11); pan.rotation.y = 0.25; g.add(pan); sets.panneau = pan;
   [-1, 1].forEach(s => mesh(rbox(0.4, 9, 0.4, 0.1), plastic(0x6b3e26), s * 3.2, 4.5, -0.3, pan));
   mesh(rbox(7.6, 7.4, 0.4, 0.2), plastic(0xe3262f), 0, 6, 0, pan);
   plane(canvasTex(600, 580, (c, w, h) => {
@@ -295,7 +295,7 @@ const fb = newSet('flashback');
   mesh(rbox(3.6, 0.4, 3.2, 0.1), plastic(0x8b5a36), 0, 2.8, 0, ch);
   mesh(rbox(3.6, 5.5, 0.4, 0.1), plastic(0x8b5a36), 0, 5.4, -1.5, ch);
   [[-1.5, -1.3], [1.5, -1.3], [-1.5, 1.3], [1.5, 1.3]].forEach(([x, z]) => mesh(rbox(0.35, 2.8, 0.35, 0.1), plastic(0x8b5a36), x, 1.4, z, ch));
-  sets.cordes = [4.0, 4.8, 5.6].map(y => { const c = mesh(new THREE.TorusGeometry(1.45, 0.16, 8, 30), plastic(0xd9b26b, { roughness: 0.9 }), 0, y, -0.3, g); c.rotation.x = Math.PI / 2; c.scale.set(1, 0.85, 1); return c; });
+  sets.cordes = [4.4, 5.3].map(y => { const c = mesh(new THREE.TorusGeometry(1.85, 0.16, 8, 30), plastic(0xd9b26b, { roughness: 0.9 }), 0, y, -0.3, g); c.rotation.x = Math.PI / 2; c.scale.set(1, 0.85, 1); return c; });
 }
 
 // ---------------------------------------------------------------- téléphone de Léo
@@ -383,7 +383,7 @@ S.s01_fige = (u, d, t) => {
   deamb.visible = true; deamb.position.set(3.5, 0, 2.6); deamb.rotation.y = -0.4;
   place(boulanger, -5, 0, -1, 0.3); boulanger.set({ armL: [-1.5, 0.2], armR: [-2.8, 0.2], face: 'open', brows: 'up' });
   const k = keys(u, [[0, 0], [d, 1]]);
-  cam([lerp(-6, 4, k), 7, lerp(20, 17, k)], [lerp(-2, 1.5, k), 4.5, 0], 40, 0, t);
+  cam([lerp(-2, 2.5, k), 8, lerp(23, 20, k)], [lerp(0, 1.5, k), 4.5, 0.5], 40, 0, t);
 };
 S.s02_boulanger = (u, d, t) => {
   day();
@@ -396,7 +396,7 @@ S.s02_boulanger = (u, d, t) => {
   baguette.rotation.set(0, 0.5, Math.PI / 2 + (u > 0.35 ? (u - 0.35) * 2 : 0));
   if (u > 0.35) baguette.position.y = 11.2 + Math.sin(Math.min(1, (u - 0.35) / 0.4) * Math.PI) * 1.5 - Math.max(0, u - 0.75) * 9;
   dom.fx.innerHTML = boomTxt('BONK', u - 0.35, 260, 6);
-  cam([-14.5, 8.6, 3.5], [-18, 7.8, -6], 36, u > 0.35 && u < 0.5 ? 0.15 : 0, t);
+  cam([-14, 9.2, 6], [-18, 8.6, -6], 36, u > 0.35 && u < 0.5 ? 0.15 : 0, t);
 };
 S.s03_maire = (u, d, t) => {
   day();
@@ -408,9 +408,10 @@ S.s03_maire = (u, d, t) => {
 };
 S.s04_chien = (u, d, t) => {
   day();
-  chien.visible = true; chien.position.set(10.5, 0, 2.5); chien.rotation.y = 0;
-  chien.userData.legs[3].rotation.x = -1.2; chien.userData.legs[3].rotation.z = 0;
-  cam([10, 4, 13], [11.5, 2.4, 2], 36, 0, t);
+  chien.visible = true; chien.position.set(16.3, 0, 2); chien.rotation.y = 0;
+  chien.userData.legs[1].rotation.x = -1.3;
+  chien.scale.setScalar(1.3);
+  cam([15.6, 4.4, 14], [15.4, 2.8, 2], 36, 0, t);
 };
 S.s05_pouf = (u, d, t) => {
   day();
@@ -427,7 +428,7 @@ S.s05_pouf = (u, d, t) => {
   }
   dom.fx.innerHTML += boomTxt('POUF', u - 0.55, 330, -8);
   poof(poofs[0], 0, 0, 2, (u - 0.5) / 0.8);
-  cam([0, 6.5, 12.5], [0, 5, 2], 38 + punch(u - 0.55, 8), u > 0.55 && u < 0.75 ? 0.12 : 0, t);
+  cam([0, 6.5, 18], [0, 4.5, 2], 38 + punch(u - 0.55, 8), u > 0.55 && u < 0.75 ? 0.12 : 0, t);
 };
 function vitrineBase() {
   lights({ hemiI: 0.6, keyI: 0.4, keyPos: [0, 30, 20], bg: 0x15151a, exp: 1.05 });
@@ -454,14 +455,14 @@ S.s07_regle = (u, d, t) => {
   if (u < tM - 0.1) {
     // gros plan sur le panneau
     const k = keys(u, [[0, 0], [tM, 1]]);
-    cam([-4, 6.2, lerp(12, 9.5, k)], [-4, 6, 2], 38, 0, t);
+    cam([-7.8, 6.2, lerp(2, 0, k)], [-10, 6, -11], 38, 0, t);
     place(maire, 0.5, 0, -1, -0.3); maire.set({ face: 'smile' });
   } else {
     place(maire, -2, 0, 4, 0);
     const tk = talk('MAIRE', t);
     maire.set({ armR: [-1.6, -0.1], armL: [0, 0.1], head: [0.05, 0, Math.sin(t * 3) * 0.05], face: 'flat', brows: 'angry', talk: tk, blink: blink(t) });
     const uu = u - tM;
-    cam([-2.6, 7.6, 12.5], [-2, 7.2, 4], 36 + punch(uu, 6), 0, t);
+    cam([-2.6, 7.6, 15], [-2, 6.8, 4], 36 + punch(uu, 6), 0, t);
   }
 };
 S.s08_essais = (u, d, t) => {
@@ -521,17 +522,17 @@ S.s11_chrono = (u, d, t) => {
     const a = t * 9;
     mouche.position.set(-1.3 + Math.cos(a) * 0.9, 7.2 + Math.sin(a * 1.3) * 0.4, 2 + 1.4 + Math.sin(a) * 0.4);
     bernard.eyes.forEach((e, i) => (e.position.x = (i ? 1 : -1) * 0.2));
-    cam([-1.3, 7.1, 7.5], [-1.3, 7.0, 2], 30, 0, t);
+    cam([-1.3, 7.1, 9], [-1.3, 6.8, 2], 32, 0, t);
   } else if (pig) {
     pigeon.visible = true; bernard.head.add(pigeon); pigeon.scale.setScalar(0.8);
     const land = clamp((u - ls[4] + 0.1) / 0.4);
     pigeon.position.set(0, 2.1 + (1 - land) * 4, (1 - land) * 2); pigeon.rotation.set(0, Math.sin(t * 2) * 0.5, 0);
     pigeon.userData['w-1'].rotation.z = land < 1 ? Math.sin(t * 40) : 0; pigeon.userData.w1.rotation.z = land < 1 ? -Math.sin(t * 40) : 0;
-    if (u < ls[6]) cam([-1.3, 8.2, 9], [-1.3, 7.6, 2], 32, 0, t);
-    else cam([0, 7.5, 15], [0, 5.5, 2], 36, 0, t);
+    if (u < ls[6]) cam([-1.3, 8.4, 12], [-1.3, 7.6, 2], 34, 0, t);
+    else cam([0.2, 7, 21], [0.2, 4.8, 2], 38, 0, t);
   } else {
     const k = (u % 3) / 3;
-    cam([lerp(-1, 1, k), 7, 15 - (u < ls[1] ? 0 : 3)], [0, 5.5, 2], 36, 0, t);
+    cam([lerp(-1, 1, k), 7, 22 - (u < ls[1] ? 0 : 2)], [0.2, 4.8, 2], 38, 0, t);
   }
 };
 S.s12_telephone = (u, d, t) => {
@@ -541,7 +542,7 @@ S.s12_telephone = (u, d, t) => {
   timer(172 + Math.min(u, 2) * 0.5, 'red');
   if (u < t2 + 0.8) {
     const mode = u < 2.2 ? 'tuto' : 'banane';
-    phone.closeup({ mode, t: u, glitch: u > 2.1 && u < 2.5 }, 3.0, -0.05, 0xf3cba6);
+    phone.closeup({ mode, t: u, glitch: u > 2.1 && u < 2.5 }, 3.4, -0.15, 0xf3cba6);
     phone.hero.rotation.z = Math.sin(u * 1.5) * 0.04;
     place(leo, 0, 0, -2, 0); leo.set({ face: 'smile' });
     cam([0, 7, 6], [0, 7, -2], 40, u > 2.1 && u < 2.5 ? 0.04 : 0, t);
@@ -564,13 +565,13 @@ S.s13_danse = (u, d, t) => {
     if (u < tb) danse(boulanger, t, 0, 1.3); else { mannequin(boulanger, true); boulanger.set({ armL: [-2.4, 0.5], armR: [-0.6, 0.6], legs: [0.3, -0.3], face: 'flat' }); }
     poof(poofs[0], 0, 0, 0, (u - tb + 0.05) / 0.8);
     dom.fx.innerHTML = boomTxt('POUF', u - tb, 300, -6);
-    cam([0, 7.5, 13], [0, 6.5, 0], 38, u > tb && u < tb + 0.2 ? 0.12 : 0, t);
+    cam([0, 7.5, 18], [0, 5.2, 0], 38, u > tb && u < tb + 0.2 ? 0.12 : 0, t);
   } else {
     place(maire, 0, 0, 0, 0);
     if (u < tm) danse(maire, t, 1, 1.3); else { mannequin(maire, true); maire.set({ armL: [-2.6, 0.4], armR: [-0.8, 0.8], legs: [-0.3, 0.3], face: 'flat' }); }
     poof(poofs[1], 0, 0, 0, (u - tm + 0.05) / 0.8);
     dom.fx.innerHTML = boomTxt('POUF', u - tm, 300, 6);
-    cam([1, 7, 12], [0, 6.2, 0], 38, u > tm && u < tm + 0.2 ? 0.12 : 0, t);
+    cam([1, 7, 17], [0, 5.2, 0], 38, u > tm && u < tm + 0.2 ? 0.12 : 0, t);
   }
 };
 S.s14_genoux = (u, d, t) => {
@@ -584,7 +585,7 @@ S.s14_genoux = (u, d, t) => {
     duo(t, { tremble: 1, knees: kn });
     bernard.set({ armR: [-0.25, 0.55], legs: [kn, kn], lean: [-kn * 0.5, Math.sin(t * 40) * 0.02], bob: kn * 0.4, face: 'flat', brows: 'worried', blink: false });
     dom.fx.innerHTML = `<div class="drop" style="left:250px;top:${330 + (u * 60) % 60}px">💦</div><div class="drop" style="left:430px;top:${350 + (u * 50) % 50}px">💦</div>`;
-    cam([-1.3, 4.5, 10], [-1.3, 3.5, 2], 36, 0.02, t);
+    cam([0, 5.5, 19], [0.2, 4.2, 2], 38, 0.02, t);
   } else {
     // flash-back : 30 jours attaché à une chaise (sépia)
     lights({ hemiI: 1.1, keyI: 1.6, bg: 0xe0c79c });
@@ -612,7 +613,7 @@ S.s15_leo = (u, d, t) => {
   }
   poof(poofs[0], 0, 0, 0, (u - tp + 0.05) / 0.8);
   dom.fx.innerHTML = boomTxt('POUF', u - tp, 300, -6);
-  cam([0.5, 7.4, 12], [0, 6.4, 0], 38, u > tp && u < tp + 0.2 ? 0.12 : 0, t);
+  cam([0.5, 7, 17], [0, 5.3, 0], 38, u > tp && u < tp + 0.2 ? 0.12 : 0, t);
 };
 S.s16_fin = (u, d, t) => {
   day();
@@ -622,7 +623,7 @@ S.s16_fin = (u, d, t) => {
   foulePlaza(t, { manne: () => true });
   foule.forEach(f => f.set({ armL: [-2.2, 0.5], armR: [-0.5, 0.6], legs: [0.3, -0.3], face: 'flat' }));
   place(maire, -6.5, 0, -1, 0.4); mannequin(maire, true); maire.set({ armL: [-2.6, 0.4], armR: [-0.8, 0.8], face: 'flat' });
-  place(bernard, -1.3, 0, 2, 0.35); place(mamie, 1.7, 0, 2, -0.35);
+  place(bernard, -1.3, 0, 2, 0.2); place(mamie, 1.7, 0, 2, -0.1);
   const libre = u > 1.0;
   mannequin(mamie, !libre);
   deamb.visible = true; deamb.position.set(1.9, 0, 4.2); deamb.rotation.y = -0.35;
@@ -630,9 +631,9 @@ S.s16_fin = (u, d, t) => {
   bernard.set({ armR: [-0.25, 0.55], face: u > tB ? 'smile' : 'smile', big: u > 0.3, brows: 'up', talk: talk('NARR', t), blink: blink(t) });
   mamie.set({ armL: [-0.25, 0.5], armR: [-0.6, 0.1], head: [0, -0.35, 0], face: libre ? 'smile' : 'flat', brows: u > tM ? 'worried' : 'up', talk: talk('MAMIE', t), blink: blink(t, 1) });
   if (u > 0.9 && u < 2.2) dom.fx.innerHTML = ['✨', '⭐', '✨', '⭐'].map((e, i) => `<div class="drop" style="left:${400 + Math.cos(i * 1.6 + u * 4) * 110}px;top:${420 + Math.sin(i * 1.6 + u * 4) * 70}px">${e}</div>`).join('');
-  if (u < tM - 0.2) cam([0, 7.5, 16], [0.2, 5.5, 2], 36 + punch(u, 6), 0, t);
-  else if (u < tB - 0.1) cam([2.8, 7.2, 9], [1.7, 7.0, 2], 32, 0, t);
-  else cam([-0.4, 7.6, 11], [-0.5, 6.6, 2], 34 + punch(u - tB, 6), 0, t);
+  if (u < tM - 0.2) cam([0, 7.5, 21], [0.2, 4.8, 2], 38 + punch(u, 6), 0, t);
+  else if (u < tB - 0.1) cam([1.2, 7.4, 12.5], [1.4, 6.6, 2], 34, 0, t);
+  else cam([-1.2, 7.4, 13], [-1.2, 6.4, 2], 34 + punch(u - tB, 6), 0, t);
 };
 S.s17_312 = (u, d, t) => {
   day();
@@ -653,7 +654,7 @@ S.s17_312 = (u, d, t) => {
   if (repasse) {
     dom.title.innerHTML = `<div class="big" style="top:150px;color:#ff3b3b;transform:scale(${backOut((u - 3.6) / 0.3)})">LA MUSIQUE REPASSE…</div>`;
     sets.cones.forEach(c => c.scale.setScalar(1 + Math.max(0, Math.sin(t * 16)) * 0.08));
-    cam([0, 8.2, 18], [0.2, 6.5, 8], 34 + punch(u - 3.6, 8), 0.03, t);
+    cam([0, 8, 25], [0.2, 5.2, 8], 36 + punch(u - 3.6, 8), 0.03, t);
   } else cam([0, lerp(30, 14, k), lerp(40, 28, k)], [0, 3, -4], 42, 0, t);
   const fade = clamp((u - (d - 0.6)) / 0.5);
   dom.flash.style.background = '#000'; dom.flash.style.opacity = fade;
