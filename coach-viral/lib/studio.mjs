@@ -4,7 +4,7 @@ import * as z from "zod/v4";
 import { mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { randomBytes } from "node:crypto";
+import { randomBytes, createHash } from "node:crypto";
 import { ask, CoachError } from "./coach.mjs";
 import { run, mediaDuration, renderVideo } from "./render.mjs";
 import { synthesize } from "./voice.mjs";
@@ -211,6 +211,17 @@ export async function sceneImage(prompt, out, env = process.env) {
 /* ---------- Fabrication complète ---------- */
 
 /* version : NewVersion ; options : { moteur, voix, langue, echantillon, images: {index: chemin}, musique } */
+/* Cache facultatif (options.cache = dossier) : quand on fabrique plusieurs variantes de la même vidéo,
+   les images et les voix identiques ne sont produites qu'une fois. Sans cache : production directe dans `fallback`. */
+async function cached(dir, kind, parts, ext, make, fallback) {
+  if (!dir) return make(fallback);
+  const key = createHash("sha256").update(JSON.stringify([kind, ...parts])).digest("hex").slice(0, 32);
+  const file = path.join(dir, kind + "-" + key + ext);
+  if (await stat(file).then(() => true, () => false)) return file;
+  const made = await make(file);
+  return made || null;
+}
+
 export async function produce(version, options, outDir, onStep = () => {}) {
   const id = newId();
   const work = path.join(DATA, "travail", id);
@@ -221,11 +232,13 @@ export async function produce(version, options, outDir, onStep = () => {}) {
     for (let i = 0; i < version.scenes.length; i++) {
       const s = version.scenes[i];
       onStep(`Image ${i + 1}/${version.scenes.length}`);
-      const image = options.images?.[i] || (await sceneImage(s.prompt_image, path.join(work, `scene${i}.jpg`)));
+      const image = options.images?.[i] || (await cached(options.cache, "img", [s.prompt_image], ".jpg",
+        (dest) => sceneImage(s.prompt_image, dest), path.join(work, `scene${i}.jpg`)));
       onStep(`Voix ${i + 1}/${version.scenes.length}`);
       let voixFichier = null;
       if (s.voix && options.moteur !== "aucune") {
-        voixFichier = (await synthesize(s.voix, path.join(work, `voix${i}.wav`), options, options.env || process.env)).fichier;
+        voixFichier = await cached(options.cache, "voix", [options.moteur, options.voix, options.langue, options.vitesse, s.voix], ".wav",
+          async (dest) => (await synthesize(s.voix, dest, options, options.env || process.env)).fichier, path.join(work, `voix${i}.wav`));
       }
       scenes.push({ haut: s.haut, bas: s.bas, image, voixFichier, duree: s.duree });
     }

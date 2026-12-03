@@ -29,6 +29,15 @@ const STYLE = {
   citation: { couleur: "#FFFFFF", taille: 54, zoom: "in", style_image: "3D" },
   face_camera: { taille: 100, couleur_texte: "#FFFFFF", couleur_mot_actif: "#FFD400", couleur_contour: "#000000", epaisseur_contour: 8, position_sous_titres: 0.62, mots_par_groupe: 2, majuscules: false, titre_couleur_texte: "#FFFFFF", titre_couleur_boite: "#000000", titre_couleur_bordure: "#F28C28", titre_position: 0.14 }
 };
+const VAR = (i) => ({ nom: "Variante " + i, type_accroche: "question", accroche: { haut: "Accroche " + i, bas: "", voix: "Accroche " + i + "." },
+  mise_en_scene: { zoom: "in", couleur_texte: "#FFD400", taille_texte: 58, ordre_scenes: [1] }, legende: "L" + i, hashtags: ["capoeira"] });
+const VARIANTES = { variantes: [VAR(0), VAR(1), VAR(2)] };
+const PANEL = { resultats: [0, 1, 2].map((i) => ({ index: i, retention_2s: 40 + i * 15, note: 5 + i, points_forts: "clair", risques: "lent" })),
+  spectateurs: Array.from({ length: 30 }, (_, i) => ({ profil: "Spectateur " + i, variante_preferee: i % 3, reaction: "Ok." })), synthese: "La variante 2 gagne." };
+const SEO = { mots_cles: [{ mot: "capoeira débutant", intention: "apprendre", volume: "inconnu", concurrence: "moyenne" }],
+  youtube: { titre: "Capoeira débutant", description: "Desc", tags: ["capoeira"] },
+  page_web: { titre: "Capoeira débutant", meta_description: "Meta", titres_h2: ["La ginga"], questions_faq: ["Par où commencer ?"] },
+  hashtags: { tiktok: ["capoeira"], instagram: ["capoeira"], youtube: ["shorts"] }, conseils: ["Faire une page"], sources: [] };
 const calls = [];
 const THEMES = { themes: [{ theme: "Défi ginga 7 jours", pourquoi_maintenant: "Vidéos du défi en hausse cette semaine", accroches: ["J'ai fait la ginga 7 jours de suite", "b", "c"], format: "défi", potentiel: 81, concurrence: "faible", sources: ["https://exemple.fr/a"] }] };
 const client = { beta: { messages: {
@@ -36,7 +45,8 @@ const client = { beta: { messages: {
  async parse(p) {
   calls.push(p);
   const t = JSON.stringify(p.messages[0].content);
-  const out = /reference screenshots/.test(t) ? STYLE : /short-video themes/.test(t) ? THEMES : VERSION;
+  const out = /reference screenshots/.test(t) ? STYLE : /short-video themes/.test(t) ? THEMES
+    : /variants of THE SAME video/.test(t) ? VARIANTES : /Simulate a panel/.test(t) ? PANEL : /search-optimisation pack/.test(t) ? SEO : VERSION;
   return { stop_reason: "end_turn", parsed_output: out };
 } } } };
 
@@ -80,10 +90,26 @@ try {
   assert.equal(await page.locator("a[download='voix-off.mp3']").count(), 1);
   await shot("7-studio-video");
 
+  /* Variantes d'accroche + panel de spectateurs virtuels, puis fabrication */
+  await page.click("#btn-var");
+  await page.click("#var-go");
+  await page.waitForSelector(".var-ok");
+  assert.equal(await page.locator(".var-ok").count(), 3);
+  assert.match(await page.textContent("#var-res"), /#1 Variante 2/);
+  assert.match(await page.textContent("#var-res"), /Les 30 spectateurs virtuels/);
+  await shot("10-variantes");
+  await page.click("#var-fab");
+  await page.waitForFunction(() => document.querySelectorAll("#var-out video.result").length === 3, null, { timeout: 180_000 });
+
+  /* Référencement */
+  await page.click("#btn-seo");
+  await page.waitForSelector(".seo-copy");
+  assert.match(await page.textContent("#r-fab"), /Meta description/);
+
   /* Galerie « Mes vidéos » : la vidéo y est, et se lit */
   await page.click("#mes-videos summary");
   await page.waitForSelector("#mv-list .mv-voir");
-  assert.match(await page.textContent("#mv-nb"), /\(1\)/);
+  assert.match(await page.textContent("#mv-nb"), /\(2\)/);
   await page.click("#mv-list .mv-voir");
   await page.waitForSelector("#mv-list video.result");
 

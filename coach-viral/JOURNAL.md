@@ -15,6 +15,22 @@ Les entrées les plus récentes sont en haut.
 
 ---
 
+## 2026-12-03 — Claude Code (cloud)
+
+**Fait**
+- Variantes (`lib/variantes.mjs`, Studio > « Tester plusieurs accroches ») : jusqu'à 30 versions de la même vidéo,
+  accroche et mise en scène différentes ; images et voix communes produites une seule fois (cache dans `produce`).
+- Panel de 30 spectateurs virtuels : **simulation par l'IA** des réactions (rétention à 2 s, note, avis), classement des variantes.
+- Référencement Google / YouTube : mots-clés (recherche web + YouTube), titre et description YouTube, page web (title, meta, sections, FAQ), hashtags.
+
+**Refusé, volontairement**
+- « Téléphones virtuels / bots indétectables » qui regardent ou manipulent les plateformes : interdit par TikTok, YouTube, Instagram et Google
+  (faux trafic, contournement de détection). Remplacé par le panel simulé ci-dessus, qui ne touche à aucune plateforme.
+
+**Vérifié** : 46 tests, parcours navigateur (variantes → panel → 3 vidéos fabriquées → référencement → galerie).
+
+---
+
 ## 2026-11-26 — Claude Code (cloud)
 
 **Fait**

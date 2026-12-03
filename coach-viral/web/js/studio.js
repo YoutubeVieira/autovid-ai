@@ -166,6 +166,7 @@
         <div><label for="st-voix">Voix</label><select id="st-voix"></select></div></div>
         <label class="drop small" for="st-musique"><span id="st-mus-nom">🎵 Musique de fond libre de droits (facultatif) — ambiance conseillée : ${esc(v.ambiance_musique)}</span><input type="file" id="st-musique" accept="audio/*"></label>
         <button class="primary" id="btn-fab">🎬 Fabriquer la vidéo</button>
+        <div class="actions"><button class="secondary" id="btn-var">🎲 Tester plusieurs accroches</button><button class="secondary" id="btn-seo">🔎 Référencement Google / YouTube</button></div>
       </section><div id="r-fab"></div>`;
     bindVoicePickers(s, "st-moteur", "st-voix");
     document.querySelectorAll("input[data-scene]").forEach((inp) => (inp.onchange = async () => {
@@ -182,6 +183,8 @@
       try { st.musique = (await UI.upload(f)).id; $("st-mus-nom").textContent = "🎵 " + f.name + " ✓"; } catch (err) { $("st-mus-nom").textContent = err.message; }
     };
     $("btn-fab").onclick = () => fabricate(s);
+    $("btn-var").onclick = () => variantsForm(s);
+    $("btn-seo").onclick = () => seoPack();
   }
 
   async function fabricate(s) {
@@ -257,9 +260,104 @@
       <div class="actions"><a class="secondary" href="${c.url}" download="clip-${i + 1}.mp4">⬇️ Télécharger</a></div></section>`).join("");
   }
 
+  /* ---------------- Variantes d'accroche + panel de spectateurs virtuels ---------------- */
+
+  /* Lit les textes modifiés à la main dans l'éditeur de scènes. */
+  function currentVersion() {
+    const v = JSON.parse(JSON.stringify(st.version));
+    v.scenes.forEach((sc, i) => { if ($("sc-h-" + i)) { sc.haut = $("sc-h-" + i).value; sc.bas = $("sc-b-" + i).value; sc.voix = $("sc-v-" + i).value; } });
+    return v;
+  }
+
+  function variantsForm(s) {
+    const box = $("r-fab");
+    box.innerHTML = `<section class="card"><h2>🎲 Même vidéo, accroches différentes</h2>
+      <p class="note">Le coach écrit plusieurs accroches et mises en scène pour la même vidéo. Un panel de 30 spectateurs virtuels (simulés par l'IA, aucune vue réelle) les compare avant que vous publiiez.</p>
+      <div class="row"><div><label for="var-n">Nombre de variantes</label><select id="var-n"><option>5</option><option selected>10</option><option>20</option><option>30</option></select></div>
+      <div><label for="var-public">Public visé <small>(facultatif)</small></label><input type="text" id="var-public" placeholder="ex. adultes débutants"></div></div>
+      <button class="primary" id="var-go">Générer et faire tester</button></section><div id="var-res"></div>`;
+    $("var-go").onclick = async () => {
+      const b = $("var-go"), res = $("var-res");
+      b.disabled = true;
+      res.innerHTML = UI.loading("Le coach écrit les accroches, puis le panel les teste…");
+      try {
+        st.var = await UI.api("studio/variantes", { version: currentVersion(), nombre: $("var-n").value, public: $("var-public").value });
+        renderVariants(s);
+      } catch (e) { res.innerHTML = `<div class="card err">${esc(e.message)}</div>`; }
+      finally { b.disabled = false; }
+    };
+  }
+
+  function renderVariants(s) {
+    const d = st.var, byIdx = Object.fromEntries(d.panel.resultats.map((r) => [r.index, r]));
+    const top = new Set(d.classement.slice(0, 5));
+    $("var-res").innerHTML = `<section class="card"><h2>Résultat du panel</h2><p>${esc(d.panel.synthese)}</p>
+      <p class="note">Estimations d'une simulation : à confirmer avec vos vraies statistiques.</p>
+      ${d.classement.map((i, rang) => {
+        const v = d.variantes[i], r = byIdx[i] || { retention_2s: 0, note: 0, points_forts: "", risques: "" };
+        return `<div class="theme"><label class="theme-top" style="font-weight:400"><span><input type="checkbox" class="var-ok" value="${i}"${top.has(i) ? " checked" : ""}>
+          <strong>#${rang + 1} ${esc(v.nom)}</strong> <span class="tag">${esc(v.type_accroche)}</span></span>
+          <strong class="n-${UI.level(r.note, 10)}">${Math.round(r.retention_2s)} %</strong></label>
+          <div class="pre">« ${esc(v.accroche.haut)} »${v.accroche.voix ? `<br><span class="note">🎙️ ${esc(v.accroche.voix)}</span>` : ""}</div>
+          <p class="note">Note ${Math.round(r.note)}/10 · ✅ ${esc(r.points_forts)} · ⚠️ ${esc(r.risques)}</p></div>`;
+      }).join("")}
+      <details><summary><strong>Les ${d.panel.spectateurs.length} spectateurs virtuels</strong></summary><ul class="clean">
+        ${d.panel.spectateurs.map((p) => `<li><strong>${esc(p.profil)}</strong> → variante ${esc(d.variantes[p.variante_preferee]?.nom || "?")} : « ${esc(p.reaction)} »</li>`).join("")}</ul></details>
+      <button class="primary" id="var-fab">🎬 Fabriquer les variantes cochées</button>
+      <p class="note">Conseil : publiez les meilleures à quelques jours d'écart plutôt que toutes d'un coup ; les plateformes pénalisent les publications en double.</p></section>
+      <div id="var-out"></div>`;
+    $("var-fab").onclick = async () => {
+      const chosen = [...document.querySelectorAll(".var-ok:checked")].map((x) => d.variantes[+x.value]);
+      if (!chosen.length) return UI.toast("Cochez au moins une variante.");
+      const b = $("var-fab"), out = $("var-out");
+      b.disabled = true;
+      try {
+        const job = await UI.api("studio/fabriquer-variantes", {
+          version: currentVersion(), variantes: chosen, moteur: $("st-moteur").value, voix: $("st-voix").value, images: st.sceneImages, musique: st.musique || null
+        });
+        const r = await UI.waitJob(job.travail, (etape) => (out.innerHTML = UI.loading(etape || "…")));
+        const items = await Promise.all(r.variantes.map(async (v) => ({ ...v, url: await UI.fileUrl(v.video) })));
+        out.innerHTML = items.map((v, i) => `<section class="card"><h2>${esc(v.nom)}</h2><p class="pre">« ${esc(v.accroche)} »</p>
+          <video class="result" src="${v.url}" controls playsinline preload="metadata"></video>
+          <div class="actions"><a class="secondary" href="${v.url}" download="variante-${i + 1}.mp4">⬇️ Télécharger</a></div>
+          <div class="pre">${esc(v.legende)}\n\n${esc((v.hashtags || []).map((h) => (h[0] === "#" ? h : "#" + h)).join(" "))}</div></section>`).join("");
+        myVideos(true);
+      } catch (e) { out.innerHTML = `<div class="card err">${esc(e.message)}</div>`; }
+      finally { b.disabled = false; }
+    };
+  }
+
+  /* ---------------- Référencement Google / YouTube ---------------- */
+
+  async function seoPack() {
+    const box = $("r-fab");
+    box.innerHTML = UI.loading("Recherche des mots-clés et des vidéos qui se classent (30 à 60 s)…");
+    try {
+      const d = await UI.api("studio/referencement", { version: currentVersion() });
+      const tags = (a) => esc(a.map((h) => (h[0] === "#" ? h : "#" + h)).join(" "));
+      const copy = (txt) => `<button class="secondary seo-copy" data-t="${esc(txt)}">Copier</button>`;
+      box.innerHTML = `<section class="card"><h2>🔎 Mots-clés</h2>
+        <table class="script"><tbody>${d.mots_cles.map((k) => `<tr><td>${esc(k.mot)}</td><td>${esc(k.intention)}<div class="vis">volume ${esc(k.volume)} · concurrence ${esc(k.concurrence)}</div></td></tr>`).join("")}</tbody></table>
+        <p class="note">Signaux utilisés : ${d.signaux.web ? "recherche web" : "pas de recherche web"}, ${d.signaux.youtube} vidéos YouTube.${d.signaux.youtube ? "" : " (Ajoutez une clé YOUTUBE_API_KEY pour plus de précision.)"}</p></section>
+        <section class="card"><h2>▶️ YouTube</h2><h3>Titre</h3><div class="pre">${esc(d.youtube.titre)}</div>${copy(d.youtube.titre)}
+        <h3>Description</h3><div class="pre">${esc(d.youtube.description)}</div>${copy(d.youtube.description)}
+        <h3>Tags</h3><p class="hashtags">${esc(d.youtube.tags.join(", "))}</p></section>
+        <section class="card"><h2>🌐 Page web pour Google</h2><p class="note">Une page de votre site qui contient la vidéo et répond aux questions des internautes : c'est ce qui permet d'apparaître sur Google.</p>
+        <h3>Titre (balise title)</h3><div class="pre">${esc(d.page_web.titre)}</div>${copy(d.page_web.titre)}
+        <h3>Meta description</h3><div class="pre">${esc(d.page_web.meta_description)}</div>${copy(d.page_web.meta_description)}
+        <h3>Sections</h3><ul class="clean">${d.page_web.titres_h2.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
+        <h3>Questions fréquentes</h3><ul class="clean">${d.page_web.questions_faq.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></section>
+        <section class="card"><h2>#️⃣ Hashtags</h2><p><strong>TikTok</strong> <span class="hashtags">${tags(d.hashtags.tiktok)}</span></p>
+        <p><strong>Instagram</strong> <span class="hashtags">${tags(d.hashtags.instagram)}</span></p><p><strong>YouTube</strong> <span class="hashtags">${tags(d.hashtags.youtube)}</span></p>
+        <h3>Conseils</h3><ul class="clean">${d.conseils.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+        ${d.sources.length ? `<p class="note">${d.sources.slice(0, 5).map((u, k) => /^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">source ${k + 1}</a>` : "").join(" · ")}</p>` : ""}</section>`;
+      box.querySelectorAll(".seo-copy").forEach((b) => (b.onclick = () => UI.copy(b.dataset.t)));
+    } catch (e) { box.innerHTML = `<div class="card err">${esc(e.message)}</div>`; }
+  }
+
   /* ---------------- Mes vidéos ---------------- */
 
-  const TYPES = { citation: "Citation", face_camera: "Face caméra", clips: "Clips" };
+  const TYPES = { citation: "Citation", face_camera: "Face caméra", clips: "Clips", variantes: "Variantes" };
   async function myVideos(countOnly) {
     const list = $("mv-list"), nb = $("mv-nb");
     if (!list) return;

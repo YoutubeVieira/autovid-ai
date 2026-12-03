@@ -17,6 +17,7 @@ import { QUOTAS } from "./lib/billing.mjs";
 import { Radar } from "./lib/radar.mjs";
 import { GeminiClient } from "./lib/gemini.mjs";
 import { Gallery } from "./lib/gallery.mjs";
+import * as variantes from "./lib/variantes.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const WEB = path.join(here, "web");
@@ -420,6 +421,45 @@ export function createServer({ client, accessCode = process.env.CODE_ACCES || ""
       const imgs = images(b.images);
       if (!imgs.length) return send(res, 400, { erreur: "Ajoutez au moins une image de référence." });
       return send(res, 200, await studio.styleFromImage(client, { images: imgs, langue: lang(b.langue) }));
+    }
+
+    /* Variantes d'une même vidéo + panel de spectateurs virtuels (simulation IA). */
+    if (p === "/api/studio/variantes") {
+      const parsed = NewVersion.safeParse(b.version);
+      if (!parsed.success || parsed.data.scenes.length < 1) return send(res, 400, { erreur: "Version de vidéo invalide." });
+      quota(user, "analyse");
+      quota(user, "analyse");
+      const langue = lang(b.langue);
+      const v = await variantes.variants(client, { version: parsed.data, nombre: b.nombre, langue });
+      const pan = await variantes.panel(client, { version: parsed.data, variantes: v.variantes, taille: b.panel || 30, public: str(b.public, 200), langue });
+      return send(res, 200, { variantes: v.variantes, panel: pan, classement: variantes.ranking(pan) });
+    }
+
+    if (p === "/api/studio/fabriquer-variantes") {
+      const parsed = NewVersion.safeParse(b.version);
+      const choix = Array.isArray(b.variantes) ? b.variantes.slice(0, variantes.MAX_VARIANTES) : [];
+      const chosen = choix.map((x) => variantes.VariantesSchema.shape.variantes.element.safeParse(x)).filter((r) => r.success).map((r) => r.data);
+      if (!parsed.success || !chosen.length) return send(res, 400, { erreur: "Choisissez au moins une variante." });
+      for (let i = 0; i < chosen.length; i++) quota(user, "video");
+      const imgs = {};
+      for (const [k, v] of Object.entries(b.images || {})) if (v) imgs[k] = await uploadPath(user, v);
+      const musique = b.musique ? await uploadPath(user, b.musique) : null;
+      const opts = {
+        moteur: str(b.moteur, 20) || "kokoro", voix: str(b.voix, 60), langue: lang(b.langue), images: imgs, musique,
+        echantillon: (await hasSample(user)) ? sampleOf(user) : null, style: {}, env
+      };
+      const job = jobs.add(user.id, (step) => variantes.produceVariants(parsed.data, chosen, opts, dirs.out, step),
+        { type: "variantes", titre: parsed.data.titre + " (" + chosen.length + " variantes)" });
+      return send(res, 202, { travail: job.id });
+    }
+
+    /* Référencement Google / YouTube (recherche web + YouTube, conseils légitimes uniquement). */
+    if (p === "/api/studio/referencement") {
+      quota(user, "analyse");
+      const parsed = b.version ? NewVersion.safeParse(b.version) : null;
+      return send(res, 200, await variantes.seo(client, {
+        sujet: str(b.sujet, 300), version: parsed?.success ? parsed.data : null, langue: lang(b.langue), youtubeKey: env.YOUTUBE_API_KEY
+      }));
     }
 
     if (p === "/api/studio/fabriquer") {
