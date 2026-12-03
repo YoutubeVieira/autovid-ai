@@ -411,7 +411,7 @@ S.s04_chien = (u, d, t) => {
   chien.visible = true; chien.position.set(16.3, 0, 2); chien.rotation.y = 0;
   chien.userData.legs[1].rotation.x = -1.3;
   chien.scale.setScalar(1.3);
-  cam([15.6, 4.4, 14], [15.4, 2.8, 2], 36, 0, t);
+  cam([16.6, 4.4, 15.5], [16.4, 2.8, 2], 36, 0, t);
 };
 S.s05_pouf = (u, d, t) => {
   day();
