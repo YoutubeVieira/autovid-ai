@@ -5,6 +5,7 @@ Commandes :
   plan    --minutes 10|20|30 --focus balance|strength|mobility --out sessions/x.json
   check   sessions/x.json              timeline, durée totale, avertissements
   still   sessions/x.json --at 12.5    image de contrôle (coach + habillage)
+  verifier sessions/x.json             marges, chevauchements, tailles, contraste (WCAG)
   render  sessions/x.json [--preview] [--alpha] [--until S]
           → out/<slug>/<slug>.mp4, youtube/, capcut/
 
@@ -117,8 +118,18 @@ def fmt_ts(t, srt=False):
 class Element:
     """Image RGBA (float32, alpha non prémultiplié) + position du coin haut-gauche."""
 
-    def __init__(self, arr, x, y):
+    def __init__(self, arr, x, y, meta=None):
         self.arr, self.x, self.y = arr, int(round(x)), int(round(y))
+        # meta : {"texte", "taille", "couleur", "fond", "pad"} pour la vérification de placement et de contraste.
+        self.meta = meta
+
+
+def glisse(e, a, dx=0, dy=40, entree=True):
+    """Le texte arrive en glissant pendant son fondu d'entrée (dy px vers le haut, dx vers la gauche) ;
+    il sort en fondu sur place (entree=False)."""
+    if not entree:
+        return e
+    return Element(e.arr, e.x + (1 - a) * dx, e.y + (1 - a) * dy, e.meta)
 
 
 _cache = {}
@@ -232,7 +243,97 @@ def arrow_element(brand, W, H, spec):
         _cache[key] = np.asarray(img, np.float32) / 255.0
     arr = _cache[key]
     h, w = arr.shape[:2]
-    return Element(arr, spec["x"] * W - w / 2, spec["y"] * H - h / 2)
+    return Element(arr, spec["x"] * W - w / 2, spec["y"] * H - h / 2, {"fleche": True})  # sur le coach, voulu
+
+
+def pastel(brand, nom):
+    return hex_rgb(brand.cfg.get("pastels", {}).get(nom, "#CDEBD9"))
+
+
+def ombre_douce(img, decalage=10, flou=22, opacite=0.45):
+    """Ajoute une petite ombre floue derrière une image RGBA (comme l'effet « Ombre » de Canva)."""
+    m = 2 * flou + decalage
+    fond = Image.new("RGBA", (img.width + 2 * m, img.height + 2 * m), (0, 0, 0, 0))
+    a = img.split()[3].point(lambda v: int(v * opacite))
+    ombre = Image.new("RGBA", img.size, (20, 30, 40, 255))
+    ombre.putalpha(a)
+    fond.alpha_composite(ombre, (m + decalage, m + decalage))
+    fond = fond.filter(ImageFilter.GaussianBlur(flou))
+    fond.alpha_composite(img, (m, m))
+    return fond, m
+
+
+def chiffre_element(brand, texte, cx, y, couleur):
+    """Gros chiffre style affiche (« 1 IN 4 », « 23% ») : pastel, contour olive fin, ombre douce."""
+    key = ("chiffre", texte, couleur)
+    if key not in _cache:
+        taille = 150
+        while taille > 90 and brand.font("title", taille).getlength(texte) > brand.layout["column_width"] + 60:
+            taille -= 6  # un chiffre long (« −23% falls ») rétrécit pour rester dans la colonne de texte
+        font = brand.font("title", taille)
+        w = int(font.getlength(texte)) + 40
+        w += 16
+        img = Image.new("RGBA", (w, int(taille * 1.4)), (*couleur, 0))
+        ImageDraw.Draw(img).text((20, 10), texte, font=font, fill=(*couleur, 255), stroke_width=8,
+                                 stroke_fill=(*brand.c["olive_fonce"], 255))
+        img, m = ombre_douce(img, 12, 18, 0.5)
+        _cache[key] = (np.asarray(img, np.float32) / 255.0, m)
+    arr, m = _cache[key]
+    w = arr.shape[1] - 2 * m
+    M = brand.layout["safe_margin"]
+    x = min(max(cx - w / 2, M), brand.W - M - w)  # reste dans la marge de sécurité
+    return Element(arr, x - m, y - m, {"texte": texte, "taille": 150, "couleur": couleur,
+                                       "fond_fixe": brand.c["olive_fonce"], "pad": m})
+
+
+def encart_element(brand, texte, source, position, couleur):
+    """Encart de donnée temporaire : carte pastel arrondie, texte olive, source en petit, ombre douce."""
+    key = ("encart", texte, source, couleur)
+    if key not in _cache:
+        f1, f2 = brand.font("instruction", 38), brand.font("instruction", 26)
+        lignes, maxw = [], 620
+        for mot in texte.split():
+            if lignes and f1.getlength(lignes[-1] + " " + mot) <= maxw:
+                lignes[-1] += " " + mot
+            else:
+                lignes.append(mot)
+        lh = 50
+        w = int(max([f1.getlength(l) for l in lignes] + [f2.getlength(source)])) + 64
+        h = lh * len(lignes) + (44 if source else 0) + 48
+        img = Image.new("RGBA", (w, h), (*couleur, 0))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle((0, 0, w - 1, h - 1), radius=26, fill=(*couleur, 242))
+        for i, l in enumerate(lignes):
+            d.text((32, 24 + i * lh), l, font=f1, fill=(*brand.c["olive_fonce"], 255))
+        if source:
+            d.text((32, 24 + len(lignes) * lh + 8), source, font=f2, fill=(*brand.c["olive_fonce"], 255))
+        img, m = ombre_douce(img, 8, 20, 0.35)
+        _cache[key] = (np.asarray(img, np.float32) / 255.0, m, w, h)
+    arr, m, w, h = _cache[key]
+    M = brand.layout["safe_margin"]
+    x = {"bas-gauche": M, "haut-gauche": M, "bas-droite": brand.W - M - w, "haut-droite": brand.W - M - w}[position]
+    y = brand.H - M - h - 60 if position.startswith("bas") else M + 60
+    return Element(arr, x - m, y - m, {"texte": texte, "taille": 38, "couleur": brand.c["olive_fonce"], "fond_fixe": couleur, "pad": m})
+
+
+def anatomie_element(brand, spec):
+    """Visuel d'anatomie (image Flow/Canva) en incrustation : coins arrondis, ombre douce, côté opposé au coach."""
+    key = ("anatomie", spec["image"], spec.get("hauteur", 0.55))
+    if key not in _cache:
+        src = Image.open(ROOT / spec["image"]).convert("RGBA")
+        h = int(brand.H * float(spec.get("hauteur", 0.55)))
+        img = src.resize((int(src.width * h / src.height), h), Image.LANCZOS)
+        masque = Image.new("L", img.size, 0)
+        ImageDraw.Draw(masque).rounded_rectangle((0, 0, img.width - 1, img.height - 1), radius=28, fill=255)
+        img.putalpha(masque)
+        img, m = ombre_douce(img, 10, 24, 0.45)
+        _cache[key] = (np.asarray(img, np.float32) / 255.0, m)
+    arr, m = _cache[key]
+    w, h = arr.shape[1] - 2 * m, arr.shape[0] - 2 * m
+    M = brand.layout["safe_margin"]
+    x = M if spec.get("cote", "gauche") == "gauche" else brand.W - M - w
+    y = (brand.H - h) // 2
+    return Element(arr, x - m, y - m, {"image": spec["image"], "pad": m})
 
 
 def fade(t, t0, t1, fin, fout):
@@ -273,7 +374,7 @@ def overlay_elements(t, segs, brand, total):
         Le ton est choisi pour chaque texte d'après le décor juste derrière lui ;
         "text_tone": "light" | "dark" sur un segment force le choix.
         """
-        dark = (brand.c["warm_grey"] if grey else brand.c["olive"])
+        dark = (brand.c["warm_grey"] if grey else brand.c[brand.layout.get("couleur_texte_sur_clair", "olive")])
         light = ((226, 232, 226) if grey else brand.c["white"])
         e = place(*text_block(brand, text, role, size, dark, max_w=max_w), x, y, anchor)
         tone = seg.get("text_tone")
@@ -282,18 +383,58 @@ def overlay_elements(t, segs, brand, total):
             x0, y0 = max(0, e.x * LUMA_W // W), max(0, e.y * LUMA_H // H)
             x1, y1 = min(LUMA_W, (e.x + w) * LUMA_W // W + 1), min(LUMA_H, (e.y + h) * LUMA_H // H + 1)
             tone = "light" if luma[y0:y1, x0:x1].mean() < DARK_BG else "dark"
+        couleur = dark
         if tone == "light":
             e = place(*text_block(brand, text, role, size, light, max_w=max_w), x, y, anchor)
+            couleur = light
+        e.meta = {"texte": text, "taille": size, "couleur": couleur, "halo": (36, 48, 40) if couleur == brand.c["white"] else brand.c["beige"],
+                  "pad": 30}
         return e
 
+    def extras():
+        """Éléments ajoutés à n'importe quel segment : textes animés, encarts de données, anatomie."""
+        out = []
+        for k, tx in enumerate(seg.get("textes", [])):
+            at, du = s0 + float(tx.get("at", 0)), float(tx.get("duree", 2.5))
+            a = fade(t, at, at + du, 0.45, 0.4)
+            if a <= 0:
+                continue
+            style = tx.get("style", "ligne")
+            taille = {"titre": 72, "chiffre": 150, "ligne": 50, "petit": 38}[style]
+            role = "timer" if style == "chiffre" else ("title" if style == "titre" else "instruction")
+            y = tx.get("y", {"chiffre": 250, "titre": 330, "ligne": 470, "petit": 560}[style])
+            if style == "chiffre":
+                out.append((chiffre_element(brand, tx["texte"], cx, y, pastel(brand, tx.get("couleur", "vanille"))), a))
+            else:
+                out.append((glisse(T(tx["texte"], role, taille, cx, y, "tc", colw), a, entree=t < at + du / 2), a))
+        for f in seg.get("faits", []):
+            at, du = s0 + float(f.get("at", 0.5)), float(f.get("duree", 3.0))
+            a = fade(t, at, at + du, 0.45, 0.4)
+            if a > 0:
+                out.append((glisse(encart_element(brand, f["texte"], f.get("source", ""), f.get("position", "bas-gauche"),
+                                                  pastel(brand, f.get("couleur", "menthe"))), a, dx=-60, dy=0, entree=t < at + du / 2), a))
+        an_ = seg.get("anatomie")
+        if an_:
+            at, du = s0 + float(an_.get("at", 0.5)), float(an_.get("duree", 4.0))
+            a = fade(t, at, at + du, 0.5, 0.5)
+            if a > 0:
+                out.append((glisse(anatomie_element(brand, an_), a, dy=0, dx=50 if an_.get("cote", "gauche") == "droite" else -50,
+                                   entree=t < at + du / 2), a))
+        return out
+
     if seg["type"] == "intro":
+        if seg.get("textes") or seg.get("faits") or seg.get("anatomie"):
+            return extras()  # intro écrite par monteur-intro : peur → données → solution
         f = an["intro_fade"]
-        els.append((T(brand.cfg["name"], "title", 74, cx, 330, "tc"), fade(t, s0, s0 + 1.9, f, f)))
+        a = fade(t, s0, s0 + 1.9, f, f)
+        els.append((glisse(T(brand.cfg["name"], "title", 74, cx, 300, "tc", colw), a), a))
         promise = seg.get("promise") or ""
         if promise:
-            els.append((T(promise, "title", 60, cx, 360, "tc", colw), fade(t, s0 + 1.5, s0 + 4.6, f, f)))
+            a = fade(t, s0 + 1.5, s0 + 4.6, f, f)
+            els.append((glisse(T(promise, "title", 60, cx, 360, "tc", colw), a), a))
         chair = seg.get("chair_line", brand.copy["intro_chair"])
-        els.append((T(chair, "instruction", 44, cx, 400, "tc", colw), fade(t, s0 + 4.5, s1, f, f)))
+        a = fade(t, s0 + 4.5, s1, f, f)
+        els.append((glisse(T(chair, "instruction", 44, cx, 400, "tc", colw), a), a))
         return els
 
     if seg["type"] == "outro":
@@ -301,13 +442,15 @@ def overlay_elements(t, segs, brand, total):
         a = fade(t, s0, s1, f, 0.8)
         els.append((T(brand.copy["outro_title"], "title", 80, cx, 330, "tc"), a))
         els.append((T(brand.copy["outro_line"], "instruction", 46, cx, 440, "tc", colw), a))
-        els.append((T(brand.copy["subscribe"], "instruction", 32, W - M, H - M - 40, "tr"), fade(t, s0 + 1.5, s1, f, 0.8)))
-        return els
+        els.append((T(brand.copy["subscribe"], "instruction", 38, W - M, H - M - 46, "tr"), fade(t, s0 + 1.5, s1, f, 0.8)))
+        return els + extras()
 
     # Repères discrets permanents pendant la séance (pas de cadre).
-    els.append((T(brand.cfg["name"].upper(), "title", 28, M, M - 10, "tl"), 0.9))
+    marque = T(brand.cfg["name"].upper(), "title", 28, M, M, "tl")
+    marque.meta["marque"] = True  # petit nom de chaîne (charte) : exempté de la taille minimale
+    els.append((marque, 0.9))
     num = seg["index"] if seg["type"] == "exercise" else (seg["next"]["index"] if seg["next"] else seg["index"])
-    els.append((T(f'{num:02d} / {seg["total"]:02d}', "timer", 30, W - M, M - 10, "tr"), 0.85))
+    els.append((T(f'{num:02d} / {seg["total"]:02d}', "timer", 38, W - M, M, "tr"), 0.85))
 
     rest = seg["type"] == "rest"
     f = an["rest_fade"] if rest else an["title_fade"]
@@ -327,17 +470,17 @@ def overlay_elements(t, segs, brand, total):
         els.append((T(seg["instruction"], "instruction", 42, cx, 600, "tc", colw), a))
     if rest and seg["next"]:
         nxt = brand.copy["next"].format(name=seg["next"]["name"])
-        els.append((T(nxt, "instruction", 32, cx, 730, "tc", colw, grey=True), fade(t, s0 + 1.0, s1, f, f)))
+        els.append((T(nxt, "instruction", 38, cx, 730, "tc", colw, grey=True), fade(t, s0 + 1.0, s1, f, f)))
 
     # Encouragement / conseil en bas, sans bandeau.
     cue = seg.get("cue")
     if seg.get("safety"):
-        e = T(brand.copy["safety"], "instruction", 30, W - M, H - M - 36, "tr")
+        e = T(brand.copy["safety"], "instruction", 38, W - M, H - M - 100, "tr", 720)
         ca = fade(t, s0 + (1.0 if rest else 2.0), s1, 0.5, 0.5)
         els.append((e, ca))
-        els.append((Element(dot_icon(brand.c["soft_yellow"], 18), e.x, e.y + 41), ca))
+        els.append((Element(dot_icon(brand.c["soft_yellow"], 18), e.x - 6, e.y + 41), ca))
     elif cue:
-        e = T(cue, "instruction", 32, W - M, H - M - 38, "tr")
+        e = T(cue, "instruction", 38, W - M, H - M - 46, "tr", 720)
         ca = fade(t, s0 + 2.0, s1, 0.5, 0.5)
         els.append((e, ca))
         els.append((Element(leaf_icon(brand, 32), e.x - 14, e.y + 34), ca))
@@ -346,7 +489,7 @@ def overlay_elements(t, segs, brand, total):
     if arrow:
         at = s0 + float(arrow.get("at", 2.0))
         els.append((arrow_element(brand, W, H, arrow), fade(t, at, at + an["arrow_seconds"], 0.25, 0.25)))
-    return els
+    return els + extras()
 
 
 def attach_luma(seg, gray_small):
@@ -405,6 +548,15 @@ def is_image(p):
     return Path(p).suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}
 
 
+def zoom_filtre(z, dur, brand):
+    """Zoom lent (effet Ken Burns) : de z["de"] à z["a"] sur la durée du plan, centré ou vers z["vers"] (x, y en 0–1)."""
+    de, a = float(z.get("de", 1.0)), float(z.get("a", 1.08))
+    n = max(1, int(dur * brand.fps))
+    vx, vy = z.get("vers", [0.5, 0.5])
+    return (f"zoompan=z='{de}+({a}-{de})*on/{n}':x='(iw-iw/zoom)*{vx}':y='(ih-ih/zoom)*{vy}'"
+            f":d=1:s={brand.W}x{brand.H}:fps={brand.fps},")
+
+
 def build_coach(segs, session, brand, work, until=None):
     """Concatène les plans du coach (vidéo ou image) en coach.mp4 sans son."""
     placeholder = None
@@ -418,19 +570,22 @@ def build_coach(segs, session, brand, work, until=None):
             placeholder = placeholder or str(placeholder_coach(brand, work / "coach_placeholder.png"))
             src = placeholder
         src = str(src)
-        if groups and groups[-1][0] == src:
+        zoom = json.dumps(s.get("zoom")) if s.get("zoom") else None
+        if groups and groups[-1][0] == src and groups[-1][2] == zoom:
             groups[-1][1] += dur
         else:
-            groups.append([src, dur])
+            groups.append([src, dur, zoom])
     args, filt = [], []
-    for i, (src, dur) in enumerate(groups):
+    for i, (src, dur, zoom) in enumerate(groups):
         if is_image(src):
             args += ["-loop", "1", "-framerate", str(brand.fps), "-t", f"{dur:.3f}", "-i", src]
         else:
             args += ["-stream_loop", "-1", "-t", f"{dur:.3f}", "-i", src]
         filt.append(
             f"[{i}:v]scale={brand.W}:{brand.H}:force_original_aspect_ratio=increase,crop={brand.W}:{brand.H},"
-            f"fps={brand.fps},setsar=1,format=yuv420p,trim=duration={dur:.3f},setpts=PTS-STARTPTS[v{i}]"
+            f"fps={brand.fps},setsar=1,"
+            + (zoom_filtre(json.loads(zoom), dur, brand) if zoom else "")
+            + f"format=yuv420p,trim=duration={dur:.3f},setpts=PTS-STARTPTS[v{i}]"
         )
     filt.append("".join(f"[v{i}]" for i in range(len(groups))) + f"concat=n={len(groups)}:v=1:a=0[out]")
     out = work / "coach.mp4"
@@ -596,6 +751,8 @@ def write_youtube(session, segs, total, brand, ydir, used_files=()):
     lines = [session.get("title", ""), "", session.get("description", session.get("promise", "")), ""]
     if len(chap) >= 3:
         lines += [f"{fmt_ts(t)} {n}" for t, n in chap] + [""]
+    if session.get("sources"):  # chiffres montrés à l'écran : sources obligatoires (agent monteur-intro)
+        lines += ["Sources:"] + [f"- {x}" for x in session["sources"]] + [""]
     credits = sound_credits(used_files)
     if credits:
         lines += ["Sounds:"] + [f"- {c}" for c in credits] + [""]
@@ -731,16 +888,12 @@ def cmd_check(a):
     return 0
 
 
-def cmd_still(a):
-    brand = Brand()
-    session, segs, total = load_session(a.session, brand)
-    work = ROOT / "out" / session["slug"] / "work"
-    work.mkdir(parents=True, exist_ok=True)
-    seg = next(s for s in segs if s["start"] <= a.at < s["end"])
+def fond_a(seg, at, brand, work):
+    """Image du décor (coach) à l'instant at, recadrée en 1920×1080, zoom du segment compris."""
     src = seg["_coach"]
     if src and not is_image(src):
         frame = work / "still_bg.png"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{(a.at - seg['start']):.3f}", "-i", str(src),
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, at - seg['start']):.3f}", "-i", str(src),
              "-frames:v", "1", str(frame)])
         bg = Image.open(frame)
     else:
@@ -749,7 +902,144 @@ def cmd_still(a):
     k = max(brand.W / bg.width, brand.H / bg.height)
     bg = bg.resize((math.ceil(bg.width * k), math.ceil(bg.height * k)))
     bg = bg.crop(((bg.width - brand.W) // 2, (bg.height - brand.H) // 2, (bg.width - brand.W) // 2 + brand.W, (bg.height - brand.H) // 2 + brand.H))
+    z = seg.get("zoom")
+    if z:  # même zoom que le rendu (approximation au plan près)
+        de, a_ = float(z.get("de", 1.0)), float(z.get("a", 1.08))
+        f = de + (a_ - de) * min(1.0, max(0.0, (at - seg["start"]) / seg["duration"]))
+        vx, vy = z.get("vers", [0.5, 0.5])
+        w, h = brand.W / f, brand.H / f
+        x0, y0 = (brand.W - w) * vx, (brand.H - h) * vy
+        bg = bg.crop((int(x0), int(y0), int(x0 + w), int(y0 + h))).resize((brand.W, brand.H), Image.LANCZOS)
     attach_luma(seg, bg.convert("L").resize((LUMA_W, LUMA_H), Image.BOX))
+    return bg
+
+
+def lum_rel(c):
+    v = [x / 255 for x in c[:3]]
+    v = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in v]
+    return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]
+
+
+def contraste(c1, c2):
+    a, b = sorted((lum_rel(c1), lum_rel(c2)), reverse=True)
+    return (a + 0.05) / (b + 0.05)
+
+
+def boite_visible(e, seuil=0.5):
+    """Boîte des pixels réellement opaques d'un élément (sans l'ombre ni la marge)."""
+    al = e.arr[..., 3]
+    ys, xs = np.where(al > seuil)
+    if len(xs) == 0:
+        return None
+    return (e.x + xs.min(), e.y + ys.min(), e.x + xs.max() + 1, e.y + ys.max() + 1)
+
+
+def cmd_verifier(a):
+    """Vérifie le placement et la lisibilité de chaque texte, minuteur, compteur, encart et visuel."""
+    brand = Brand()
+    session, segs, total = load_session(a.session, brand)
+    work = ROOT / "out" / session["slug"] / "work"
+    work.mkdir(parents=True, exist_ok=True)
+    W, H, M = brand.W, brand.H, brand.layout["safe_margin"]
+    cmin = brand.cfg.get("contraste_min", {"texte": 4.5, "grand_texte": 3.0, "taille_grand_texte": 48})
+    pb, vus = [], set()
+    pas = a.pas
+
+    def zone_coach(seg):
+        """Zone du coach à ne jamais couvrir : "zone_coach": [x0, y0, x1, y1] (fractions) sur le segment ou la séance ;
+        par défaut, la moitié opposée au texte (sans les bords)."""
+        z = seg.get("zone_coach") or session.get("zone_coach")
+        if z is None:
+            cote = seg.get("text_side", brand.layout["text_side"])
+            z = [0.12, 0.06, 0.50, 0.97] if cote == "right" else [0.50, 0.06, 0.88, 0.97]
+        return (z[0] * W, z[1] * H, z[2] * W, z[3] * H)
+    for seg in segs:
+        t = seg["start"] + 0.05
+        while t < seg["end"]:
+            els = [(e, op) for e, op in overlay_elements(t, segs, brand, total) if op >= 0.8]
+            if els:
+                bg = np.asarray(fond_a(seg, t, brand, work), np.float32)
+                els = [(e, op) for e, op in overlay_elements(t, segs, brand, total) if op >= 0.8]
+                img = bg.copy()
+                for e, _ in els:  # image composée (halos et encarts compris)
+                    h, w = e.arr.shape[:2]
+                    x0, y0, x1, y1 = max(e.x, 0), max(e.y, 0), min(e.x + w, W), min(e.y + h, H)
+                    if x1 <= x0 or y1 <= y0:
+                        continue
+                    src = e.arr[y0 - e.y:y1 - e.y, x0 - e.x:x1 - e.x]
+                    img[y0:y1, x0:x1] = img[y0:y1, x0:x1] * (1 - src[..., 3:]) + src[..., :3] * 255 * src[..., 3:]
+                boites = []
+                zc = zone_coach(seg)
+                for e, _ in els:
+                    m = e.meta or {}
+                    b = boite_visible(e)
+                    if b is None:
+                        continue
+                    nom = (m.get("texte") or m.get("image") or "élément")[:40]
+                    cle = lambda k: (k, nom)
+                    x0, y0, x1, y1 = b
+                    if not (m.get("marque") or m.get("fleche")) and x0 < zc[2] and zc[0] < x1 and y0 < zc[3] and zc[1] < y1 and cle("coach") not in vus:
+                        vus.add(cle("coach"))
+                        pb.append(f"{fmt_ts(t)} « {nom} » couvre la zone du coach — déplacer (cote, position, y) "
+                                  "ou préciser \"zone_coach\"")
+                    if (x0 < M or y0 < M or x1 > W - M or y1 > H - M) and cle("marge") not in vus:
+                        vus.add(cle("marge"))
+                        pb.append(f"{fmt_ts(t)} « {nom} » sort de la marge de sécurité ({M} px) : x {x0}–{x1}, y {y0}–{y1}")
+                    if m.get("texte"):
+                        boites.append((nom, b))
+                        if m.get("taille", 99) < 38 and not m.get("marque") and cle("taille") not in vus:
+                            vus.add(cle("taille"))
+                            pb.append(f"{fmt_ts(t)} « {nom} » : {m['taille']} px, trop petit pour un public senior (≥ 38 px)")
+                        fond = m.get("fond_fixe")
+                        if fond is None:  # couleur moyenne derrière le texte, hors lettres (halo compris)
+                            al = np.zeros((H, W), bool)
+                            h, w = e.arr.shape[:2]
+                            sub = e.arr[max(0, -e.y):H - e.y, max(0, -e.x):W - e.x, 3]
+                            al[max(e.y, 0):max(e.y, 0) + sub.shape[0], max(e.x, 0):max(e.x, 0) + sub.shape[1]] = sub > 0.02
+                            zone = np.zeros((H, W), bool)
+                            zone[y0:y1, x0:x1] = True
+                            lettres = np.zeros((H, W), bool)
+                            col = np.array(m["couleur"], np.float32)
+                            diff = np.abs(img[y0:y1, x0:x1] - col).sum(-1) < 60
+                            for _ in range(3):  # élargit le masque des lettres : les bords lissés ne comptent pas comme fond
+                                d2 = diff.copy()
+                                d2[1:] |= diff[:-1]; d2[:-1] |= diff[1:]; d2[:, 1:] |= diff[:, :-1]; d2[:, :-1] |= diff[:, 1:]
+                                diff = d2
+                            lettres[y0:y1, x0:x1] = diff
+                            autour = zone & ~lettres
+                            if autour.sum() < 50:
+                                continue
+                            fond = tuple(img[autour].mean(0))
+                        r = contraste(m["couleur"], fond)
+                        seuil = cmin["grand_texte"] if m.get("taille", 0) >= cmin["taille_grand_texte"] else cmin["texte"]
+                        if r < seuil and cle("contraste") not in vus:
+                            vus.add(cle("contraste"))
+                            pb.append(f"{fmt_ts(t)} « {nom} » : contraste {r:.1f}:1 (minimum {seuil}:1) — changer de couleur, "
+                                      "de côté (text_side) ou forcer text_tone")
+                    else:
+                        boites.append((nom, b))
+                for i in range(len(boites)):
+                    for j in range(i + 1, len(boites)):
+                        (n1, a1), (n2, b2) = boites[i], boites[j]
+                        if a1[0] < b2[2] and b2[0] < a1[2] and a1[1] < b2[3] and b2[1] < a1[3]:
+                            k = ("chevauche", n1, n2)
+                            if k not in vus:
+                                vus.add(k)
+                                pb.append(f"{fmt_ts(t)} « {n1} » chevauche « {n2} »")
+            t += pas
+    for x in pb:
+        print("⚠", x)
+    print(f"\n{len(pb)} problème(s) de placement ou de lisibilité." if pb else "✓ Placement, tailles, marges et contrastes : OK.")
+    return 1 if pb else 0
+
+
+def cmd_still(a):
+    brand = Brand()
+    session, segs, total = load_session(a.session, brand)
+    work = ROOT / "out" / session["slug"] / "work"
+    work.mkdir(parents=True, exist_ok=True)
+    seg = next(s for s in segs if s["start"] <= a.at < s["end"])
+    bg = fond_a(seg, a.at, brand, work)
     ov = Image.fromarray(compose(overlay_elements(a.at, segs, brand, total), brand.W, brand.H), "RGBA")
     out = Path(a.out or work / f"still_{a.at:.1f}.png")
     Image.alpha_composite(bg.convert("RGBA"), ov).convert("RGB").save(out)
@@ -915,6 +1205,9 @@ def main():
     st.add_argument("session")
     st.add_argument("--at", type=float, required=True)
     st.add_argument("--out")
+    vf = sub.add_parser("verifier", help="placement, marges, chevauchements, tailles, contraste des textes")
+    vf.add_argument("session")
+    vf.add_argument("--pas", type=float, default=0.5, help="intervalle d'échantillonnage en secondes")
     rd = sub.add_parser("render")
     rd.add_argument("session")
     rd.add_argument("--preview", action="store_true", help="960×540, encodage rapide")
@@ -923,7 +1216,7 @@ def main():
     rd.add_argument("--until", type=float, help="ne rendre que les N premières secondes")
     rd.add_argument("--no-tts", action="store_true")
     a = p.parse_args()
-    return {"plan": cmd_plan, "check": cmd_check, "still": cmd_still, "render": cmd_render}[a.cmd](a)
+    return {"plan": cmd_plan, "check": cmd_check, "still": cmd_still, "render": cmd_render, "verifier": cmd_verifier}[a.cmd](a)
 
 
 if __name__ == "__main__":

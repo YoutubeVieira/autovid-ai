@@ -12,7 +12,8 @@
     "olive": "#5B725E",
     "soft_yellow": "#F6C667",
     "warm_grey": "#A7B0A6",
-    "white": "#FFFFFF"
+    "white": "#FFFFFF",
+    "olive_fonce": "#34453A"
   },
   "fonts": {
     "title": [
@@ -32,7 +33,8 @@
     "safe_margin": 70,
     "text_side": "right",
     "column_center_x": 1480,
-    "column_width": 560
+    "column_width": 560,
+    "couleur_texte_sur_clair": "olive_fonce"
   },
   "animation": {
     "intro_fade": 0.5,
@@ -73,5 +75,18 @@
       "rest_start": "sons/repos.mp3",
       "outro": "sons/cloche.mp3"
     }
+  },
+  "pastels": {
+    "menthe": "#CDEBD9",
+    "peche": "#FFDCC8",
+    "lavande": "#DCD5F2",
+    "ciel": "#D3E9F6",
+    "vanille": "#FCF0C2"
+  },
+  "contraste_min": {
+    "texte": 4.5,
+    "grand_texte": 4.5,
+    "taille_grand_texte": 24,
+    "note": "Public senior : 4,5:1 minimum pour tous les textes (WCAG AA texte normal, AAA grand texte). Pastels = fonds d'encarts ou chiffres contourés, jamais texte pastel sans contour."
   }
 }

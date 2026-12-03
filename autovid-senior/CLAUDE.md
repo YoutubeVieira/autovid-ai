@@ -13,7 +13,10 @@
 | miniatures qui marchent sur YouTube et Google, 5 concepts | `analyste-miniatures` |
 | prompts Flow (anatomie 3D bleue, fonds, ambiances), 5 versions, contrôle des images reçues | `prompteur-flow` |
 | scènes, cartes, visuels d'anatomie et miniatures créés dans Canva Pro (5 versions), export et intégration | `designer-canva` |
+| intro peur → explication → solution : zooms, textes animés, encarts de données sourcées, anatomie (5 versions) | `monteur-intro` |
+| placement et vérification des minuteurs, compteurs, textes, encarts ; contraste ; couleurs pastel | `regisseur-ecran` |
+| fabriquer 5 miniatures virales (veille → Flow → Canva Pro → export, contrôle en vignette) | `createur-miniature-virale` |
 
-Ordre : `redacteur-seance-us` → `controleur-senior` (séance) → `preparateur-medias` (dès que des fichiers arrivent) → `monteur-senior` → `controleur-senior` (images de contrôle).
+Ordre : `redacteur-seance-us` → `monteur-intro` (intro) → `controleur-senior` (séance) → `preparateur-medias` (dès que des fichiers arrivent) → `regisseur-ecran` (`verifier`) → `monteur-senior` → `controleur-senior` (images de contrôle) → `createur-miniature-virale`.
 
-Séance d'exemple réutilisable : `sessions/exemple-50s.json` (50 s : intro, chronomètre avec flèche, compteur de répétitions, rappel de sécurité, fin).
+Séances d'exemple réutilisables : `sessions/exemple-50s.json` (50 s : intro, chronomètre avec flèche, compteur de répétitions, rappel de sécurité, fin) et `sessions/exemple-intro-peur-solution.json` (intro de 17 s : zoom, textes animés, chiffres pastel, encarts sourcés, anatomie).

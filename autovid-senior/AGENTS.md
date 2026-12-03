@@ -12,9 +12,11 @@ Des séances de gym douce sur YouTube pour les **seniors américains (60–85 an
 
 ## Style à l'écran (non négociable)
 - Coach **en plein écran**, toujours visible ; ne jamais couvrir le visage, les mains, les pieds ni les articulations utiles.
-- **Aucun cadre, panneau ni bandeau permanent.** Les textes sont posés sur la vidéo avec un halo doux.
+- **Aucun cadre, panneau ni bandeau permanent.** Les textes sont posés sur la vidéo avec un halo doux. Seule exception : les **encarts de données** temporaires (2,5–3,5 s, carte pastel avec sa source).
 - Seulement : nom de l'exercice, temps restant, **une** consigne courte (≤ 48 caractères), parfois un encouragement.
-- Fondus doux (0,35 à 0,5 s), pas de flash, de zoom brusque, de clignotement ni de bip à chaque seconde.
+- Fondus doux (0,35 à 0,5 s), pas de flash, de zoom brusque, de clignotement ni de bip à chaque seconde. Zoom lent permis (`"zoom"`, 1,0 → 1,12 au plus sur le plan) ; textes qui glissent à l'entrée.
+- Taille minimale 38 px (sauf le petit nom de chaîne) ; contraste ≥ 4,5:1 ; jamais un élément sur le coach (flèches exceptées).
+- Pastels (`config/brand.json` → `pastels`) : fonds d'encarts ou chiffres contourés, jamais texte pastel seul.
 - Couleurs : vert sauge `#8FB996`, beige `#F6F4EC`, vert olive `#5B725E`, jaune doux `#F6C667` (conseils, avec parcimonie). Polices : Montserrat SemiBold (titres), Inter Medium (consignes), Roboto Mono Medium (chronomètre).
 
 ## Sécurité (public senior)
@@ -29,8 +31,11 @@ Des séances de gym douce sur YouTube pour les **seniors américains (60–85 an
 python3 autovideo.py plan --minutes 10|20|30 --focus balance|strength|mobility
 python3 autovideo.py check  sessions/<slug>.json
 python3 autovideo.py still  sessions/<slug>.json --at <secondes>
+python3 autovideo.py verifier sessions/<slug>.json [--pas 0.25]
 python3 autovideo.py render sessions/<slug>.json [--preview] [--until S] [--alpha [qtrle|prores]]
 ```
+- `verifier` : marges, zone du coach (`"zone_coach"`), chevauchements, tailles et contraste mesuré sur le vrai décor ; doit finir par « ✓ … OK ».
+- Segment (intro surtout) : `zoom`, `textes` (titre|ligne|petit|chiffre), `faits` (encarts sourcés), `anatomie` (image Flow/Canva) — détail dans `.claude/agents/monteur-intro.md`.
 - Le chronomètre est calculé depuis le début et la fin de chaque segment : ne jamais ajouter de minuteur indépendant.
 - Le ton du texte (olive ou blanc) est choisi automatiquement d'après le décor ; forcer avec `"text_tone": "light"|"dark"` sur un segment si une image de contrôle le montre mal lisible.
 - Placer le texte à gauche si le coach est à droite : `"text_side": "left"`.
@@ -59,8 +64,12 @@ python3 autovideo.py render sessions/<slug>.json [--preview] [--until S] [--alph
 - **Images sur Flow, montage sur Canva** : style « anatomie 3D bleue » (zone qui travaille en orange, fond flou, dégradé turquoise → violet, textes blancs avec petite ombre floue) décrit dans `docs/style-flow-canva.md`. Prompts Flow : agent `prompteur-flow` ; mise en page et montage : agent `designer-canva`.
 - Scènes, cartes, miniatures : créées dans **Canva Pro** (connecteur Canva), 5 versions, exportées dans `entrees/<slug>/canva/` (agent `designer-canva`). Canva ne génère pas de vidéo par brief : pour des scènes vidéo automatiques, utiliser un modèle vidéo à champs (autofill) créé une fois par l'utilisateur.
 
+## Données scientifiques
+- Chiffres à l'écran : **uniquement** ceux de `docs/donnees-scientifiques.md` (CDC, NIH, NCHS, Cochrane, universités ; États-Unis), avec source courte à l'écran et source complète dans `"sources"` (recopiée dans la description YouTube). Sinon `[À VÉRIFIER]`, rien à l'écran.
+- Intro : **peur → explication → solution**, ton calme, solution toujours à la fin.
+
 ## Avant de dire qu'une vidéo est prête
-1. `check` sans avertissement (ou chaque avertissement justifié).
+1. `check` sans avertissement (ou chaque avertissement justifié) et `verifier` OK.
 2. Images de contrôle (`still`) regardées : intro, un exercice avec flèche, un repos avec rappel de sécurité, la fin.
 3. Rendu complet terminé ; durée de la vidéo = durée annoncée.
 4. Dossiers `out/<slug>/youtube/` et `out/<slug>/capcut/` présents.

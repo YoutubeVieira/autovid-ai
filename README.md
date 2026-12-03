@@ -7,7 +7,7 @@ cd autovid-senior && claude      # ou autovid-shorts, autovid-apps
 
 | | Projet | Pour quoi | Agents |
 |---|---|---|---|
-| 1 | [`autovid-senior/`](autovid-senior/) | **Auto Video Senior (US)** — séances de gym douce YouTube 16:9 pour seniors américains, montage automatique Python + FFmpeg, export YouTube et CapCut. Claude Code **et** Antigravity. | `redacteur-seance-us`, `preparateur-medias`, `designer-sonore`, `monteur-senior`, `controleur-senior` |
+| 1 | [`autovid-senior/`](autovid-senior/) | **Auto Video Senior (US)** — séances de gym douce YouTube 16:9 pour seniors américains, montage automatique Python + FFmpeg, export YouTube et CapCut. Claude Code **et** Antigravity. | `redacteur-seance-us`, `preparateur-medias`, `designer-sonore`, `monteur-senior`, `controleur-senior`, `monteur-intro`, `regisseur-ecran`, `createur-miniature-virale` |
 | 2 | [`autovid-shorts/`](autovid-shorts/) | **Shorts/Reels verticaux** au style des vidéos analysées (facecam + motion design + sous-titres mot à mot), gabarit Remotion, 11 skills `/yt-*`, effets sonores (earshot), **machine à Reels** (7 vidéos par semaine, approbation, 1 publication par jour, analyse des vraies statistiques) et **7 styles de création MP4** (motion, claymation, explainer, chanté, pub, 3D, cartoon — [`styles/STYLES.md`](autovid-shorts/styles/STYLES.md)) | `chef-machine`, `publicateur`, `analyste-performance`, `directeur-creatif`, `stratege-youtube`, `scenariste`, `monteur-video`, `sound-designer`, `decoupeur-shorts`, `motion-designer` |
 | 3 | [`autovid-apps/`](autovid-apps/) | **Applications web et mobiles** (méthode Replica : analyser, reconstruire, tester, lancer), 11 skills `/replica-*` | `chercheur-produit`, `architecte-app`, `designer-ui`, `dev-web`, `dev-mobile`, `testeur-qa`, `lanceur` |
 
@@ -45,3 +45,8 @@ Chaque projet a `outils/veille.py` et `veille/bots.json` (30 bots : 10 shorts, 1
 - Règle de tous les projets : à chaque demande de contenu, thème choisi sur preuves, **5 versions** de chaque thème / hook / titre / miniature, mot-clé vérifié sur Google et YouTube.
 
 Workflows Antigravity ajoutés : `/video-veille`, `/senior-veille`, `/app-veille`, `/veille-tous`, `/video-miniatures`, `/senior-miniatures`, `/app-miniatures`, `/senior-hooks`.
+
+## Senior : intro, placement à l'écran, miniatures virales
+- **Intro peur → explication → solution** (agent `monteur-intro`, workflow `/senior-intro`) : zoom lent, textes qui glissent, encarts pastel avec source, visuel d'anatomie ; chiffres uniquement tirés de `autovid-senior/docs/donnees-scientifiques.md` (CDC, NIH, NCHS, Cochrane). Exemple : `autovid-senior/sessions/exemple-intro-peur-solution.json`.
+- **Placement vérifié** (agent `regisseur-ecran`, workflow `/senior-verifier-ecran`) : `python3 autovideo.py verifier sessions/<slug>.json` contrôle marges, zone du coach, chevauchements, tailles (≥ 38 px) et contraste (≥ 4,5:1) des minuteurs, compteurs, textes et encarts ; palette pastel dans `config/brand.json`.
+- **Miniatures virales** (agent `createur-miniature-virale`, workflow `/senior-miniature-virale`) : 5 miniatures fabriquées (veille → Flow → Canva Pro → export), contrôlées en vignette de téléphone.

@@ -1,0 +1,131 @@
+{
+  "slug": "exemple-intro-peur-solution",
+  "title": "Prevent Falls After 60: 10-Minute Chair Balance Routine",
+  "promise": "10 minutes to steadier legs",
+  "description": "A gentle chair routine to work on balance and leg strength. Sources for the figures shown are listed below.",
+  "hashtags": [
+    "#seniorfitness",
+    "#fallprevention",
+    "#chairexercise"
+  ],
+  "sources": [
+    "CDC — Older Adult Falls Data (cdc.gov/falls/data-research/facts-stats)",
+    "Sherrington et al., Cochrane Database of Systematic Reviews 2019, CD012424 (pubmed 30703272)"
+  ],
+  "segments": [
+    {
+      "type": "intro",
+      "duration": 17,
+      "zoom": {
+        "de": 1.0,
+        "a": 1.1,
+        "vers": [
+          0.5,
+          0.4
+        ]
+      },
+      "textes": [
+        {
+          "texte": "Afraid of falling?",
+          "style": "titre",
+          "at": 0.2,
+          "duree": 3.6
+        },
+        {
+          "texte": "1 IN 4",
+          "style": "chiffre",
+          "couleur": "peche",
+          "at": 3.9,
+          "duree": 3.6
+        },
+        {
+          "texte": "adults 65+ fall each year",
+          "style": "ligne",
+          "at": 4.2,
+          "duree": 3.3,
+          "y": 450
+        },
+        {
+          "texte": "Good news",
+          "style": "titre",
+          "at": 7.8,
+          "duree": 3.0,
+          "y": 250
+        },
+        {
+          "texte": "−23% falls",
+          "style": "chiffre",
+          "couleur": "menthe",
+          "at": 8.1,
+          "duree": 2.7,
+          "y": 360
+        },
+        {
+          "texte": "10 minutes to steadier legs",
+          "style": "ligne",
+          "at": 13.6,
+          "duree": 3.3,
+          "y": 380
+        },
+        {
+          "texte": "Grab a sturdy chair",
+          "style": "petit",
+          "at": 14.2,
+          "duree": 2.7,
+          "y": 530
+        }
+      ],
+      "faits": [
+        {
+          "texte": "14 million US adults 65+ fall each year",
+          "source": "Source: CDC (cdc.gov/falls)",
+          "couleur": "peche",
+          "at": 4.4,
+          "duree": 3.1,
+          "position": "bas-droite"
+        },
+        {
+          "texte": "Exercise programs cut falls by 23%",
+          "source": "Source: Cochrane review, 2019 (59 trials)",
+          "couleur": "menthe",
+          "at": 8.4,
+          "duree": 2.4,
+          "position": "bas-droite"
+        }
+      ],
+      "anatomie": {
+        "image": "config/demo/anatomie-demo.png",
+        "at": 10.9,
+        "duree": 2.6,
+        "cote": "droite",
+        "hauteur": 0.62
+      }
+    },
+    {
+      "type": "exercise",
+      "section": "warmup",
+      "name": "March in Place",
+      "duration": 20,
+      "instruction": "Gently lift your knees",
+      "cue": "Breathe at your own pace",
+      "safety": true,
+      "zoom": {
+        "de": 1.0,
+        "a": 1.05
+      },
+      "textes": [
+        {
+          "texte": "Hips + thighs",
+          "style": "petit",
+          "at": 6,
+          "duree": 3,
+          "y": 690
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 3
+    }
+  ]
+}
