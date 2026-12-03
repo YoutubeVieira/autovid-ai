@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Figurines – vidéo</title>
+<style>
+  @font-face { font-family: "Baloo"; font-weight: 800;
+    src: url("node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Baloo"; font-weight: 700;
+    src: url("node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2") format("woff2"); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 720px; height: 1280px; overflow: hidden;
+    font-family: "Baloo", "Noto Color Emoji", sans-serif; }
+  canvas { display: block; }
+  .ov { position: absolute; left: 0; right: 0; pointer-events: none; text-align: center; }
+  .outline { color: #fff; -webkit-text-stroke: 9px #111; paint-order: stroke fill;
+    text-shadow: 0 6px 0 rgba(0,0,0,.35); }
+  #vignette { inset: 0; top: 0; bottom: 0;
+    background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.42) 100%); }
+  #hook { top: 120px; font-size: 50px; font-weight: 800; line-height: 1.05; padding: 0 40px; }
+  #cap { top: 820px; font-size: 64px; font-weight: 800; line-height: 1.02; padding: 0 36px; }
+  #cap span { display: inline-block; margin: 0 7px; }
+  #cap span.on { color: #ffe14a; }
+  #who { top: 770px; font-size: 26px; font-weight: 800; letter-spacing: 2px; }
+  #who b { display: inline-block; padding: 2px 16px 0; border-radius: 14px; color: #fff; }
+  #big { top: 150px; left: auto; right: 50px; font-size: 220px; font-weight: 800; color: #fff7c2;
+    text-shadow: 0 0 30px #ffd84a, 0 0 70px #ff9d00, 0 10px 0 #b35b00; }
+  #flash { inset: 0; top: 0; bottom: 0; background: #fff; opacity: 0; }
+  #xp { top: 0; height: 100%; }
+  .xp { position: absolute; padding: 6px 26px 2px; border-radius: 40px; font-size: 54px; font-weight: 800;
+    color: #fff; background: linear-gradient(#5ee36a, #23a83a); border: 5px solid #fff;
+    box-shadow: 0 8px 0 #11712a, 0 12px 30px rgba(0,0,0,.35); white-space: nowrap; }
+  #cards { top: 0; height: 100%; }
+  .card { position: absolute; width: 230px; padding: 16px 14px; border-radius: 26px; background: rgba(230,255,230,.95);
+    border: 5px solid #49d35a; box-shadow: 0 0 30px #6dff7c, 0 10px 20px rgba(0,0,0,.3);
+    font: 800 25px/1.05 "Baloo", sans-serif; color: #17401d; text-align: center; }
+  .card .opt { margin-top: 9px; padding: 6px 4px 2px; border-radius: 14px; background: #fff; font-size: 22px; color: #333; }
+  .card .opt.ok { background: #49d35a; color: #fff; }
+  #end { inset: 0; top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; }
+  #logo { margin-top: 170px; font-size: 128px; font-weight: 800; color: #fff; letter-spacing: -2px;
+    -webkit-text-stroke: 12px #1c1240; paint-order: stroke fill; text-shadow: 0 12px 0 #1c1240; }
+  #logo i { font-style: normal; color: #ffe14a; }
+  #tag { margin-top: -6px; font-size: 52px; font-weight: 800; color: #1c1240; background: #ffe14a;
+    padding: 6px 30px 0; border-radius: 22px; transform: rotate(-3deg); }
+  #sub { position: absolute; bottom: 120px; font-size: 42px; font-weight: 800; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js",
+               "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage">
+  <div id="vignette" class="ov"></div>
+  <div id="hook" class="ov outline"></div>
+  <div id="title" class="ov"></div>
+  <div id="fx" class="ov"></div>
+  <div id="cards" class="ov"></div>
+  <div id="big" class="ov"></div>
+  <div id="who" class="ov"><b></b></div>
+  <div id="cap" class="ov outline"></div>
+  <div id="xp" class="ov"></div>
+  <div id="end" class="ov">
+    <div id="logo">Révi<i>Zap</i>⚡</div>
+    <div id="tag">Révise en jouant 🎮</div>
+    <div id="sub" class="outline">Abonne-toi pour la suite 👀</div>
+  </div>
+  <div id="flash" class="ov"></div>
+</div>
+<script type="module">
+  const v = new URLSearchParams(location.search).get('v');
+  await import(`./videos/${v}.js`);
+</script>
+</body>
+</html>
