@@ -14,7 +14,7 @@ Tu ne modifies rien : tu rends un verdict et une liste de corrections précises 
 
 ## Vidéo (images de contrôle et vidéo finale)
 Génère ou lis les images (`autovideo.py still … --at t`, ou `ffmpeg -ss t -i out/<slug>/<slug>.mp4 -frames:v 1`) et vérifie :
-- coach visible en entier quand le mouvement l'exige ; texte hors du visage, des mains et des pieds ;
+- **corps complet toujours visible** (tête aux pieds, bras levés compris), jamais coupé par le cadre ni par un zoom, et `python3 autovideo.py verifier` sans ⚠ ; texte hors du visage, des mains et des pieds ;
 - contraste suffisant pour une lecture sur téléphone ET sur télévision (texte olive sur fond clair, blanc sur fond sombre) ;
 - aucun cadre ou bandeau ; chronomètre stable ; barre de progression fine ;
 - durée réelle = durée annoncée dans le titre (`ffprobe`).

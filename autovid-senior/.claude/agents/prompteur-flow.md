@@ -18,7 +18,7 @@ Muscles et zones utiles aux seniors : diaphragme (respiration), quadriceps (se l
 
 ## 3. Réception
 - Fichiers déposés : `entrees/<slug>/flow/<scene>-v<1..5>.png` (ou `.mp4` pour un clip).
-- Contrôle (Read sur chaque image) : anatomie plausible, une seule zone orange, aucun texte ni logo, pas de membre déformé ; écarter les ratés.
+- Contrôle (Read sur chaque image) : **corps entier dans le cadre** (tête et pieds visibles, avec marge ; écrire « full body visible from head to feet, with space above the head and below the feet » dans chaque prompt de personnage), anatomie plausible, une seule zone orange, aucun texte ni logo, pas de membre déformé ; écarter les ratés.
 - Registre `entrees/<slug>/flow/registre.md` : image, prompt exact, outil (Flow), IA oui.
 - Puis passe la main à `designer-canva` (mise en page, textes avec ombre douce, fond flou, montage).
 

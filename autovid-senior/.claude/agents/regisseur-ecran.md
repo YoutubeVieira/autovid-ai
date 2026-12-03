@@ -15,6 +15,7 @@ Tu es responsable de **où** et **comment** chaque élément apparaît dans les 
 ## Règles de placement
 | Règle | Valeur | Réglage |
 |---|---|---|
+| **Corps complet** | le coach se voit de la tête aux pieds : jamais recadré (`"cadrage": "complet"`), zoom limité, corps qui touche le bord signalé | boîte du corps détectée (caméra fixe) ou `"zone_coach"` |
 | Marge de sécurité | 70 px partout | `config/brand.json` → `layout.safe_margin` |
 | Zone du coach | jamais couverte (flèches de mouvement exceptées) | par défaut : moitié opposée au texte ; sinon `"zone_coach": [x0, y0, x1, y1]` (fractions) sur le segment ou la séance |
 | Côté du texte | opposé au coach | `"text_side": "left"|"right"` |

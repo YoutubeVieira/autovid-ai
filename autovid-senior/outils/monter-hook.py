@@ -27,7 +27,10 @@ def main():
     entrees, filtres = [], []
     for i, (f, d, s) in enumerate(zip(a.plans, durees, debuts)):
         entrees += ["-ss", str(s), "-t", str(d), "-i", f]
-        filtres.append(f"[{i}:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,setsar=1,"
+        # Corps complet : le plan est posé entier sur une copie floutée de lui-même (jamais recadré).
+        filtres.append(f"[{i}:v]split[f{i}][b{i}];[b{i}]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,"
+                       f"gblur=sigma=40,eq=brightness=-0.04[bb{i}];[f{i}]scale=1920:1080:force_original_aspect_ratio=decrease[ff{i}];"
+                       f"[bb{i}][ff{i}]overlay=(W-w)/2:(H-h)/2,fps=30,setsar=1,"
                        f"format=yuv420p,trim=duration={d},setpts=PTS-STARTPTS[v{i}]")
     filtres.append("".join(f"[v{i}]" for i in range(len(a.plans))) + f"concat=n={len(a.plans)}:v=1:a=0[out]")
     Path(a.vers).parent.mkdir(parents=True, exist_ok=True)

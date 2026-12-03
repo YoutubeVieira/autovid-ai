@@ -11,6 +11,7 @@ Des séances de gym douce sur YouTube pour les **seniors américains (60–85 an
 - Les échanges avec l'utilisateur et les notes de travail restent en français.
 
 ## Style à l'écran (non négociable)
+- **Corps complet, toujours** : le coach (et toute personne qui fait un mouvement) se voit **de la tête aux pieds**, bras levés compris. Jamais de recadrage qui coupe la tête, les pieds ou les mains : une vidéo qui n'est pas en 16:9 est posée entière sur une copie floutée d'elle-même (`"cadrage": "complet"`, par défaut) ; le zoom est limité automatiquement pour garder le corps entier ; `verifier` signale un corps qui touche le bord de l'image.
 - Coach **en plein écran**, toujours visible ; ne jamais couvrir le visage, les mains, les pieds ni les articulations utiles.
 - **Aucun cadre, panneau ni bandeau permanent.** Les textes sont posés sur la vidéo avec un halo doux. Seule exception : les **encarts de données** temporaires (2,5–3,5 s, carte pastel avec sa source).
 - Seulement : nom de l'exercice, temps restant, **une** consigne courte (≤ 48 caractères), parfois un encouragement.

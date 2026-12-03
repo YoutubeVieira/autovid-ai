@@ -34,7 +34,8 @@
     "text_side": "right",
     "column_center_x": 1480,
     "column_width": 560,
-    "couleur_texte_sur_clair": "olive_fonce"
+    "couleur_texte_sur_clair": "olive_fonce",
+    "cadrage": "complet"
   },
   "animation": {
     "intro_fade": 0.5,

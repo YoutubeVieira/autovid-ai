@@ -13,6 +13,7 @@ Tu crées les miniatures de `autovid-senior` (public américain 60–85 ans). Tu
 
 ## 2. Cinq concepts, toujours
 Écris `entrees/<slug>/miniatures/concepts.md` : 5 concepts **différents** (angle peur/solution, chiffre, avant/après, anatomie, question). Pour chacun :
+- **corps complet** de la personne qui fait l'exercice (tête aux pieds, rien de coupé par le cadre ni caché par le texte) ;
 - texte ≤ 4 mots, **différent du titre**, ≥ 12 % de la hauteur de l'image ;
 - sujet : capture réelle du coach (`autovideo.py still … --at`) ou photo Pexels/Pixabay ; anatomie 3D bleue en appui (Flow, `docs/style-flow-canva.md`) ;
 - couleurs : texte blanc ou jaune `#FFD43B` avec contour/ombre ; fond flou ou dégradé turquoise `#00C4CC` → violet `#7D2AE8` ;

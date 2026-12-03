@@ -52,6 +52,7 @@ Accessibilité : les guides de sous-titres retiennent **≥ 22 pt** par défaut 
 → zone sûre ≈ **880 × 1220 px** au centre ; sous-titres dans le **tiers central**, légèrement au-dessus du milieu.
 
 **16:9 (séances seniors)** :
+- **corps complet toujours visible** (tête aux pieds) : pas de recadrage ni de zoom qui coupe le corps ;
 - texte du côté **opposé au coach** (`text_side`), jamais sur le visage, les mains, les pieds ;
 - consigne et chronomètre à **droite**, nom de la chaîne en haut à gauche, petit ;
 - marge ≥ 70 px partout (notre `safe_margin`) ; rien dans les 15 % du bas pendant que YouTube affiche ses contrôles.

@@ -10,6 +10,7 @@ Partage des rôles :
 
 - Palette : bleu électrique / cyan pour le corps, **orange** pour la zone qui travaille (une seule à la fois), fond bleu nuit ; accents de dégradé « style Canva » **turquoise `#00C4CC` → violet `#7D2AE8`**.
 - Toujours **espace libre à gauche** (titre) ; sujet à droite ou au centre.
+- Personne ou corps anatomique : **corps entier dans le cadre**, de la tête aux pieds, avec de l'espace au-dessus et en dessous (ajouter au prompt : *full body visible from head to feet, with space above the head and below the feet*).
 - Interdits : texte généré dans l'image, mains déformées, sang, organes réalistes « gore », visages de vraies personnes.
 
 ## 2. Textes qui ressortent (réglages Canva)

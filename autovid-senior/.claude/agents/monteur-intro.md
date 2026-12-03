@@ -24,7 +24,7 @@ Tu montes l'introduction des séances `autovid-senior` avec `autovideo.py` (Pyth
 "faits": [{"texte": "14 million US adults 65+ fall each year", "source": "Source: CDC (cdc.gov/falls)", "couleur": "menthe|peche|lavande|ciel|vanille", "position": "bas-droite|bas-gauche|haut-droite|haut-gauche", "at": 4.4, "duree": 3.1}],
 "anatomie": {"image": "entrees/<slug>/flow/quadriceps.png", "cote": "gauche|droite", "hauteur": 0.6, "at": 10.9, "duree": 2.6}
 ```
-- **Zoom** : lent (1,0 → 1,05–1,12 sur tout le plan), jamais de zoom brusque (public senior).
+- **Zoom** : lent (1,0 → 1,05–1,12 sur tout le plan), jamais de zoom brusque (public senior). **Corps complet** : le zoom est réduit automatiquement s'il couperait la tête ou les pieds (boîte du corps détectée dans la vidéo, ou `"zone_coach"`) ; `verifier` l'annonce.
 - **Textes** : arrivent en glissant pendant le fondu (0,45 s), sortent en fondu. Un seul message à la fois ; ≤ 6 mots par ligne ; le `chiffre` reste ≤ 3 s de plus que sa phrase.
 - **Encarts** : cartes pastel temporaires (exception admise à « aucun cadre permanent ») ; 2,5–3,5 s ; texte ≤ 45 caractères.
 - **Anatomie** : image venue de Flow (agent `prompteur-flow`) ou de Canva (`designer-canva`), **du côté opposé au coach**, jamais par-dessus un texte : on la montre seule ou avec un encart en bas.

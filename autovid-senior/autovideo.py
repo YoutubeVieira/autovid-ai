@@ -548,6 +548,135 @@ def is_image(p):
     return Path(p).suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}
 
 
+# ---------------------------------------------------------------- corps complet
+# Règle : le coach est TOUJOURS visible en entier (de la tête aux pieds).
+#  - cadrage « complet » (défaut) : une vidéo qui n'est pas en 16:9 est posée entière sur une copie floutée
+#    d'elle-même, jamais recadrée ; « remplir » (recadrage) seulement si "cadrage": "remplir" est demandé ;
+#  - le zoom est limité automatiquement pour que le corps reste entier dans l'image ;
+#  - verifier signale un corps qui touche le bord de l'image (tête, pieds ou bras coupés).
+
+def dims(src):
+    if is_image(src):
+        with Image.open(src) as im:
+            return im.size
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                        "-of", "csv=p=0:s=x", str(src)], capture_output=True, text=True, check=True)
+    w, h = r.stdout.strip().splitlines()[0].split("x")
+    return int(w), int(h)
+
+
+def cadrage(seg, session, brand, src):
+    c = seg.get("cadrage") or session.get("cadrage") or brand.layout.get("cadrage", "complet")
+    if c == "complet":
+        w, h = dims(src)
+        if abs(w / h - brand.W / brand.H) < 0.02:
+            return "remplir"  # déjà en 16:9 : rien n'est coupé
+    return c
+
+
+def filtre_cadre(i, brand, mode):
+    W, H = brand.W, brand.H
+    if mode == "remplir":
+        return f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+    return (f"[{i}:v]split[f{i}][b{i}];[b{i}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+            f"gblur=sigma=40,eq=brightness=-0.04[bb{i}];[f{i}]scale={W}:{H}:force_original_aspect_ratio=decrease[ff{i}];"
+            f"[bb{i}][ff{i}]overlay=(W-w)/2:(H-h)/2,")
+
+
+def cadre_image(im, brand, mode):
+    """Même cadrage que le rendu, pour les images de contrôle."""
+    W, H = brand.W, brand.H
+    im = im.convert("RGB")
+    k = max(W / im.width, H / im.height)
+    fond = im.resize((math.ceil(im.width * k), math.ceil(im.height * k)))
+    fond = fond.crop(((fond.width - W) // 2, (fond.height - H) // 2, (fond.width - W) // 2 + W, (fond.height - H) // 2 + H))
+    if mode == "remplir":
+        return fond
+    fond = fond.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.92))
+    k = min(W / im.width, H / im.height)
+    fg = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    fond.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
+    return fond
+
+
+_corps = {}
+
+
+def boite_corps(seg, session, brand, work):
+    """Boîte du corps entier [x0, y0, x1, y1] en fractions de l'image 16:9, et sa provenance.
+
+    Ordre : "zone_coach" de la séance ou du segment → détection du mouvement dans la vidéo du coach
+    (caméra fixe : ce qui bouge = le coach) → valeur par défaut (moitié opposée au texte)."""
+    z = seg.get("zone_coach") or session.get("zone_coach")
+    if z:
+        return list(map(float, z)), "déclarée"
+    src = seg.get("_coach")
+    if src and not is_image(src):
+        mode = cadrage(seg, session, brand, src)
+        key = (str(src), Path(src).stat().st_mtime, mode)
+        if key not in _corps:
+            _corps[key] = detecter_corps(src, mode, seg["duration"])
+        if _corps[key]:
+            return _corps[key], "détectée"
+    cote = seg.get("text_side", brand.layout["text_side"])
+    return ([0.12, 0.06, 0.50, 0.97] if cote == "right" else [0.50, 0.06, 0.88, 0.97]), "par défaut"
+
+
+def detecter_corps(src, mode, duree):
+    """Ce qui bouge pendant le plan (caméra fixe) = le coach. None si la caméra bouge ou rien ne bouge."""
+    w, h = 160, 90
+    vf = (f"fps=2,scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},format=gray" if mode == "remplir" else
+          f"fps=2,scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,format=gray")
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", f"{min(duree, 40):.1f}", "-i", str(src), "-vf", vf, "-f", "rawvideo", "-"],
+                       capture_output=True)
+    n = len(r.stdout) // (w * h)
+    if n < 4:
+        return None
+    fr = np.frombuffer(r.stdout[: n * w * h], np.uint8).reshape(n, h, w).astype(np.float32)
+    sd = fr.std(0)
+    m = sd > max(6.0, 0.25 * sd.max())
+    if m.mean() > 0.6 or m.sum() < 20:
+        return None  # caméra mobile ou plan fixe : on ne devine pas
+    cols, rows = m.sum(0), m.sum(1)
+
+    def bornes(v, n_):
+        c = np.cumsum(v) / v.sum()
+        return np.searchsorted(c, 0.005) / n_, (np.searchsorted(c, 0.995) + 1) / n_
+    x0, x1 = bornes(cols, w)
+    y0, y1 = bornes(rows, h)
+    return [round(max(0.0, x0 - 0.02), 3), round(max(0.0, y0 - 0.02), 3), round(min(1.0, x1 + 0.02), 3), round(min(1.0, y1 + 0.02), 3)]
+
+
+def zoom_max(box, vers):
+    """Plus fort zoom qui garde la boîte du corps entière dans l'image."""
+    vx, vy = vers
+    f = 1.0
+    while f < 1.5:
+        g = f + 0.005
+        k = 1 - 1 / g
+        if not (box[0] >= k * vx and box[2] <= k * vx + 1 / g and box[1] >= k * vy and box[3] <= k * vy + 1 / g):
+            break
+        f = g
+    return round(f, 3)
+
+
+def zoom_effectif(seg, session, brand, work, dire=False):
+    z = seg.get("zoom")
+    if not z:
+        return None
+    z = dict(z)
+    box, origine = boite_corps(seg, session, brand, work)
+    fmax = zoom_max(box, z.get("vers", [0.5, 0.5]))
+    a = max(float(z.get("de", 1.0)), float(z.get("a", 1.08)))
+    if a > fmax:
+        if dire:
+            print(f"  corps complet : zoom de « {seg.get('name') or seg['type']} » limité à {fmax:.3f} (au lieu de {a}), "
+                  f"boîte du corps {origine} {box}")
+        z["a"] = min(float(z.get("a", 1.08)), fmax)
+        z["de"] = min(float(z.get("de", 1.0)), fmax)
+    return z if max(z["a"], z.get("de", 1.0)) > 1.0005 else None
+
+
 def zoom_filtre(z, dur, brand):
     """Zoom lent (effet Ken Burns) : de z["de"] à z["a"] sur la durée du plan, centré ou vers z["vers"] (x, y en 0–1)."""
     de, a = float(z.get("de", 1.0)), float(z.get("a", 1.08))
@@ -569,21 +698,23 @@ def build_coach(segs, session, brand, work, until=None):
         if not src:
             placeholder = placeholder or str(placeholder_coach(brand, work / "coach_placeholder.png"))
             src = placeholder
+        zo = zoom_effectif(s, session, brand, work, dire=True)
+        mode = cadrage(s, session, brand, src)
         src = str(src)
-        zoom = json.dumps(s.get("zoom")) if s.get("zoom") else None
-        if groups and groups[-1][0] == src and groups[-1][2] == zoom:
+        zoom = json.dumps(zo) if zo else None
+        if groups and groups[-1][0] == src and groups[-1][2] == zoom and groups[-1][3] == mode:
             groups[-1][1] += dur
         else:
-            groups.append([src, dur, zoom])
+            groups.append([src, dur, zoom, mode])
     args, filt = [], []
-    for i, (src, dur, zoom) in enumerate(groups):
+    for i, (src, dur, zoom, mode) in enumerate(groups):
         if is_image(src):
             args += ["-loop", "1", "-framerate", str(brand.fps), "-t", f"{dur:.3f}", "-i", src]
         else:
             args += ["-stream_loop", "-1", "-t", f"{dur:.3f}", "-i", src]
         filt.append(
-            f"[{i}:v]scale={brand.W}:{brand.H}:force_original_aspect_ratio=increase,crop={brand.W}:{brand.H},"
-            f"fps={brand.fps},setsar=1,"
+            filtre_cadre(i, brand, mode)
+            + f"fps={brand.fps},setsar=1,"
             + (zoom_filtre(json.loads(zoom), dur, brand) if zoom else "")
             + f"format=yuv420p,trim=duration={dur:.3f},setpts=PTS-STARTPTS[v{i}]"
         )
@@ -888,21 +1019,20 @@ def cmd_check(a):
     return 0
 
 
-def fond_a(seg, at, brand, work):
-    """Image du décor (coach) à l'instant at, recadrée en 1920×1080, zoom du segment compris."""
+def fond_a(seg, at, brand, work, session=None):
+    """Image du décor (coach) à l'instant at, en 1920×1080, cadrage et zoom du segment compris."""
+    session = session or {}
     src = seg["_coach"]
     if src and not is_image(src):
         frame = work / "still_bg.png"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, at - seg['start']):.3f}", "-i", str(src),
-             "-frames:v", "1", str(frame)])
+        frame.unlink(missing_ok=True)
+        pos = max(0.0, at - seg["start"]) % max(0.1, probe_duration(src) - 0.05)  # le plan boucle, comme au rendu
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{pos:.3f}", "-i", str(src), "-frames:v", "1", str(frame)])
         bg = Image.open(frame)
     else:
         bg = Image.open(src) if src else Image.open(placeholder_coach(brand, work / "coach_placeholder.png"))
-    bg = bg.convert("RGB")
-    k = max(brand.W / bg.width, brand.H / bg.height)
-    bg = bg.resize((math.ceil(bg.width * k), math.ceil(bg.height * k)))
-    bg = bg.crop(((bg.width - brand.W) // 2, (bg.height - brand.H) // 2, (bg.width - brand.W) // 2 + brand.W, (bg.height - brand.H) // 2 + brand.H))
-    z = seg.get("zoom")
+    bg = cadre_image(bg, brand, cadrage(seg, session, brand, src) if src else "remplir")
+    z = zoom_effectif(seg, session, brand, work)
     if z:  # même zoom que le rendu (approximation au plan près)
         de, a_ = float(z.get("de", 1.0)), float(z.get("a", 1.08))
         f = de + (a_ - de) * min(1.0, max(0.0, (at - seg["start"]) / seg["duration"]))
@@ -946,19 +1076,34 @@ def cmd_verifier(a):
     pas = a.pas
 
     def zone_coach(seg):
-        """Zone du coach à ne jamais couvrir : "zone_coach": [x0, y0, x1, y1] (fractions) sur le segment ou la séance ;
-        par défaut, la moitié opposée au texte (sans les bords)."""
-        z = seg.get("zone_coach") or session.get("zone_coach")
-        if z is None:
-            cote = seg.get("text_side", brand.layout["text_side"])
-            z = [0.12, 0.06, 0.50, 0.97] if cote == "right" else [0.50, 0.06, 0.88, 0.97]
+        """Boîte du corps entier à ne jamais couvrir (déclarée, détectée ou par défaut), en pixels."""
+        z, _ = boite_corps(seg, session, brand, work)
         return (z[0] * W, z[1] * H, z[2] * W, z[3] * H)
+
+    # Corps complet : ni coupé par le cadre de la vidéo, ni par le zoom.
+    for seg in segs:
+        nom = seg.get("name") or seg["type"]
+        box, origine = boite_corps(seg, session, brand, work)
+        if origine == "détectée":
+            bords = [n for n, c in (("la tête", box[1] <= 0.012), ("les pieds", box[3] >= 0.988),
+                                    ("un bras (gauche)", box[0] <= 0.012), ("un bras (droite)", box[2] >= 0.988)) if c]
+            if bords:
+                pb.append(f"{fmt_ts(seg['start'])} « {nom} » : corps incomplet, il touche le bord de l'image ({', '.join(bords)}) "
+                          "— refilmer plus large, ou préciser \"zone_coach\" si c'est faux")
+        elif seg.get("_coach") and not is_image(seg["_coach"]):
+            print(f"ℹ « {nom} » : corps non détecté (caméra mobile ?) ; préciser \"zone_coach\" pour vérifier le cadre")
+        if seg.get("zoom"):
+            fmax = zoom_max(box, seg["zoom"].get("vers", [0.5, 0.5]))
+            a_ = max(float(seg["zoom"].get("de", 1.0)), float(seg["zoom"].get("a", 1.08)))
+            if a_ > fmax + 1e-6:
+                print(f"ℹ « {nom} » : zoom {a_} réduit automatiquement à {fmax:.3f} pour garder le corps entier "
+                      f"(boîte {origine} {box})")
     for seg in segs:
         t = seg["start"] + 0.05
         while t < seg["end"]:
             els = [(e, op) for e, op in overlay_elements(t, segs, brand, total) if op >= 0.8]
             if els:
-                bg = np.asarray(fond_a(seg, t, brand, work), np.float32)
+                bg = np.asarray(fond_a(seg, t, brand, work, session), np.float32)
                 els = [(e, op) for e, op in overlay_elements(t, segs, brand, total) if op >= 0.8]
                 img = bg.copy()
                 for e, _ in els:  # image composée (halos et encarts compris)
@@ -1039,7 +1184,7 @@ def cmd_still(a):
     work = ROOT / "out" / session["slug"] / "work"
     work.mkdir(parents=True, exist_ok=True)
     seg = next(s for s in segs if s["start"] <= a.at < s["end"])
-    bg = fond_a(seg, a.at, brand, work)
+    bg = fond_a(seg, a.at, brand, work, session)
     ov = Image.fromarray(compose(overlay_elements(a.at, segs, brand, total), brand.W, brand.H), "RGBA")
     out = Path(a.out or work / f"still_{a.at:.1f}.png")
     Image.alpha_composite(bg.convert("RGBA"), ov).convert("RGB").save(out)

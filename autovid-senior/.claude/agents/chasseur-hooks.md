@@ -18,6 +18,7 @@ Squelette : `{"slug": "hook-<theme>-v1", "title": "…", "promise": "…", "segm
 
 ## 3. Images libres (Pexels, Pixabay)
 - `python3 outils/stock-videos.py "<recherche en anglais>" --liste` puis `--choix N --vers stock/<theme>/<n>.mp4` (clés `PEXELS_API_KEY`, `PIXABAY_API_KEY` dans `.env` ; si absentes, demander à l'utilisateur de les créer gratuitement et de les écrire lui-même dans `.env`).
+- **Corps complet** : ne garder que des plans où la personne qui bouge se voit de la tête aux pieds (pas de gros plan sur un genou, pas de tête coupée) ; `monter-hook.py` ne recadre jamais (plan entier sur fond flou).
 - Choisir des plans **réalistes et bienveillants** : seniors actifs, lumière douce, intérieur clair, mouvement lisible ; jamais de personne qui semble recommander la chaîne.
 - Assembler 2 ou 3 plans avec une coupe avant 1,5 s : `python3 outils/monter-hook.py a.mp4 b.mp4 c.mp4 --durees 1.4,2.6,3 --vers entrees/hook-<theme>-v1/coach/01.mp4`.
 - Voix : `entrees/<slug>/voix/01.*` (voix de l'utilisateur) ou synthèse vocale (`config/brand.json` → `tts`) ; musique : `entrees/<slug>/musique.*`.
