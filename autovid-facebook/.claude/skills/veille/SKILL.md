@@ -1,6 +1,6 @@
 ---
 name: veille
-description: "Veille virale Facebook (10 bots, page 40g Protein Prep) : trouve les thèmes qui explosent (YouTube, Google, TikTok, Reddit, Product Hunt, App Store…), vérifie les mots-clés sur Google et YouTube, analyse les miniatures qui marchent, et rend 5 thèmes × 5 versions. À utiliser avant toute création de contenu, et pour « tendances », « viral », « quoi publier », « idées de vidéos », « thématiques », « mots-clés », « miniatures qui marchent », « 5 versions »."
+description: "Veille virale Facebook (10 bots, page 40g Protein Prep) : trouve les thèmes qui explosent (YouTube, Google, Reels concurrents, Google Trends, Reddit, Pinterest, Amazon US), vérifie les mots-clés sur Google et YouTube, analyse les couvertures de Reels qui marchent, et rend 5 thèmes × 5 versions. À utiliser avant toute création de contenu, et pour « tendances », « viral », « quoi publier », « idées de vidéos », « thématiques », « mots-clés », « couvertures qui marchent », « recettes virales », « 5 versions »."
 ---
 
 # /veille — 10 bots Facebook, 5 thèmes, 5 versions chacun
