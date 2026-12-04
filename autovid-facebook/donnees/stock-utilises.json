@@ -1,1 +1,541 @@
-{}
+{
+  "jour1-tuscan-chicken": {
+    "canva_design": "DAHcwdjDYzg",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 5418706,
+        "auteur": "Polina Tankilevitch",
+        "page": "https://www.pexels.com/video/a-woman-getting-food-from-a-refrigerator-5418706/",
+        "titre": "a-woman-getting-food-from-a-refrigerator-5418706/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 36979350,
+        "auteur": "setengah lima sore",
+        "page": "https://www.pexels.com/video/delicious-grilled-chicken-cooking-in-pan-36979350/",
+        "titre": "delicious-grilled-chicken-cooking-in-pan-36979350/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 28951981,
+        "auteur": "Ammad Rasool",
+        "page": "https://www.pexels.com/video/grilled-chicken-preparation-on-indoor-grill-28951981/",
+        "titre": "grilled-chicken-preparation-on-indoor-grill-28951981/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 34907667,
+        "auteur": "Ahila devi Manoharan",
+        "page": "https://www.pexels.com/video/marinating-chicken-with-spices-in-traditional-bowl-34907667/",
+        "titre": "marinating-chicken-with-spices-in-traditional-bowl-34907667/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 36979322,
+        "auteur": "setengah lima sore",
+        "page": "https://www.pexels.com/video/indonesian-cooking-outdoors-with-chicken-in-wok-36979322/",
+        "titre": "indonesian-cooking-outdoors-with-chicken-in-wok-36979322/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 37485844,
+        "auteur": "Thanaa Rabbaa",
+        "page": "https://www.pexels.com/video/fresh-spinach-salad-with-dressing-drizzle-37485844/",
+        "titre": "fresh-spinach-salad-with-dressing-drizzle-37485844/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 12703066,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/person-grating-cheese-over-a-bowl-with-a-salad-12703066/",
+        "titre": "person-grating-cheese-over-a-bowl-with-a-salad-12703066/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 7250804,
+        "auteur": "Sarah  Chai",
+        "page": "https://www.pexels.com/video/a-woman-holding-food-containers-7250804/",
+        "titre": "a-woman-holding-food-containers-7250804/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 8581131,
+        "auteur": "RDNE Stock project",
+        "page": "https://www.pexels.com/video/a-person-holding-stacks-of-glass-containers-8581131/",
+        "titre": "a-person-holding-stacks-of-glass-containers-8581131/"
+      }
+    ]
+  },
+  "jour2-turkey-taco-bowl": {
+    "canva_design": "DAHcwyWGEBg",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 7613584,
+        "auteur": "Los Muertos Crew",
+        "page": "https://www.pexels.com/video/person-serving-tacos-on-the-table-7613584/",
+        "titre": "person-serving-tacos-on-the-table-7613584/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 34174964,
+        "auteur": "Evgenij Mikhailov",
+        "page": "https://www.pexels.com/video/delicious-burrito-with-onion-and-cilantro-garnish-34174964/",
+        "titre": "delicious-burrito-with-onion-and-cilantro-garnish-34174964/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 39519845,
+        "auteur": "rami hassan",
+        "page": "https://www.pexels.com/video/mincing-ground-meat-with-gloved-hands-39519845/",
+        "titre": "mincing-ground-meat-with-gloved-hands-39519845/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 33213564,
+        "auteur": "Eric Bernath",
+        "page": "https://www.pexels.com/video/organic-spice-sprinkled-from-gloved-hand-33213564/",
+        "titre": "organic-spice-sprinkled-from-gloved-hand-33213564/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 36659457,
+        "auteur": "Max Griss",
+        "page": "https://www.pexels.com/video/mixing-raw-ground-meat-with-seasoning-in-bowl-36659457/",
+        "titre": "mixing-raw-ground-meat-with-seasoning-in-bowl-36659457/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 40909650,
+        "auteur": "?",
+        "page": "https://www.pexels.com/video/hearty-bean-soup-cooking-in-kitchen-40909650/",
+        "titre": "hearty-bean-soup-cooking-in-kitchen-40909650/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 7125986,
+        "auteur": "Michael Burrows",
+        "page": "https://www.pexels.com/video/a-person-slicing-a-lettuce-7125986/",
+        "titre": "a-person-slicing-a-lettuce-7125986/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 39765951,
+        "auteur": "Sibel  Ö.",
+        "page": "https://www.pexels.com/video/close-up-of-tomato-salsa-preparation-39765951/",
+        "titre": "close-up-of-tomato-salsa-preparation-39765951/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 36398123,
+        "auteur": "Mehmet Levent",
+        "page": "https://www.pexels.com/video/chopping-red-peppers-for-homemade-meal-prep-36398123/",
+        "titre": "chopping-red-peppers-for-homemade-meal-prep-36398123/"
+      }
+    ]
+  },
+  "jour3-garlic-shrimp-cauli-rice": {
+    "canva_design": "DAHcwdRC8LE",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 9984060,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/shrimp-and-bread-on-frying-pan-9984060/",
+        "titre": "shrimp-and-bread-on-frying-pan-9984060/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 18270780,
+        "auteur": "Kuiyibo Campos",
+        "page": "https://www.pexels.com/video/a-plate-of-food-with-shrimp-and-rice-on-it-18270780/",
+        "titre": "a-plate-of-food-with-shrimp-and-rice-on-it-18270780/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 5801985,
+        "auteur": "Ivan S",
+        "page": "https://www.pexels.com/video/a-person-peeling-off-the-leaves-of-a-cauliflower-5801985/",
+        "titre": "a-person-peeling-off-the-leaves-of-a-cauliflower-5801985/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 40547045,
+        "auteur": "Max Griss",
+        "page": "https://www.pexels.com/video/cauliflower-preparation-with-cheese-slices-40547045/",
+        "titre": "cauliflower-preparation-with-cheese-slices-40547045/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 39137542,
+        "auteur": "Max Griss",
+        "page": "https://www.pexels.com/video/cooking-garlic-in-a-skillet-close-up-39137542/",
+        "titre": "cooking-garlic-in-a-skillet-close-up-39137542/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 9011512,
+        "auteur": "Kindel Media",
+        "page": "https://www.pexels.com/video/time-lapse-of-shrimps-cooking-on-a-flattop-grill-9011512/",
+        "titre": "time-lapse-of-shrimps-cooking-on-a-flattop-grill-9011512/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 7673957,
+        "auteur": "Jill Burrow",
+        "page": "https://www.pexels.com/video/woman-squeezing-lemon-7673957/",
+        "titre": "woman-squeezing-lemon-7673957/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 9474116,
+        "auteur": "Greta Hoffman",
+        "page": "https://www.pexels.com/video/woman-putting-food-in-a-container-9474116/",
+        "titre": "woman-putting-food-in-a-container-9474116/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 8164078,
+        "auteur": "MART  PRODUCTION",
+        "page": "https://www.pexels.com/video/woman-having-a-takeout-meal-8164078/",
+        "titre": "woman-having-a-takeout-meal-8164078/"
+      }
+    ]
+  },
+  "jour4-beef-broccoli": {
+    "canva_design": "DAHcwZjXoQs",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 12036002,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/adding-sauce-to-frying-vegetables-12036002/",
+        "titre": "adding-sauce-to-frying-vegetables-12036002/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 29966860,
+        "auteur": "khezez  | خزاز",
+        "page": "https://www.pexels.com/video/delicious-beef-stir-fry-with-rice-and-vegetables-29966860/",
+        "titre": "delicious-beef-stir-fry-with-rice-and-vegetables-29966860/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 39895902,
+        "auteur": "Alexander Mass",
+        "page": "https://www.pexels.com/video/chef-slicing-juicy-grilled-steak-on-wooden-board-39895902/",
+        "titre": "chef-slicing-juicy-grilled-steak-on-wooden-board-39895902/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 11571694,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/close-up-of-hands-touching-meat-11571694/",
+        "titre": "close-up-of-hands-touching-meat-11571694/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 5801996,
+        "auteur": "Ivan S",
+        "page": "https://www.pexels.com/video/close-up-of-an-organic-broccoli-and-cauliflower-5801996/",
+        "titre": "close-up-of-an-organic-broccoli-and-cauliflower-5801996/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 34804760,
+        "auteur": "mehmetography",
+        "page": "https://www.pexels.com/video/professional-wok-cooking-with-flames-34804760/",
+        "titre": "professional-wok-cooking-with-flames-34804760/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 37400051,
+        "auteur": "Judith Alegarbes",
+        "page": "https://www.pexels.com/video/stir-frying-vegetables-in-wok-with-spices-37400051/",
+        "titre": "stir-frying-vegetables-in-wok-with-spices-37400051/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 11556771,
+        "auteur": "Dyon Siregar",
+        "page": "https://www.pexels.com/video/close-up-of-chopped-vegetables-in-containers-11556771/",
+        "titre": "close-up-of-chopped-vegetables-in-containers-11556771/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 9474133,
+        "auteur": "Greta Hoffman",
+        "page": "https://www.pexels.com/video/a-woman-holding-a-glass-container-9474133/",
+        "titre": "a-woman-holding-a-glass-container-9474133/"
+      }
+    ]
+  },
+  "jour5-egg-white-burrito": {
+    "canva_design": "DAHcwSQ2Ir4",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 7597961,
+        "auteur": "Miriam Alonso",
+        "page": "https://www.pexels.com/video/close-up-shot-of-a-classic-alarm-clock-7597961/",
+        "titre": "close-up-shot-of-a-classic-alarm-clock-7597961/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 8448265,
+        "auteur": "Los Muertos Crew",
+        "page": "https://www.pexels.com/video/a-person-placing-meat-on-a-tortilla-8448265/",
+        "titre": "a-person-placing-meat-on-a-tortilla-8448265/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 39895906,
+        "auteur": "Alexander Mass",
+        "page": "https://www.pexels.com/video/sizzling-sausages-cooking-in-a-pan-39895906/",
+        "titre": "sizzling-sausages-cooking-in-a-pan-39895906/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 6289315,
+        "auteur": "Klaus Nielsen",
+        "page": "https://www.pexels.com/video/person-cooking-eggs-on-a-frying-pan-6289315/",
+        "titre": "person-cooking-eggs-on-a-frying-pan-6289315/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 8051446,
+        "auteur": "Annushka  Ahuja",
+        "page": "https://www.pexels.com/video/a-person-cooking-scrambled-eggs-8051446/",
+        "titre": "a-person-cooking-scrambled-eggs-8051446/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 28478271,
+        "auteur": "Kuiyibo Campos",
+        "page": "https://www.pexels.com/video/a-person-is-holding-a-piece-of-cheese-in-their-hand-28478271/",
+        "titre": "a-person-is-holding-a-piece-of-cheese-in-their-hand-28478271/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 12058563,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/close-up-view-of-wrapping-12058563/",
+        "titre": "close-up-view-of-wrapping-12058563/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 39710259,
+        "auteur": "Şeyhmus Kino",
+        "page": "https://www.pexels.com/video/outdoor-picnic-with-wrapped-meal-in-foil-39710259/",
+        "titre": "outdoor-picnic-with-wrapped-meal-in-foil-39710259/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 3298403,
+        "auteur": "cottonbro studio",
+        "page": "https://www.pexels.com/video/a-person-unwrapping-a-piece-of-grilled-meat-3298403/",
+        "titre": "a-person-unwrapping-a-piece-of-grilled-meat-3298403/"
+      }
+    ]
+  },
+  "jour6-greek-chicken-bowl": {
+    "canva_design": "DAHcwXhiK-c",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 36686758,
+        "auteur": "Max Griss",
+        "page": "https://www.pexels.com/video/stirring-creamy-lime-yogurt-in-bowl-36686758/",
+        "titre": "stirring-creamy-lime-yogurt-in-bowl-36686758/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 41189334,
+        "auteur": "Umar Saudagar",
+        "page": "https://www.pexels.com/video/delicious-chicken-bowl-with-herbs-and-seeds-41189334/",
+        "titre": "delicious-chicken-bowl-with-herbs-and-seeds-41189334/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 5944940,
+        "auteur": "Any Lane",
+        "page": "https://www.pexels.com/video/close-up-video-of-sliced-lemons-on-a-chopping-board-5944940/",
+        "titre": "close-up-video-of-sliced-lemons-on-a-chopping-board-5944940/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 36962924,
+        "auteur": "setengah lima sore",
+        "page": "https://www.pexels.com/video/authentic-indonesian-chicken-cooking-scene-36962924/",
+        "titre": "authentic-indonesian-chicken-cooking-scene-36962924/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 9460380,
+        "auteur": "宇航 钱",
+        "page": "https://www.pexels.com/video/close-up-of-sauce-being-poured-on-chicken-strips-9460380/",
+        "titre": "close-up-of-sauce-being-poured-on-chicken-strips-9460380/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 36687345,
+        "auteur": "Max Griss",
+        "page": "https://www.pexels.com/video/cucumber-grating-for-fresh-salad-preparation-36687345/",
+        "titre": "cucumber-grating-for-fresh-salad-preparation-36687345/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 31896189,
+        "auteur": "Nadin Sh",
+        "page": "https://www.pexels.com/video/slicing-fresh-cherry-tomatoes-for-a-healthy-meal-31896189/",
+        "titre": "slicing-fresh-cherry-tomatoes-for-a-healthy-meal-31896189/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 5899679,
+        "auteur": "cottonbro studio",
+        "page": "https://www.pexels.com/video/hand-arranging-dipping-sauces-5899679/",
+        "titre": "hand-arranging-dipping-sauces-5899679/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 5961890,
+        "auteur": "cottonbro studio",
+        "page": "https://www.pexels.com/video/a-woman-having-a-meal-outside-5961890/",
+        "titre": "a-woman-having-a-meal-outside-5961890/"
+      }
+    ]
+  },
+  "jour7-pork-sweet-potato": {
+    "canva_design": "DAHcweREtmg",
+    "clips": [
+      {
+        "page_canva": 1,
+        "source": "pexels",
+        "id": 37118389,
+        "auteur": "PresetsPix™ |  15% off with code PEXELS15",
+        "page": "https://www.pexels.com/video/chef-carving-roasted-pork-in-rustic-kitchen-37118389/",
+        "titre": "chef-carving-roasted-pork-in-rustic-kitchen-37118389/"
+      },
+      {
+        "page_canva": 2,
+        "source": "pexels",
+        "id": 8806245,
+        "auteur": "Mike Jones",
+        "page": "https://www.pexels.com/video/a-man-putting-the-ground-pork-on-a-frying-pan-8806245/",
+        "titre": "a-man-putting-the-ground-pork-on-a-frying-pan-8806245/"
+      },
+      {
+        "page_canva": 3,
+        "source": "pexels",
+        "id": 39958671,
+        "auteur": "ARGA",
+        "page": "https://www.pexels.com/video/delicious-sweet-potatoes-frying-in-pan-39958671/",
+        "titre": "delicious-sweet-potatoes-frying-in-pan-39958671/"
+      },
+      {
+        "page_canva": 4,
+        "source": "pexels",
+        "id": 6216383,
+        "auteur": "Antonius Ferret",
+        "page": "https://www.pexels.com/video/a-pair-of-hands-slicing-meat-6216383/",
+        "titre": "a-pair-of-hands-slicing-meat-6216383/"
+      },
+      {
+        "page_canva": 5,
+        "source": "pexels",
+        "id": 6003123,
+        "auteur": "cottonbro studio",
+        "page": "https://www.pexels.com/video/close-up-view-of-pork-being-grilled-6003123/",
+        "titre": "close-up-view-of-pork-being-grilled-6003123/"
+      },
+      {
+        "page_canva": 6,
+        "source": "pexels",
+        "id": 7355424,
+        "auteur": "Angela Roma",
+        "page": "https://www.pexels.com/video/video-of-mixing-ground-pork-7355424/",
+        "titre": "video-of-mixing-ground-pork-7355424/"
+      },
+      {
+        "page_canva": 7,
+        "source": "pexels",
+        "id": 7663581,
+        "auteur": "ArtHouse Studio",
+        "page": "https://www.pexels.com/video/close-up-video-of-a-honey-7663581/",
+        "titre": "close-up-video-of-a-honey-7663581/"
+      },
+      {
+        "page_canva": 8,
+        "source": "pexels",
+        "id": 37336725,
+        "auteur": "setengah lima sore",
+        "page": "https://www.pexels.com/video/steaming-green-beans-for-traditional-dish-37336725/",
+        "titre": "steaming-green-beans-for-traditional-dish-37336725/"
+      },
+      {
+        "page_canva": 9,
+        "source": "pexels",
+        "id": 3756154,
+        "auteur": "cottonbro studio",
+        "page": "https://www.pexels.com/video/reusable-and-cleanable-glass-containers-used-for-dry-foods-storage-3756154/",
+        "titre": "reusable-and-cleanable-glass-containers-used-for-dry-foods-storage-3756154/"
+      }
+    ]
+  }
+}
