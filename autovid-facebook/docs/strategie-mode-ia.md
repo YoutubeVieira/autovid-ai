@@ -11,6 +11,7 @@ Source de départ : les réponses du **Mode IA de Google** fournies par l'utilis
 | Nom | **40g Protein Prep** (sinon Easy Protein Prep, Lean & Quick Kitchen, Macro Prep Kitchen) | vérifier la disponibilité sur Facebook |
 | Catégories | Kitchen/Cooking, Health & Wellness Website, Food & Beverage | conseil du Mode IA |
 | Monétisation | affiliation Amazon US (ustensiles), puis guide PDF de recettes, puis monétisation Meta si invitation | voir §3 |
+| Vidéo (4 déc. 2026) | **Mode Canva** : clips de la bibliothèque Canva Pro + textes originaux + voix IA Chatterbox (open source, Resemble AI, filigrane audio Perth) ; montage dans l'éditeur Canva | **choix de l'utilisateur, risque accepté** : selon Meta (mars 2026), un assemblage de clips existants sans valeur ajoutée est « non original » → diffusion réduite, pas de monétisation. Atténuation : recette et macros propres, astuces dans la voix, textes originaux, 1er commentaire « stock footage for illustration », voix déclarée IA. À comparer avec 1 Reel filmé par semaine (tableau §6) |
 | Rythme | 1 Reel/jour + 1 photo ou carrousel/jour, 19:00 Paris (13:00 New York) | hypothèse de départ, à ajuster avec les statistiques |
 
 ## 2. Corrections apportées au Mode IA

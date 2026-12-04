@@ -3,73 +3,71 @@
   "recette": "recettes/jour4-beef-broccoli.json",
   "titre": "15-Minute Beef & Broccoli",
   "jour": "Jeudi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "canva",
+  "voix_ia": "Chatterbox (Resemble AI)",
   "plans": [
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
-      "vitesse": 0.7,
       "style": "accroche",
       "texte": "Better than takeout in 15 min",
-      "filmer": "Sauce brillante versée sur le bœuf, ralenti"
+      "recherche": "glossy sauce pouring beef"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 0.8,
       "style": "macros",
       "texte": "{macros}",
-      "filmer": "Baguettes qui soulèvent une lanière de bœuf avec brocoli"
+      "recherche": "beef broccoli chopsticks"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
-      "vitesse": 1.3,
       "style": "etape",
       "texte": "1. Slice against the grain",
-      "filmer": "Couteau qui tranche le steak en lanières fines, vue du dessus"
+      "recherche": "slicing steak thin strips"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "Thin = tender",
-      "filmer": "Lanières alignées sur la planche"
+      "recherche": "raw beef strips cutting board"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "2. Steam broccoli 3 min",
-      "filmer": "Couvercle soulevé, vapeur au-dessus du brocoli"
+      "recherche": "steaming broccoli pot"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 1.4,
       "style": "etape",
       "texte": "3. Sear 2 minutes",
-      "filmer": "Bœuf saisi à feu vif (son)"
+      "recherche": "searing beef wok"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
       "style": "etape",
       "texte": "4. Soy, honey, garlic",
-      "filmer": "Sauce versée, elle épaissit et devient brillante"
+      "recherche": "stir fry sauce thickening"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "5. Pack with 1/3 cup rice",
-      "filmer": "Vue du dessus : boîte avec riz, bœuf et brocoli"
+      "recherche": "beef broccoli rice container"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "cta",
       "texte": "Full recipe in comments ↓",
-      "filmer": "Couvercle fermé, boîtes alignées"
+      "recherche": "meal prep containers row"
     }
   ],
   "voix_texte": "Better than takeout, in fifteen minutes: 50 grams of protein for about 465 calories. Slice the sirloin thin and against the grain, that's what keeps it tender. Steam the broccoli, sear the beef for two minutes, then toss in soy sauce, honey and garlic until glossy.",

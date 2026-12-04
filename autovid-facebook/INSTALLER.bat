@@ -46,6 +46,8 @@ echo === 3/4 Installation du projet ===
 echo Dependances Python ^(numpy, Pillow^)...
 python -m pip install -r requirements.txt || goto erreur
 if not exist ".env" copy "outils\env.exemple" ".env" >nul && echo Fichier .env cree : ouvrez-le avec le Bloc-notes pour y mettre vos cles ^(USDA, Pexels, Pixabay^).
+choice /m "Installer Chatterbox (voix off IA, environ 3 Go a telecharger)"
+if not errorlevel 2 python -m pip install chatterbox-tts
 echo Verification des cles :
 python outils\verifier-cles.py
 echo Verification du Reel d'exemple ^(Jour 1, Tuscan chicken^) :

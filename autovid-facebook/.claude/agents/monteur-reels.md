@@ -11,6 +11,8 @@ tools: Read, Write, Edit, Bash, Glob, Grep
 - `voix_texte` : script de voix off de 45 à 60 mots (≈ 20 s), en anglais US naturel ; l'utilisateur génère la voix (Canva Pro, CapCut…) et dépose `entrees/<slug>/voix.mp3`. Musique : `entrees/<slug>/musique.mp3` (libre de droits, mise à 18 %).
 
 ## 2. Fichiers de l'utilisateur
+**Mode Canva** (`"mode": "canva"`, choix actuel de l'utilisateur) : plans `"type": "canva"` avec `"recherche"` (mots anglais pour Elements de Canva, un clip différent par plan et par jour), `"voix_ia": "Chatterbox (Resemble AI)"`. Étapes : `python3 outils/voix-chatterbox.py reels/<slug>.json` → `python3 reel.py canva reels/<slug>.json` → l'utilisateur assemble dans Canva avec `out/<slug>/canva/MONTAGE-CANVA.md` (durées calées sur la voix, PNG de texte plein cadre).
+
 `entrees/<slug>/plans/NN.mp4` (NN = numéro du plan), `voix.mp3`, `musique.mp3`. Sans fichier, un carton gris dit quoi filmer : on peut rendre le gabarit avant le tournage.
 
 ## 3. Contrôler, rendre

@@ -1,2 +1,3 @@
 numpy>=1.24
 Pillow>=10.0
+# Voix off IA (optionnel, environ 3 Go) : python -m pip install chatterbox-tts

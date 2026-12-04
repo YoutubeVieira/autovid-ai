@@ -3,32 +3,90 @@
   "recette": "recettes/jour1-tuscan-chicken.json",
   "titre": "Creamy Tuscan Chicken Meal Prep",
   "jour": "Lundi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "canva",
+  "voix_ia": "Chatterbox (Resemble AI)",
   "plans": [
-    {"type": "stock", "duree": 2.0, "zoom": 1.15, "miroir": true, "style": "accroche",
-     "texte": "Tired of dry chicken?", "mots_cles": "tired woman opening fridge",
-     "credit": "À REMPLIR : auteur — Pexels/Pixabay — lien"},
-    {"type": "propre", "duree": 3.0, "vitesse": 0.8, "style": "macros", "texte": "{macros}",
-     "filmer": "Gros plan : fourchette qui soulève un morceau de poulet crémeux dans la boîte en verre"},
-    {"type": "propre", "duree": 2.0, "vitesse": 1.3, "style": "etape", "texte": "1. Dice 6 oz chicken",
-     "filmer": "Vue du dessus : couper le blanc de poulet en dés sur la planche"},
-    {"type": "propre", "duree": 2.0, "style": "etape", "texte": "Paprika + garlic powder",
-     "filmer": "Assaisonner (paprika, ail, sel, poivre), un geste par seconde"},
-    {"type": "propre", "duree": 3.0, "vitesse": 1.4, "style": "etape", "texte": "2. Sear with oil spray",
-     "filmer": "Spray d'huile dans la poêle chaude, poulet qui dore (son du grésillement)"},
-    {"type": "propre", "duree": 2.0, "style": "etape", "texte": "3. Light cream cheese + spinach",
-     "filmer": "Ajouter fromage frais allégé, bouillon et épinards"},
-    {"type": "propre", "duree": 3.0, "style": "etape", "texte": "Parmesan → creamy",
-     "filmer": "Parmesan râpé, la sauce devient crémeuse (gros plan)"},
-    {"type": "propre", "duree": 2.0, "style": "etape", "texte": "4. Pack with 1/2 cup rice",
-     "filmer": "Vue du dessus : poulet crémeux + riz dans la boîte en verre"},
-    {"type": "propre", "duree": 2.0, "style": "cta", "texte": "Full recipe in comments ↓",
-     "filmer": "Fermer le couvercle d'un geste net, main posée dessus"}
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Tired of dry chicken?",
+      "recherche": "tired woman opening fridge"
+    },
+    {
+      "type": "canva",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "creamy chicken spinach skillet"
+    },
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Dice 6 oz chicken",
+      "recherche": "dicing chicken breast cutting board"
+    },
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Paprika + garlic powder",
+      "recherche": "seasoning chicken paprika"
+    },
+    {
+      "type": "canva",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Sear with oil spray",
+      "recherche": "searing chicken pan close up"
+    },
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "3. Light cream cheese + spinach",
+      "recherche": "adding spinach to pan"
+    },
+    {
+      "type": "canva",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Parmesan → creamy",
+      "recherche": "grating parmesan cheese"
+    },
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "4. Pack with 1/2 cup rice",
+      "recherche": "meal prep containers rice chicken"
+    },
+    {
+      "type": "canva",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "closing meal prep container lid"
+    }
   ],
   "voix_texte": "Stop eating dry, boring chicken. This creamy Tuscan chicken meal prep has 45 grams of protein for about 425 calories. Dice and season six ounces of chicken breast, sear it with a quick oil spray, then stir in light cream cheese, spinach and parmesan. Pack it with half a cup of rice. Full recipe in the comments!",
   "legende": "Creamy Tuscan Chicken Meal Prep 🍗 45g protein • 425 calories, ready in 12 minutes. Save it for Sunday prep! Full recipe & macros in the first comment 👇 #ad",
-  "hashtags": ["#highprotein", "#mealprep", "#healthyrecipes", "#proteinrecipes", "#caloriedeficit"],
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
   "liens": [
-    {"nom": "Glass meal prep containers", "url": "À REMPLIR (lien Amazon Associates US)"},
-    {"nom": "Olive oil sprayer", "url": "À REMPLIR (lien Amazon Associates US)"}
+    {
+      "nom": "Glass meal prep containers",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    },
+    {
+      "nom": "Olive oil sprayer",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    }
   ]
 }

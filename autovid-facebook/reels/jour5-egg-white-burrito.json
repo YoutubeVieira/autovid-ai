@@ -3,75 +3,71 @@
   "recette": "recettes/jour5-egg-white-burrito.json",
   "titre": "Egg White Breakfast Burrito",
   "jour": "Vendredi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "canva",
+  "voix_ia": "Chatterbox (Resemble AI)",
   "plans": [
     {
-      "type": "stock",
+      "type": "canva",
       "duree": 2.0,
-      "mots_cles": "busy morning coffee alarm",
-      "zoom": 1.15,
-      "miroir": true,
       "style": "accroche",
       "texte": "No time for breakfast?",
-      "credit": "À REMPLIR : auteur — Pexels/Pixabay — lien"
+      "recherche": "busy morning alarm coffee"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 0.8,
       "style": "macros",
       "texte": "{macros}",
-      "filmer": "Burrito coupé en deux, l'intérieur bien garni, gros plan"
+      "recherche": "breakfast burrito cut in half"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
-      "vitesse": 1.3,
       "style": "etape",
       "texte": "1. Brown turkey sausage",
-      "filmer": "Saucisse de dinde et poivron dans la poêle"
+      "recherche": "sausage peppers skillet"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "2. 1 cup egg whites",
-      "filmer": "Blancs d'œufs versés dans la poêle"
+      "recherche": "pouring egg whites pan"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 1.4,
       "style": "etape",
       "texte": "Soft scramble, 2 minutes",
-      "filmer": "Spatule qui pousse doucement les œufs"
+      "recherche": "scrambling eggs spatula"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "3. Cheese + salsa",
-      "filmer": "Fromage et salsa sur la tortilla"
+      "recherche": "cheese salsa tortilla"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
       "style": "etape",
       "texte": "4. Roll tight",
-      "filmer": "Pliage serré du burrito, mains en gros plan"
+      "recherche": "rolling burrito hands"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "Foil, then freeze",
-      "filmer": "Burritos emballés dans le papier alu, rangés"
+      "recherche": "wrapping burrito foil"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "cta",
       "texte": "Full recipe in comments ↓",
-      "filmer": "Burrito sorti du micro-ondes, première bouchée"
+      "recherche": "microwave breakfast burrito bite"
     }
   ],
   "voix_texte": "No time for breakfast? This egg white burrito has 48 grams of protein for about 460 calories. Brown the turkey sausage, soft-scramble a cup of egg whites, add cheese and salsa, then roll it tight. Wrap it in foil: it keeps a month in the freezer and reheats in ninety seconds.",

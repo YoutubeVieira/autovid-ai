@@ -3,75 +3,71 @@
   "recette": "recettes/jour2-turkey-taco-bowl.json",
   "titre": "Turkey Taco Bowl (No Rice)",
   "jour": "Mardi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "canva",
+  "voix_ia": "Chatterbox (Resemble AI)",
   "plans": [
     {
-      "type": "stock",
+      "type": "canva",
       "duree": 2.0,
-      "mots_cles": "taco night table friends",
-      "zoom": 1.15,
-      "miroir": true,
       "style": "accroche",
       "texte": "Taco night, zero guilt?",
-      "credit": "À REMPLIR : auteur — Pexels/Pixabay — lien"
+      "recherche": "friends taco night table"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 0.8,
       "style": "macros",
       "texte": "{macros}",
-      "filmer": "Gros plan : fourchette qui plonge dans la dinde épicée, haricots et salsa"
+      "recherche": "burrito bowl ground meat beans"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
-      "vitesse": 1.3,
       "style": "etape",
       "texte": "1. 7 oz lean turkey",
-      "filmer": "Dinde hachée qui tombe dans la poêle chaude (son)"
+      "recherche": "ground meat in hot skillet"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "Chili, cumin, garlic",
-      "filmer": "Épices saupoudrées d'en haut, une par une"
+      "recherche": "sprinkling spices overhead"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 1.5,
       "style": "etape",
       "texte": "2. Brown 6 minutes",
-      "filmer": "Spatule qui émiette la dinde, elle dore"
+      "recherche": "browning ground meat spatula"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "3. Beans in, 1 minute",
-      "filmer": "Haricots noirs rincés ajoutés dans la poêle"
+      "recherche": "black beans in pan"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
       "style": "etape",
       "texte": "4. Romaine on one side",
-      "filmer": "Vue du dessus : salade et poivron d'un côté, dinde de l'autre"
+      "recherche": "chopped lettuce bell pepper bowl"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "Salsa in a small cup",
-      "filmer": "Petit pot de salsa posé dans la boîte"
+      "recherche": "salsa small bowl"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "cta",
       "texte": "Full recipe in comments ↓",
-      "filmer": "Couvercle fermé, boîtes empilées"
+      "recherche": "stacked meal prep containers"
     }
   ],
   "voix_texte": "Taco night without the guilt. This turkey taco bowl has 47 grams of protein for about 475 calories. Brown seven ounces of lean turkey with chili, cumin and garlic, then warm the black beans in the same pan. Pro tip: keep the salsa in a small cup so the lettuce stays crunchy all week.",

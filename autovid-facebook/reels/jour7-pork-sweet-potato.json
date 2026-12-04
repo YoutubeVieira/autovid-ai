@@ -3,73 +3,71 @@
   "recette": "recettes/jour7-pork-sweet-potato.json",
   "titre": "Honey Mustard Pork & Sweet Potato",
   "jour": "Dimanche — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "canva",
+  "voix_ia": "Chatterbox (Resemble AI)",
   "plans": [
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
-      "vitesse": 1.2,
       "style": "accroche",
       "texte": "The leanest cut nobody cooks",
-      "filmer": "Filet de porc posé sur la planche, couteau qui le tranche"
+      "recherche": "pork tenderloin cutting board"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 0.8,
       "style": "macros",
       "texte": "{macros}",
-      "filmer": "Médaillon nappé de moutarde au miel, gros plan"
+      "recherche": "glazed pork medallions close up"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 1.5,
       "style": "etape",
       "texte": "1. Sweet potato, microwave 5 min",
-      "filmer": "Patate douce en dés dans un bol, mise au micro-ondes"
+      "recherche": "diced sweet potato bowl"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "2. 1-inch medallions",
-      "filmer": "Filet coupé en médaillons épais"
+      "recherche": "cutting pork medallions"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 3.0,
-      "vitesse": 1.4,
       "style": "etape",
       "texte": "3. Sear 3 min per side",
-      "filmer": "Médaillons retournés dans la poêle (son)"
+      "recherche": "searing pork pan"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "145 °F inside",
-      "filmer": "Thermomètre planté dans un médaillon"
+      "recherche": "meat thermometer pork"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "4. Honey mustard glaze",
-      "filmer": "Pinceau qui nappe le porc"
+      "recherche": "brushing glaze meat"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "etape",
       "texte": "5. Pack with green beans",
-      "filmer": "Vue du dessus : boîte avec porc, patate douce, haricots"
+      "recherche": "pork sweet potato green beans container"
     },
     {
-      "type": "propre",
+      "type": "canva",
       "duree": 2.0,
       "style": "cta",
       "texte": "Full recipe in comments ↓",
-      "filmer": "Quatre boîtes alignées, prêtes pour la semaine"
+      "recherche": "four meal prep containers"
     }
   ],
   "voix_texte": "Pork tenderloin is one of the leanest cuts you can buy: this plate has 48 grams of protein for about 450 calories. Microwave the sweet potato, sear one-inch medallions three minutes per side, and pull them at one hundred forty-five degrees so they stay juicy. Finish with a honey mustard glaze.",

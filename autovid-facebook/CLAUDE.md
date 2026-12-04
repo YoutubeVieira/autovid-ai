@@ -18,4 +18,6 @@ Ordre : `/veille` → `directeur-page` → `redacteur-recettes` → `monteur-ree
 
 Exemple complet : `recettes/jour1-tuscan-chicken.json` + `reels/jour1-tuscan-chicken.json` (9 plans, 21 s, 90 % filmé par vous, 45 g de protéines calculés).
 
+Mode actuel : **Canva** (vidéos Canva Pro + textes originaux + voix Chatterbox) — `python3 outils/voix-chatterbox.py --tous` puis `python3 reel.py canva reels/<slug>.json`.
+
 Semaine 1 prête (7 recettes calculées USDA, 7 gabarits de Reels vérifiés) : `semaine/semaine-1.md` — macros, liste de courses, liste de tournage plan par plan.

@@ -12,6 +12,7 @@ Une page Facebook pour le public **américain** : recettes **riches en protéine
 ## Règles non négociables
 1. **Chiffres vrais** : protéines et calories calculées par `outils/macros.py` (base USDA FoodData Central). À l'écran : `{macros}`. Jamais de macros recopiées d'une IA ou d'un autre site.
 2. **Originalité (règle Meta 2026)** : ≥ 70 % de la durée filmée par l'utilisateur (plats, mains, cuisson) ; clip de banque (Pexels, Pixabay, Canva) ≤ 3 s, transformé, crédité, jamais réutilisé ; la voix apporte une information (astuce, raison), elle ne décrit pas seulement l'écran.
+   - **Mode Canva** (choix de l'utilisateur, 4 décembre 2026, en connaissance du risque) : Reels faits de vidéos de la bibliothèque **Canva Pro**, textes originaux et voix IA **Chatterbox** (`"mode": "canva"`, plans `"type": "canva"` avec `"recherche"`). `verifier` signale le risque Meta sans bloquer ; la valeur ajoutée doit venir de la recette calculée, des astuces et de la voix ; le 1er commentaire précise « stock footage for illustration » ; voix déclarée IA. Montage final dans l'éditeur Canva par l'utilisateur (le connecteur Canva ne monte pas de vidéo).
 3. **IA honnête** : images IA pour fonds, ambiance, bannière ; jamais pour montrer « le plat fini » d'une recette. Vidéo ou voix photoréaliste générée → étiquette IA à la publication.
 4. **Affiliation** : « #ad » dans la légende si des liens affiliés sont donnés ; « (paid link) » à côté des liens ; phrase Amazon complète dans la section À propos de la page.
 5. **Santé** : pas d'avant/après, pas de kilos promis, pas de conseil médical ; allergènes signalés.
@@ -25,6 +26,8 @@ python3 outils/macros.py chercher "<aliment>"            # identifiant USDA (fdc
 python3 reel.py verifier reels/<slug>.json               # originalité, durées, zone sûre, macros, mentions
 python3 reel.py still reels/<slug>.json --plan N --zones # image de contrôle
 python3 reel.py render reels/<slug>.json [--preview]     # vidéo, couverture, légende, 1er commentaire
+python3 reel.py canva reels/<slug>.json                  # mode Canva : fiche de montage, textes PNG, voix, légende
+python3 outils/voix-chatterbox.py reels/<slug>.json      # voix off IA Chatterbox → entrees/<slug>/voix.mp3 (--tous)
 python3 outils/veille.py themes --projet facebook        # 6 bots automatiques (Google + YouTube)
 python3 outils/stock-videos.py "<recherche>" --liste     # Pexels / Pixabay (clés dans .env)
 ```

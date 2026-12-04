@@ -5,6 +5,8 @@ Commandes :
   verifier reels/<slug>.json            durées, originalité, zone sûre, macros, mentions d'affiliation
   still    reels/<slug>.json --plan 2   image de contrôle d'un plan (texte compris)
   render   reels/<slug>.json [--preview] → out/<slug>/<slug>.mp4, couverture.png, facebook/ (légende, 1er commentaire)
+  canva    reels/<slug>.json            → out/<slug>/canva/ : fiche de montage Canva Pro, textes en PNG, voix, durées
+                                          calées sur la voix (Reels "mode": "canva", plans "type": "canva")
 
 Plans : entrees/<slug>/plans/NN.(mp4|mov|jpg|png) (NN = numéro du plan), ou "source" dans le plan.
 Sans fichier, un carton gris indique quoi filmer : le gabarit se rend avant le tournage.
@@ -156,7 +158,7 @@ def carton(p, chemin):
     img = Image.new("RGB", (W, H), (58, 62, 66))
     d = ImageDraw.Draw(img)
     t1 = f"PLAN {p['_nn']} · {p.get('type', 'propre').upper()} · {p['duree']} s"
-    t2 = p.get("filmer") or p.get("mots_cles") or ""
+    t2 = p.get("filmer") or p.get("recherche") or p.get("mots_cles") or ""
     f1, f2 = police("titre", 54), police("petit", 40)
     d.text((W / 2 - f1.getlength(t1) / 2, 860), t1, font=f1, fill=(200, 205, 210))
     y = 950
@@ -182,9 +184,29 @@ def verifier_reel(reel, dire=True):
         pb.append(f"durée {tot:.1f} s hors limites ({fm['duree_min']}–{fm['duree_max']} s)")
     elif not fm["duree_cible"][0] <= tot <= fm["duree_cible"][1]:
         info.append(f"durée {tot:.1f} s (cible {fm['duree_cible'][0]}–{fm['duree_cible'][1]} s)")
+    canva = reel.get("mode") == "canva"
     propre = sum(float(p["duree"]) for p in reel["plans"] if p.get("type", "propre") == "propre")
     part = propre / tot if tot else 0
-    if part < CFG["originalite"]["part_min_propre"]:
+    if canva:
+        # Choix de l'utilisateur (4 décembre 2026) : vidéos Canva Pro + textes originaux + voix IA Chatterbox.
+        info.append(f"mode Canva : {part:.0%} filmé par vous — risque Meta « contenu non original » (moins de diffusion, "
+                    "pas de monétisation) ; la valeur ajoutée doit venir de la recette calculée, des textes et de la voix")
+        if not reel.get("voix_texte"):
+            pb.append("mode Canva sans \"voix_texte\" : la voix off est la principale valeur ajoutée")
+        if not reel.get("voix_ia"):
+            pb.append("mode Canva : indiquer \"voix_ia\" (ex. « Chatterbox ») pour l'étiquette IA")
+        if not reel["_voix"]:
+            info.append(f"voix pas encore générée : python3 outils/voix-chatterbox.py reels/{reel['slug']}.json")
+        vues = {}
+        for q in reel["plans"]:
+            if q.get("type") == "canva":
+                if not q.get("recherche"):
+                    pb.append(f"plan {q['_nn']} : plan Canva sans \"recherche\" (mots à taper dans la bibliothèque Canva)")
+                elif q["recherche"].lower() in vues:
+                    pb.append(f"plan {q['_nn']} : même recherche Canva que le plan {vues[q['recherche'].lower()]} — varier les clips")
+                else:
+                    vues[q["recherche"].lower()] = q["_nn"]
+    elif part < CFG["originalite"]["part_min_propre"]:
         pb.append(f"originalité : {part:.0%} de plans filmés par vous (règle ≥ {CFG['originalite']['part_min_propre']:.0%}) — "
                   "Meta moins diffuse et démonétise les assemblages de clips existants")
     registre = ROOT / "donnees" / "stock-utilises.json"
@@ -244,7 +266,8 @@ def verifier_reel(reel, dire=True):
             print("ℹ", x)
         for x in pb:
             print("⚠", x)
-        print(f"\n{len(pb)} problème(s)." if pb else f"✓ Reel conforme : {tot:.1f} s, {part:.0%} de plans filmés par vous.")
+        print(f"\n{len(pb)} problème(s)." if pb else (f"✓ Reel conforme (mode Canva) : {tot:.1f} s." if canva else
+              f"✓ Reel conforme : {tot:.1f} s, {part:.0%} de plans filmés par vous."))
     return pb
 
 
@@ -357,6 +380,8 @@ def ecrire_facebook(reel, out):
             c.append(f"• {r['epices']}")
         c += ["", "Steps:"] + [f"{k}. {e}" for k, e in enumerate(r["etapes"], 1)]
         c += ["", "Macros calculated with USDA FoodData Central; brands vary, check your labels."]
+        if reel.get("mode") == "canva":
+            c.append("Video: stock footage for illustration. Recipe, macros and tips are ours. Voiceover: AI-generated.")
     if reel.get("liens"):
         c += ["", f"My meal prep essentials {CFG['affiliation']['mention_lien']}:"]
         c += [f"• {l['nom']}: {l['url']}" for l in reel["liens"]]
@@ -370,6 +395,12 @@ def ecrire_facebook(reel, out):
     if ia:
         notes += ["", f"Plans générés par IA : {', '.join(ia)}. Vidéo photoréaliste générée par IA → activer l'étiquette "
                   "« AI info » / contenu IA à la publication (règle Meta)."]
+    if reel.get("mode") == "canva":
+        notes += ["Vidéos : bibliothèque Canva Pro, montées dans Canva. Conditions d'usage : accord de licence de contenu "
+                  "Canva (https://www.canva.com/policies/content-license-agreement/).",
+                  "", f"Voix off générée par IA ({reel.get('voix_ia', 'IA')}, filigrane audio Perth intégré) : voix réaliste → "
+                  "activer l'étiquette « AI info » / contenu IA à la publication si Facebook le propose.",
+                  "Le 1er commentaire précise « stock footage for illustration » : les clips ne montrent pas exactement ce plat."]
     (fb / "credits-et-ia.txt").write_text("\n".join(notes) + "\n", encoding="utf-8")
 
 
@@ -403,6 +434,77 @@ def cmd_still(a):
     print(sortie)
 
 
+def srt_temps(t):
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def cmd_canva(a):
+    """Dossier de montage Canva Pro : fiche plan par plan, textes en PNG transparents, voix, sous-titres indicatifs."""
+    reel = charger(a.reel)
+    pb = verifier_reel(reel)
+    if pb and not a.force:
+        sys.exit("\nCorriger avant (ou --force pour un brouillon).")
+    slug = reel["slug"]
+    out = ROOT / "out" / slug
+    dos = out / "canva"
+    if dos.exists():
+        shutil.rmtree(dos)
+    (dos / "textes").mkdir(parents=True)
+    voix_d = None
+    if reel["_voix"]:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                            str(reel["_voix"])], capture_output=True, text=True)
+        voix_d = float(r.stdout.strip() or 0)
+        shutil.copy(reel["_voix"], dos / f"voix{reel['_voix'].suffix}")
+    tot = reel["_total"]
+    k = (voix_d + 0.8) / tot if voix_d else 1.0  # plans étirés ou resserrés pour finir 0,8 s après la voix
+    t = 0.0
+    lignes = [f"# Montage Canva Pro — {reel['titre']}", "",
+              f"Durée : **{tot * k:.1f} s**" + (f" (voix {voix_d:.1f} s)." if voix_d else " (pas encore de voix : durées du gabarit)."),
+              "", "Étapes (aide officielle Canva ; noms de l'interface anglaise, mêmes icônes en français) :", "",
+              "1. **File → Create new design → Custom size** : 1080 × 1920 px.",
+              "2. **Uploads → Upload files** : `voix" + (reel["_voix"].suffix if reel["_voix"] else ".mp3") + "` et les PNG de "
+              "`textes/`.",
+              "3. Pour chaque plan : **Elements** → barre de recherche → taper la recherche du tableau, choisir un clip "
+              "**différent des autres jours**, le poser en plein cadre, régler sa durée dans la timeline.",
+              "4. Poser le PNG du plan **par-dessus, en plein cadre** (le texte est déjà placé dans la zone sûre de Facebook).",
+              "5. **Add Audio** dans la timeline → la voix, sur toute la durée ; musique Canva très basse si vous en ajoutez une.",
+              "6. Coupes sèches entre les plans. **Share → Download → MP4**.", "",
+              "| Plan | De → à | Recherche Canva (Elements) | Texte à l'écran | PNG |", "|---|---|---|---|---|"]
+    for p in reel["plans"]:
+        d = float(p["duree"]) * k
+        calque, _ = calque_texte(p)
+        png = f"textes/plan{p['_nn']}.png"
+        if p.get("texte"):
+            calque.save(dos / png)
+        quoi = p.get("recherche") or p.get("filmer") or p.get("mots_cles") or ""
+        lignes.append(f"| {p['_nn']} | {t:.1f} → {t + d:.1f} s | {quoi} | {p.get('texte', '')} | "
+                      f"{'`' + png + '`' if p.get('texte') else '—'} |")
+        t += d
+    # sous-titres indicatifs : répartis au prorata des caractères (Canva propose aussi des sous-titres automatiques)
+    if reel.get("voix_texte"):
+        mots, groupes = reel["voix_texte"].split(), []
+        while mots:
+            groupes.append(" ".join(mots[:6]))
+            mots = mots[6:]
+        fin = voix_d or tot
+        nb = sum(len(g) for g in groupes)
+        t, srt = 0.0, []
+        for i, g in enumerate(groupes, 1):
+            d = fin * len(g) / nb
+            srt += [str(i), f"{srt_temps(t)} --> {srt_temps(t + d)}", g, ""]
+            t += d
+        (dos / "soustitres-indicatifs.srt").write_text("\n".join(srt), encoding="utf-8")
+        lignes += ["", "Voix off (texte) :", "", "> " + reel["voix_texte"]]
+    lignes += ["", "Avant publication : `out/" + slug + "/facebook/` (légende, 1er commentaire, crédits et IA) ; "
+               "étiquette « AI info » pour la voix ; feu vert de `controleur-conformite`."]
+    (dos / "MONTAGE-CANVA.md").write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    ecrire_facebook(reel, out)
+    print(f"✔ {dos.relative_to(ROOT)}/ (MONTAGE-CANVA.md, textes/, " + ("voix, " if voix_d else "") + "sous-titres)")
+    print(f"✔ {(out / 'facebook').relative_to(ROOT)}/")
+
+
 def cmd_verifier(a):
     return 1 if verifier_reel(charger(a.reel)) else 0
 
@@ -421,10 +523,13 @@ def main():
     r.add_argument("reel")
     r.add_argument("--preview", action="store_true", help="540×960, rapide")
     r.add_argument("--force", action="store_true", help="rendre un brouillon malgré les problèmes")
+    c = s.add_parser("canva")
+    c.add_argument("reel")
+    c.add_argument("--force", action="store_true", help="préparer un brouillon malgré les problèmes")
     a = p.parse_args()
     if not shutil.which("ffmpeg"):
         sys.exit("FFmpeg introuvable (installer.bat l'installe).")
-    return {"verifier": cmd_verifier, "still": cmd_still, "render": cmd_render}[a.cmd](a)
+    return {"verifier": cmd_verifier, "still": cmd_still, "render": cmd_render, "canva": cmd_canva}[a.cmd](a)
 
 
 if __name__ == "__main__":

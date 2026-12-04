@@ -20,6 +20,8 @@ bouton « Download raw file », puis double-cliquez sur le fichier.
    - les dépendances Python (numpy, Pillow) ;
    - le fichier .env (copié depuis outils\env.exemple) : mettez-y vos clés USDA, Pexels, Pixabay
      avec le Bloc-notes, jamais dans une conversation ;
+   - Chatterbox (voix off IA des Reels), si vous acceptez : environ 3 Go ; une carte graphique
+     NVIDIA accélère beaucoup, sinon 1 à 3 minutes par voix ;
    puis il teste les clés et vérifie le Reel d'exemple (Jour 1, Tuscan chicken).
 4. Session Claude : lance « claude remote-control ». Laissez la fenêtre OUVERTE et ouvrez
    l'application Claude Code : la session « autovid-facebook » apparaît. Exemples de demandes :
