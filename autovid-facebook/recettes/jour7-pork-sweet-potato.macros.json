@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 446.1,
+    "proteines": 48.4,
+    "glucides": 42.7,
+    "lipides": 9.6
+  },
+  "ecran": {
+    "proteines": 48,
+    "calories": 450
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "pork tenderloin, raw",
+      "g": 200,
+      "fdcId": 2646169,
+      "description": "Pork, loin, tenderloin, boneless, raw"
+    },
+    {
+      "nom": "sweet potato, baked",
+      "g": 150,
+      "fdcId": 168483,
+      "description": "Sweet potato, cooked, baked in skin, flesh, without salt"
+    },
+    {
+      "nom": "green beans",
+      "g": 100,
+      "fdcId": 169961,
+      "description": "Beans, snap, green, raw"
+    },
+    {
+      "nom": "yellow mustard",
+      "g": 10,
+      "fdcId": 172234,
+      "description": "Mustard, prepared, yellow"
+    },
+    {
+      "nom": "honey",
+      "g": 5,
+      "fdcId": 169640,
+      "description": "Honey"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

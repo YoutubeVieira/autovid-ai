@@ -1,0 +1,68 @@
+{
+  "slug": "jour5-egg-white-burrito",
+  "titre": "Egg White Breakfast Burrito",
+  "portions": 1,
+  "annonce": {
+    "proteines": 48,
+    "calories": 460
+  },
+  "ingredients": [
+    {
+      "nom": "liquid egg whites",
+      "us": "1 cup",
+      "g": 250,
+      "usda": "egg white raw",
+      "fdc": 172183
+    },
+    {
+      "nom": "turkey sausage, raw",
+      "us": "2 oz",
+      "g": 60,
+      "usda": "sausage turkey fresh raw",
+      "fdc": 174617
+    },
+    {
+      "nom": "flour tortilla (8-inch)",
+      "us": "1 tortilla",
+      "g": 50,
+      "usda": "tortilla wheat flour shelf stable",
+      "fdc": 2758996
+    },
+    {
+      "nom": "reduced-fat Mexican cheese blend",
+      "us": "3 tbsp",
+      "g": 20,
+      "usda": "cheese mexican blend reduced fat",
+      "fdc": 172216
+    },
+    {
+      "nom": "red bell pepper, diced",
+      "us": "1/4 cup",
+      "g": 40,
+      "usda": "bell pepper red raw",
+      "fdc": 2258590
+    },
+    {
+      "nom": "salsa",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "salsa ready-to-serve",
+      "fdc": 174524
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "salt, pepper, 1/4 tsp smoked paprika",
+  "etapes": [
+    "Brown the sausage and pepper in a sprayed pan, 4 min.",
+    "Pour in the egg whites and scramble softly, 2 min.",
+    "Fill the tortilla with eggs, cheese and salsa, roll tight, wrap in foil; freeze or chill."
+  ],
+  "conservation": "4 days in the fridge or 1 month in the freezer (microwave 90 s from the fridge)",
+  "allergenes": "egg, milk, wheat"
+}

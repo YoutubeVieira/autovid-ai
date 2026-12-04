@@ -1,4 +1,37 @@
 {
+ "167747": {
+  "dataType": "SR Legacy",
+  "description": "Lemon juice, raw",
+  "fdcId": 167747,
+  "pour_100g": {
+   "calories": 22.0,
+   "glucides": 6.9,
+   "lipides": 0.24,
+   "proteines": 0.35
+  }
+ },
+ "168156": {
+  "dataType": "SR Legacy",
+  "description": "Lime juice, raw",
+  "fdcId": 168156,
+  "pour_100g": {
+   "calories": 25.0,
+   "glucides": 8.42,
+   "lipides": 0.07,
+   "proteines": 0.42
+  }
+ },
+ "168409": {
+  "dataType": "SR Legacy",
+  "description": "Cucumber, with peel, raw",
+  "fdcId": 168409,
+  "pour_100g": {
+   "calories": 15.0,
+   "glucides": 3.63,
+   "lipides": 0.11,
+   "proteines": 0.65
+  }
+ },
  "168462": {
   "dataType": "SR Legacy",
   "description": "Spinach, raw",
@@ -8,6 +41,17 @@
    "glucides": 3.63,
    "lipides": 0.39,
    "proteines": 2.86
+  }
+ },
+ "168483": {
+  "dataType": "SR Legacy",
+  "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+  "fdcId": 168483,
+  "pour_100g": {
+   "calories": 90.0,
+   "glucides": 20.71,
+   "lipides": 0.15,
+   "proteines": 2.01
   }
  },
  "168878": {
@@ -32,6 +76,61 @@
    "proteines": 7.85
   }
  },
+ "169230": {
+  "dataType": "SR Legacy",
+  "description": "Garlic, raw",
+  "fdcId": 169230,
+  "pour_100g": {
+   "calories": 149.0,
+   "glucides": 33.06,
+   "lipides": 0.5,
+   "proteines": 6.36
+  }
+ },
+ "169247": {
+  "dataType": "SR Legacy",
+  "description": "Lettuce, cos or romaine, raw",
+  "fdcId": 169247,
+  "pour_100g": {
+   "calories": 17.0,
+   "glucides": 3.29,
+   "lipides": 0.3,
+   "proteines": 1.23
+  }
+ },
+ "169640": {
+  "dataType": "SR Legacy",
+  "description": "Honey",
+  "fdcId": 169640,
+  "pour_100g": {
+   "calories": 304.0,
+   "glucides": 82.4,
+   "lipides": 0.0,
+   "proteines": 0.3
+  }
+ },
+ "169961": {
+  "dataType": "SR Legacy",
+  "description": "Beans, snap, green, raw",
+  "fdcId": 169961,
+  "pour_100g": {
+   "calories": 31.0,
+   "glucides": 6.97,
+   "lipides": 0.22,
+   "proteines": 1.83
+  }
+ },
+ "169986": {
+  "dataType": "SR Legacy",
+  "description": "Cauliflower, raw",
+  "fdcId": 169986,
+  "pour_100g": {
+   "calories": 25.0,
+   "glucides": 4.97,
+   "lipides": 0.28,
+   "proteines": 1.92
+  }
+ },
  "171247": {
   "dataType": "SR Legacy",
   "description": "Cheese, parmesan, grated",
@@ -54,6 +153,83 @@
    "proteines": 0.0
   }
  },
+ "172183": {
+  "dataType": "SR Legacy",
+  "description": "Egg, white, raw, fresh",
+  "fdcId": 172183,
+  "pour_100g": {
+   "calories": 52.0,
+   "glucides": 0.73,
+   "lipides": 0.17,
+   "proteines": 10.9
+  }
+ },
+ "172216": {
+  "dataType": "SR Legacy",
+  "description": "Cheese, Mexican, blend, reduced fat",
+  "fdcId": 172216,
+  "pour_100g": {
+   "calories": 282.0,
+   "glucides": 3.41,
+   "lipides": 19.4,
+   "proteines": 24.69
+  }
+ },
+ "172234": {
+  "dataType": "SR Legacy",
+  "description": "Mustard, prepared, yellow",
+  "fdcId": 172234,
+  "pour_100g": {
+   "calories": 60.0,
+   "glucides": 5.83,
+   "lipides": 3.34,
+   "proteines": 3.74
+  }
+ },
+ "172473": {
+  "dataType": "SR Legacy",
+  "description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+  "fdcId": 172473,
+  "pour_100g": {
+   "calories": 57.0,
+   "glucides": 5.59,
+   "lipides": 0.3,
+   "proteines": 9.05
+  }
+ },
+ "172850": {
+  "dataType": "SR Legacy",
+  "description": "Turkey, ground, 93% lean, 7% fat, raw",
+  "fdcId": 172850,
+  "pour_100g": {
+   "calories": 150.0,
+   "glucides": 0.0,
+   "lipides": 8.34,
+   "proteines": 18.73
+  }
+ },
+ "173420": {
+  "dataType": "SR Legacy",
+  "description": "Cheese, feta",
+  "fdcId": 173420,
+  "pour_100g": {
+   "calories": 265.0,
+   "glucides": 3.88,
+   "lipides": 21.49,
+   "proteines": 14.21
+  }
+ },
+ "174524": {
+  "dataType": "SR Legacy",
+  "description": "Sauce, salsa, ready-to-serve",
+  "fdcId": 174524,
+  "pour_100g": {
+   "calories": 29.0,
+   "glucides": 6.64,
+   "lipides": 0.17,
+   "proteines": 1.52
+  }
+ },
  "174536": {
   "dataType": "SR Legacy",
   "description": "Soup, chicken broth, ready-to-serve",
@@ -65,6 +241,61 @@
    "proteines": 0.64
   }
  },
+ "174617": {
+  "dataType": "SR Legacy",
+  "description": "Sausage, turkey, fresh, raw",
+  "fdcId": 174617,
+  "pour_100g": {
+   "calories": 155.0,
+   "glucides": 0.47,
+   "lipides": 8.08,
+   "proteines": 18.79
+  }
+ },
+ "175179": {
+  "dataType": "SR Legacy",
+  "description": "Crustaceans, shrimp, raw",
+  "fdcId": 175179,
+  "pour_100g": {
+   "calories": 85.0,
+   "glucides": 0.0,
+   "lipides": 0.51,
+   "proteines": 20.1
+  }
+ },
+ "2258590": {
+  "dataType": "Foundation",
+  "description": "Peppers, bell, red, raw",
+  "fdcId": 2258590,
+  "pour_100g": {
+   "calories": 26.98843175,
+   "glucides": 6.653175,
+   "lipides": 0.1256,
+   "proteines": 0.895625
+  }
+ },
+ "2644285": {
+  "dataType": "Foundation",
+  "description": "Beans, black, canned, sodium added, drained and rinsed",
+  "fdcId": 2644285,
+  "pour_100g": {
+   "calories": 115.28233,
+   "glucides": 19.8135,
+   "lipides": 1.273,
+   "proteines": 6.9125
+  }
+ },
+ "2646169": {
+  "dataType": "Foundation",
+  "description": "Pork, loin, tenderloin, boneless, raw",
+  "fdcId": 2646169,
+  "pour_100g": {
+   "calories": 125.02117,
+   "glucides": 0.0,
+   "lipides": 3.899,
+   "proteines": 21.58125
+  }
+ },
  "2646170": {
   "dataType": "Foundation",
   "description": "Chicken, breast, boneless, skinless, raw",
@@ -74,6 +305,72 @@
    "glucides": 0.0,
    "lipides": 1.934,
    "proteines": 22.525
+  }
+ },
+ "2727574": {
+  "dataType": "Foundation",
+  "description": "Beef, top sirloin steak, raw",
+  "fdcId": 2727574,
+  "pour_100g": {
+   "calories": 146.16307,
+   "glucides": 0.218,
+   "lipides": 5.708,
+   "proteines": 21.975
+  }
+ },
+ "2758996": {
+  "dataType": "Foundation",
+  "description": "Tortilla, wheat flour, shelf stable",
+  "fdcId": 2758996,
+  "pour_100g": {
+   "calories": 299.106,
+   "glucides": 50.274,
+   "lipides": 7.39,
+   "proteines": 7.875
+  }
+ },
+ "321360": {
+  "dataType": "Foundation",
+  "description": "Tomatoes, grape, raw",
+  "fdcId": 321360,
+  "pour_100g": {
+   "calories": 27.0,
+   "glucides": 5.51,
+   "lipides": 0.63,
+   "proteines": 0.83
+  }
+ },
+ "330137": {
+  "dataType": "Foundation",
+  "description": "Yogurt, Greek, plain, nonfat",
+  "fdcId": 330137,
+  "pour_100g": {
+   "calories": 61.0,
+   "glucides": 3.64,
+   "lipides": 0.37,
+   "proteines": 10.3
+  }
+ },
+ "747447": {
+  "dataType": "Foundation",
+  "description": "Broccoli, raw",
+  "fdcId": 747447,
+  "pour_100g": {
+   "calories": 31.0,
+   "glucides": 6.27,
+   "lipides": 0.34,
+   "proteines": 2.57
+  }
+ },
+ "790577": {
+  "dataType": "Foundation",
+  "description": "Onions, red, raw",
+  "fdcId": 790577,
+  "pour_100g": {
+   "calories": 44.0,
+   "glucides": 9.93,
+   "lipides": 0.1,
+   "proteines": 0.94
   }
  }
 }

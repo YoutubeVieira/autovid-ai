@@ -1,0 +1,94 @@
+{
+  "slug": "jour3-garlic-shrimp-cauli-rice",
+  "recette": "recettes/jour3-garlic-shrimp-cauli-rice.json",
+  "titre": "Lemon Garlic Shrimp & Cauliflower Rice",
+  "jour": "Mercredi — 19:00 (Paris) / 13:00 (New York)",
+  "plans": [
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "vitesse": 1.2,
+      "style": "accroche",
+      "texte": "52g protein under 350 calories?",
+      "filmer": "Crevettes qui grésillent dans la poêle, gros plan, mouvement rapide"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 0.8,
+      "style": "macros",
+      "texte": "{macros}",
+      "filmer": "Fourchette qui soulève une crevette dorée sur le riz de chou-fleur"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.5,
+      "style": "etape",
+      "texte": "1. Dry-cook the cauli rice",
+      "filmer": "Riz de chou-fleur dans une poêle sèche, vapeur qui s'échappe"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "No water = no mush",
+      "filmer": "Spatule qui montre des grains secs et séparés"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Garlic, 30 seconds",
+      "filmer": "Ail haché dans l'huile chaude"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.4,
+      "style": "etape",
+      "texte": "3. Shrimp, 2 min per side",
+      "filmer": "Crevettes retournées une à une, elles deviennent roses"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Lemon + parmesan",
+      "filmer": "Jus de citron pressé, parmesan qui tombe"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "4. Pack and chill",
+      "filmer": "Vue du dessus : deux boîtes remplies"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "filmer": "Main qui ferme le couvercle"
+    }
+  ],
+  "voix_texte": "This lemon garlic shrimp has 52 grams of protein for about 340 calories. The secret: cook the cauliflower rice in a dry pan first. No water means no mush. Then garlic for thirty seconds, shrimp two minutes per side, lemon and parmesan. Reheat gently, sixty to ninety seconds, so the shrimp stays tender.",
+  "legende": "Lemon Garlic Shrimp & Cauliflower Rice 🍤 52g protein • 340 calories. Dry-cook the cauli rice first so it never gets mushy. Contains shellfish. Full recipe in the first comment 👇 #ad",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": [
+    {
+      "nom": "Non-stick skillet",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    },
+    {
+      "nom": "Citrus press",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    }
+  ]
+}

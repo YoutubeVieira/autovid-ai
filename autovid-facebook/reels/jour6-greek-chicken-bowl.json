@@ -1,0 +1,93 @@
+{
+  "slug": "jour6-greek-chicken-bowl",
+  "recette": "recettes/jour6-greek-chicken-bowl.json",
+  "titre": "Greek Chicken Gyro Bowl",
+  "jour": "Samedi — 19:00 (Paris) / 13:00 (New York)",
+  "plans": [
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "vitesse": 0.7,
+      "style": "accroche",
+      "texte": "Gyro flavor, half the calories",
+      "filmer": "Tzatziki versé sur le poulet tranché, ralenti"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 0.8,
+      "style": "macros",
+      "texte": "{macros}",
+      "filmer": "Bol complet, fourchette qui prend poulet, tomate et feta"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Oregano, garlic, lemon",
+      "filmer": "Poulet assaisonné, citron pressé dessus"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.5,
+      "style": "etape",
+      "texte": "2. 5–6 min per side",
+      "filmer": "Poulet qui dore dans la poêle"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "3. Rest, then slice",
+      "filmer": "Poulet tranché sur la planche, jus qui reste à l'intérieur"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "4. Greek yogurt tzatziki",
+      "filmer": "Yaourt grec, concombre râpé, aneth mélangés"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "5. Tomato, cucumber, feta",
+      "filmer": "Vue du dessus : remplissage du bol"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Sauce on the side",
+      "filmer": "Petit pot de tzatziki posé dans la boîte"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "filmer": "Couvercle fermé, main posée dessus"
+    }
+  ],
+  "voix_texte": "Gyro flavor for a fraction of the calories: 51 grams of protein, about 425 calories. Season the chicken with oregano, garlic and lemon, cook it, and let it rest before slicing so it stays juicy. The tzatziki is just Greek yogurt, cucumber and dill, which adds protein instead of oil.",
+  "legende": "Greek Chicken Gyro Bowl 🥙 51g protein • 425 calories. The tzatziki is Greek yogurt, so the sauce adds protein, not oil. Full recipe in the first comment 👇 #ad",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": [
+    {
+      "nom": "Glass meal prep containers",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    },
+    {
+      "nom": "Small sauce cups with lids",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    }
+  ]
+}

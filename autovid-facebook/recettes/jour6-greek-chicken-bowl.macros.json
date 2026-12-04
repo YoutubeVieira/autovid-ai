@@ -1,0 +1,69 @@
+{
+  "par_portion": {
+    "calories": 420.3,
+    "proteines": 51.7,
+    "glucides": 32.4,
+    "lipides": 8.5
+  },
+  "ecran": {
+    "proteines": 51,
+    "calories": 425
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "chicken breast, raw",
+      "g": 170,
+      "fdcId": 2646170,
+      "description": "Chicken, breast, boneless, skinless, raw"
+    },
+    {
+      "nom": "nonfat plain Greek yogurt",
+      "g": 80,
+      "fdcId": 330137,
+      "description": "Yogurt, Greek, plain, nonfat"
+    },
+    {
+      "nom": "cucumber, diced",
+      "g": 50,
+      "fdcId": 168409,
+      "description": "Cucumber, with peel, raw"
+    },
+    {
+      "nom": "grape tomatoes",
+      "g": 60,
+      "fdcId": 321360,
+      "description": "Tomatoes, grape, raw"
+    },
+    {
+      "nom": "red onion, sliced",
+      "g": 20,
+      "fdcId": 790577,
+      "description": "Onions, red, raw"
+    },
+    {
+      "nom": "feta, crumbled",
+      "g": 15,
+      "fdcId": 173420,
+      "description": "Cheese, feta"
+    },
+    {
+      "nom": "lemon juice",
+      "g": 10,
+      "fdcId": 167747,
+      "description": "Lemon juice, raw"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 75,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

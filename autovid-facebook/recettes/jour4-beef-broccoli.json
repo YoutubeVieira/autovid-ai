@@ -1,0 +1,68 @@
+{
+  "slug": "jour4-beef-broccoli",
+  "titre": "15-Minute Beef & Broccoli",
+  "portions": 1,
+  "annonce": {
+    "proteines": 50,
+    "calories": 465
+  },
+  "ingredients": [
+    {
+      "nom": "top sirloin steak, raw, thin strips",
+      "us": "7 oz",
+      "g": 200,
+      "usda": "beef top sirloin steak raw",
+      "fdc": 2727574
+    },
+    {
+      "nom": "broccoli florets",
+      "us": "1 1/2 cups",
+      "g": 150,
+      "usda": "broccoli raw",
+      "fdc": 747447
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "us": "1 tbsp",
+      "g": 15,
+      "usda": "soy sauce low sodium",
+      "fdc": 172473
+    },
+    {
+      "nom": "honey",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "honey",
+      "fdc": 169640
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "1 clove",
+      "g": 3,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/3 cup",
+      "g": 60,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "olive oil",
+      "us": "1/2 tsp",
+      "g": 2,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1 tsp grated ginger, 1/2 tsp cornstarch in 2 tbsp water, sesame seeds (optional, not counted)",
+  "etapes": [
+    "Steam the broccoli 3 min in a covered pan with a splash of water.",
+    "Sear the beef strips in the hot oil 2 min, add garlic, ginger, soy sauce, honey and the cornstarch slurry.",
+    "Toss the broccoli in the glossy sauce and pack with the rice."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "soy, wheat"
+}

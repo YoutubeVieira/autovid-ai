@@ -1,0 +1,63 @@
+{
+  "par_portion": {
+    "calories": 473.3,
+    "proteines": 47.7,
+    "glucides": 26.2,
+    "lipides": 21.0
+  },
+  "ecran": {
+    "proteines": 47,
+    "calories": 475
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "93% lean ground turkey, raw",
+      "g": 200,
+      "fdcId": 172850,
+      "description": "Turkey, ground, 93% lean, 7% fat, raw"
+    },
+    {
+      "nom": "black beans, canned, rinsed",
+      "g": 80,
+      "fdcId": 2644285,
+      "description": "Beans, black, canned, sodium added, drained and rinsed"
+    },
+    {
+      "nom": "chopped romaine",
+      "g": 70,
+      "fdcId": 169247,
+      "description": "Lettuce, cos or romaine, raw"
+    },
+    {
+      "nom": "red bell pepper, diced",
+      "g": 50,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "salsa",
+      "g": 60,
+      "fdcId": 174524,
+      "description": "Sauce, salsa, ready-to-serve"
+    },
+    {
+      "nom": "reduced-fat Mexican cheese blend",
+      "g": 10,
+      "fdcId": 172216,
+      "description": "Cheese, Mexican, blend, reduced fat"
+    },
+    {
+      "nom": "lime juice",
+      "g": 5,
+      "fdcId": 168156,
+      "description": "Lime juice, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

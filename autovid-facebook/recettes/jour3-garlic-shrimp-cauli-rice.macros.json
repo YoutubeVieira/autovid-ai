@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 339.7,
+    "proteines": 52.3,
+    "glucides": 14.3,
+    "lipides": 9.6
+  },
+  "ecran": {
+    "proteines": 52,
+    "calories": 340
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "shrimp, peeled, raw",
+      "g": 225,
+      "fdcId": 175179,
+      "description": "Crustaceans, shrimp, raw"
+    },
+    {
+      "nom": "cauliflower rice",
+      "g": 200,
+      "fdcId": 169986,
+      "description": "Cauliflower, raw"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 6,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "grated parmesan",
+      "g": 10,
+      "fdcId": 171247,
+      "description": "Cheese, parmesan, grated"
+    },
+    {
+      "nom": "lemon juice",
+      "g": 15,
+      "fdcId": 167747,
+      "description": "Lemon juice, raw"
+    },
+    {
+      "nom": "olive oil",
+      "g": 5,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

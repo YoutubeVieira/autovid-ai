@@ -1,0 +1,82 @@
+{
+  "slug": "jour6-greek-chicken-bowl",
+  "titre": "Greek Chicken Gyro Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 51,
+    "calories": 425
+  },
+  "ingredients": [
+    {
+      "nom": "chicken breast, raw",
+      "us": "6 oz",
+      "g": 170,
+      "usda": "chicken breast boneless skinless raw",
+      "fdc": 2646170
+    },
+    {
+      "nom": "nonfat plain Greek yogurt",
+      "us": "1/3 cup",
+      "g": 80,
+      "usda": "yogurt greek plain nonfat",
+      "fdc": 330137
+    },
+    {
+      "nom": "cucumber, diced",
+      "us": "1/3 cup",
+      "g": 50,
+      "usda": "cucumber with peel raw",
+      "fdc": 168409
+    },
+    {
+      "nom": "grape tomatoes",
+      "us": "6 tomatoes",
+      "g": 60,
+      "usda": "tomatoes grape raw",
+      "fdc": 321360
+    },
+    {
+      "nom": "red onion, sliced",
+      "us": "2 tbsp",
+      "g": 20,
+      "usda": "onions red raw",
+      "fdc": 790577
+    },
+    {
+      "nom": "feta, crumbled",
+      "us": "2 tbsp",
+      "g": 15,
+      "usda": "cheese feta",
+      "fdc": 173420
+    },
+    {
+      "nom": "lemon juice",
+      "us": "2 tsp",
+      "g": 10,
+      "usda": "lemon juice raw",
+      "fdc": 167747
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/3 cup",
+      "g": 75,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1 tsp dried oregano, 1/2 tsp garlic powder, dill, salt & pepper",
+  "etapes": [
+    "Season the chicken with oregano, garlic, lemon and salt; cook in a sprayed pan 5–6 min per side, then slice.",
+    "Mix the yogurt with grated cucumber (a spoonful), dill and lemon: quick tzatziki.",
+    "Pack rice, chicken, tomatoes, cucumber, onion and feta; tzatziki in a small cup."
+  ],
+  "conservation": "4 days in the fridge (tzatziki separate)",
+  "allergenes": "milk"
+}

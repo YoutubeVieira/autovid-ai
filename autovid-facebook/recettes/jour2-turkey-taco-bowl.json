@@ -1,0 +1,75 @@
+{
+  "slug": "jour2-turkey-taco-bowl",
+  "titre": "Turkey Taco Bowl (No Rice)",
+  "portions": 1,
+  "annonce": {
+    "proteines": 47,
+    "calories": 475
+  },
+  "ingredients": [
+    {
+      "nom": "93% lean ground turkey, raw",
+      "us": "7 oz",
+      "g": 200,
+      "usda": "turkey ground 93% lean raw",
+      "fdc": 172850
+    },
+    {
+      "nom": "black beans, canned, rinsed",
+      "us": "1/2 cup",
+      "g": 80,
+      "usda": "beans black canned drained rinsed",
+      "fdc": 2644285
+    },
+    {
+      "nom": "chopped romaine",
+      "us": "1 1/2 cups",
+      "g": 70,
+      "usda": "lettuce romaine raw",
+      "fdc": 169247
+    },
+    {
+      "nom": "red bell pepper, diced",
+      "us": "1/3 cup",
+      "g": 50,
+      "usda": "bell pepper red raw",
+      "fdc": 2258590
+    },
+    {
+      "nom": "salsa",
+      "us": "1/4 cup",
+      "g": 60,
+      "usda": "salsa ready-to-serve",
+      "fdc": 174524
+    },
+    {
+      "nom": "reduced-fat Mexican cheese blend",
+      "us": "2 tbsp",
+      "g": 10,
+      "usda": "cheese mexican blend reduced fat",
+      "fdc": 172216
+    },
+    {
+      "nom": "lime juice",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "lime juice raw",
+      "fdc": 168156
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1 tsp chili powder, 1/2 tsp cumin, 1/2 tsp garlic powder, salt",
+  "etapes": [
+    "Brown the turkey with the spices in a sprayed pan over medium-high heat, 6–7 min, breaking it up.",
+    "Warm the black beans in the same pan for 1 min.",
+    "Pack romaine and pepper in one side of the container, turkey and beans in the other; salsa, cheese and lime on top before eating."
+  ],
+  "conservation": "4 days in the fridge (keep the salsa in a small cup)",
+  "allergenes": "milk"
+}

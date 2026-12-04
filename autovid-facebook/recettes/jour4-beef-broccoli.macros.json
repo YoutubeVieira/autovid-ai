@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 462.7,
+    "proteines": 51.0,
+    "glucides": 32.7,
+    "lipides": 14.2
+  },
+  "ecran": {
+    "proteines": 50,
+    "calories": 465
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "top sirloin steak, raw, thin strips",
+      "g": 200,
+      "fdcId": 2727574,
+      "description": "Beef, top sirloin steak, raw"
+    },
+    {
+      "nom": "broccoli florets",
+      "g": 150,
+      "fdcId": 747447,
+      "description": "Broccoli, raw"
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "g": 15,
+      "fdcId": 172473,
+      "description": "Soy sauce made from soy and wheat (shoyu), low sodium"
+    },
+    {
+      "nom": "honey",
+      "g": 5,
+      "fdcId": 169640,
+      "description": "Honey"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 3,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 60,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "olive oil",
+      "g": 2,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

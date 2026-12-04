@@ -1,0 +1,94 @@
+{
+  "slug": "jour4-beef-broccoli",
+  "recette": "recettes/jour4-beef-broccoli.json",
+  "titre": "15-Minute Beef & Broccoli",
+  "jour": "Jeudi — 19:00 (Paris) / 13:00 (New York)",
+  "plans": [
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "vitesse": 0.7,
+      "style": "accroche",
+      "texte": "Better than takeout in 15 min",
+      "filmer": "Sauce brillante versée sur le bœuf, ralenti"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 0.8,
+      "style": "macros",
+      "texte": "{macros}",
+      "filmer": "Baguettes qui soulèvent une lanière de bœuf avec brocoli"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "vitesse": 1.3,
+      "style": "etape",
+      "texte": "1. Slice against the grain",
+      "filmer": "Couteau qui tranche le steak en lanières fines, vue du dessus"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Thin = tender",
+      "filmer": "Lanières alignées sur la planche"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Steam broccoli 3 min",
+      "filmer": "Couvercle soulevé, vapeur au-dessus du brocoli"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.4,
+      "style": "etape",
+      "texte": "3. Sear 2 minutes",
+      "filmer": "Bœuf saisi à feu vif (son)"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "4. Soy, honey, garlic",
+      "filmer": "Sauce versée, elle épaissit et devient brillante"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "5. Pack with 1/3 cup rice",
+      "filmer": "Vue du dessus : boîte avec riz, bœuf et brocoli"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "filmer": "Couvercle fermé, boîtes alignées"
+    }
+  ],
+  "voix_texte": "Better than takeout, in fifteen minutes: 50 grams of protein for about 465 calories. Slice the sirloin thin and against the grain, that's what keeps it tender. Steam the broccoli, sear the beef for two minutes, then toss in soy sauce, honey and garlic until glossy.",
+  "legende": "15-Minute Beef & Broccoli 🥦 50g protein • 465 calories. Slice against the grain: thin strips stay tender even after reheating. Full recipe in the first comment 👇 #ad",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": [
+    {
+      "nom": "Glass meal prep containers",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    },
+    {
+      "nom": "Chef's knife",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    }
+  ]
+}

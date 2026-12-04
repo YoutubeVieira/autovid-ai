@@ -1,0 +1,61 @@
+{
+  "slug": "jour3-garlic-shrimp-cauli-rice",
+  "titre": "Lemon Garlic Shrimp & Cauliflower Rice",
+  "portions": 1,
+  "annonce": {
+    "proteines": 52,
+    "calories": 340
+  },
+  "ingredients": [
+    {
+      "nom": "shrimp, peeled, raw",
+      "us": "8 oz",
+      "g": 225,
+      "usda": "shrimp raw",
+      "fdc": 175179
+    },
+    {
+      "nom": "cauliflower rice",
+      "us": "2 cups",
+      "g": 200,
+      "usda": "cauliflower raw",
+      "fdc": 169986
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "2 cloves",
+      "g": 6,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "grated parmesan",
+      "us": "2 tbsp",
+      "g": 10,
+      "usda": "parmesan cheese grated",
+      "fdc": 171247
+    },
+    {
+      "nom": "lemon juice",
+      "us": "1 tbsp",
+      "g": 15,
+      "usda": "lemon juice raw",
+      "fdc": 167747
+    },
+    {
+      "nom": "olive oil",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp paprika, pinch of red pepper flakes, parsley, salt & pepper",
+  "etapes": [
+    "Cook the cauliflower rice in a dry hot pan for 4 min to steam off the water; set aside.",
+    "Heat the oil, add garlic 30 s, then shrimp 2 min per side until pink.",
+    "Add lemon juice, toss with the cauliflower rice and parmesan; pack."
+  ],
+  "conservation": "3 days in the fridge (reheat gently, 60–90 s)",
+  "allergenes": "shellfish, milk"
+}

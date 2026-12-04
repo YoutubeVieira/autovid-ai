@@ -1,0 +1,94 @@
+{
+  "slug": "jour7-pork-sweet-potato",
+  "recette": "recettes/jour7-pork-sweet-potato.json",
+  "titre": "Honey Mustard Pork & Sweet Potato",
+  "jour": "Dimanche — 19:00 (Paris) / 13:00 (New York)",
+  "plans": [
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "vitesse": 1.2,
+      "style": "accroche",
+      "texte": "The leanest cut nobody cooks",
+      "filmer": "Filet de porc posé sur la planche, couteau qui le tranche"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 0.8,
+      "style": "macros",
+      "texte": "{macros}",
+      "filmer": "Médaillon nappé de moutarde au miel, gros plan"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.5,
+      "style": "etape",
+      "texte": "1. Sweet potato, microwave 5 min",
+      "filmer": "Patate douce en dés dans un bol, mise au micro-ondes"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. 1-inch medallions",
+      "filmer": "Filet coupé en médaillons épais"
+    },
+    {
+      "type": "propre",
+      "duree": 3.0,
+      "vitesse": 1.4,
+      "style": "etape",
+      "texte": "3. Sear 3 min per side",
+      "filmer": "Médaillons retournés dans la poêle (son)"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "145 °F inside",
+      "filmer": "Thermomètre planté dans un médaillon"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "4. Honey mustard glaze",
+      "filmer": "Pinceau qui nappe le porc"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "5. Pack with green beans",
+      "filmer": "Vue du dessus : boîte avec porc, patate douce, haricots"
+    },
+    {
+      "type": "propre",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "filmer": "Quatre boîtes alignées, prêtes pour la semaine"
+    }
+  ],
+  "voix_texte": "Pork tenderloin is one of the leanest cuts you can buy: this plate has 48 grams of protein for about 450 calories. Microwave the sweet potato, sear one-inch medallions three minutes per side, and pull them at one hundred forty-five degrees so they stay juicy. Finish with a honey mustard glaze.",
+  "legende": "Honey Mustard Pork & Sweet Potato 🍠 48g protein • 450 calories. Pull the pork at 145°F (USDA safe temp) and let it rest: juicy every time. Full recipe in the first comment 👇 #ad",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": [
+    {
+      "nom": "Instant-read meat thermometer",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    },
+    {
+      "nom": "Glass meal prep containers",
+      "url": "À REMPLIR (lien Amazon Associates US)"
+    }
+  ]
+}

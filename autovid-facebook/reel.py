@@ -200,7 +200,7 @@ def verifier_reel(reel, dire=True):
             if not p.get("credit"):
                 pb.append(f"plan {nn} : clip de banque sans \"credit\" (auteur, site, lien)")
             k = p.get("credit") or str(p.get("_src"))
-            if k in deja and deja[k] != reel["slug"]:
+            if "À REMPLIR" not in k and k in deja and deja[k] != reel["slug"]:
                 pb.append(f"plan {nn} : clip déjà utilisé dans « {deja[k]} » — ne jamais réutiliser un clip de banque")
             if float(p.get("zoom", 1.0)) < 1.08 and not p.get("miroir"):
                 info.append(f"plan {nn} : clip de banque peu transformé (zoom ≥ 1,1, recadrage ou miroir conseillés)")
@@ -328,7 +328,7 @@ def cmd_render(a):
     registre = ROOT / "donnees" / "stock-utilises.json"
     deja = json.loads(registre.read_text(encoding="utf-8")) if registre.exists() else {}
     for p in reel["plans"]:
-        if p.get("type") == "stock" and p.get("credit"):
+        if p.get("type") == "stock" and p.get("credit") and "À REMPLIR" not in p["credit"]:
             deja.setdefault(p["credit"], slug)
     registre.write_text(json.dumps(deja, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"✔ {mp4.relative_to(ROOT)}\n✔ {(out / 'couverture.png').relative_to(ROOT)}\n✔ {(out / 'facebook').relative_to(ROOT)}/")

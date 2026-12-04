@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 457.3,
+    "proteines": 48.2,
+    "glucides": 32.6,
+    "lipides": 13.9
+  },
+  "ecran": {
+    "proteines": 48,
+    "calories": 460
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "liquid egg whites",
+      "g": 250,
+      "fdcId": 172183,
+      "description": "Egg, white, raw, fresh"
+    },
+    {
+      "nom": "turkey sausage, raw",
+      "g": 60,
+      "fdcId": 174617,
+      "description": "Sausage, turkey, fresh, raw"
+    },
+    {
+      "nom": "flour tortilla (8-inch)",
+      "g": 50,
+      "fdcId": 2758996,
+      "description": "Tortilla, wheat flour, shelf stable"
+    },
+    {
+      "nom": "reduced-fat Mexican cheese blend",
+      "g": 20,
+      "fdcId": 172216,
+      "description": "Cheese, Mexican, blend, reduced fat"
+    },
+    {
+      "nom": "red bell pepper, diced",
+      "g": 40,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "salsa",
+      "g": 30,
+      "fdcId": 174524,
+      "description": "Sauce, salsa, ready-to-serve"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

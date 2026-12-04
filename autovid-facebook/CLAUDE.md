@@ -17,3 +17,5 @@
 Ordre : `/veille` → `directeur-page` → `redacteur-recettes` → `monteur-reels` (gabarit + liste de tournage) → tournage par l'utilisateur → `monteur-reels` (rendu) → `createur-couvertures` + `designer-canva` → `community-affiliation` → `controleur-conformite` → publication par l'utilisateur → `analyste-stats`.
 
 Exemple complet : `recettes/jour1-tuscan-chicken.json` + `reels/jour1-tuscan-chicken.json` (9 plans, 21 s, 90 % filmé par vous, 45 g de protéines calculés).
+
+Semaine 1 prête (7 recettes calculées USDA, 7 gabarits de Reels vérifiés) : `semaine/semaine-1.md` — macros, liste de courses, liste de tournage plan par plan.

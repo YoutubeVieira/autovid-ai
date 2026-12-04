@@ -1,0 +1,61 @@
+{
+  "slug": "jour7-pork-sweet-potato",
+  "titre": "Honey Mustard Pork & Sweet Potato",
+  "portions": 1,
+  "annonce": {
+    "proteines": 48,
+    "calories": 450
+  },
+  "ingredients": [
+    {
+      "nom": "pork tenderloin, raw",
+      "us": "7 oz",
+      "g": 200,
+      "usda": "pork tenderloin raw",
+      "fdc": 2646169
+    },
+    {
+      "nom": "sweet potato, baked",
+      "us": "2/3 cup",
+      "g": 150,
+      "usda": "sweet potato baked flesh without salt",
+      "fdc": 168483
+    },
+    {
+      "nom": "green beans",
+      "us": "1 cup",
+      "g": 100,
+      "usda": "green beans raw",
+      "fdc": 169961
+    },
+    {
+      "nom": "yellow mustard",
+      "us": "2 tsp",
+      "g": 10,
+      "usda": "mustard prepared yellow",
+      "fdc": 172234
+    },
+    {
+      "nom": "honey",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "honey",
+      "fdc": 169640
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp garlic powder, 1/2 tsp thyme, salt & pepper",
+  "etapes": [
+    "Microwave the diced sweet potato 5 min, covered, until tender.",
+    "Sear 1-inch pork medallions in a sprayed pan 3 min per side (145 °F inside); add the green beans for the last 3 min.",
+    "Brush the pork with honey mustard and pack everything."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "mustard"
+}
