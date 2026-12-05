@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 385.1,
+    "proteines": 49.6,
+    "glucides": 30.4,
+    "lipides": 7.1
+  },
+  "ecran": {
+    "proteines": 49,
+    "calories": 390
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "Atlantic cod fillet, raw",
+      "g": 255,
+      "fdcId": 171955,
+      "description": "Fish, cod, Atlantic, raw"
+    },
+    {
+      "nom": "green beans",
+      "g": 100,
+      "fdcId": 169961,
+      "description": "Beans, snap, green, raw"
+    },
+    {
+      "nom": "sweet potato, cooked",
+      "g": 100,
+      "fdcId": 168483,
+      "description": "Sweet potato, cooked, baked in skin, flesh, without salt"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 5,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "lemon juice",
+      "g": 15,
+      "fdcId": 167747,
+      "description": "Lemon juice, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 5,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

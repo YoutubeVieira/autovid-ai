@@ -1,0 +1,45 @@
+{
+  "par_portion": {
+    "calories": 438.6,
+    "proteines": 48.3,
+    "glucides": 31.8,
+    "lipides": 12.8
+  },
+  "ecran": {
+    "proteines": 48,
+    "calories": 440
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "top sirloin steak, raw",
+      "g": 200,
+      "fdcId": 2727574,
+      "description": "Beef, top sirloin steak, raw"
+    },
+    {
+      "nom": "sweet potato, cooked",
+      "g": 110,
+      "fdcId": 168483,
+      "description": "Sweet potato, cooked, baked in skin, flesh, without salt"
+    },
+    {
+      "nom": "green beans",
+      "g": 100,
+      "fdcId": 169961,
+      "description": "Beans, snap, green, raw"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 5,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

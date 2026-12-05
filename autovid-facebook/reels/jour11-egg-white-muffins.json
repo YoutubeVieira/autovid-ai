@@ -1,0 +1,76 @@
+{
+  "slug": "jour11-egg-white-muffins",
+  "recette": "recettes/jour11-egg-white-muffins.json",
+  "titre": "Egg White Breakfast Muffins",
+  "jour": "Jeudi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Breakfast for the whole week",
+      "recherche": "morning kitchen coffee"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "egg muffins"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Brown turkey sausage",
+      "recherche": "browning sausage pan"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Spinach + peppers in cups",
+      "recherche": "muffin tin vegetables"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Pour egg whites",
+      "recherche": "pouring eggs into muffin tin"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Top with cheese",
+      "recherche": "shredded cheese sprinkle"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. 350°F, 18–20 min",
+      "recherche": "muffins oven baking"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "breakfast on the go"
+    }
+  ],
+  "voix_texte": "Make breakfast once and you're set for the week. Six of these egg white muffins give you 50 grams of protein for about 325 calories. Brown some turkey sausage, divide it with spinach and peppers into a muffin tin, pour the egg whites over and top with cheese. Bake at 350 for twenty minutes. They freeze for a month. Recipe in the comments!",
+  "legende": "Egg White Breakfast Muffins 🧁 50g protein • 325 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

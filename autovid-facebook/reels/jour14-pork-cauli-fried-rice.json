@@ -1,0 +1,76 @@
+{
+  "slug": "jour14-pork-cauli-fried-rice",
+  "recette": "recettes/jour14-pork-cauli-fried-rice.json",
+  "titre": "Pork Tenderloin Cauliflower Fried Rice",
+  "jour": "Dimanche — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Fried rice with 51g protein",
+      "recherche": "fried rice wok"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "cauliflower fried rice"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Sear diced pork",
+      "recherche": "diced pork frying"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "145°F inside",
+      "recherche": "cooking pork pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Dry-cook cauliflower rice",
+      "recherche": "cauliflower rice pan"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Scramble egg whites",
+      "recherche": "scrambled egg whites pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Soy + garlic, toss",
+      "recherche": "soy sauce pouring"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "healthy food container"
+    }
+  ],
+  "voix_texte": "Fried rice with 51 grams of protein and only 380 calories. Sear diced pork tenderloin until it reaches 145 inside, then set it aside. Dry-cook the cauliflower rice first so it never gets mushy, push it aside and scramble the egg whites. Add the pork back with soy sauce and garlic and toss for one minute. Recipe in the comments!",
+  "legende": "Pork Tenderloin Cauliflower Fried Rice 🍳 51g protein • 380 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

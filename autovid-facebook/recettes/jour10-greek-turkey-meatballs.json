@@ -1,0 +1,68 @@
+{
+  "slug": "jour10-greek-turkey-meatballs",
+  "titre": "Greek Turkey Meatballs & Tzatziki",
+  "portions": 1,
+  "annonce": {
+    "proteines": 50,
+    "calories": 430
+  },
+  "ingredients": [
+    {
+      "nom": "93% lean ground turkey, raw",
+      "us": "6 oz",
+      "g": 170,
+      "usda": "turkey ground 93% lean raw",
+      "fdc": 172850
+    },
+    {
+      "nom": "liquid egg whites",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "egg white raw",
+      "fdc": 172183
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "1 clove",
+      "g": 5,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "crumbled feta",
+      "us": "1 1/2 tbsp",
+      "g": 10,
+      "usda": "cheese feta",
+      "fdc": 173420
+    },
+    {
+      "nom": "nonfat Greek yogurt",
+      "us": "1/2 cup",
+      "g": 120,
+      "usda": "yogurt greek plain nonfat",
+      "fdc": 330137
+    },
+    {
+      "nom": "cucumber",
+      "us": "1/3 cup grated",
+      "g": 50,
+      "usda": "cucumber with peel raw",
+      "fdc": 168409
+    },
+    {
+      "nom": "grape tomatoes",
+      "us": "1 cup",
+      "g": 150,
+      "usda": "tomatoes grape raw",
+      "fdc": 321360
+    }
+  ],
+  "epices": "1 tsp dried oregano, 1/2 tsp dried dill, salt & pepper",
+  "etapes": [
+    "Mix turkey, egg white, garlic, oregano and feta. Roll into 8 meatballs.",
+    "Bake at 400°F for 15 min until 165°F inside.",
+    "Stir yogurt, grated cucumber and dill for the tzatziki. Pack with tomatoes, sauce on the side."
+  ],
+  "conservation": "4 days in the fridge (tzatziki separate)",
+  "allergenes": "egg, milk"
+}

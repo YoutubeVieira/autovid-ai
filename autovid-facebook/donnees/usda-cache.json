@@ -153,6 +153,17 @@
    "proteines": 0.0
   }
  },
+ "171955": {
+  "dataType": "SR Legacy",
+  "description": "Fish, cod, Atlantic, raw",
+  "fdcId": 171955,
+  "pour_100g": {
+   "calories": 82.0,
+   "glucides": 0.0,
+   "lipides": 0.67,
+   "proteines": 17.81
+  }
+ },
  "172183": {
   "dataType": "SR Legacy",
   "description": "Egg, white, raw, fresh",

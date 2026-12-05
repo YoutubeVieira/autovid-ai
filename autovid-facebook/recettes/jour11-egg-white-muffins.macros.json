@@ -1,0 +1,45 @@
+{
+  "par_portion": {
+    "calories": 323.1,
+    "proteines": 50.1,
+    "glucides": 6.9,
+    "lipides": 9.4
+  },
+  "ecran": {
+    "proteines": 50,
+    "calories": 325
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "liquid egg whites",
+      "g": 300,
+      "fdcId": 172183,
+      "description": "Egg, white, raw, fresh"
+    },
+    {
+      "nom": "turkey sausage, raw",
+      "g": 60,
+      "fdcId": 174617,
+      "description": "Sausage, turkey, fresh, raw"
+    },
+    {
+      "nom": "fresh baby spinach",
+      "g": 30,
+      "fdcId": 168462,
+      "description": "Spinach, raw"
+    },
+    {
+      "nom": "red bell pepper",
+      "g": 40,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "reduced-fat Mexican cheese",
+      "g": 20,
+      "fdcId": 172216,
+      "description": "Cheese, Mexican, blend, reduced fat"
+    }
+  ]
+}

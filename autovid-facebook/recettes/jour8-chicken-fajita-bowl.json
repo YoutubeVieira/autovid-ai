@@ -1,0 +1,68 @@
+{
+  "slug": "jour8-chicken-fajita-bowl",
+  "titre": "Sheet Pan Chicken Fajita Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 45,
+    "calories": 400
+  },
+  "ingredients": [
+    {
+      "nom": "chicken breast, raw",
+      "us": "6.5 oz",
+      "g": 185,
+      "usda": "chicken breast boneless skinless raw",
+      "fdc": 2646170
+    },
+    {
+      "nom": "red bell pepper",
+      "us": "1/2 cup sliced",
+      "g": 75,
+      "usda": "bell pepper red raw",
+      "fdc": 2258590
+    },
+    {
+      "nom": "red onion",
+      "us": "1/4 cup sliced",
+      "g": 40,
+      "usda": "onions red raw",
+      "fdc": 790577
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/2 cup",
+      "g": 100,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "salsa",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "salsa",
+      "fdc": 174524
+    },
+    {
+      "nom": "lime juice",
+      "us": "2 tsp",
+      "g": 10,
+      "usda": "lime juice raw",
+      "fdc": 168156
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1 tsp chili powder, 1/2 tsp cumin, 1/2 tsp garlic powder, salt",
+  "etapes": [
+    "Slice chicken, pepper and onion into strips. Toss with spray oil and spices.",
+    "Roast on a sheet pan at 425°F for 15–18 min, until the chicken reaches 165°F inside.",
+    "Pack over rice with salsa and a squeeze of lime. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge (salsa in a small cup)",
+  "allergenes": "none of the major allergens (check your salsa label)"
+}

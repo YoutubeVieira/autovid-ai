@@ -1,0 +1,61 @@
+{
+  "slug": "jour9-lemon-garlic-cod",
+  "titre": "Lemon Garlic Cod & Green Beans",
+  "portions": 1,
+  "annonce": {
+    "proteines": 49,
+    "calories": 390
+  },
+  "ingredients": [
+    {
+      "nom": "Atlantic cod fillet, raw",
+      "us": "9 oz",
+      "g": 255,
+      "usda": "cod atlantic raw",
+      "fdc": 171955
+    },
+    {
+      "nom": "green beans",
+      "us": "1 cup",
+      "g": 100,
+      "usda": "beans snap green raw",
+      "fdc": 169961
+    },
+    {
+      "nom": "sweet potato, cooked",
+      "us": "1/2 cup",
+      "g": 100,
+      "usda": "sweet potato cooked baked",
+      "fdc": 168483
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "1 clove",
+      "g": 5,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "lemon juice",
+      "us": "1 tbsp",
+      "g": 15,
+      "usda": "lemon juice raw",
+      "fdc": 167747
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp paprika, 1/2 tsp dried parsley, salt & black pepper",
+  "etapes": [
+    "Pat the cod dry, season with paprika, garlic, salt and pepper.",
+    "Bake at 400°F for 12–14 min with the green beans on the same tray, until the fish flakes (145°F inside).",
+    "Finish with lemon juice and pack with the sweet potato. Keeps 3 days in the fridge."
+  ],
+  "conservation": "3 days in the fridge (reheat gently, 60 s)",
+  "allergenes": "fish"
+}

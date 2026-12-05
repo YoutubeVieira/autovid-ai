@@ -2,7 +2,7 @@
 """Paquet quotidien : carrousel (5 slides 1080x1350), Story (1080x1920), légende du carrousel
 et commentaire épinglé (recette complète + SEO + hashtags) pour chaque jour de la semaine.
 
-  python3 outils/publications.py                 # les 7 jours
+  python3 outils/publications.py [--semaine 2]    # les 7 jours (semaine 1 par défaut)
   python3 outils/publications.py jour1-tuscan-chicken
 
 Entrées : semaine/publications-semaine-1.json, recettes/<slug>.json, recettes/<slug>.macros.json,
@@ -214,7 +214,10 @@ Calories {p['calories']:.0f} • Protein {p['proteines']:.1f} g • Carbs {p['gl
 
 
 def main():
-    sem = json.load(open(ROOT / 'semaine' / 'publications-semaine-1.json'))
+    n = '1'
+    if '--semaine' in sys.argv:
+        i = sys.argv.index('--semaine'); n = sys.argv[i + 1]; del sys.argv[i:i + 2]
+    sem = json.load(open(ROOT / 'semaine' / f'publications-semaine-{n}.json'))
     debut = datetime.date.fromisoformat(sem['calendrier']['debut'])
     voulus = sys.argv[1:]
     for k, jour in enumerate(sem['jours']):

@@ -1,0 +1,68 @@
+{
+  "slug": "jour14-pork-cauli-fried-rice",
+  "titre": "Pork Tenderloin Cauliflower Fried Rice",
+  "portions": 1,
+  "annonce": {
+    "proteines": 51,
+    "calories": 380
+  },
+  "ingredients": [
+    {
+      "nom": "pork tenderloin, raw",
+      "us": "6.5 oz",
+      "g": 185,
+      "usda": "pork tenderloin raw",
+      "fdc": 2646169
+    },
+    {
+      "nom": "riced cauliflower",
+      "us": "1 1/2 cups",
+      "g": 170,
+      "usda": "cauliflower raw",
+      "fdc": 169986
+    },
+    {
+      "nom": "liquid egg whites",
+      "us": "1/4 cup",
+      "g": 60,
+      "usda": "egg white raw",
+      "fdc": 172183
+    },
+    {
+      "nom": "red bell pepper",
+      "us": "1/4 cup diced",
+      "g": 40,
+      "usda": "bell pepper red raw",
+      "fdc": 2258590
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "us": "1 tbsp",
+      "g": 16,
+      "usda": "soy sauce low sodium",
+      "fdc": 172473
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "1 clove",
+      "g": 5,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp ground ginger, green onion to finish",
+  "etapes": [
+    "Dice the pork and sear in oil, 5–6 min until 145°F inside. Set aside.",
+    "Dry-cook the riced cauliflower and pepper 5 min, push aside and scramble the egg whites.",
+    "Add pork, soy sauce and garlic, toss 1 min. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "egg, soy, wheat"
+}

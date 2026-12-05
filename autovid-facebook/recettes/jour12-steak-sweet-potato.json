@@ -1,0 +1,54 @@
+{
+  "slug": "jour12-steak-sweet-potato",
+  "titre": "Steak & Sweet Potato Power Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 48,
+    "calories": 440
+  },
+  "ingredients": [
+    {
+      "nom": "top sirloin steak, raw",
+      "us": "7 oz",
+      "g": 200,
+      "usda": "beef top sirloin steak raw",
+      "fdc": 2727574
+    },
+    {
+      "nom": "sweet potato, cooked",
+      "us": "1/2 cup",
+      "g": 110,
+      "usda": "sweet potato cooked baked",
+      "fdc": 168483
+    },
+    {
+      "nom": "green beans",
+      "us": "1 cup",
+      "g": 100,
+      "usda": "beans snap green raw",
+      "fdc": 169961
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "1 clove",
+      "g": 5,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp smoked paprika, 1/2 tsp garlic powder, salt & black pepper",
+  "etapes": [
+    "Season the steak and sear in a hot sprayed skillet, 3–4 min per side.",
+    "Rest 5 min, then slice thin against the grain.",
+    "Pack with sweet potato and garlic green beans. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "none of the major allergens"
+}

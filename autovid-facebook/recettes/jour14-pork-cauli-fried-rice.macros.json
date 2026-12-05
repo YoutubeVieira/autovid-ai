@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 376.6,
+    "proteines": 51.9,
+    "glucides": 14.1,
+    "lipides": 12.9
+  },
+  "ecran": {
+    "proteines": 51,
+    "calories": 380
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "pork tenderloin, raw",
+      "g": 185,
+      "fdcId": 2646169,
+      "description": "Pork, loin, tenderloin, boneless, raw"
+    },
+    {
+      "nom": "riced cauliflower",
+      "g": 170,
+      "fdcId": 169986,
+      "description": "Cauliflower, raw"
+    },
+    {
+      "nom": "liquid egg whites",
+      "g": 60,
+      "fdcId": 172183,
+      "description": "Egg, white, raw, fresh"
+    },
+    {
+      "nom": "red bell pepper",
+      "g": 40,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "g": 16,
+      "fdcId": 172473,
+      "description": "Soy sauce made from soy and wheat (shoyu), low sodium"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 5,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 5,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

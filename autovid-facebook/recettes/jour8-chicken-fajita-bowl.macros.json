@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 395.5,
+    "proteines": 45.9,
+    "glucides": 40.0,
+    "lipides": 5.1
+  },
+  "ecran": {
+    "proteines": 45,
+    "calories": 400
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "chicken breast, raw",
+      "g": 185,
+      "fdcId": 2646170,
+      "description": "Chicken, breast, boneless, skinless, raw"
+    },
+    {
+      "nom": "red bell pepper",
+      "g": 75,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "red onion",
+      "g": 40,
+      "fdcId": 790577,
+      "description": "Onions, red, raw"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 100,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "salsa",
+      "g": 30,
+      "fdcId": 174524,
+      "description": "Sauce, salsa, ready-to-serve"
+    },
+    {
+      "nom": "lime juice",
+      "g": 10,
+      "fdcId": 168156,
+      "description": "Lime juice, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

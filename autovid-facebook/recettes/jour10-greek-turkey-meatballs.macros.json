@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 425.8,
+    "proteines": 50.8,
+    "glucides": 16.7,
+    "lipides": 17.8
+  },
+  "ecran": {
+    "proteines": 50,
+    "calories": 430
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "93% lean ground turkey, raw",
+      "g": 170,
+      "fdcId": 172850,
+      "description": "Turkey, ground, 93% lean, 7% fat, raw"
+    },
+    {
+      "nom": "liquid egg whites",
+      "g": 30,
+      "fdcId": 172183,
+      "description": "Egg, white, raw, fresh"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 5,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "crumbled feta",
+      "g": 10,
+      "fdcId": 173420,
+      "description": "Cheese, feta"
+    },
+    {
+      "nom": "nonfat Greek yogurt",
+      "g": 120,
+      "fdcId": 330137,
+      "description": "Yogurt, Greek, plain, nonfat"
+    },
+    {
+      "nom": "cucumber",
+      "g": 50,
+      "fdcId": 168409,
+      "description": "Cucumber, with peel, raw"
+    },
+    {
+      "nom": "grape tomatoes",
+      "g": 150,
+      "fdcId": 321360,
+      "description": "Tomatoes, grape, raw"
+    }
+  ]
+}

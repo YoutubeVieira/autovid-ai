@@ -1,0 +1,54 @@
+{
+  "slug": "jour11-egg-white-muffins",
+  "titre": "Egg White Breakfast Muffins",
+  "portions": 1,
+  "annonce": {
+    "proteines": 50,
+    "calories": 325
+  },
+  "ingredients": [
+    {
+      "nom": "liquid egg whites",
+      "us": "1 1/4 cups",
+      "g": 300,
+      "usda": "egg white raw",
+      "fdc": 172183
+    },
+    {
+      "nom": "turkey sausage, raw",
+      "us": "2 oz",
+      "g": 60,
+      "usda": "sausage turkey fresh raw",
+      "fdc": 174617
+    },
+    {
+      "nom": "fresh baby spinach",
+      "us": "1 cup",
+      "g": 30,
+      "usda": "spinach raw",
+      "fdc": 168462
+    },
+    {
+      "nom": "red bell pepper",
+      "us": "1/4 cup diced",
+      "g": 40,
+      "usda": "bell pepper red raw",
+      "fdc": 2258590
+    },
+    {
+      "nom": "reduced-fat Mexican cheese",
+      "us": "3 tbsp",
+      "g": 20,
+      "usda": "cheese mexican blend reduced fat",
+      "fdc": 172216
+    }
+  ],
+  "epices": "1/2 tsp garlic powder, salt & black pepper",
+  "etapes": [
+    "Brown the turkey sausage in a pan, 5 min.",
+    "Divide sausage, spinach and pepper into 6 muffin cups, pour egg whites over, top with cheese.",
+    "Bake at 350°F for 18–20 min. Cool, then refrigerate. 6 muffins = 1 serving."
+  ],
+  "conservation": "4 days in the fridge or 1 month in the freezer (microwave 45 s)",
+  "allergenes": "egg, milk"
+}

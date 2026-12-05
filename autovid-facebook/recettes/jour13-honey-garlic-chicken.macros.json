@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 440.3,
+    "proteines": 49.6,
+    "glucides": 49.2,
+    "lipides": 5.4
+  },
+  "ecran": {
+    "proteines": 49,
+    "calories": 445
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "chicken breast, raw",
+      "g": 185,
+      "fdcId": 2646170,
+      "description": "Chicken, breast, boneless, skinless, raw"
+    },
+    {
+      "nom": "broccoli florets",
+      "g": 130,
+      "fdcId": 747447,
+      "description": "Broccoli, raw"
+    },
+    {
+      "nom": "honey",
+      "g": 14,
+      "fdcId": 169640,
+      "description": "Honey"
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "g": 16,
+      "fdcId": 172473,
+      "description": "Soy sauce made from soy and wheat (shoyu), low sodium"
+    },
+    {
+      "nom": "garlic, minced",
+      "g": 10,
+      "fdcId": 169230,
+      "description": "Garlic, raw"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 90,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

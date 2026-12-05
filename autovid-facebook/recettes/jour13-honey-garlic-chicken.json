@@ -1,0 +1,68 @@
+{
+  "slug": "jour13-honey-garlic-chicken",
+  "titre": "Honey Garlic Chicken & Broccoli",
+  "portions": 1,
+  "annonce": {
+    "proteines": 49,
+    "calories": 445
+  },
+  "ingredients": [
+    {
+      "nom": "chicken breast, raw",
+      "us": "6.5 oz",
+      "g": 185,
+      "usda": "chicken breast boneless skinless raw",
+      "fdc": 2646170
+    },
+    {
+      "nom": "broccoli florets",
+      "us": "1 1/2 cups",
+      "g": 130,
+      "usda": "broccoli raw",
+      "fdc": 747447
+    },
+    {
+      "nom": "honey",
+      "us": "2 tsp",
+      "g": 14,
+      "usda": "honey",
+      "fdc": 169640
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "us": "1 tbsp",
+      "g": 16,
+      "usda": "soy sauce low sodium",
+      "fdc": 172473
+    },
+    {
+      "nom": "garlic, minced",
+      "us": "2 cloves",
+      "g": 10,
+      "usda": "garlic raw",
+      "fdc": 169230
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/2 cup",
+      "g": 90,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp ground ginger, red pepper flakes (optional)",
+  "etapes": [
+    "Cube the chicken and sear in a sprayed pan, 6 min.",
+    "Add broccoli and 2 tbsp water, cover 3 min.",
+    "Stir in honey, soy sauce and garlic until glossy. Pack with rice. Keeps 4 days."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "soy, wheat"
+}

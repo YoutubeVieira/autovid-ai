@@ -1,0 +1,76 @@
+{
+  "slug": "jour10-greek-turkey-meatballs",
+  "recette": "recettes/jour10-greek-turkey-meatballs.json",
+  "titre": "Greek Turkey Meatballs & Tzatziki",
+  "jour": "Mercredi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Meatballs with 50g protein?",
+      "recherche": "meatballs in pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "greek meatballs tzatziki"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Turkey + egg white + feta",
+      "recherche": "mixing ground meat bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Oregano + garlic",
+      "recherche": "dried oregano herbs"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Roll 8 meatballs",
+      "recherche": "rolling meatballs hands"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "400°F, 15 min",
+      "recherche": "meatballs baking tray"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Greek yogurt tzatziki",
+      "recherche": "grated cucumber yogurt"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "meal prep boxes vegetables"
+    }
+  ],
+  "voix_texte": "These Greek turkey meatballs pack 50 grams of protein for about 430 calories. Mix lean turkey with egg white and feta, the egg white keeps them juicy without breadcrumbs. Roll eight meatballs and bake at 400 for fifteen minutes. The tzatziki is just Greek yogurt, cucumber and dill, so even the sauce adds protein. Full recipe in the comments!",
+  "legende": "Greek Turkey Meatballs & Tzatziki 🥙 50g protein • 430 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "jour8-chicken-fajita-bowl",
+  "recette": "recettes/jour8-chicken-fajita-bowl.json",
+  "titre": "Sheet Pan Chicken Fajita Bowl",
+  "jour": "Lundi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Fajitas without the tortillas?",
+      "recherche": "sizzling fajitas skillet"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "chicken fajita bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Slice chicken + peppers",
+      "recherche": "slicing bell peppers"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Chili + cumin + spray",
+      "recherche": "seasoning chicken spices"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Sheet pan 425°F, 15 min",
+      "recherche": "sheet pan roasting vegetables oven"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "165°F inside",
+      "recherche": "meat thermometer chicken"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Rice + salsa + lime",
+      "recherche": "squeezing lime"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "meal prep containers lunch"
+    }
+  ],
+  "voix_texte": "Want fajita flavor without the tortillas? This sheet pan chicken fajita bowl has 45 grams of protein for about 400 calories. Toss chicken, peppers and onion with chili and cumin, roast at 425 for fifteen minutes, until the chicken hits 165 inside. Pack it over rice with salsa and lime. Full recipe in the comments!",
+  "legende": "Sheet Pan Chicken Fajita Bowl 🌶️ 45g protein • 400 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

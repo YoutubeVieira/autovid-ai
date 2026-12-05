@@ -1,0 +1,76 @@
+{
+  "slug": "jour12-steak-sweet-potato",
+  "recette": "recettes/jour12-steak-sweet-potato.json",
+  "titre": "Steak & Sweet Potato Power Bowl",
+  "jour": "Vendredi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Steak on a diet? Yes.",
+      "recherche": "steak sizzling grill"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "steak sweet potato bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Season the sirloin",
+      "recherche": "seasoning steak"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Hot pan, 3–4 min per side",
+      "recherche": "searing steak cast iron"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Rest 5 minutes",
+      "recherche": "resting steak cutting board"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Slice against the grain",
+      "recherche": "slicing steak knife"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Sweet potato + green beans",
+      "recherche": "sweet potato roasted"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "packing lunch container"
+    }
+  ],
+  "voix_texte": "Yes, you can eat steak in a calorie deficit. This top sirloin power bowl has 48 grams of protein for about 440 calories. Sear the steak in a very hot pan, three to four minutes per side, then let it rest five minutes so the juices stay in. Slice it thin against the grain and pack with sweet potato and green beans. Recipe in the comments!",
+  "legende": "Steak & Sweet Potato Power Bowl 🥩 48g protein • 440 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

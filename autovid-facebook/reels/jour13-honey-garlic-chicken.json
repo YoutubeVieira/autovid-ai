@@ -1,0 +1,76 @@
+{
+  "slug": "jour13-honey-garlic-chicken",
+  "recette": "recettes/jour13-honey-garlic-chicken.json",
+  "titre": "Honey Garlic Chicken & Broccoli",
+  "jour": "Samedi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Takeout flavor, 445 calories",
+      "recherche": "chinese takeout box"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "honey garlic chicken"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Cube + sear the chicken",
+      "recherche": "cubed chicken frying pan"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Broccoli, covered 3 min",
+      "recherche": "broccoli steaming pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Honey + soy + garlic",
+      "recherche": "pouring honey spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Toss until glossy",
+      "recherche": "stir fry wok tossing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Pack with rice",
+      "recherche": "rice in bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "meal prep stack containers"
+    }
+  ],
+  "voix_texte": "This honey garlic chicken tastes like takeout but has 49 grams of protein for about 445 calories. Sear cubed chicken, then add broccoli with a splash of water and cover for three minutes so it steams in the same pan. Stir in just two teaspoons of honey with low sodium soy sauce and garlic until glossy. Pack with rice. Recipe in the comments!",
+  "legende": "Honey Garlic Chicken & Broccoli 🍯 49g protein • 445 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}
