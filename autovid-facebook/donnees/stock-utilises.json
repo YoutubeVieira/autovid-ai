@@ -774,22 +774,22 @@
    {
     "page_canva": 7,
     "source": "pexels",
-    "id": 6216451,
+    "id": 6216461,
     "auteur": "Antonius Ferret",
-    "page": "https://www.pexels.com/video/person-grating-cheese-6216451/",
-    "titre": "person-grating-cheese-6216451",
-    "mp4": "https://videos.pexels.com/video-files/6216451/6216451-hd_1080_1920_24fps.mp4",
-    "duree": 11
+    "page": "https://www.pexels.com/video/person-grating-cheese-6216461/",
+    "titre": "person-grating-cheese-6216461",
+    "mp4": "https://videos.pexels.com/video-files/6216461/6216461-hd_1080_1920_24fps.mp4",
+    "duree": 14
    },
    {
     "page_canva": 8,
     "source": "pexels",
-    "id": 6613037,
-    "auteur": "Mikhail Nilov",
-    "page": "https://www.pexels.com/video/packing-delivery-food-6613037/",
-    "titre": "packing-delivery-food-6613037",
-    "mp4": "https://videos.pexels.com/video-files/6613037/6613037-hd_1080_1920_25fps.mp4",
-    "duree": 8
+    "id": 7246507,
+    "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/transferring-spaghetti-noodles-to-a-baking-dish-7246507/",
+    "titre": "transferring-spaghetti-noodles-to-a-baking-dish-7246507",
+    "mp4": "https://videos.pexels.com/video-files/7246507/7246507-hd_1080_1920_25fps.mp4",
+    "duree": 14
    }
   ]
  },
@@ -797,92 +797,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 39210399,
-    "page": "https://www.pexels.com/video/cozy-coffee-maker-scene-with-candlelight-39210399/",
     "auteur": "Melike",
+    "page": "https://www.pexels.com/video/cozy-coffee-maker-scene-with-candlelight-39210399/",
     "titre": "cozy-coffee-maker-scene-with-candlelight-39210399",
     "mp4": "https://videos.pexels.com/video-files/39210399/16685225_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "morning kitchen coffee",
-    "page_canva": 1
+    "duree": 7
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 9465999,
-    "page": "https://www.pexels.com/video/person-eating-breakfast-9465999/",
     "auteur": "Marina Leonova",
+    "page": "https://www.pexels.com/video/person-eating-breakfast-9465999/",
     "titre": "person-eating-breakfast-9465999",
     "mp4": "https://videos.pexels.com/video-files/9465999/9465999-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "egg muffins",
-    "page_canva": 2
+    "duree": 13
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 39895894,
-    "page": "https://www.pexels.com/video/cooking-sausage-and-onions-in-a-skillet-39895894/",
     "auteur": "Alexander Mass",
+    "page": "https://www.pexels.com/video/cooking-sausage-and-onions-in-a-skillet-39895894/",
     "titre": "cooking-sausage-and-onions-in-a-skillet-39895894",
     "mp4": "https://videos.pexels.com/video-files/39895894/17018601_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "browning sausage pan",
-    "page_canva": 3
+    "duree": 12
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 5515575,
-    "page": "https://www.pexels.com/video/food-hands-spoon-meal-5515575/",
     "auteur": "Ivan S",
+    "page": "https://www.pexels.com/video/food-hands-spoon-meal-5515575/",
     "titre": "food-hands-spoon-meal-5515575",
     "mp4": "https://videos.pexels.com/video-files/5515575/5515575-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "muffin tin vegetables",
-    "page_canva": 4
+    "duree": 14
    },
    {
+    "page_canva": 5,
     "source": "pexels",
-    "id": 6288852,
-    "page": "https://www.pexels.com/video/person-pouring-beaten-eggs-in-a-tray-6288852/",
-    "auteur": "Klaus Nielsen",
-    "titre": "person-pouring-beaten-eggs-in-a-tray-6288852",
-    "mp4": "https://videos.pexels.com/video-files/6288852/6288852-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "pouring eggs into muffin tin",
-    "page_canva": 5
+    "id": 8477849,
+    "auteur": "Los Muertos Crew",
+    "page": "https://www.pexels.com/video/a-person-using-a-hand-mixer-8477849/",
+    "titre": "a-person-using-a-hand-mixer-8477849",
+    "mp4": "https://videos.pexels.com/video-files/8477849/8477849-hd_1080_1920_24fps.mp4",
+    "duree": 15
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6216449,
-    "page": "https://www.pexels.com/video/crop-person-grating-cheese-6216449/",
     "auteur": "Antonius Ferret",
+    "page": "https://www.pexels.com/video/crop-person-grating-cheese-6216449/",
     "titre": "crop-person-grating-cheese-6216449",
     "mp4": "https://videos.pexels.com/video-files/6216449/6216449-hd_1080_1920_24fps.mp4",
-    "duree": 14,
-    "requete": "shredded cheese sprinkle",
-    "page_canva": 6
+    "duree": 14
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 20535353,
-    "page": "https://www.pexels.com/video/a-cupcake-with-flowers-on-top-and-a-white-background-20535353/",
     "auteur": "Deeana Arts 🇵🇷",
+    "page": "https://www.pexels.com/video/a-cupcake-with-flowers-on-top-and-a-white-background-20535353/",
     "titre": "a-cupcake-with-flowers-on-top-and-a-white-background-20535353",
     "mp4": "https://videos.pexels.com/video-files/20535353/20535353-hd_1080_1920_60fps.mp4",
-    "duree": 6,
-    "requete": "muffins oven baking",
-    "page_canva": 7
+    "duree": 6
    },
    {
+    "page_canva": 8,
     "source": "pexels",
-    "id": 8107792,
-    "page": "https://www.pexels.com/video/a-bowl-of-oatmeal-flavored-with-chocolate-8107792/",
-    "auteur": "MART  PRODUCTION",
-    "titre": "a-bowl-of-oatmeal-flavored-with-chocolate-8107792",
-    "mp4": "https://videos.pexels.com/video-files/8107792/8107792-hd_1080_2048_25fps.mp4",
-    "duree": 18,
-    "requete": "breakfast on the go",
-    "page_canva": 8
+    "id": 35576751,
+    "auteur": "Content Kiosk",
+    "page": "https://www.pexels.com/video/organized-fridge-with-fresh-vegetables-and-fruits-35576751/",
+    "titre": "organized-fridge-with-fresh-vegetables-and-fruits-35576751",
+    "mp4": "https://videos.pexels.com/video-files/35576751/15075847_1080_1920_60fps.mp4",
+    "duree": 8
    }
   ]
  },
@@ -890,92 +882,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 40366710,
-    "page": "https://www.pexels.com/video/sizzling-barbecue-steak-and-chicken-on-grill-40366710/",
     "auteur": "Juan Angel 11",
+    "page": "https://www.pexels.com/video/sizzling-barbecue-steak-and-chicken-on-grill-40366710/",
     "titre": "sizzling-barbecue-steak-and-chicken-on-grill-40366710",
     "mp4": "https://videos.pexels.com/video-files/40366710/17246240_1080_1920_30fps.mp4",
-    "duree": 18,
-    "requete": "steak sizzling grill",
-    "page_canva": 1
+    "duree": 18
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 11571695,
-    "page": "https://www.pexels.com/video/close-up-on-hand-lifting-steak-11571695/",
     "auteur": "宇航 钱",
+    "page": "https://www.pexels.com/video/close-up-on-hand-lifting-steak-11571695/",
     "titre": "close-up-on-hand-lifting-steak-11571695",
     "mp4": "https://videos.pexels.com/video-files/11571695/11571695-hd_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "steak sweet potato bowl",
-    "page_canva": 2
+    "duree": 7
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 28478427,
-    "page": "https://www.pexels.com/video/a-steak-being-prepared-on-a-cutting-board-28478427/",
     "auteur": "Kuiyibo Campos",
+    "page": "https://www.pexels.com/video/a-steak-being-prepared-on-a-cutting-board-28478427/",
     "titre": "a-steak-being-prepared-on-a-cutting-board-28478427",
     "mp4": "https://videos.pexels.com/video-files/28478427/12393283_1080_1920_30fps.mp4",
-    "duree": 24,
-    "requete": "seasoning steak",
-    "page_canva": 3
+    "duree": 24
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 28164172,
-    "page": "https://www.pexels.com/video/a-pan-with-meat-and-onions-on-it-28164172/",
     "auteur": "IslandHopper X",
+    "page": "https://www.pexels.com/video/a-pan-with-meat-and-onions-on-it-28164172/",
     "titre": "a-pan-with-meat-and-onions-on-it-28164172",
     "mp4": "https://videos.pexels.com/video-files/28164172/12314469_1080_1920_24fps.mp4",
-    "duree": 31,
-    "requete": "searing steak cast iron",
-    "page_canva": 4
+    "duree": 31
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 35383193,
-    "page": "https://www.pexels.com/video/juicy-grilled-steak-being-seasoned-on-cutting-board-35383193/",
     "auteur": "Ro Man",
+    "page": "https://www.pexels.com/video/juicy-grilled-steak-being-seasoned-on-cutting-board-35383193/",
     "titre": "juicy-grilled-steak-being-seasoned-on-cutting-board-35383193",
     "mp4": "https://videos.pexels.com/video-files/35383193/14991811_1080_1920_30fps.mp4",
-    "duree": 15,
-    "requete": "resting steak cutting board",
-    "page_canva": 5
+    "duree": 15
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 7613574,
-    "page": "https://www.pexels.com/video/a-person-slicing-a-steak-7613574/",
     "auteur": "Los Muertos Crew",
+    "page": "https://www.pexels.com/video/a-person-slicing-a-steak-7613574/",
     "titre": "a-person-slicing-a-steak-7613574",
     "mp4": "https://videos.pexels.com/video-files/7613574/7613574-hd_1080_1920_24fps.mp4",
-    "duree": 33,
-    "requete": "slicing steak knife",
-    "page_canva": 6
+    "duree": 33
    },
    {
+    "page_canva": 7,
     "source": "pexels",
-    "id": 4852185,
-    "page": "https://www.pexels.com/video/people-roasting-a-potato-4852185/",
-    "auteur": "Peggy Anke",
-    "titre": "people-roasting-a-potato-4852185",
-    "mp4": "https://videos.pexels.com/video-files/4852185/4852185-hd_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "sweet potato roasted",
-    "page_canva": 7
+    "id": 37329953,
+    "auteur": "cami",
+    "page": "https://www.pexels.com/video/delicious-comfort-food-served-on-a-rustic-table-37329953/",
+    "titre": "delicious-comfort-food-served-on-a-rustic-table-37329953",
+    "mp4": "https://videos.pexels.com/video-files/37329953/15811412_1080_1920_30fps.mp4",
+    "duree": 6
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7250211,
-    "page": "https://www.pexels.com/video/a-person-packing-food-7250211/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/a-person-packing-food-7250211/",
     "titre": "a-person-packing-food-7250211",
     "mp4": "https://videos.pexels.com/video-files/7250211/7250211-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "packing lunch container",
-    "page_canva": 8
+    "duree": 9
    }
   ]
  },
