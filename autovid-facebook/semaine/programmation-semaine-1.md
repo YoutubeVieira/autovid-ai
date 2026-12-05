@@ -1,93 +1,50 @@
-# Programmation Facebook — semaine 1 (7–13 décembre 2026)
+# Programmation semaine 1 — 3 publications par jour (du dimanche 6 au samedi 12 décembre 2026)
 
-À faire dans **Meta Business Suite → Planificateur → Créer un Reel** (gratuit). Heure : **13:00 New York (19:00 Paris)**.
+Heures de New York (America/New_York ; Paris = +6 h). À programmer par vous dans **Meta Business Suite → Planificateur**.
 
-Pour chaque Reel :
-1. Dans Canva, ouvrir le lien, ajouter la voix, régler les durées, puis **Partager → Télécharger → MP4 vidéo**.
-2. Dans Meta Business Suite, importer le MP4, coller la légende ci-dessous, puis activer l'étiquette **« AI info »** (voix IA).
-3. Choisir **Programmer**, avec la date et l'heure du tableau.
-4. Juste après la publication, poster le premier commentaire (recette complète et liens Amazon).
+| Heure NY | Heure Paris | Publication | Fichiers |
+|---|---|---|---|
+| 11:00 | 17:00 | Carrousel (5 images 1080×1350) | `carrousel-1…5.png` + `legende-carrousel.txt` |
+| 13:00 | 19:00 | Reel (vidéo 9:16, voix off IA) | `out/final/<slug>.mp4` + `legende-reel.txt` |
+| 18:00 | 00:00 | Story (1080×1920) | `story.png` + autocollant lien vers le Reel |
 
-## lun. 7 déc. — 13:00 New York — Creamy Tuscan Chicken Meal Prep
+Dossier de chaque jour : `out/publications/<date>_<slug>/` (non committé).
 
-Canva : https://canva.link/3shi45aqzw2qquh
+## Commentaire épinglé (recette complète + SEO ≈150 mots + 35 hashtags)
+Meta Business Suite **ne programme pas** les commentaires. Dès que le Reel (et le carrousel) est en ligne : coller `commentaire-epingle.txt` en commentaire de la Page → ⋯ → **Épingler**.
 
-Légende à coller :
+## Au moment de programmer le Reel
+- Activer l'étiquette **« Informations sur l'IA »** (voix générée par IA).
+- Liens Amazon : pas encore fournis → aucun lien ni #ad dans les textes. Quand vous aurez vos liens Associates, remplissez `liens` dans `reels/<slug>.json` puis relancez `python3 outils/publications.py` : #ad, « (paid link) » et la phrase Amazon s'ajoutent automatiquement.
 
-```
-Creamy Tuscan Chicken Meal Prep 🍗 45g protein • 425 calories, ready in 12 minutes. Save it for Sunday prep! Full recipe & macros in the first comment 👇 #ad
+## Calendrier
 
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
+### Dimanche 6 décembre — Creamy Tuscan Chicken Meal Prep (45 g protéines, 425 kcal)
+- 11:00 carrousel · 13:00 Reel `jour1-tuscan-chicken.mp4` · 18:00 Story « Creamy, cheesy, 45g protein. Would you prep this? »
+- Dossier : `out/publications/2026-12-06_jour1-tuscan-chicken/`
 
-## mar. 8 déc. — 13:00 New York — Turkey Taco Bowl (No Rice)
+### Lundi 7 décembre — Turkey Taco Bowl (No Rice) (47 g protéines, 475 kcal)
+- 11:00 carrousel · 13:00 Reel `jour2-turkey-taco-bowl.mp4` · 18:00 Story « Taco night, made lighter: 47g protein, no rice. »
+- Dossier : `out/publications/2026-12-07_jour2-turkey-taco-bowl/`
 
-Canva : https://canva.link/r6recd8p0p2ff9i
+### Mardi 8 décembre — Lemon Garlic Shrimp & Cauliflower Rice (52 g protéines, 340 kcal)
+- 11:00 carrousel · 13:00 Reel `jour3-garlic-shrimp-cauli-rice.mp4` · 18:00 Story « 52g protein under 350 calories? Yes, shrimp. »
+- Dossier : `out/publications/2026-12-08_jour3-garlic-shrimp-cauli-rice/`
 
-Légende à coller :
+### Mercredi 9 décembre — 15-Minute Beef & Broccoli (50 g protéines, 465 kcal)
+- 11:00 carrousel · 13:00 Reel `jour4-beef-broccoli.mp4` · 18:00 Story « Better than takeout in 15 min. 50g protein. »
+- Dossier : `out/publications/2026-12-09_jour4-beef-broccoli/`
 
-```
-Turkey Taco Bowl 🌮 47g protein • 475 calories, no rice needed. Keep the salsa separate and it stays crunchy for 4 days. Full recipe in the first comment 👇 #ad
+### Jeudi 10 décembre — Egg White Breakfast Burrito (48 g protéines, 460 kcal)
+- 11:00 carrousel · 13:00 Reel `jour5-egg-white-burrito.mp4` · 18:00 Story « No time for breakfast? Make 5 on Sunday. »
+- Dossier : `out/publications/2026-12-10_jour5-egg-white-burrito/`
 
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
+### Vendredi 11 décembre — Greek Chicken Gyro Bowl (51 g protéines, 425 kcal)
+- 11:00 carrousel · 13:00 Reel `jour6-greek-chicken-bowl.mp4` · 18:00 Story « Gyro flavor, half the calories. 51g protein. »
+- Dossier : `out/publications/2026-12-11_jour6-greek-chicken-bowl/`
 
-## mer. 9 déc. — 13:00 New York — Lemon Garlic Shrimp & Cauliflower Rice
+### Samedi 12 décembre — Honey Mustard Pork & Sweet Potato (48 g protéines, 450 kcal)
+- 11:00 carrousel · 13:00 Reel `jour7-pork-sweet-potato.mp4` · 18:00 Story « The leanest cut nobody cooks: pork tenderloin. »
+- Dossier : `out/publications/2026-12-12_jour7-pork-sweet-potato/`
 
-Canva : https://canva.link/654h88idp9m6588
-
-Légende à coller :
-
-```
-Lemon Garlic Shrimp & Cauliflower Rice 🍤 52g protein • 340 calories. Dry-cook the cauli rice first so it never gets mushy. Contains shellfish. Full recipe in the first comment 👇 #ad
-
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
-
-## jeu. 10 déc. — 13:00 New York — 15-Minute Beef & Broccoli
-
-Canva : https://canva.link/yc9uybwl11o8xta
-
-Légende à coller :
-
-```
-15-Minute Beef & Broccoli 🥦 50g protein • 465 calories. Slice against the grain: thin strips stay tender even after reheating. Full recipe in the first comment 👇 #ad
-
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
-
-## ven. 11 déc. — 13:00 New York — Egg White Breakfast Burrito
-
-Canva : https://canva.link/50ylcajebqjo5kw
-
-Légende à coller :
-
-```
-Egg White Breakfast Burrito 🌯 48g protein • 460 calories. Make 5 on Sunday, freeze them, reheat in 90 seconds. Contains egg, milk and wheat. Full recipe in the first comment 👇 #ad
-
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
-
-## sam. 12 déc. — 13:00 New York — Greek Chicken Gyro Bowl
-
-Canva : https://canva.link/uzrs7n9bvoiytzu
-
-Légende à coller :
-
-```
-Greek Chicken Gyro Bowl 🥙 51g protein • 425 calories. The tzatziki is Greek yogurt, so the sauce adds protein, not oil. Full recipe in the first comment 👇 #ad
-
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
-
-## dim. 13 déc. — 13:00 New York — Honey Mustard Pork & Sweet Potato
-
-Canva : https://canva.link/3kia59kdpmlp8bw
-
-Légende à coller :
-
-```
-Honey Mustard Pork & Sweet Potato 🍠 48g protein • 450 calories. Pull the pork at 145°F (USDA safe temp) and let it rest: juicy every time. Full recipe in the first comment 👇 #ad
-
-#highprotein #mealprep #healthyrecipes #proteinrecipes #caloriedeficit
-```
+Régénérer : `python3 outils/publications.py` (textes SEO et hashtags : `semaine/publications-semaine-1.json`).
