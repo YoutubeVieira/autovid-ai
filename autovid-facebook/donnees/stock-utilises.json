@@ -712,92 +712,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6247895,
-    "page": "https://www.pexels.com/video/person-cooking-food-6247895/",
     "auteur": "Gary  Barnes",
+    "page": "https://www.pexels.com/video/person-cooking-food-6247895/",
     "titre": "person-cooking-food-6247895",
     "mp4": "https://videos.pexels.com/video-files/6247895/6247895-hd_1080_1920_24fps.mp4",
-    "duree": 11,
-    "requete": "meatballs in pan",
-    "page_canva": 1
+    "duree": 11
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 37336722,
-    "page": "https://www.pexels.com/video/indonesian-cilok-with-spicy-sauce-closeup-37336722/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/indonesian-cilok-with-spicy-sauce-closeup-37336722/",
     "titre": "indonesian-cilok-with-spicy-sauce-closeup-37336722",
     "mp4": "https://videos.pexels.com/video-files/37336722/15813857_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "greek meatballs tzatziki",
-    "page_canva": 2
+    "duree": 11
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8051333,
-    "page": "https://www.pexels.com/video/video-of-getting-ground-meat-in-the-bowl-using-spoon-8051333/",
     "auteur": "Annushka  Ahuja",
+    "page": "https://www.pexels.com/video/video-of-getting-ground-meat-in-the-bowl-using-spoon-8051333/",
     "titre": "video-of-getting-ground-meat-in-the-bowl-using-spoon-8051333",
     "mp4": "https://videos.pexels.com/video-files/8051333/8051333-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "mixing ground meat bowl",
-    "page_canva": 3
+    "duree": 10
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 4909886,
-    "page": "https://www.pexels.com/video/dried-and-fresh-herbs-on-teaspoons-4909886/",
     "auteur": "kaboompics",
+    "page": "https://www.pexels.com/video/dried-and-fresh-herbs-on-teaspoons-4909886/",
     "titre": "dried-and-fresh-herbs-on-teaspoons-4909886",
     "mp4": "https://videos.pexels.com/video-files/4909886/4909886-hd_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "dried oregano herbs",
-    "page_canva": 4
+    "duree": 14
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 37336764,
-    "page": "https://www.pexels.com/video/authentic-indonesian-cooking-with-herbs-37336764/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/authentic-indonesian-cooking-with-herbs-37336764/",
     "titre": "authentic-indonesian-cooking-with-herbs-37336764",
     "mp4": "https://videos.pexels.com/video-files/37336764/15813966_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "rolling meatballs hands",
-    "page_canva": 5
+    "duree": 12
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 37312840,
-    "page": "https://www.pexels.com/video/oven-baking-with-tray-insert-and-removal-37312840/",
     "auteur": "fey wardhani",
+    "page": "https://www.pexels.com/video/oven-baking-with-tray-insert-and-removal-37312840/",
     "titre": "oven-baking-with-tray-insert-and-removal-37312840",
     "mp4": "https://videos.pexels.com/video-files/37312840/15804435_1080_1920_60fps.mp4",
-    "duree": 8,
-    "requete": "meatballs baking tray",
-    "page_canva": 6
+    "duree": 8
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6216451,
-    "page": "https://www.pexels.com/video/person-grating-cheese-6216451/",
     "auteur": "Antonius Ferret",
+    "page": "https://www.pexels.com/video/person-grating-cheese-6216451/",
     "titre": "person-grating-cheese-6216451",
     "mp4": "https://videos.pexels.com/video-files/6216451/6216451-hd_1080_1920_24fps.mp4",
-    "duree": 11,
-    "requete": "grated cucumber yogurt",
-    "page_canva": 7
+    "duree": 11
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6613037,
-    "page": "https://www.pexels.com/video/packing-delivery-food-6613037/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/packing-delivery-food-6613037/",
     "titre": "packing-delivery-food-6613037",
     "mp4": "https://videos.pexels.com/video-files/6613037/6613037-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "meal prep boxes vegetables",
-    "page_canva": 8
+    "duree": 8
    }
   ]
  },
