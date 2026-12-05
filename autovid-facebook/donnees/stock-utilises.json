@@ -967,92 +967,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 4562409,
-    "page": "https://www.pexels.com/video/a-woman-is-holding-a-box-with-a-man-in-front-of-her-4562409/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-woman-is-holding-a-box-with-a-man-in-front-of-her-4562409/",
     "titre": "a-woman-is-holding-a-box-with-a-man-in-front-of-her-4562409",
     "mp4": "https://videos.pexels.com/video-files/4562409/4562409-hd_1080_2048_25fps.mp4",
-    "duree": 45,
-    "requete": "chinese takeout box",
-    "page_canva": 1
+    "duree": 45
    },
    {
+    "page_canva": 2,
     "source": "pexels",
-    "id": 37303070,
-    "page": "https://www.pexels.com/video/crispy-fried-chicken-with-garlic-on-leaf-plate-37303070/",
-    "auteur": "RANA POST",
-    "titre": "crispy-fried-chicken-with-garlic-on-leaf-plate-37303070",
-    "mp4": "https://videos.pexels.com/video-files/37303070/15801683_1080_1920_60fps.mp4",
-    "duree": 5,
-    "requete": "honey garlic chicken",
-    "page_canva": 2
+    "id": 35180134,
+    "auteur": "Muddasir  Mahmood",
+    "page": "https://www.pexels.com/video/cooking-broccoli-and-ginger-stir-fry-35180134/",
+    "titre": "cooking-broccoli-and-ginger-stir-fry-35180134",
+    "mp4": "https://videos.pexels.com/video-files/35180134/14904061_1080_1920_30fps.mp4",
+    "duree": 8
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 18105249,
-    "page": "https://www.pexels.com/video/a-pan-on-a-gas-stove-with-a-frying-pan-18105249/",
     "auteur": "Kuiyibo Campos",
+    "page": "https://www.pexels.com/video/a-pan-on-a-gas-stove-with-a-frying-pan-18105249/",
     "titre": "a-pan-on-a-gas-stove-with-a-frying-pan-18105249",
     "mp4": "https://videos.pexels.com/video-files/18105249/18105249-hd_1080_1920_30fps.mp4",
-    "duree": 32,
-    "requete": "cubed chicken frying pan",
-    "page_canva": 3
+    "duree": 32
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 41004189,
-    "page": "https://www.pexels.com/video/colorful-vegetables-stir-fry-in-steaming-wok-41004189/",
     "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/colorful-vegetables-stir-fry-in-steaming-wok-41004189/",
     "titre": "colorful-vegetables-stir-fry-in-steaming-wok-41004189",
     "mp4": "https://videos.pexels.com/video-files/41004189/17542135_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "broccoli steaming pan",
-    "page_canva": 4
+    "duree": 9
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7615784,
-    "page": "https://www.pexels.com/video/person-holding-honey-7615784/",
     "auteur": "Los Muertos Crew",
+    "page": "https://www.pexels.com/video/person-holding-honey-7615784/",
     "titre": "person-holding-honey-7615784",
     "mp4": "https://videos.pexels.com/video-files/7615784/7615784-hd_1080_1920_24fps.mp4",
-    "duree": 15,
-    "requete": "pouring honey spoon",
-    "page_canva": 5
+    "duree": 15
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 40995592,
-    "page": "https://www.pexels.com/video/stir-frying-shrimp-and-vegetables-in-wok-40995592/",
     "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/stir-frying-shrimp-and-vegetables-in-wok-40995592/",
     "titre": "stir-frying-shrimp-and-vegetables-in-wok-40995592",
     "mp4": "https://videos.pexels.com/video-files/40995592/17536695_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "stir fry wok tossing",
-    "page_canva": 6
+    "duree": 18
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8107924,
-    "page": "https://www.pexels.com/video/close-up-video-red-rice-in-a-small-bowl-8107924/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/close-up-video-red-rice-in-a-small-bowl-8107924/",
     "titre": "close-up-video-red-rice-in-a-small-bowl-8107924",
     "mp4": "https://videos.pexels.com/video-files/8107924/8107924-hd_1080_2048_25fps.mp4",
-    "duree": 17,
-    "requete": "rice in bowl",
-    "page_canva": 7
+    "duree": 17
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7250807,
-    "page": "https://www.pexels.com/video/spaghetti-in-a-glass-container-7250807/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/spaghetti-in-a-glass-container-7250807/",
     "titre": "spaghetti-in-a-glass-container-7250807",
     "mp4": "https://videos.pexels.com/video-files/7250807/7250807-hd_1080_1920_25fps.mp4",
-    "duree": 21,
-    "requete": "meal prep stack containers",
-    "page_canva": 8
+    "duree": 21
    }
   ]
  },
@@ -1060,92 +1052,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 36962914,
-    "page": "https://www.pexels.com/video/stir-frying-rice-in-traditional-indonesian-kitchen-36962914/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/stir-frying-rice-in-traditional-indonesian-kitchen-36962914/",
     "titre": "stir-frying-rice-in-traditional-indonesian-kitchen-36962914",
     "mp4": "https://videos.pexels.com/video-files/36962914/15659644_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "fried rice wok",
-    "page_canva": 1
+    "duree": 13
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 37011437,
-    "page": "https://www.pexels.com/video/authentic-indonesian-rice-with-spicy-meat-dish-37011437/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/authentic-indonesian-rice-with-spicy-meat-dish-37011437/",
     "titre": "authentic-indonesian-rice-with-spicy-meat-dish-37011437",
     "mp4": "https://videos.pexels.com/video-files/37011437/15680799_1080_1920_30fps.mp4",
-    "duree": 16,
-    "requete": "cauliflower fried rice",
-    "page_canva": 2
+    "duree": 16
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 31735802,
-    "page": "https://www.pexels.com/video/chef-grilling-meat-in-a-busy-kitchen-31735802/",
     "auteur": "Allan González",
+    "page": "https://www.pexels.com/video/chef-grilling-meat-in-a-busy-kitchen-31735802/",
     "titre": "chef-grilling-meat-in-a-busy-kitchen-31735802",
     "mp4": "https://videos.pexels.com/video-files/31735802/13521735_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "diced pork frying",
-    "page_canva": 3
+    "duree": 10
    },
    {
+    "page_canva": 4,
     "source": "pexels",
-    "id": 6216462,
-    "page": "https://www.pexels.com/video/sliced-bacon-on-frying-pan-6216462/",
-    "auteur": "Antonius Ferret",
-    "titre": "sliced-bacon-on-frying-pan-6216462",
-    "mp4": "https://videos.pexels.com/video-files/6216462/6216462-hd_1080_1920_24fps.mp4",
-    "duree": 8,
-    "requete": "cooking pork pan",
-    "page_canva": 4
+    "id": 40919519,
+    "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/sizzling-steak-with-garlic-and-herbs-in-pan-40919519/",
+    "titre": "sizzling-steak-with-garlic-and-herbs-in-pan-40919519",
+    "mp4": "https://videos.pexels.com/video-files/40919519/17494945_1080_1920_30fps.mp4",
+    "duree": 44
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7008575,
-    "page": "https://www.pexels.com/video/video-of-a-person-cooking-friend-rice-7008575/",
     "auteur": "Anna Tarazevich",
+    "page": "https://www.pexels.com/video/video-of-a-person-cooking-friend-rice-7008575/",
     "titre": "video-of-a-person-cooking-friend-rice-7008575",
     "mp4": "https://videos.pexels.com/video-files/7008575/7008575-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "cauliflower rice pan",
-    "page_canva": 5
+    "duree": 11
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 28667668,
-    "page": "https://www.pexels.com/video/best-breakfast-28667668/",
     "auteur": "Abdus Salam",
+    "page": "https://www.pexels.com/video/best-breakfast-28667668/",
     "titre": "best-breakfast-28667668",
     "mp4": "https://videos.pexels.com/video-files/28667668/12446658_1080_1918_30fps.mp4",
-    "duree": 6,
-    "requete": "scrambled egg whites pan",
-    "page_canva": 6
+    "duree": 6
    },
    {
+    "page_canva": 7,
     "source": "pexels",
-    "id": 10200314,
-    "page": "https://www.pexels.com/video/sauce-pouring-over-rice-meal-10200314/",
-    "auteur": "宇航 钱",
-    "titre": "sauce-pouring-over-rice-meal-10200314",
-    "mp4": "https://videos.pexels.com/video-files/10200314/10200314-hd_1080_1920_25fps.mp4",
-    "duree": 4,
-    "requete": "soy sauce pouring",
-    "page_canva": 7
+    "id": 40995594,
+    "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/delicious-noodles-stir-fry-with-fire-flare-40995594/",
+    "titre": "delicious-noodles-stir-fry-with-fire-flare-40995594",
+    "mp4": "https://videos.pexels.com/video-files/40995594/17536720_1080_1920_30fps.mp4",
+    "duree": 9
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8107668,
-    "page": "https://www.pexels.com/video/different-kinds-of-pasta-8107668/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/different-kinds-of-pasta-8107668/",
     "titre": "different-kinds-of-pasta-8107668",
     "mp4": "https://videos.pexels.com/video-files/8107668/8107668-hd_1080_2048_25fps.mp4",
-    "duree": 33,
-    "requete": "healthy food container",
-    "page_canva": 8
+    "duree": 33
    }
   ]
  }
