@@ -2,6 +2,7 @@
 """Reel 100 % automatique (mode « auto ») : clips Pexels/Pixabay jamais utilisés + textes à l'écran + voix Chatterbox.
 
   python3 outils/reel-auto.py reels/<slug>.json [--rechoisir]
+  python3 outils/reel-auto.py reels/<slug>.json --remplacer N "nouvelle recherche"   # change le clip du plan N
 
 1. choisit un clip vertical par plan (recherche du plan) en excluant tous ceux de donnees/stock-utilises.json ;
 2. télécharge dans stock/<slug>/ (jamais committé) ;
@@ -154,6 +155,14 @@ def main():
     if not voix.exists():
         sys.exit(f'Voix absente : {voix} (python outils/voix-chatterbox.py {chemin})')
     reg = json.load(open(REG)) if REG.exists() else {}
+    if '--remplacer' in sys.argv and slug in reg:
+        i = sys.argv.index('--remplacer'); n = int(sys.argv[i + 1]); q = sys.argv[i + 2]; e = env()
+        c = pexels(q, e['PEXELS_API_KEY'].strip(), deja_utilises()) or pixabay(q, e['PIXABAY_API_KEY'].strip(), deja_utilises())
+        if not c:
+            sys.exit(f'Aucun clip libre pour « {q} »')
+        c['requete'] = q; c['page_canva'] = n; reg[slug]['clips'][n - 1] = c
+        json.dump(reg, open(REG, 'w'), indent=1, ensure_ascii=False)
+        print(f"  plan {n} remplacé : {c['source']} {c['id']} ({q})")
     if slug in reg and '--rechoisir' not in sys.argv:
         clips = reg[slug]['clips']; print('clips déjà choisis (registre)')
     else:
@@ -171,8 +180,9 @@ def main():
         d = round(p['duree'] * k, 2)
         png = tmp / f'{i}.png'; calque(p, macros, png)
         sens = 1 if i % 2 else -1
-        vf = (f"[0:v]scale={W}*1.12:{H}*1.12:force_original_aspect_ratio=increase,"
-              f"crop={W}*1.12:{H}*1.12,"
+        SW, SH = 1210, 2150
+        vf = (f"[0:v]scale={SW}:{SH}:force_original_aspect_ratio=increase,"
+              f"crop={SW}:{SH},"
               f"crop={W}:{H}:(iw-{W})/2+{sens}*(iw-{W})/2*(t/{d}-0.5):(ih-{H})/2,"
               f"eq=saturation=1.15:contrast=1.05,fps=30,setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p")
         seg = tmp / f'{i}.mp4'

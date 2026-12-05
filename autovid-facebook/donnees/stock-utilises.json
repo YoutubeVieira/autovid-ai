@@ -542,92 +542,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 34228462,
-    "page": "https://www.pexels.com/video/sizzling-steak-cooking-in-cast-iron-pan-34228462/",
     "auteur": "Evgenij Mikhailov",
+    "page": "https://www.pexels.com/video/sizzling-steak-cooking-in-cast-iron-pan-34228462/",
     "titre": "sizzling-steak-cooking-in-cast-iron-pan-34228462",
     "mp4": "https://videos.pexels.com/video-files/34228462/14506565_1080_1920_60fps.mp4",
-    "duree": 11,
-    "requete": "sizzling fajitas skillet",
-    "page_canva": 1
+    "duree": 11
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 4252336,
-    "page": "https://www.pexels.com/video/a-chef-is-preparing-food-in-a-pan-on-a-stove-4252336/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-chef-is-preparing-food-in-a-pan-on-a-stove-4252336/",
     "titre": "a-chef-is-preparing-food-in-a-pan-on-a-stove-4252336",
     "mp4": "https://videos.pexels.com/video-files/4252336/4252336-hd_1080_2048_25fps.mp4",
-    "duree": 22,
-    "requete": "chicken peppers skillet",
-    "page_canva": 2
+    "duree": 22
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7246500,
-    "page": "https://www.pexels.com/video/person-slicing-a-bell-pepper-7246500/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/person-slicing-a-bell-pepper-7246500/",
     "titre": "person-slicing-a-bell-pepper-7246500",
     "mp4": "https://videos.pexels.com/video-files/7246500/7246500-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "slicing bell peppers",
-    "page_canva": 3
+    "duree": 8
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 6107304,
-    "page": "https://www.pexels.com/video/person-preparing-food-6107304/",
     "auteur": "alleksana",
+    "page": "https://www.pexels.com/video/person-preparing-food-6107304/",
     "titre": "person-preparing-food-6107304",
     "mp4": "https://videos.pexels.com/video-files/6107304/6107304-hd_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "seasoning chicken spices",
-    "page_canva": 4
+    "duree": 12
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 6269010,
-    "page": "https://www.pexels.com/video/a-person-putting-food-inside-the-oven-6269010/",
     "auteur": "Masha Glazova",
+    "page": "https://www.pexels.com/video/a-person-putting-food-inside-the-oven-6269010/",
     "titre": "a-person-putting-food-inside-the-oven-6269010",
     "mp4": "https://videos.pexels.com/video-files/6269010/6269010-hd_1080_2048_25fps.mp4",
-    "duree": 15,
-    "requete": "sheet pan roasting vegetables oven",
-    "page_canva": 5
+    "duree": 15
    },
    {
+    "page_canva": 6,
     "source": "pexels",
-    "id": 36122692,
-    "page": "https://www.pexels.com/video/juicy-rotating-doner-kebab-on-grill-36122692/",
-    "auteur": "mehmetography",
-    "titre": "juicy-rotating-doner-kebab-on-grill-36122692",
-    "mp4": "https://videos.pexels.com/video-files/36122692/15318714_1080_1920_60fps.mp4",
-    "duree": 7,
-    "requete": "meat thermometer chicken",
-    "page_canva": 6
+    "id": 35717614,
+    "auteur": "Suzayn",
+    "page": "https://www.pexels.com/video/closeup-of-deliciously-baked-chicken-drumsticks-35717614/",
+    "titre": "closeup-of-deliciously-baked-chicken-drumsticks-35717614",
+    "mp4": "https://videos.pexels.com/video-files/35717614/15137780_1080_1920_30fps.mp4",
+    "duree": 16
    },
    {
+    "page_canva": 7,
     "source": "pexels",
-    "id": 28308907,
-    "page": "https://www.pexels.com/video/a-person-is-holding-a-sandwich-in-their-hand-28308907/",
-    "auteur": "Kuiyibo Campos",
-    "titre": "a-person-is-holding-a-sandwich-in-their-hand-28308907",
-    "mp4": "https://videos.pexels.com/video-files/28308907/12357082_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "squeezing lime",
-    "page_canva": 7
+    "id": 7655954,
+    "auteur": "Cup of  Couple",
+    "page": "https://www.pexels.com/video/person-putting-lime-in-avocado-7655954/",
+    "titre": "person-putting-lime-in-avocado-7655954",
+    "mp4": "https://videos.pexels.com/video-files/7655954/7655954-hd_1080_1920_25fps.mp4",
+    "duree": 13
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7250817,
-    "page": "https://www.pexels.com/video/person-preparing-spaghetti-7250817/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/person-preparing-spaghetti-7250817/",
     "titre": "person-preparing-spaghetti-7250817",
     "mp4": "https://videos.pexels.com/video-files/7250817/7250817-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "meal prep containers lunch",
-    "page_canva": 8
+    "duree": 9
    }
   ]
  },
