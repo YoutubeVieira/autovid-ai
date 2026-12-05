@@ -140,3 +140,28 @@ test("limite de débit par adresse", () => {
   assert.equal(allowed("1.1.1.1", t, 2), false);
   assert.equal(allowed("1.1.1.1", t + 3600_001, 2), true);
 });
+
+test("signaler un contenu IA, puis effacer toutes mes données", async () => {
+  const { mkdtemp, readFile, writeFile, mkdir, stat } = await import("node:fs/promises");
+  const { tmpdir } = await import("node:os");
+  const path = (await import("node:path")).default;
+  const dataDir = await mkdtemp(path.join(tmpdir(), "t-rgpd-"));
+  await mkdir(path.join(dataDir, "voix"), { recursive: true });
+  await writeFile(path.join(dataDir, "voix", "moi.wav"), "x");
+  await mkdir(path.join(dataDir, "televersements", "moi"), { recursive: true });
+  await writeFile(path.join(dataDir, "televersements", "moi", "a.mp4"), "x");
+  const srv = createServer({ client: fakeClient({}), dataDir }).listen(0);
+  await new Promise((r) => srv.once("listening", r));
+  const base = `http://127.0.0.1:${srv.address().port}`;
+  try {
+    assert.equal((await post(base, "/api/signaler", { type: "idee", contenu: "x" })).status, 400);
+    assert.equal((await post(base, "/api/signaler", { type: "idee", contenu: "Accroche", raison: "Faux", video: "../../etc" })).status, 200);
+    const line = JSON.parse((await readFile(path.join(dataDir, "signalements.jsonl"), "utf8")).trim());
+    assert.equal(line.raison, "Faux");
+    assert.equal(line.video, null);
+    assert.equal((await fetch(base + "/api/mes-donnees", { method: "DELETE" })).status, 200);
+    await assert.rejects(stat(path.join(dataDir, "voix", "moi.wav")));
+    await assert.rejects(stat(path.join(dataDir, "televersements", "moi")));
+    assert.equal((await fetch(base + "/confidentialite.html")).status, 200);
+  } finally { srv.close(); }
+});

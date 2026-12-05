@@ -1,7 +1,7 @@
 /* Serveur du Coach viral : application web, coach IA, studio vidéo, voix off et abonnement.
    La clé de l'API reste ici, jamais dans le navigateur. */
 import http from "node:http";
-import { readFile, readdir, mkdir, writeFile, rm, stat } from "node:fs/promises";
+import { readFile, readdir, mkdir, writeFile, rm, stat, appendFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,7 +16,7 @@ import { run as runCmd } from "./lib/render.mjs";
 import { QUOTAS } from "./lib/billing.mjs";
 import { Radar } from "./lib/radar.mjs";
 import { GeminiClient } from "./lib/gemini.mjs";
-import { Gallery } from "./lib/gallery.mjs";
+import { Gallery, filesOf as filesOfResult } from "./lib/gallery.mjs";
 import * as variantes from "./lib/variantes.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -313,6 +313,31 @@ export function createServer({ client, accessCode = process.env.CODE_ACCES || ""
       const job = [...jobs.jobs.values()].find((j) => j.owner === user.id && j.resultat && Object.values(j.resultat).includes(fm[1]));
       if (!job && !(await gallery.owns(user.id, fm[1]))) return send(res, 404, { erreur: "Fichier introuvable." });
       return serveFile(res, path.join(dirs.out, fm[1]), fm[1], url.searchParams.has("telecharger"));
+    }
+
+    /* Signaler un contenu produit par l'IA (exigence Google Play pour les applis d'IA générative). */
+    if (p === "/api/signaler" && req.method === "POST") {
+      const b = await readBody(req);
+      const entry = {
+        date: new Date().toISOString(), utilisateur: user.id, type: str(b.type, 40) || "autre",
+        raison: str(b.raison, 500), contenu: str(b.contenu, 2000), video: /^[a-f0-9]{24}(-voix)?\.(mp4|mp3)$/.test(b.video || "") ? b.video : null
+      };
+      if (!entry.raison) return send(res, 400, { erreur: "Dites en quelques mots ce qui ne va pas." });
+      await mkdir(dataDir, { recursive: true });
+      await appendFile(path.join(dataDir, "signalements.jsonl"), JSON.stringify(entry) + "\n");
+      return send(res, 200, { recu: true });
+    }
+
+    /* Effacer toutes mes données : voix enregistrée, vidéos, fichiers envoyés, radar. */
+    if (p === "/api/mes-donnees" && req.method === "DELETE") {
+      for (const v of await gallery.list(user.id)) await gallery.remove(user.id, v.id);
+      await rm(sampleOf(user), { force: true });
+      await rm(path.join(dirs.uploads, user.id), { recursive: true, force: true });
+      await rm(path.join(dataDir, "radar", user.id), { recursive: true, force: true });
+      await rm(path.join(dataDir, "galerie", user.id + ".json"), { force: true });
+      radars.delete(user.id);
+      for (const j of jobs.jobs.values()) if (j.owner === user.id) { for (const f of filesOfResult(j.resultat)) await rm(path.join(dirs.out, f), { force: true }); j.resultat = null; }
+      return send(res, 200, { efface: true });
     }
 
     /* Galerie « Mes vidéos » */

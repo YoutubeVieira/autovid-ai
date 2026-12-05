@@ -25,9 +25,9 @@ Le script prend de vraies captures de l'application, remplies avec les exemples 
 2. **Le paquet Android (.aab)**, fabriqué à partir de l'application web avec Bubblewrap ou PWABuilder (gratuits). Il faut aussi publier un fichier `/.well-known/assetlinks.json` sur le site.
 3. **Un compte développeur Google Play** : 25 $ payés une fois.
 4. **Le paiement.** Pour un abonnement vendu *dans* une application Play Store, Google impose en principe **sa** facturation (Google Play Billing, 15 %), pas Stripe. Il existe des exceptions, par exemple la facturation alternative pour les utilisateurs de l'Espace économique européen. **À vérifier avant de publier.**
-5. **Une politique de confidentialité** en ligne : son adresse est obligatoire. Elle doit dire quelles données partent vers l'IA (Gemini ou Claude), ce qui est fait des voix enregistrées, et combien de temps les vidéos sont gardées.
+5. **Une politique de confidentialité** en ligne : son adresse est obligatoire. ✅ Rédigée dans `web/confidentialite.html` (servie à `https://votre-site/confidentialite.html`). **À compléter : nom de l'éditeur et adresse e-mail** (passages surlignés en jaune).
 6. **Le formulaire « Sécurité des données »** et le **questionnaire de classification du contenu**, dans la Play Console.
-7. **Les règles de Google sur l'IA générative** : l'application doit permettre de signaler un contenu choquant produit par l'IA. Il faut ajouter un bouton « Signaler » sur les résultats.
+7. **Les règles de Google sur l'IA générative** : l'application doit permettre de signaler un contenu choquant produit par l'IA. ✅ Bouton « ⚑ Signaler » sur les résultats ; signalements enregistrés dans `donnees/signalements.jsonl`. Le bouton « Effacer toutes mes données » est dans les Réglages.
 8. **Les nouveaux comptes personnels** doivent faire un test fermé avec un nombre minimum de testeurs (12 personnes pendant 14 jours d'après les règles connues) avant de publier. **À vérifier dans la Play Console.**
 
 Les points 4, 7 et 8 sont des règles de Google qui changent : la Play Console donne les exigences à jour.

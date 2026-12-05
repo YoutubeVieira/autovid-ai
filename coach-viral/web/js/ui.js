@@ -8,7 +8,8 @@
 
   var store = {
     get: function (k, d) { try { var v = localStorage.getItem("cv." + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set: function (k, v) { try { localStorage.setItem("cv." + k, JSON.stringify(v)); } catch (e) { /* stockage indisponible */ } }
+    set: function (k, v) { try { localStorage.setItem("cv." + k, JSON.stringify(v)); } catch (e) { /* stockage indisponible */ } },
+    del: function (k) { try { localStorage.removeItem("cv." + k); } catch (e) { /* stockage indisponible */ } }
   };
 
   function headers(extra) {
@@ -87,5 +88,21 @@
     return '<div class="card loading"><div class="spin"></div><span>' + esc(msg) + "</span></div>";
   }
 
-  g.UI = { esc: esc, store: store, api: api, get: get, del: del, upload: upload, waitJob: waitJob, fileUrl: fileUrl, toast: toast, copy: copy, level: level, loading: loading };
+  /* Bouton « Signaler » sous un contenu produit par l'IA. */
+  function reportButton(type, contenu, video) {
+    return '<button class="ghost signaler" type="button" data-type="' + esc(type) + '" data-contenu="' + esc(String(contenu || "").slice(0, 1500)) + '"' +
+      (video ? ' data-video="' + esc(video) + '"' : "") + ' title="Signaler un contenu choquant, faux ou inapproprié">⚑ Signaler</button>';
+  }
+  document.addEventListener("click", async function (ev) {
+    var b = ev.target.closest && ev.target.closest(".signaler");
+    if (!b) return;
+    var raison = g.prompt("Qu'est-ce qui ne va pas dans ce contenu ? (choquant, faux, dangereux, droits d'auteur…)");
+    if (!raison || !raison.trim()) return;
+    try {
+      await api("signaler", { type: b.dataset.type, contenu: b.dataset.contenu, video: b.dataset.video || null, raison: raison.trim() });
+      toast("Merci, le signalement est enregistré.");
+    } catch (e) { toast(e.message); }
+  });
+
+  g.UI = { esc: esc, store: store, api: api, get: get, del: del, upload: upload, waitJob: waitJob, fileUrl: fileUrl, toast: toast, copy: copy, level: level, loading: loading, reportButton: reportButton };
 })(window);

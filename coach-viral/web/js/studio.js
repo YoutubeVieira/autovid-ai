@@ -166,7 +166,7 @@
         <div><label for="st-voix">Voix</label><select id="st-voix"></select></div></div>
         <label class="drop small" for="st-musique"><span id="st-mus-nom">🎵 Musique de fond libre de droits (facultatif) — ambiance conseillée : ${esc(v.ambiance_musique)}</span><input type="file" id="st-musique" accept="audio/*"></label>
         <button class="primary" id="btn-fab">🎬 Fabriquer la vidéo</button>
-        <div class="actions"><button class="secondary" id="btn-var">🎲 Tester plusieurs accroches</button><button class="secondary" id="btn-seo">🔎 Référencement Google / YouTube</button></div>
+        <div class="actions"><button class="secondary" id="btn-var">🎲 Tester plusieurs accroches</button><button class="secondary" id="btn-seo">🔎 Référencement Google / YouTube</button>${UI.reportButton("studio", v.titre + " — " + v.scenes.map((x) => x.voix).join(" "))}</div>
       </section><div id="r-fab"></div>`;
     bindVoicePickers(s, "st-moteur", "st-voix");
     document.querySelectorAll("input[data-scene]").forEach((inp) => (inp.onchange = async () => {
@@ -223,6 +223,7 @@
         <a class="secondary" href="${url}" download="coach-viral.mp4">⬇️ Télécharger la vidéo</a>
         ${voixUrl ? `<a class="secondary" href="${voixUrl}" download="voix-off.mp3">🎙️ Exporter la voix off</a>` : ""}
         ${v ? `<button class="secondary" id="btn-pub">🚀 Préparer la publication</button>` : ""}
+        ${UI.reportButton("video", v ? v.titre : "vidéo", r.video)}
       </div>
       ${v ? `<h3>Légende</h3><div class="pre">${esc(v.legende)}\n\n${esc((v.hashtags || []).map((h) => (h[0] === "#" ? h : "#" + h)).join(" "))}</div>` : ""}
     </section>`;
@@ -415,7 +416,7 @@
           <p class="note">${esc(t.pourquoi_maintenant)} · concurrence ${esc(t.concurrence)} · ${esc(t.format)}</p>
           <ul class="clean">${t.accroches.map((a) => `<li>« ${esc(a)} »</li>`).join("")}</ul>
           ${t.sources.length ? `<p class="note">${t.sources.slice(0, 3).map((u, k) => /^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">source ${k + 1}</a>` : "").join(" · ")}</p>` : ""}
-          <button class="secondary rd-film" data-sujet="${esc(t.theme + " — " + t.accroches[0])}">🎬 Créer la vidéo</button></div>`).join("");
+          <div class="actions"><button class="secondary rd-film" data-sujet="${esc(t.theme + " — " + t.accroches[0])}">🎬 Créer la vidéo</button>${UI.reportButton("radar", t.theme)}</div></div>`).join("");
     }
     const collect = () => [...el.querySelectorAll(".niche")].map((row) => ({
       nom: row.querySelector(".rd-nom").value.trim(), langue: row.querySelector(".rd-langue").value,

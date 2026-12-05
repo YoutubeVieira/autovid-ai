@@ -36,6 +36,20 @@ Les entrées les plus récentes sont en haut.
 
 ---
 
+## 2026-12-05 — Claude Code (cloud)
+
+**Fait** (exigences Play Store faisables dans le code)
+- Bouton « ⚑ Signaler » sous les contenus de l'IA (idées, score, profil, publication, studio, vidéo, radar) → `POST /api/signaler`, enregistré dans `donnees/signalements.jsonl`.
+- Page `web/confidentialite.html` (confidentialité + conditions d'utilisation), liée depuis les Réglages. **Nom de l'éditeur et e-mail à compléter.**
+- Réglages → « Effacer toutes mes données » → `DELETE /api/mes-donnees` (voix, vidéos, fichiers envoyés, radar, galerie).
+- Défaut corrigé : après effacement, l'écran Score plantait (historique vidé à `null`) ; les clés sont maintenant supprimées.
+
+**Vérifié** : 47 tests, les deux parcours navigateur (signalement et effacement inclus).
+
+**Mission n°1 pour Antigravity** : toujours en attente de compte rendu.
+
+---
+
 ## 2026-12-03 — Claude Code (cloud)
 
 **Fait**

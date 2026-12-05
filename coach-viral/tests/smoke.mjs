@@ -42,6 +42,11 @@ try {
   assert.match(await page.textContent(".idea .hashtags"), /#capoeira #debutant/);
   await shot("1-idees");
 
+  /* Signaler un contenu de l'IA */
+  page.on("dialog", (d) => d.accept(d.type() === "prompt" ? "Contenu faux" : undefined));
+  await page.click(".idea .signaler");
+  await page.waitForFunction(() => /signalement est enregistré/.test(document.querySelector(".toast")?.textContent || ""));
+
   /* Idée -> publication pré-remplie */
   await page.click("[data-publier='0']");
   assert.match(await page.inputValue("#contenu"), /3 mouvements pour débuter/);
@@ -98,6 +103,13 @@ try {
   await page.click("#f-idees button[type=submit]");
   await page.waitForSelector("#r-idees .err");
   assert.match(await page.textContent("#r-idees .err"), /niche/);
+
+  /* Effacer toutes mes données (Réglages) et page de confidentialité */
+  await page.click("#btn-reglages");
+  assert.equal(await page.getAttribute('dialog a[href="confidentialite.html"]', "target"), "_blank");
+  await page.click("#r-effacer");
+  await page.waitForFunction(() => /ont été effacées/.test(document.querySelector(".toast")?.textContent || ""));
+  await page.keyboard.press("Escape");
 
   /* Thème sombre */
   await page.emulateMedia({ colorScheme: "dark" });

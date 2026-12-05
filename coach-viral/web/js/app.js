@@ -56,7 +56,7 @@
         "<h3>Appel à l'action</h3><p>" + esc(it.appel_action) + "</p>" +
         "<h3>Légende</h3><div class='pre'>" + esc(it.legende) + '</div><p class="hashtags">' + esc(hashtags(it.hashtags)) + "</p>" +
         '<p class="note">💡 ' + esc(it.pourquoi_ca_marche) + "</p>" +
-        '<div class="actions"><button class="secondary" data-copy="' + i + '">Copier la légende</button><button class="secondary" data-publier="' + i + '">Préparer la publication</button></div>' +
+        '<div class="actions"><button class="secondary" data-copy="' + i + '">Copier la légende</button><button class="secondary" data-publier="' + i + '">Préparer la publication</button>' + UI.reportButton("idee", it.titre + " — " + it.accroche) + '</div>' +
         '<textarea hidden id="leg-' + i + '">' + esc(full) + "</textarea></article>";
     }).join("");
   }
@@ -120,7 +120,7 @@
       }).join("") + "</section>" +
       '<section class="card"><h2>Autres accroches à tester</h2>' + d.accroches_alternatives.map(function (a, i) {
         return '<div class="pre">« ' + esc(a) + ' »</div>';
-      }).join("") + '<p class="note">' + esc(d.limites) + "</p></section>";
+      }).join("") + '<p class="note">' + esc(d.limites) + "</p>" + UI.reportButton("score", d.resume) + "</section>";
   }
 
   function historyBlock() {
@@ -169,7 +169,7 @@
     return '<section class="card"><div class="gauge"><div class="ring" style="--v:' + g + ";--c:var(--" + lv + ')"><b class="n-' + lv + '">' + g + "</b></div><div><h2>Votre compte</h2><p>" + esc(d.resume) + "</p></div></div>" +
       (d.chiffres_lus.length ? "<h3>Chiffres lus</h3>" + list(d.chiffres_lus.map(function (c) { return c.indicateur + " : " + c.valeur; })) : "") + "</section>" +
       '<section class="card"><h2>✅ Points forts</h2>' + list(d.forces) + "<h2>⚠️ À améliorer</h2>" + list(d.faiblesses) +
-      "<h3>Formats conseillés</h3>" + list(d.meilleurs_formats) + "<h3>Rythme de publication</h3><p>" + esc(d.frequence_conseillee) + "</p></section>" +
+      "<h3>Formats conseillés</h3>" + list(d.meilleurs_formats) + "<h3>Rythme de publication</h3><p>" + esc(d.frequence_conseillee) + "</p>" + UI.reportButton("profil", d.resume) + "</section>" +
       '<section class="card"><h2>Plan sur 7 jours</h2><table class="script"><tbody>' + d.plan_7_jours.map(function (j) {
         return "<tr><td>" + esc(j.jour) + "</td><td>" + esc(j.action) + '<div class="vis">🎬 ' + esc(j.idee_video) + "</div></td></tr>";
       }).join("") + "</tbody></table></section>";
@@ -213,7 +213,7 @@
         "<h3>Légende</h3><div class='pre'>" + esc(v.legende) + '</div><p class="hashtags">' + esc(hashtags(v.hashtags)) + "</p>" +
         '<p class="note">' + esc(v.conseils) + "</p>" +
         '<div class="actions"><button class="secondary" data-copy-v="' + i + '">Copier</button><button class="secondary" data-share="' + i + '">Partager</button>' +
-        '<a class="secondary" href="' + UPLOAD[v.plateforme] + '" target="_blank" rel="noopener">Ouvrir ' + esc(PLAT[v.plateforme]) + "</a></div></section>";
+        '<a class="secondary" href="' + UPLOAD[v.plateforme] + '" target="_blank" rel="noopener">Ouvrir ' + esc(PLAT[v.plateforme]) + "</a>" + UI.reportButton("publication", v.legende) + "</div></section>";
     }).join("");
   }
 
@@ -333,10 +333,20 @@
         ? '<label for="r-cle">Clé d\'abonnement</label><input type="text" id="r-cle" autocomplete="off" spellcheck="false"><div id="r-usage" class="note"></div>' +
           '<div class="actions"><button class="secondary" type="button" id="r-copier">Copier la clé</button><button class="secondary" type="button" id="r-portail">Gérer l\'abonnement</button><button class="secondary" type="button" id="r-abo">S\'abonner</button></div>'
         : '<label for="r-code">Code d\'accès <small>(donné par la personne qui gère le serveur)</small></label><input type="password" id="r-code" autocomplete="off">') +
+      '<p class="note"><a href="confidentialite.html" target="_blank" rel="noopener">Confidentialité et conditions d\'utilisation</a></p>' +
+      '<div class="actions"><button class="secondary" type="button" id="r-effacer">🗑️ Effacer toutes mes données</button></div>' +
       '<div class="actions"><button class="secondary" value="cancel">Annuler</button><button class="secondary" id="r-ok" value="ok">Enregistrer</button></div></form>';
     document.body.appendChild(d);
     d.querySelector("#r-langue").value = store.get("langue", "fr");
     d.querySelector("#r-theme").value = store.get("theme", "");
+    d.querySelector("#r-effacer").onclick = async function () {
+      if (!confirm("Effacer votre voix enregistrée, vos vidéos, vos fichiers envoyés et votre radar ? C'est définitif.")) return;
+      try {
+        await UI.del("mes-donnees");
+        ["historique", "idees.form", "profil.form"].forEach(function (k) { store.del(k); });
+        UI.toast("Toutes vos données ont été effacées.");
+      } catch (e) { UI.toast(e.message); }
+    };
     if (s.vente) {
       d.querySelector("#r-cle").value = cle;
       d.querySelector("#r-copier").onclick = function () { UI.copy(d.querySelector("#r-cle").value); };
