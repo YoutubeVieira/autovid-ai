@@ -627,92 +627,84 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 36997896,
-    "page": "https://www.pexels.com/video/precise-fish-filleting-with-sharp-knife-technique-36997896/",
     "auteur": "ARGA",
+    "page": "https://www.pexels.com/video/precise-fish-filleting-with-sharp-knife-technique-36997896/",
     "titre": "precise-fish-filleting-with-sharp-knife-technique-36997896",
     "mp4": "https://videos.pexels.com/video-files/36997896/15673488_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "fresh fish fillet",
-    "page_canva": 1
+    "duree": 14
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 7525469,
-    "page": "https://www.pexels.com/video/woman-grating-the-orange-7525469/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/woman-grating-the-orange-7525469/",
     "titre": "woman-grating-the-orange-7525469",
     "mp4": "https://videos.pexels.com/video-files/7525469/7525469-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "baked cod lemon",
-    "page_canva": 2
+    "duree": 8
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8351835,
-    "page": "https://www.pexels.com/video/a-man-cutting-a-fish-8351835/",
     "auteur": "Kindel Media",
+    "page": "https://www.pexels.com/video/a-man-cutting-a-fish-8351835/",
     "titre": "a-man-cutting-a-fish-8351835",
     "mp4": "https://videos.pexels.com/video-files/8351835/8351835-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "raw cod fillet",
-    "page_canva": 3
+    "duree": 13
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 37836408,
-    "page": "https://www.pexels.com/video/precision-chopping-in-home-kitchen-setup-37836408/",
     "auteur": "Ardina Setiorini",
+    "page": "https://www.pexels.com/video/precision-chopping-in-home-kitchen-setup-37836408/",
     "titre": "precision-chopping-in-home-kitchen-setup-37836408",
     "mp4": "https://videos.pexels.com/video-files/37836408/16049217_1080_1920_24fps.mp4",
-    "duree": 34,
-    "requete": "minced garlic cutting board",
-    "page_canva": 4
+    "duree": 34
    },
    {
+    "page_canva": 5,
     "source": "pexels",
-    "id": 7965226,
-    "page": "https://www.pexels.com/video/person-baking-in-the-oven-7965226/",
-    "auteur": "Felicity Tai",
-    "titre": "person-baking-in-the-oven-7965226",
-    "mp4": "https://videos.pexels.com/video-files/7965226/7965226-hd_1080_1920_30fps.mp4",
-    "duree": 18,
-    "requete": "green beans on baking tray",
-    "page_canva": 5
+    "id": 3298716,
+    "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/the-chef-touching-the-soybean-pod-in-a-hot-pan-3298716/",
+    "titre": "the-chef-touching-the-soybean-pod-in-a-hot-pan-3298716",
+    "mp4": "https://videos.pexels.com/video-files/3298716/3298716-hd_1080_2048_25fps.mp4",
+    "duree": 11
    },
    {
+    "page_canva": 6,
     "source": "pexels",
-    "id": 13019800,
-    "page": "https://www.pexels.com/video/adding-salt-to-meat-13019800/",
-    "auteur": "宇航 钱",
-    "titre": "adding-salt-to-meat-13019800",
-    "mp4": "https://videos.pexels.com/video-files/13019800/13019800-hd_1080_1920_25fps.mp4",
-    "duree": 4,
-    "requete": "oven baking fish",
-    "page_canva": 6
+    "id": 36856188,
+    "auteur": "Shruthi Panekkara",
+    "page": "https://www.pexels.com/video/hands-washing-fresh-fish-fillet-in-kitchen-sink-36856188/",
+    "titre": "hands-washing-fresh-fish-fillet-in-kitchen-sink-36856188",
+    "mp4": "https://videos.pexels.com/video-files/36856188/15615345_1080_1920_60fps.mp4",
+    "duree": 9
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 38916212,
-    "page": "https://www.pexels.com/video/exquisite-seafood-dish-with-lemon-squeeze-outdoors-38916212/",
     "auteur": "Alberto Escalona",
+    "page": "https://www.pexels.com/video/exquisite-seafood-dish-with-lemon-squeeze-outdoors-38916212/",
     "titre": "exquisite-seafood-dish-with-lemon-squeeze-outdoors-38916212",
     "mp4": "https://videos.pexels.com/video-files/38916212/16549987_1080_1920_60fps.mp4",
-    "duree": 6,
-    "requete": "squeezing lemon on fish",
-    "page_canva": 7
+    "duree": 6
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7250218,
-    "page": "https://www.pexels.com/video/a-woman-making-a-packed-snack-7250218/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/a-woman-making-a-packed-snack-7250218/",
     "titre": "a-woman-making-a-packed-snack-7250218",
     "mp4": "https://videos.pexels.com/video-files/7250218/7250218-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "healthy lunch container",
-    "page_canva": 8
+    "duree": 14
    }
   ]
  },
