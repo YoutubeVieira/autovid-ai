@@ -1612,103 +1612,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 29354833,
-    "page": "https://www.pexels.com/video/dynamic-workout-session-at-modern-gym-29354833/",
     "auteur": "Edgaras Krasavcevas",
+    "page": "https://www.pexels.com/video/dynamic-workout-session-at-modern-gym-29354833/",
     "titre": "dynamic-workout-session-at-modern-gym-29354833",
     "mp4": "https://videos.pexels.com/video-files/29354833/12650382_1080_1920_30fps.mp4",
-    "duree": 31,
-    "requete": "dumbbell bent over row",
-    "page_canva": 1
+    "duree": 31
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 20535458,
-    "page": "https://www.pexels.com/video/a-girl-at-the-gym-doing-dumbbells-20535458/",
     "auteur": "Павел Лобашкин",
+    "page": "https://www.pexels.com/video/a-girl-at-the-gym-doing-dumbbells-20535458/",
     "titre": "a-girl-at-the-gym-doing-dumbbells-20535458",
     "mp4": "https://videos.pexels.com/video-files/20535458/20535458-hd_1080_1920_50fps.mp4",
-    "duree": 21,
-    "requete": "back workout dumbbells",
-    "page_canva": 2
+    "duree": 21
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 4921655,
-    "page": "https://www.pexels.com/video/man-working-out-4921655/",
     "auteur": "Antoni Shkraba",
+    "page": "https://www.pexels.com/video/man-working-out-4921655/",
     "titre": "man-working-out-4921655",
     "mp4": "https://videos.pexels.com/video-files/4921655/4921655-hd_1066_1920_25fps.mp4",
-    "duree": 9,
-    "page_canva": 3,
-    "requete": "manuel"
+    "duree": 9
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 5510119,
-    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-a-knee-exercise-5510119/",
     "auteur": "Maksim Goncharenok",
+    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-a-knee-exercise-5510119/",
     "titre": "woman-in-black-activewear-doing-a-knee-exercise-5510119",
     "mp4": "https://videos.pexels.com/video-files/5510119/5510119-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "hip hinge exercise",
-    "page_canva": 4
+    "duree": 12
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 6454295,
-    "page": "https://www.pexels.com/video/a-woman-is-lifting-dumbbell-while-her-trainer-is-watching-6454295/",
     "auteur": "Julia Larson",
+    "page": "https://www.pexels.com/video/a-woman-is-lifting-dumbbell-while-her-trainer-is-watching-6454295/",
     "titre": "a-woman-is-lifting-dumbbell-while-her-trainer-is-watching-6454295",
     "mp4": "https://videos.pexels.com/video-files/6454295/6454295-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "dumbbell row side view",
-    "page_canva": 5
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6454294,
-    "page": "https://www.pexels.com/video/woman-doing-workout-with-her-trainer-6454294/",
     "auteur": "Julia Larson",
+    "page": "https://www.pexels.com/video/woman-doing-workout-with-her-trainer-6454294/",
     "titre": "woman-doing-workout-with-her-trainer-6454294",
     "mp4": "https://videos.pexels.com/video-files/6454294/6454294-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "one arm dumbbell row bench",
-    "page_canva": 6
+    "duree": 10
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8056360,
-    "page": "https://www.pexels.com/video/back-view-of-the-shirtless-man-8056360/",
     "auteur": "Hanna Pad",
+    "page": "https://www.pexels.com/video/back-view-of-the-shirtless-man-8056360/",
     "titre": "back-view-of-the-shirtless-man-8056360",
     "mp4": "https://videos.pexels.com/video-files/8056360/8056360-hd_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "shoulder blades back muscles",
-    "page_canva": 7
+    "duree": 9
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6547993,
-    "page": "https://www.pexels.com/video/a-woman-exercising-6547993/",
     "auteur": "Andres  Ayrton",
+    "page": "https://www.pexels.com/video/a-woman-exercising-6547993/",
     "titre": "a-woman-exercising-6547993",
     "mp4": "https://videos.pexels.com/video-files/6547993/6547993-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "page_canva": 8,
-    "requete": "manuel"
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 34453034,
-    "page": "https://www.pexels.com/video/deliciously-plated-gourmet-chicken-and-rice-dish-34453034/",
     "auteur": "Evgenij Mikhailov",
+    "page": "https://www.pexels.com/video/deliciously-plated-gourmet-chicken-and-rice-dish-34453034/",
     "titre": "deliciously-plated-gourmet-chicken-and-rice-dish-34453034",
     "mp4": "https://videos.pexels.com/video-files/34453034/14599355_1080_1920_60fps.mp4",
-    "duree": 23,
-    "requete": "greek chicken bowl",
-    "page_canva": 9
+    "duree": 23
    }
   ]
  },
