@@ -553,101 +553,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6892538,
-    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892538/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892538/",
     "titre": "elderly-man-doing-exercise-at-the-gym-6892538",
     "mp4": "https://videos.pexels.com/video-files/6892538/6892538-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior seated torso twist exercise",
-    "page_canva": 1
+    "duree": 9
    },
    {
     "source": "pexels",
     "id": 7531378,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-7531378/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-7531378/",
     "titre": "elderly-woman-doing-yoga-7531378",
     "mp4": "https://videos.pexels.com/video-files/7531378/7531378-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior woman twisting torso exercise"
+    "duree": 16
    },
    {
     "source": "pexels",
     "id": 5102939,
-    "page": "https://www.pexels.com/video/man-stretching-his-body-5102939/",
     "auteur": "Gustavo Fring",
+    "page": "https://www.pexels.com/video/man-stretching-his-body-5102939/",
     "titre": "man-stretching-his-body-5102939",
     "mp4": "https://videos.pexels.com/video-files/5102939/5102939-hd_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "senior man stretching seated"
+    "duree": 14
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8627836,
-    "page": "https://www.pexels.com/video/an-upset-woman-crossing-her-arms-in-front-of-chest-8627836/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/an-upset-woman-crossing-her-arms-in-front-of-chest-8627836/",
     "titre": "an-upset-woman-crossing-her-arms-in-front-of-chest-8627836",
     "mp4": "https://videos.pexels.com/video-files/8627836/8627836-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior arms crossed chair exercise",
-    "page_canva": 4
+    "duree": 9
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7531416,
-    "page": "https://www.pexels.com/video/elderly-couple-doing-yoga-7531416/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-couple-doing-yoga-7531416/",
     "titre": "elderly-couple-doing-yoga-7531416",
     "mp4": "https://videos.pexels.com/video-files/7531416/7531416-hd_1080_1920_25fps.mp4",
-    "duree": 27,
-    "requete": "older adult gentle seated twist",
-    "page_canva": 5
+    "duree": 27
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8374169,
-    "page": "https://www.pexels.com/video/elderly-women-doing-yoga-8374169/",
     "auteur": "Darina Belonogova",
+    "page": "https://www.pexels.com/video/elderly-women-doing-yoga-8374169/",
     "titre": "elderly-women-doing-yoga-8374169",
     "mp4": "https://videos.pexels.com/video-files/8374169/8374169-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior turning center chair exercise",
-    "page_canva": 6
+    "duree": 9
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8795415,
-    "page": "https://www.pexels.com/video/an-elderly-couple-training-by-the-lake-8795415/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/an-elderly-couple-training-by-the-lake-8795415/",
     "titre": "an-elderly-couple-training-by-the-lake-8795415",
     "mp4": "https://videos.pexels.com/video-files/8795415/8795415-hd_1080_2048_24fps.mp4",
-    "duree": 16,
-    "requete": "senior gentle seated stretch",
-    "page_canva": 7
+    "duree": 16
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7530515,
-    "page": "https://www.pexels.com/video/elderly-man-preparing-for-online-yoga-class-7530515/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-man-preparing-for-online-yoga-class-7530515/",
     "titre": "elderly-man-preparing-for-online-yoga-class-7530515",
     "mp4": "https://videos.pexels.com/video-files/7530515/7530515-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior chair yoga class",
-    "page_canva": 8
+    "duree": 14
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5271429,
-    "page": "https://www.pexels.com/video/elderly-woman-smiling-and-looking-at-camera-5271429/",
     "auteur": "Moe Magners",
+    "page": "https://www.pexels.com/video/elderly-woman-smiling-and-looking-at-camera-5271429/",
     "titre": "elderly-woman-smiling-and-looking-at-camera-5271429",
     "mp4": "https://videos.pexels.com/video-files/5271429/5271429-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior woman looking over shoulder",
-    "page_canva": 9
+    "duree": 8
    }
   ]
  },
