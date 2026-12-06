@@ -646,100 +646,91 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6966116,
-    "page": "https://www.pexels.com/video/toe-walking-female-6966116/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/toe-walking-female-6966116/",
     "titre": "toe-walking-female-6966116",
     "mp4": "https://videos.pexels.com/video-files/6966116/6966116-hd_1080_2048_25fps.mp4",
-    "duree": 59,
-    "requete": "senior heel to toe walk",
-    "page_canva": 1
+    "duree": 59
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8173729,
-    "page": "https://www.pexels.com/video/elderly-person-doing-exercise-8173729/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-person-doing-exercise-8173729/",
     "titre": "elderly-person-doing-exercise-8173729",
     "mp4": "https://videos.pexels.com/video-files/8173729/8173729-hd_1080_1920_30fps.mp4",
-    "duree": 7,
-    "requete": "senior balance walking exercise",
-    "page_canva": 2
+    "duree": 7
    },
    {
     "source": "pexels",
     "id": 8795162,
-    "page": "https://www.pexels.com/video/a-couple-holding-hands-while-walking-8795162/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/a-couple-holding-hands-while-walking-8795162/",
     "titre": "a-couple-holding-hands-while-walking-8795162",
     "mp4": "https://videos.pexels.com/video-files/8795162/8795162-hd_1080_2048_24fps.mp4",
-    "duree": 16,
-    "requete": "elderly woman walking"
+    "duree": 16
    },
    {
     "source": "pexels",
     "id": 34504646,
-    "page": "https://www.pexels.com/video/elderly-couple-walking-in-autumn-park-34504646/",
     "auteur": "Ebahir",
+    "page": "https://www.pexels.com/video/elderly-couple-walking-in-autumn-park-34504646/",
     "titre": "elderly-couple-walking-in-autumn-park-34504646",
     "mp4": "https://videos.pexels.com/video-files/34504646/14619521_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "elderly couple walking park"
+    "duree": 9
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 29323719,
-    "page": "https://www.pexels.com/video/senior-couple-walking-over-scenic-bridge-29323719/",
     "auteur": "Emeric Martin",
+    "page": "https://www.pexels.com/video/senior-couple-walking-over-scenic-bridge-29323719/",
     "titre": "senior-couple-walking-over-scenic-bridge-29323719",
     "mp4": "https://videos.pexels.com/video-files/29323719/12640896_1080_1920_30fps.mp4",
-    "duree": 5,
-    "requete": "older adult balance walk wall",
-    "page_canva": 5
+    "duree": 5
    },
    {
     "source": "pexels",
-    "id": 6998323,
-    "page": "https://www.pexels.com/video/back-view-of-a-man-and-a-woman-walking-while-holding-hands-in-the-hallway-6998323/",
-    "auteur": "Pavel Danilyuk",
-    "titre": "back-view-of-a-man-and-a-woman-walking-while-holding-hands-in-the-hallway-6998323",
-    "mp4": "https://videos.pexels.com/video-files/6998323/6998323-hd_1080_1920_25fps.mp4",
-    "duree": 24,
-    "requete": "senior man walking hallway"
+    "id": 34504652,
+    "auteur": "Ebahir",
+    "page": "https://www.pexels.com/video/elderly-man-walking-on-a-sunny-path-34504652/",
+    "titre": "elderly-man-walking-on-a-sunny-path-34504652",
+    "mp4": "https://videos.pexels.com/video-files/34504652/14619570_1080_1920_30fps.mp4",
+    "duree": 8
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 39320850,
-    "page": "https://www.pexels.com/video/elderly-men-walking-in-tranquil-park-39320850/",
     "auteur": "Alisa Skripina",
+    "page": "https://www.pexels.com/video/elderly-men-walking-in-tranquil-park-39320850/",
     "titre": "elderly-men-walking-in-tranquil-park-39320850",
     "mp4": "https://videos.pexels.com/video-files/39320850/16730959_1080_1920_60fps.mp4",
-    "duree": 17,
-    "requete": "senior walking with support",
-    "page_canva": 7
+    "duree": 17
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 39686974,
-    "page": "https://www.pexels.com/video/senior-exercising-tai-chi-by-the-seaside-39686974/",
     "auteur": "Hanna M",
+    "page": "https://www.pexels.com/video/senior-exercising-tai-chi-by-the-seaside-39686974/",
     "titre": "senior-exercising-tai-chi-by-the-seaside-39686974",
     "mp4": "https://videos.pexels.com/video-files/39686974/16921758_1080_1920_30fps.mp4",
-    "duree": 51,
-    "requete": "senior balance class exercise",
-    "page_canva": 8
+    "duree": 51
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8806250,
-    "page": "https://www.pexels.com/video/elderly-couple-talking-while-cooking-in-the-kitchen-8806250/",
     "auteur": "Mike Jones",
+    "page": "https://www.pexels.com/video/elderly-couple-talking-while-cooking-in-the-kitchen-8806250/",
     "titre": "elderly-couple-talking-while-cooking-in-the-kitchen-8806250",
     "mp4": "https://videos.pexels.com/video-files/8806250/8806250-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior woman smiling kitchen",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },
