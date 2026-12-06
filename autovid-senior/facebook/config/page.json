@@ -1,0 +1,10 @@
+{
+  "page": "Gentle Senior Fitness",
+  "niche": "Gentle exercise for Americans 60–85: chair exercises, balance, mobility, strength",
+  "promesse": "Move today, stay independent tomorrow!",
+  "publication": {"carrousel": "11:00", "reel": "13:00", "story": "18:00", "fuseau": "America/New_York"},
+  "theme": {"accent": [246, 198, 103], "fond": [52, 69, 58], "gris": [214, 222, 210], "carte": [70, 89, 75]},
+  "securite": "Stop if you feel pain, dizziness, or unusual shortness of breath. This is general fitness information, not medical advice: check with your doctor before starting a new exercise program.",
+  "registres_exclus": ["../../autovid-facebook/donnees/stock-utilises.json"],
+  "voix": {"expressivite": 0.35, "cfg": 0.4}
+}

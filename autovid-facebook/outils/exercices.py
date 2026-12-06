@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 spec = importlib.util.spec_from_file_location('pub', ROOT / 'outils' / 'publications.py')
 pub = importlib.util.module_from_spec(spec); spec.loader.exec_module(pub)
 police, fond_photo, degrade_bas, ecrire, badge, pied = pub.police, pub.fond_photo, pub.degrade_bas, pub.ecrire, pub.badge, pub.pied
-JAUNE, NOIR, BLANC, GRIS, PAGE = pub.JAUNE, pub.NOIR, pub.BLANC, pub.GRIS, pub.PAGE
+JAUNE, NOIR, BLANC, GRIS, PAGE, CARTE = pub.JAUNE, pub.NOIR, pub.BLANC, pub.GRIS, pub.PAGE, pub.CARTE
 OUT = ROOT / 'out' / 'publications'
 W, H = 1080, 1350
 
@@ -47,7 +47,7 @@ def carrousel(e, rec, dossier):
     d.text((60, 170), 'What each muscle does in this move', font=police(34, 500, 'Inter'), fill=GRIS)
     y = 270
     for i, (nom, role) in enumerate(e['muscles'], 1):
-        d.rounded_rectangle((60, y, W - 60, y + 220), radius=26, fill=(36, 36, 36))
+        d.rounded_rectangle((60, y, W - 60, y + 220), radius=26, fill=CARTE)
         d.ellipse((90, y + 30, 160, y + 100), fill=JAUNE)
         d.text((125, y + 65), str(i), font=police(40, 900), fill=NOIR, anchor='mm')
         d.text((190, y + 34), nom.upper(), font=police(48, 900), fill=BLANC)
@@ -76,7 +76,7 @@ def carrousel(e, rec, dossier):
         y = ecrire(d, (120, y + 4), faute, police(40, 800), BLANC, largeur=W - 180)
         y = ecrire(d, (120, y + 2), '✓ ' + corr, fm, GRIS, largeur=W - 180) + 30
     for lib, txt in (('BEGINNER', e['debutant']), ('HARDER', e['avance'])):
-        d.rounded_rectangle((60, y, W - 60, y + 150), radius=24, fill=(36, 36, 36))
+        d.rounded_rectangle((60, y, W - 60, y + 150), radius=24, fill=CARTE)
         d.text((90, y + 22), lib, font=police(34, 900), fill=JAUNE)
         ecrire(d, (90, y + 70), txt, police(36, 500, 'Inter'), BLANC, largeur=W - 180)
         y += 172
@@ -88,12 +88,18 @@ def carrousel(e, rec, dossier):
     series, repos = (e['programme'].split(',') + [''])[:2]
     y = ecrire(d, (W // 2, 210), series.strip().upper(), police(84, 900), BLANC, largeur=W - 140, interligne=1.05, ancre='ma')
     y = ecrire(d, (W // 2, y + 10), repos.strip(), police(42, 600, 'Inter'), GRIS, ancre='ma')
-    m = rec['annonce']
-    d.rounded_rectangle((70, y + 50, W - 70, y + 330), radius=28, fill=JAUNE)
-    d.text((W // 2, y + 80), 'REFUEL WITH', font=police(36, 800), fill=NOIR, anchor='ma')
-    yy = ecrire(d, (W // 2, y + 130), rec['titre'], police(50, 900), NOIR, largeur=W - 220, interligne=1.05, ancre='ma')
-    d.text((W // 2, yy + 10), f"{m['proteines']}g protein • {m['calories']} cal", font=police(38, 700), fill=NOIR, anchor='ma')
-    yb = badge(d, W // 2 - 290, y + 380, f'FOLLOW {PAGE.upper()}', police(42, 800))
+    if rec:
+        m = rec['annonce']
+        d.rounded_rectangle((70, y + 50, W - 70, y + 330), radius=28, fill=JAUNE)
+        d.text((W // 2, y + 80), 'REFUEL WITH', font=police(36, 800), fill=NOIR, anchor='ma')
+        yy = ecrire(d, (W // 2, y + 130), rec['titre'], police(50, 900), NOIR, largeur=W - 220, interligne=1.05, ancre='ma')
+        d.text((W // 2, yy + 10), f"{m['proteines']}g protein • {m['calories']} cal", font=police(38, 700), fill=NOIR, anchor='ma')
+    else:
+        d.rounded_rectangle((70, y + 50, W - 70, y + 330), radius=28, fill=JAUNE)
+        d.text((W // 2, y + 80), 'TIP', font=police(36, 800), fill=NOIR, anchor='ma')
+        ecrire(d, (W // 2, y + 130), e['astuce'], police(44, 800), NOIR, largeur=W - 220, interligne=1.1, ancre='ma')
+    fb = police(42, 800); tf = f'FOLLOW {PAGE.upper()}'
+    yb = badge(d, int(W // 2 - d.textlength(tf, font=fb) / 2 - 28), y + 380, tf, fb)
     ecrire(d, (W // 2, yb + 30), 'Full workout in the pinned comment. Stop if you feel pain.', police(32, 500, 'Inter'), GRIS,
            largeur=W - 160, ancre='ma')
     pied(d, W, H, 5, N); img.save(dossier / 'carrousel-5.png')
@@ -116,7 +122,13 @@ def story(e, dossier):
 
 
 def textes(e, rec, reel, dossier):
-    m = rec['annonce']; tags = ' '.join('#' + h for h in e['hashtags'])
+    tags = pub.tags3(e['hashtags'])
+    if rec:
+        m = rec['annonce']
+        ligne_rec = (f"🍽️ Refuel: {rec['titre']} — {m['proteines']}g protein, {m['calories']} calories "
+                     "(macros from USDA data). Recipe on our page.")
+    else:
+        ligne_rec = f"💡 Tip: {e['astuce']}"
     mus = '\n'.join(f"• {n}: {r}" for n, r in e['muscles'])
     et = '\n'.join(f"{i}. {s}" for i, s in enumerate(e['etapes'], 1))
     err = '\n'.join(f"✗ {x.split('→')[0].strip()} → {x.split('→')[1].strip()}" for x in e['erreurs'])
@@ -135,11 +147,11 @@ def textes(e, rec, reel, dossier):
 🔥 Harder: {e['avance']}
 📋 Workout: {e['programme']}
 
-🍽️ Refuel: {rec['titre']} — {m['proteines']}g protein, {m['calories']} calories (macros from USDA data). Recipe on our page.
+{ligne_rec}
 
 {e['seo']}
 
-Stop if you feel pain. This is general fitness information, not medical advice; check with a health professional if you have an injury or a medical condition.
+{pub.SECURITE}
 ℹ️ Video: stock footage for illustration. Voice-over generated with AI.
 
 {tags}
@@ -148,8 +160,8 @@ Stop if you feel pain. This is general fitness information, not medical advice; 
     (dossier / 'legende-carrousel.txt').write_text(
         f"{e['titre']}: muscles worked, how to do it and the mistakes to avoid 👉 swipe\n"
         f"Save it for your next workout 📌 Full guide in the pinned comment.\n"
-        "#homeworkout #fitnesstips #exercise #workout #highprotein\n")
-    (dossier / 'legende-reel.txt').write_text(reel['legende'] + '\n' + ' '.join(reel['hashtags']) + '\n')
+        + pub.tags3(reel['hashtags']) + '\n')
+    (dossier / 'legende-reel.txt').write_text(reel['legende'] + '\n' + pub.tags3(reel['hashtags']) + '\n')
     return len(e['seo'].split()), len(e['hashtags'])
 
 
@@ -163,7 +175,7 @@ def main():
         if sys.argv[1:] and e['slug'] not in sys.argv[1:]:
             continue
         date = d0 + datetime.timedelta(days=k)
-        rec = json.load(open(ROOT / 'recettes' / f"{e['recette']}.json"))
+        rec = json.load(open(ROOT / 'recettes' / f"{e['recette']}.json")) if e.get('recette') else None
         reel = json.load(open(ROOT / 'reels' / f"{e['slug']}.json"))
         dossier = OUT / f"{date}_{e['slug']}"; dossier.mkdir(parents=True, exist_ok=True)
         carrousel(e, rec, dossier); story(e, dossier)

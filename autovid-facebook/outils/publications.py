@@ -18,7 +18,13 @@ ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / 'fonts'
 OUT = ROOT / 'out' / 'publications'
 JAUNE, NOIR, BLANC, GRIS = (253, 208, 0), (15, 15, 15), (255, 255, 255), (200, 200, 200)
-PAGE = json.load(open(ROOT / 'config' / 'page.json'))['page']
+_CFG = json.load(open(ROOT / 'config' / 'page.json'))
+PAGE = _CFG['page']
+_TH = _CFG.get('theme', {})  # couleurs de la page (par défaut : jaune et noir de 40g Protein Prep)
+JAUNE, NOIR, GRIS = tuple(_TH.get('accent', JAUNE)), tuple(_TH.get('fond', NOIR)), tuple(_TH.get('gris', GRIS))
+CARTE = tuple(_TH.get('carte', (36, 36, 36)))
+SECURITE = _CFG.get('securite', "Stop if you feel pain. This is general fitness information, not medical advice; "
+                                "check with a health professional if you have an injury or a medical condition.")
 
 
 def police(taille, poids=800, famille='Montserrat'):
@@ -79,6 +85,12 @@ def badge(d, x, y, texte, f, fond=JAUNE, couleur=NOIR, pad=(28, 16)):
     return y + f.size + 2 * pad[1]
 
 
+def tags3(liste):
+    """Analyse 2026 : 1 à 3 hashtags par post (>10 hashtags ≈ 3× moins d'interactions). 2 spécifiques + celui de la page."""
+    l = [h if h.startswith('#') else '#' + h for h in liste]
+    return ' '.join(l[:2] + l[-1:]) if len(l) > 3 else ' '.join(l)
+
+
 def pied(d, w, h, n, total):
     f = police(30, 600, 'Inter')
     d.text((60, h - 70), PAGE, font=f, fill=JAUNE)
@@ -130,7 +142,7 @@ def carrousel(slug, rec, mac, jour, fonds, dossier):
              ('CARBS', f"{p['glucides']:.0f} g"), ('FAT', f"{p['lipides']:.0f} g")]
     for i, (k, v) in enumerate(cases):
         x = 60 + (i % 2) * 495; y = 210 + (i // 2) * 300
-        fond = JAUNE if i == 0 else (40, 40, 40)
+        fond = JAUNE if i == 0 else CARTE
         coul = NOIR if i == 0 else BLANC
         d.rounded_rectangle((x, y, x + 465, y + 270), radius=28, fill=fond)
         d.text((x + 232, y + 120), v, font=police(96, 900), fill=coul, anchor='mm')
@@ -175,7 +187,7 @@ def textes(slug, rec, mac, reel, jour, dossier):
     liens = '\n'.join(f"🛒 {l['nom']}: {l['url']} (paid link)" for l in vrais)
     if vrais:
         liens += '\nAs an Amazon Associate I earn from qualifying purchases.\n'
-    tags = ' '.join('#' + h for h in jour['hashtags'])
+    tags = tags3(jour['hashtags'])
     nb_mots = len(jour['seo'].split())
     commentaire = f"""📌 {rec['titre'].upper()} — FULL RECIPE (1 serving)
 {e['proteines']}g protein • {e['calories']} calories
@@ -204,10 +216,10 @@ Calories {p['calories']:.0f} • Protein {p['proteines']:.1f} g • Carbs {p['gl
     legende = (f"{rec['titre']} — swipe for the full recipe 👉\n"
                f"{e['proteines']}g protein • {e['calories']} calories per serving, macros calculated from USDA data.\n"
                f"Save it for your next meal prep 📌 Full recipe in the pinned comment.\n"
-               + ('#ad ' if vrais else '') + ' '.join(reel.get('hashtags', [])))
+               + ('#ad ' if vrais else '') + tags3(reel.get('hashtags', [])))
     (dossier / 'legende-carrousel.txt').write_text(legende + '\n')
     leg = reel['legende'] if vrais else reel['legende'].replace(' #ad', '')
-    (dossier / 'legende-reel.txt').write_text(leg + '\n' + ' '.join(reel.get('hashtags', [])) + '\n')
+    (dossier / 'legende-reel.txt').write_text(leg + '\n' + tags3(reel.get('hashtags', [])) + '\n')
     (dossier / 'story-texte.txt').write_text(
         f"{jour['story']}\nAutocollant lien : vers le Reel du jour (ajouter dans Meta Business Suite).\n")
     return nb_mots, len(jour['hashtags'])

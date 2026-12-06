@@ -1,9 +1,17 @@
 {
   "page": "40g Protein Prep",
-  "page_alternatives": ["Easy Protein Prep", "Lean & Quick Kitchen", "Macro Prep Kitchen"],
+  "page_alternatives": [
+    "Easy Protein Prep",
+    "Lean & Quick Kitchen",
+    "Macro Prep Kitchen"
+  ],
   "niche": "High-protein, low-calorie meal prep (US audience)",
   "promesse": "40g+ protein per meal, under 500 calories, ready in 15 minutes",
-  "categories": ["Kitchen/Cooking", "Health & Wellness Website", "Food & Beverage"],
+  "categories": [
+    "Kitchen/Cooking",
+    "Health & Wellness Website",
+    "Food & Beverage"
+  ],
   "bio": [
     "Quick high-protein meal prep under 500 cal 💪 Lose weight eating real food. 👇 Recipes in comments!",
     "15-min high-protein recipes to lose weight without starving 🥗 40g+ protein per meal! 👇",
@@ -17,36 +25,83 @@
     "note": "Horaires = hypothèse de départ (pause déjeuner côte Est) à confirmer avec les statistiques de la page."
   },
   "format": {
-    "reel": [1080, 1920],
+    "reel": [
+      1080,
+      1920
+    ],
     "fps": 30,
-    "duree_cible": [20, 30],
+    "duree_cible": [
+      20,
+      30
+    ],
     "duree_min": 10,
     "duree_max": 90,
     "plan_min": 1.5,
     "plan_max": 3.0,
-    "carrousel": [1080, 1350],
-    "story": [1080, 1920],
-    "photo": [1080, 1350],
-    "banniere": [820, 312]
+    "carrousel": [
+      1080,
+      1350
+    ],
+    "story": [
+      1080,
+      1920
+    ],
+    "photo": [
+      1080,
+      1350
+    ],
+    "banniere": [
+      820,
+      312
+    ]
   },
-  "zone_sure": {"haut": 220, "bas": 480, "gauche": 60, "droite": 140},
+  "zone_sure": {
+    "haut": 220,
+    "bas": 480,
+    "gauche": 60,
+    "droite": 140
+  },
   "originalite": {
     "part_min_propre": 0.7,
     "stock_max_par_plan": 3.0,
     "note": "Meta (mars 2026) : assembler des clips existants ou narrer ce qui est à l'écran sans valeur ajoutée = contenu non original (moins diffusé, démonétisé). Notre règle interne : ≥ 70 % de plans filmés par vous ; aucun clip de banque réutilisé deux fois."
   },
-  "couleurs": {"jaune": "#FFD43B", "noir": "#111111", "blanc": "#FFFFFF", "vert": "#2BB673", "fond_carte": "#111111"},
-  "polices": {
-    "titre": ["fonts/Montserrat.ttf", "ExtraBold"],
-    "texte": ["fonts/Montserrat.ttf", "Bold"],
-    "petit": ["fonts/Inter.ttf", "SemiBold"]
+  "couleurs": {
+    "jaune": "#FFD43B",
+    "noir": "#111111",
+    "blanc": "#FFFFFF",
+    "vert": "#2BB673",
+    "fond_carte": "#111111"
   },
-  "audio": {"musique_volume": 0.18, "loudnorm": "I=-14:TP=-1.5:LRA=11"},
+  "polices": {
+    "titre": [
+      "fonts/Montserrat.ttf",
+      "ExtraBold"
+    ],
+    "texte": [
+      "fonts/Montserrat.ttf",
+      "Bold"
+    ],
+    "petit": [
+      "fonts/Inter.ttf",
+      "SemiBold"
+    ]
+  },
+  "audio": {
+    "musique_volume": 0.18,
+    "loudnorm": "I=-14:TP=-1.5:LRA=11"
+  },
   "affiliation": {
     "mention_post": "#ad",
     "mention_lien": "(paid link)",
     "mention_page": "As an Amazon Associate I earn from qualifying purchases.",
     "note": "Mention claire à chaque lien (FTC, Amazon Associates) ; phrase complète dans la section « À propos » de la page."
   },
-  "tts": {"commande": null, "note": "Voix IA : générer le fichier avec Canva Pro, CapCut ou un autre outil, puis le déposer dans entrees/<slug>/voix.mp3"}
+  "tts": {
+    "commande": null,
+    "note": "Voix IA : générer le fichier avec Canva Pro, CapCut ou un autre outil, puis le déposer dans entrees/<slug>/voix.mp3"
+  },
+  "registres_exclus": [
+    "../autovid-senior/facebook/donnees/stock-utilises.json"
+  ]
 }

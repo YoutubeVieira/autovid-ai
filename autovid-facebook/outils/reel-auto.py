@@ -10,7 +10,7 @@
 4. assemble, pose la voix entrees/<slug>/voix.mp3, durée calée sur la voix → out/final/<slug>.mp4 ;
 5. écrit les crédits dans donnees/stock-utilises.json.
 """
-import json, os, subprocess, sys, tempfile, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, tempfile, urllib.parse, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -18,6 +18,11 @@ ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / 'fonts'
 REG = ROOT / 'donnees' / 'stock-utilises.json'
 JAUNE, NOIR, BLANC = (253, 208, 0, 255), (15, 15, 15, 255), (255, 255, 255, 255)
+_CFG = json.load(open(ROOT / 'config' / 'page.json'))
+if 'theme' in _CFG:  # couleurs propres à la page
+    JAUNE, NOIR = tuple(_CFG['theme']['accent']) + (255,), tuple(_CFG['theme']['fond']) + (255,)
+# registres d'autres pages : un clip n'est jamais réutilisé, quelle que soit la page
+AUTRES_REG = [(ROOT / r).resolve() for r in _CFG.get('registres_exclus', [])]
 W, H = 1080, 1920
 
 
@@ -38,23 +43,45 @@ def telecharger(url, dest):
 
 def deja_utilises():
     u = set()
-    if REG.exists():
-        for v in json.load(open(REG)).values():
+    for reg in [REG] + AUTRES_REG:
+        if not reg.exists():
+            continue
+        for v in json.load(open(reg)).values():
             for c in v.get('clips', []):
                 u.add((c['source'], int(c['id'])))
     return u
 
 
+MOTS_SPORT = {'exercis', 'workout', 'fitness', 'stretch', 'training', 'yoga', 'gym', 'squat', 'chair', 'balance',
+              'pilates', 'lunge', 'plank', 'push', 'dumbbell', 'cooking', 'kitchen', 'food', 'meal', 'recipe'}
+MOTS_VIDES = {'a', 'an', 'the', 'of', 'on', 'in', 'with', 'and', 'to', 'for', 'at', 'up', 'from', 'senior', 'elderly',
+              'older', 'adult', 'woman', 'man', 'person', 'people', 'home'}
+
+
+def score(titre, q):
+    t = titre.lower().replace('-', ' ')
+    mots = [m for m in re.findall(r'[a-z]+', q.lower()) if m not in MOTS_VIDES]
+    s = sum(2 for m in mots if m[:5] in t)
+    s += sum(1 for m in MOTS_SPORT if m in t)
+    if any(m in q.lower() for m in ('senior', 'elderly', 'older')) and any(m in t for m in ('senior', 'elderly', 'old', 'grand')):
+        s += 2
+    return s
+
+
 def pexels(q, cle, exclus):
-    d = get(f"https://api.pexels.com/videos/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=20", {'Authorization': cle})
-    for v in d.get('videos', []):
+    d = get(f"https://api.pexels.com/videos/search?query={urllib.parse.quote(q)}&orientation=portrait&per_page=30", {'Authorization': cle})
+    cands = []
+    for rang, v in enumerate(d.get('videos', [])):
         if ('pexels', v['id']) in exclus or v['duration'] < 3:
             continue
         fs = [f for f in v['video_files'] if f.get('file_type') == 'video/mp4' and (f.get('height') or 0) > (f.get('width') or 0)]
         fs = sorted(fs, key=lambda f: abs((f.get('width') or 0) - 1080))
         if fs:
-            return {'source': 'pexels', 'id': v['id'], 'page': v['url'], 'auteur': v['user']['name'],
-                    'titre': v['url'].rstrip('/').split('/')[-1], 'mp4': fs[0]['link'], 'duree': v['duration']}
+            titre = v['url'].rstrip('/').split('/')[-1]
+            cands.append((score(titre, q), -rang, {'source': 'pexels', 'id': v['id'], 'page': v['url'], 'auteur': v['user']['name'],
+                                                  'titre': titre, 'mp4': fs[0]['link'], 'duree': v['duration']}))
+    if cands:
+        return max(cands, key=lambda c: (c[0], c[1]))[2]
 
 
 def pixabay(q, cle, exclus):
@@ -159,7 +186,7 @@ def duree(f):
 
 def main():
     chemin = Path(sys.argv[1]); reel = json.load(open(chemin)); slug = reel['slug']
-    rec = json.load(open(ROOT / reel['recette'])); macros = rec['annonce']
+    macros = json.load(open(ROOT / reel['recette']))['annonce'] if reel.get('recette') else {}
     voix = ROOT / 'entrees' / slug / 'voix.mp3'
     if not voix.exists():
         sys.exit(f'Voix absente : {voix} (python outils/voix-chatterbox.py {chemin})')

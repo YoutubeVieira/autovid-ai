@@ -1,0 +1,82 @@
+{
+  "slug": "s01-sit-to-stand",
+  "type_contenu": "exercice",
+  "titre": "Sit-to-Stand",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "The move that keeps you independent",
+      "recherche": "senior woman exercise chair"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: thighs • hips • core • calves",
+      "recherche": "senior exercise class chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Sit near the front, feet flat",
+      "recherche": "elderly woman sitting chair exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Arms crossed or on thighs",
+      "recherche": "senior arms crossed chair exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lean forward, stand up tall",
+      "recherche": "senior stretching"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Sit down slowly",
+      "recherche": "senior squat chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Need help? Use the armrests",
+      "recherche": "senior chair exercise armrest"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 8 reps",
+      "recherche": "senior fitness class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior couple smiling exercise"
+    }
+  ],
+  "voix_texte": "This simple move helps you stay independent: the sit-to-stand. It strengthens your thighs, your hips, your core and your calves, the muscles you use every time you get up. Sit near the front of a sturdy chair with your feet flat. Cross your arms, lean forward a little, and stand up tall, pushing through your heels. Then sit back down slowly, with control. Need some help? Use your hands on the armrests. Start with two sets of eight, and rest whenever you need.",
+  "legende": "Sit-to-Stand: The move that keeps you independent 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}
