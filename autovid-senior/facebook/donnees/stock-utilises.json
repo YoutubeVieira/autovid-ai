@@ -833,98 +833,87 @@
    {
     "source": "pexels",
     "id": 6815562,
-    "page": "https://www.pexels.com/video/an-old-man-using-dumbbells-6815562/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-old-man-using-dumbbells-6815562/",
     "titre": "an-old-man-using-dumbbells-6815562",
     "mp4": "https://videos.pexels.com/video-files/6815562/6815562-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior woman lifting dumbbells overhead"
+    "duree": 16
    },
    {
     "source": "pexels",
-    "id": 6547797,
-    "page": "https://www.pexels.com/video/man-lifting-dumbbells-in-front-of-the-mirror-6547797/",
-    "auteur": "Andres  Ayrton",
-    "titre": "man-lifting-dumbbells-in-front-of-the-mirror-6547797",
-    "mp4": "https://videos.pexels.com/video-files/6547797/6547797-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "elderly man lifting dumbbell"
+    "id": 6815562,
+    "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-old-man-using-dumbbells-6815562/",
+    "titre": "an-old-man-using-dumbbells-6815562",
+    "mp4": "https://videos.pexels.com/video-files/6815562/6815562-hd_1080_1920_25fps.mp4",
+    "duree": 16
    },
    {
     "source": "pexels",
-    "id": 7924489,
-    "page": "https://www.pexels.com/video/a-depressed-man-holding-a-bottle-of-beer-7924489/",
-    "auteur": "Nicola Barts",
-    "titre": "a-depressed-man-holding-a-bottle-of-beer-7924489",
-    "mp4": "https://videos.pexels.com/video-files/7924489/7924489-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior sitting chair holding bottles",
-    "page_canva": 3
+    "id": 8166014,
+    "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-person-holding-bottled-water-8166014/",
+    "titre": "a-person-holding-bottled-water-8166014",
+    "mp4": "https://videos.pexels.com/video-files/8166014/8166014-hd_1080_2048_25fps.mp4",
+    "duree": 17
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 6815485,
-    "page": "https://www.pexels.com/video/elderly-man-exercising-6815485/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/elderly-man-exercising-6815485/",
     "titre": "elderly-man-exercising-6815485",
     "mp4": "https://videos.pexels.com/video-files/6815485/6815485-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior hands shoulder height exercise",
-    "page_canva": 4
+    "duree": 16
    },
    {
     "source": "pexels",
-    "id": 8456990,
-    "page": "https://www.pexels.com/video/a-woman-doing-exercise-using-dumbbells-8456990/",
-    "auteur": "Mikhail Nilov",
-    "titre": "a-woman-doing-exercise-using-dumbbells-8456990",
-    "mp4": "https://videos.pexels.com/video-files/8456990/8456990-hd_1080_1920_25fps.mp4",
-    "duree": 25,
-    "requete": "elderly woman exercising with dumbbells"
+    "id": 9645546,
+    "auteur": "Ivan S",
+    "page": "https://www.pexels.com/video/an-elderly-man-leaning-by-a-doorway-9645546/",
+    "titre": "an-elderly-man-leaning-by-a-doorway-9645546",
+    "mp4": "https://videos.pexels.com/video-files/9645546/9645546-hd_1080_1920_25fps.mp4",
+    "duree": 14
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 7319993,
-    "page": "https://www.pexels.com/video/elderly-man-lifting-dumbbells-7319993/",
     "auteur": "Alena Darmel",
+    "page": "https://www.pexels.com/video/elderly-man-lifting-dumbbells-7319993/",
     "titre": "elderly-man-lifting-dumbbells-7319993",
     "mp4": "https://videos.pexels.com/video-files/7319993/7319993-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior lowering dumbbells chair",
-    "page_canva": 6
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 37253815,
-    "page": "https://www.pexels.com/video/relaxing-senior-enjoying-warm-day-outdoors-37253815/",
-    "auteur": "Peter Jochim",
-    "titre": "relaxing-senior-enjoying-warm-day-outdoors-37253815",
-    "mp4": "https://videos.pexels.com/video-files/37253815/15781900_1080_1920_24fps.mp4",
-    "duree": 37,
-    "requete": "senior seated arm raises",
-    "page_canva": 7
+    "id": 7017878,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-aerobics-7017878/",
+    "titre": "an-elderly-woman-doing-aerobics-7017878",
+    "mp4": "https://videos.pexels.com/video-files/7017878/7017878-hd_1080_1920_30fps.mp4",
+    "duree": 16
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6892091,
-    "page": "https://www.pexels.com/video/an-elderly-man-using-a-tablet-in-the-gym-6892091/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/an-elderly-man-using-a-tablet-in-the-gym-6892091/",
     "titre": "an-elderly-man-using-a-tablet-in-the-gym-6892091",
     "mp4": "https://videos.pexels.com/video-files/6892091/6892091-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior strength training class",
-    "page_canva": 8
+    "duree": 8
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 6875184,
-    "page": "https://www.pexels.com/video/an-elderly-woman-wearing-a-white-top-6875184/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/an-elderly-woman-wearing-a-white-top-6875184/",
     "titre": "an-elderly-woman-wearing-a-white-top-6875184",
     "mp4": "https://videos.pexels.com/video-files/6875184/6875184-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "senior reaching top shelf",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },

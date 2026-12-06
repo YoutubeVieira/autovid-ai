@@ -58,8 +58,13 @@ MOTS_VIDES = {'a', 'an', 'the', 'of', 'on', 'in', 'with', 'and', 'to', 'for', 'a
               'older', 'adult', 'woman', 'man', 'person', 'people', 'home'}
 
 
+MOTS_EXCLUS = {'pregnant','sad','frustrated','angry','crying','beer','wine','champagne','alcohol','cigarette','smoking','cat','dog','soldier','military','tattoo','funeral','hospital','sick','injured','pain','blindfold','gun','weapon'}
+
+
 def score(titre, q):
     t = titre.lower().replace('-', ' ')
+    if any(m in t.split() for m in MOTS_EXCLUS):
+        return -100
     mots = [m for m in re.findall(r'[a-z]+', q.lower()) if m not in MOTS_VIDES]
     s = sum(2 for m in mots if m[:5] in t)
     s += sum(1 for m in MOTS_SPORT if m in t)
