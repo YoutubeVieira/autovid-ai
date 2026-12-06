@@ -923,99 +923,88 @@
    {
     "source": "pexels",
     "id": 6868320,
-    "page": "https://www.pexels.com/video/a-woman-doing-squat-exercise-6868320/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/a-woman-doing-squat-exercise-6868320/",
     "titre": "a-woman-doing-squat-exercise-6868320",
     "mp4": "https://videos.pexels.com/video-files/6868320/6868320-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "senior woman squat exercise home"
+    "duree": 13
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8416640,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-8416640/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-8416640/",
     "titre": "elderly-woman-exercising-8416640",
     "mp4": "https://videos.pexels.com/video-files/8416640/8416640-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior woman leg strength exercise",
-    "page_canva": 2
+    "duree": 10
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7531595,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531595/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531595/",
     "titre": "elderly-man-doing-yoga-7531595",
     "mp4": "https://videos.pexels.com/video-files/7531595/7531595-hd_1080_1920_25fps.mp4",
-    "duree": 27,
-    "requete": "senior holding chair back exercise",
-    "page_canva": 3
+    "duree": 27
    },
    {
     "source": "pexels",
-    "id": 5265093,
-    "page": "https://www.pexels.com/video/an-elderly-couple-standing-on-the-beach-5265093/",
-    "auteur": "cottonbro studio",
-    "titre": "an-elderly-couple-standing-on-the-beach-5265093",
-    "mp4": "https://videos.pexels.com/video-files/5265093/5265093-hd_1080_2048_25fps.mp4",
-    "duree": 26,
-    "requete": "senior feet hip width standing",
-    "page_canva": 4
+    "id": 6799029,
+    "auteur": "Michelle Leman",
+    "page": "https://www.pexels.com/video/woman-doing-exercise-in-balcony-6799029/",
+    "titre": "woman-doing-exercise-in-balcony-6799029",
+    "mp4": "https://videos.pexels.com/video-files/6799029/6799029-hd_1080_1920_25fps.mp4",
+    "duree": 10
    },
    {
+    "page_canva": 2,
     "source": "pexels",
-    "id": 6980132,
-    "page": "https://www.pexels.com/video/a-man-doing-doing-squats-in-the-gym-6980132/",
-    "auteur": "Monstera Production",
-    "titre": "a-man-doing-doing-squats-in-the-gym-6980132",
-    "mp4": "https://videos.pexels.com/video-files/6980132/6980132-hd_1080_2048_30fps.mp4",
-    "duree": 27,
-    "requete": "elderly man squatting exercise"
+    "id": 8416640,
+    "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-8416640/",
+    "titre": "elderly-woman-exercising-8416640",
+    "mp4": "https://videos.pexels.com/video-files/8416640/8416640-hd_1080_1920_25fps.mp4",
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6624509,
-    "page": "https://www.pexels.com/video/elderly-couple-standing-face-to-face-6624509/",
     "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/elderly-couple-standing-face-to-face-6624509/",
     "titre": "elderly-couple-standing-face-to-face-6624509",
     "mp4": "https://videos.pexels.com/video-files/6624509/6624509-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior standing up tall chair",
-    "page_canva": 6
+    "duree": 10
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6875175,
-    "page": "https://www.pexels.com/video/woman-sitting-on-a-chair-reading-a-book-6875175/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-sitting-on-a-chair-reading-a-book-6875175/",
     "titre": "woman-sitting-on-a-chair-reading-a-book-6875175",
     "mp4": "https://videos.pexels.com/video-files/6875175/6875175-hd_1080_1920_25fps.mp4",
-    "duree": 20,
-    "requete": "senior sit to stand chair",
-    "page_canva": 7
+    "duree": 20
    },
    {
     "source": "pexels",
-    "id": 6326788,
-    "page": "https://www.pexels.com/video/fitness-trainer-in-a-class-6326788/",
-    "auteur": "Pavel Danilyuk",
-    "titre": "fitness-trainer-in-a-class-6326788",
-    "mp4": "https://videos.pexels.com/video-files/6326788/6326788-hd_1080_1920_25fps.mp4",
-    "duree": 34,
-    "requete": "senior fitness class squats",
-    "page_canva": 8
+    "id": 7530518,
+    "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-couple-enjoying-using-laptop-7530518/",
+    "titre": "elderly-couple-enjoying-using-laptop-7530518",
+    "mp4": "https://videos.pexels.com/video-files/7530518/7530518-hd_1080_1920_25fps.mp4",
+    "duree": 14
    },
    {
     "source": "pexels",
-    "id": 37452630,
-    "page": "https://www.pexels.com/video/fashionable-woman-getting-into-car-outdoors-37452630/",
-    "auteur": "Fatu Saylee-Elliott",
-    "titre": "fashionable-woman-getting-into-car-outdoors-37452630",
-    "mp4": "https://videos.pexels.com/video-files/37452630/15862872_1080_1920_24fps.mp4",
-    "duree": 21,
-    "requete": "senior getting into car",
-    "page_canva": 9
+    "id": 8724514,
+    "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/a-happy-elderly-woman-8724514/",
+    "titre": "a-happy-elderly-woman-8724514",
+    "mp4": "https://videos.pexels.com/video-files/8724514/8724514-hd_1080_2048_25fps.mp4",
+    "duree": 23
    }
   ]
  },
