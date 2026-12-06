@@ -1012,102 +1012,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7531202,
-    "page": "https://www.pexels.com/video/elderly-people-sitting-on-yoga-mats-having-conversation-7531202/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-people-sitting-on-yoga-mats-having-conversation-7531202/",
     "titre": "elderly-people-sitting-on-yoga-mats-having-conversation-7531202",
     "mp4": "https://videos.pexels.com/video-files/7531202/7531202-hd_1080_1920_25fps.mp4",
-    "duree": 26,
-    "requete": "senior seated ankle circles",
-    "page_canva": 1
+    "duree": 26
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8116401,
-    "page": "https://www.pexels.com/video/swinging-a-feet-from-a-high-chair-8116401/",
     "auteur": "kaboompics",
+    "page": "https://www.pexels.com/video/swinging-a-feet-from-a-high-chair-8116401/",
     "titre": "swinging-a-feet-from-a-high-chair-8116401",
     "mp4": "https://videos.pexels.com/video-files/8116401/8116401-hd_1080_2048_24fps.mp4",
-    "duree": 12,
-    "requete": "senior foot ankle exercise chair",
-    "page_canva": 2
+    "duree": 12
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 5496975,
-    "page": "https://www.pexels.com/video/woman-sitting-on-chair-while-reading-a-book-and-using-her-laptop-5496975/",
     "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/woman-sitting-on-chair-while-reading-a-book-and-using-her-laptop-5496975/",
     "titre": "woman-sitting-on-chair-while-reading-a-book-and-using-her-laptop-5496975",
     "mp4": "https://videos.pexels.com/video-files/5496975/5496975-hd_1080_1920_30fps.mp4",
-    "duree": 28,
-    "requete": "senior woman sitting tall chair",
-    "page_canva": 3
+    "duree": 28
    },
    {
     "source": "pexels",
     "id": 8939359,
-    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-8939359/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-8939359/",
     "titre": "an-elderly-woman-doing-yoga-8939359",
     "mp4": "https://videos.pexels.com/video-files/8939359/8939359-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior woman feet exercise"
+    "duree": 14
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 39426973,
-    "page": "https://www.pexels.com/video/senior-relaxing-by-scenic-lakeside-view-39426973/",
     "auteur": "Yuliya Duzhaya",
+    "page": "https://www.pexels.com/video/senior-relaxing-by-scenic-lakeside-view-39426973/",
     "titre": "senior-relaxing-by-scenic-lakeside-view-39426973",
     "mp4": "https://videos.pexels.com/video-files/39426973/16789555_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "senior seated toe taps",
-    "page_canva": 5
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 7590464,
-    "page": "https://www.pexels.com/video/a-person-stretching-her-feet-7590464/",
     "auteur": "Miriam Alonso",
+    "page": "https://www.pexels.com/video/a-person-stretching-her-feet-7590464/",
     "titre": "a-person-stretching-her-feet-7590464",
     "mp4": "https://videos.pexels.com/video-files/7590464/7590464-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior foot exercise switching feet",
-    "page_canva": 6
+    "duree": 9
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 29807500,
-    "page": "https://www.pexels.com/video/dynamic-fitness-training-with-resistance-bands-29807500/",
     "auteur": "RECOVERY SPORT CENTER",
+    "page": "https://www.pexels.com/video/dynamic-fitness-training-with-resistance-bands-29807500/",
     "titre": "dynamic-fitness-training-with-resistance-bands-29807500",
     "mp4": "https://videos.pexels.com/video-files/29807500/12805197_1080_1920_60fps.mp4",
-    "duree": 51,
-    "requete": "senior gentle foot mobility seated",
-    "page_canva": 7
+    "duree": 51
+   },
+   {
+    "page_canva": 1,
+    "source": "pexels",
+    "id": 7531202,
+    "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-people-sitting-on-yoga-mats-having-conversation-7531202/",
+    "titre": "elderly-people-sitting-on-yoga-mats-having-conversation-7531202",
+    "mp4": "https://videos.pexels.com/video-files/7531202/7531202-hd_1080_1920_25fps.mp4",
+    "duree": 26
    },
    {
     "source": "pexels",
-    "id": 7927855,
-    "page": "https://www.pexels.com/video/people-exercising-together-7927855/",
-    "auteur": "Ron Lach",
-    "titre": "people-exercising-together-7927855",
-    "mp4": "https://videos.pexels.com/video-files/7927855/7927855-hd_1080_2048_25fps.mp4",
-    "duree": 17,
-    "requete": "senior chair exercise class",
-    "page_canva": 8
-   },
-   {
-    "source": "pexels",
-    "id": 8939294,
-    "page": "https://www.pexels.com/video/woman-holding-yoga-mat-while-walking-8939294/",
+    "id": 5798910,
     "auteur": "Vlada Karpovich",
-    "titre": "woman-holding-yoga-mat-while-walking-8939294",
-    "mp4": "https://videos.pexels.com/video-files/8939294/8939294-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior woman walking garden",
-    "page_canva": 9
+    "page": "https://www.pexels.com/video/elderly-couple-hugging-5798910/",
+    "titre": "elderly-couple-hugging-5798910",
+    "mp4": "https://videos.pexels.com/video-files/5798910/5798910-hd_1080_1920_25fps.mp4",
+    "duree": 7
    }
   ]
  },
