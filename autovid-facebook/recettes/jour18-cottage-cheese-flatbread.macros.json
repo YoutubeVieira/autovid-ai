@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 347.2,
+    "proteines": 46.8,
+    "glucides": 12.3,
+    "lipides": 12.1
+  },
+  "ecran": {
+    "proteines": 46,
+    "calories": 350
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "1% low-fat cottage cheese",
+      "g": 113,
+      "fdcId": 173417,
+      "description": "Cheese, cottage, lowfat, 1% milkfat"
+    },
+    {
+      "nom": "large eggs",
+      "g": 100,
+      "fdcId": 171287,
+      "description": "Egg, whole, raw, fresh"
+    },
+    {
+      "nom": "low-sodium deli turkey breast",
+      "g": 85,
+      "fdcId": 174572,
+      "description": "Turkey breast, low salt, prepackaged or deli, luncheon meat"
+    },
+    {
+      "nom": "baby spinach",
+      "g": 30,
+      "fdcId": 168462,
+      "description": "Spinach, raw"
+    },
+    {
+      "nom": "grape tomatoes",
+      "g": 75,
+      "fdcId": 321360,
+      "description": "Tomatoes, grape, raw"
+    },
+    {
+      "nom": "yellow mustard",
+      "g": 5,
+      "fdcId": 172234,
+      "description": "Mustard, prepared, yellow"
+    }
+  ]
+}

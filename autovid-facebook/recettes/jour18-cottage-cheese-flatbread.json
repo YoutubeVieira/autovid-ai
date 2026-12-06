@@ -1,0 +1,61 @@
+{
+  "slug": "jour18-cottage-cheese-flatbread",
+  "titre": "Cottage Cheese Flatbread Turkey Wrap",
+  "portions": 1,
+  "annonce": {
+    "proteines": 46,
+    "calories": 350
+  },
+  "ingredients": [
+    {
+      "nom": "1% low-fat cottage cheese",
+      "us": "1/2 cup",
+      "g": 113,
+      "usda": "cheese cottage lowfat 1% milkfat",
+      "fdc": 173417
+    },
+    {
+      "nom": "large eggs",
+      "us": "2 eggs",
+      "g": 100,
+      "usda": "egg whole raw",
+      "fdc": 171287
+    },
+    {
+      "nom": "low-sodium deli turkey breast",
+      "us": "3 oz",
+      "g": 85,
+      "usda": "turkey breast low salt deli",
+      "fdc": 174572
+    },
+    {
+      "nom": "baby spinach",
+      "us": "1 cup",
+      "g": 30,
+      "usda": "spinach raw",
+      "fdc": 168462
+    },
+    {
+      "nom": "grape tomatoes",
+      "us": "1/2 cup",
+      "g": 75,
+      "usda": "tomatoes grape raw",
+      "fdc": 321360
+    },
+    {
+      "nom": "yellow mustard",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "mustard prepared yellow",
+      "fdc": 172234
+    }
+  ],
+  "epices": "1/2 tsp Italian seasoning, black pepper",
+  "etapes": [
+    "Blend cottage cheese and eggs until smooth; spread thin on a parchment-lined sheet pan.",
+    "Bake at 400°F for 18–20 min until golden and set. Cool 5 min.",
+    "Fill with turkey, spinach, sliced tomatoes and mustard, then roll up. Keeps 3 days in the fridge."
+  ],
+  "conservation": "3 days in the fridge (wrapped in parchment)",
+  "allergenes": "milk, egg"
+}

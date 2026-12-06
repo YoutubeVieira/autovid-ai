@@ -1,0 +1,47 @@
+{
+  "slug": "jour19-smoked-salmon-bites",
+  "titre": "Smoked Salmon Cucumber Bites",
+  "portions": 1,
+  "annonce": {
+    "proteines": 47,
+    "calories": 325
+  },
+  "ingredients": [
+    {
+      "nom": "smoked salmon (lox)",
+      "us": "6.5 oz",
+      "g": 185,
+      "usda": "salmon smoked lox",
+      "fdc": 171985
+    },
+    {
+      "nom": "nonfat Greek yogurt",
+      "us": "1/2 cup",
+      "g": 120,
+      "usda": "yogurt greek plain nonfat",
+      "fdc": 330137
+    },
+    {
+      "nom": "English cucumber",
+      "us": "1 1/2 cups sliced",
+      "g": 200,
+      "usda": "cucumber with peel raw",
+      "fdc": 168409
+    },
+    {
+      "nom": "lemon juice",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "lemon juice raw",
+      "fdc": 167747
+    }
+  ],
+  "epices": "1 tsp dried dill, 1 tsp everything bagel seasoning, black pepper",
+  "etapes": [
+    "Slice the cucumber into thick rounds and pat dry.",
+    "Stir Greek yogurt with dill and lemon juice.",
+    "Top each round with a dot of yogurt and a fold of smoked salmon; finish with everything seasoning. Assemble within 2 hours of serving."
+  ],
+  "conservation": "2 days in the fridge (store salmon, yogurt and cucumber separately)",
+  "allergenes": "fish, milk (check seasoning for sesame)"
+}

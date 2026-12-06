@@ -1,0 +1,54 @@
+{
+  "slug": "jour16-protein-pancakes",
+  "titre": "3-Ingredient Protein Pancakes",
+  "portions": 1,
+  "annonce": {
+    "proteines": 46,
+    "calories": 430
+  },
+  "ingredients": [
+    {
+      "nom": "1% low-fat cottage cheese",
+      "us": "1 cup",
+      "g": 225,
+      "usda": "cheese cottage lowfat 1% milkfat",
+      "fdc": 173417
+    },
+    {
+      "nom": "liquid egg whites",
+      "us": "1/2 cup",
+      "g": 120,
+      "usda": "egg white raw",
+      "fdc": 172183
+    },
+    {
+      "nom": "old-fashioned oats, dry",
+      "us": "1/2 cup",
+      "g": 40,
+      "usda": "oats regular dry",
+      "fdc": 173904
+    },
+    {
+      "nom": "blueberries",
+      "us": "1/2 cup",
+      "g": 75,
+      "usda": "blueberries raw",
+      "fdc": 171711
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp cinnamon, 1/2 tsp vanilla extract (optional)",
+  "etapes": [
+    "Blend cottage cheese, egg whites and oats until smooth; rest 2 min.",
+    "Cook 1/4-cup pancakes in a sprayed nonstick pan over medium heat, 2 min per side.",
+    "Top with blueberries. Cool, stack with parchment and refrigerate; reheat 30–40 s."
+  ],
+  "conservation": "4 days in the fridge or 2 months in the freezer (microwave 30–40 s)",
+  "allergenes": "milk, egg (oats: choose certified gluten-free if needed)"
+}

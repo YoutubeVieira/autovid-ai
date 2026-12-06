@@ -1,0 +1,61 @@
+{
+  "slug": "jour17-buffalo-chicken-dip",
+  "titre": "High-Protein Buffalo Chicken Dip",
+  "portions": 1,
+  "annonce": {
+    "proteines": 52,
+    "calories": 350
+  },
+  "ingredients": [
+    {
+      "nom": "chicken breast, raw",
+      "us": "5.5 oz",
+      "g": 155,
+      "usda": "chicken breast boneless skinless raw",
+      "fdc": 2646170
+    },
+    {
+      "nom": "nonfat Greek yogurt",
+      "us": "1/2 cup",
+      "g": 120,
+      "usda": "yogurt greek plain nonfat",
+      "fdc": 330137
+    },
+    {
+      "nom": "reduced-fat Mexican cheese",
+      "us": "2 tbsp",
+      "g": 15,
+      "usda": "cheese mexican blend reduced fat",
+      "fdc": 172216
+    },
+    {
+      "nom": "hot sauce (Frank's style)",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "sauce ready-to-serve pepper or hot",
+      "fdc": 174527
+    },
+    {
+      "nom": "celery sticks",
+      "us": "1 cup",
+      "g": 100,
+      "usda": "celery raw",
+      "fdc": 169988
+    },
+    {
+      "nom": "carrot sticks",
+      "us": "1 cup",
+      "g": 100,
+      "usda": "carrots raw",
+      "fdc": 170393
+    }
+  ],
+  "epices": "1/2 tsp garlic powder, 1/2 tsp onion powder, 1/2 tsp dried dill",
+  "etapes": [
+    "Poach the chicken in simmering water, 12–14 min, until 165°F inside. Shred with two forks.",
+    "Stir in Greek yogurt, hot sauce, cheese and spices. Serve warm or cold.",
+    "Pack with celery and carrot sticks for dipping. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "milk"
+}

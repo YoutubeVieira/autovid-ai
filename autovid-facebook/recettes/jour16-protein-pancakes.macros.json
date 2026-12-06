@@ -1,0 +1,45 @@
+{
+  "par_portion": {
+    "calories": 427.6,
+    "proteines": 46.8,
+    "glucides": 44.9,
+    "lipides": 6.4
+  },
+  "ecran": {
+    "proteines": 46,
+    "calories": 430
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "1% low-fat cottage cheese",
+      "g": 225,
+      "fdcId": 173417,
+      "description": "Cheese, cottage, lowfat, 1% milkfat"
+    },
+    {
+      "nom": "liquid egg whites",
+      "g": 120,
+      "fdcId": 172183,
+      "description": "Egg, white, raw, fresh"
+    },
+    {
+      "nom": "old-fashioned oats, dry",
+      "g": 40,
+      "fdcId": 173904,
+      "description": "Cereals, oats, regular and quick, not fortified, dry"
+    },
+    {
+      "nom": "blueberries",
+      "g": 75,
+      "fdcId": 171711,
+      "description": "Blueberries, raw"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

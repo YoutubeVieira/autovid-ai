@@ -1,0 +1,76 @@
+{
+  "slug": "jour22-greek-yogurt-power-bowl",
+  "recette": "recettes/jour22-greek-yogurt-power-bowl.json",
+  "titre": "5-Minute Greek Yogurt Power Bowl",
+  "jour": "Dimanche — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "5-minute breakfast, 43g protein",
+      "recherche": "greek yogurt bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "yogurt raspberries bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. 1 1/2 cups Greek yogurt",
+      "recherche": "spooning greek yogurt"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Cinnamon + vanilla",
+      "recherche": "cinnamon powder spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Raspberries",
+      "recherche": "fresh raspberries"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2 tbsp hemp seeds",
+      "recherche": "hemp seeds"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. 1 tsp honey",
+      "recherche": "honey drizzle"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "yogurt jars fridge"
+    }
+  ],
+  "voix_texte": "Five minutes, 43 grams of protein, about 390 calories. Start with a cup and a half of plain nonfat Greek yogurt, stir in cinnamon and vanilla, then add raspberries and two tablespoons of hemp seeds. Hemp seeds add protein and crunch without granola's sugar. Finish with one teaspoon of honey. Prep four jars on Sunday and pack the seeds separately. Recipe in the comments!",
+  "legende": "5-Minute Greek Yogurt Power Bowl 🫐 43g protein • 390 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

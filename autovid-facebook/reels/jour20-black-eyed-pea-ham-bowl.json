@@ -1,0 +1,76 @@
+{
+  "slug": "jour20-black-eyed-pea-ham-bowl",
+  "recette": "recettes/jour20-black-eyed-pea-ham-bowl.json",
+  "titre": "New Year's Ham & Black-Eyed Pea Bowl",
+  "jour": "Vendredi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "New Year's Day bowl, 43g protein",
+      "recherche": "black eyed peas"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "black eyed peas collard greens ham"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Brown diced ham + onion",
+      "recherche": "diced ham pan"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "4 minutes",
+      "recherche": "diced onion pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Collards + broth, covered",
+      "recherche": "collard greens"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "6–7 min until tender",
+      "recherche": "pot with lid stove"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Black-eyed peas + vinegar",
+      "recherche": "apple cider vinegar"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "glass meal prep containers"
+    }
+  ],
+  "voix_texte": "Black-eyed peas and greens on New Year's Day is a Southern tradition, and this bowl has 43 grams of protein for about 415 calories. Brown diced extra lean ham with onion, then add collards and a splash of broth and cover them for six minutes. Stir in the black-eyed peas and a teaspoon of vinegar, which brightens the greens. Recipe in the comments!",
+  "legende": "New Year's Ham & Black-Eyed Pea Bowl 🍀 43g protein • 415 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

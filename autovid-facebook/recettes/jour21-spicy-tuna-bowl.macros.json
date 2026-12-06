@@ -1,0 +1,57 @@
+{
+  "par_portion": {
+    "calories": 412.1,
+    "proteines": 47.5,
+    "glucides": 35.3,
+    "lipides": 8.2
+  },
+  "ecran": {
+    "proteines": 47,
+    "calories": 415
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "light tuna in water, drained",
+      "g": 200,
+      "fdcId": 334194,
+      "description": "Fish, tuna, light, canned in water, drained solids"
+    },
+    {
+      "nom": "shelled edamame, cooked",
+      "g": 50,
+      "fdcId": 168411,
+      "description": "Edamame, frozen, prepared"
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "g": 90,
+      "fdcId": 168878,
+      "description": "Rice, white, long-grain, regular, enriched, cooked"
+    },
+    {
+      "nom": "cucumber, diced",
+      "g": 70,
+      "fdcId": 168409,
+      "description": "Cucumber, with peel, raw"
+    },
+    {
+      "nom": "light mayonnaise",
+      "g": 15,
+      "fdcId": 173594,
+      "description": "Salad dressing, mayonnaise, light"
+    },
+    {
+      "nom": "sriracha",
+      "g": 6,
+      "fdcId": 171186,
+      "description": "Sauce, hot chile, sriracha"
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "g": 5,
+      "fdcId": 172473,
+      "description": "Soy sauce made from soy and wheat (shoyu), low sodium"
+    }
+  ]
+}

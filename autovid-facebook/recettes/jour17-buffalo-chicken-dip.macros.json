@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 347.7,
+    "proteines": 52.8,
+    "glucides": 18.0,
+    "lipides": 6.9
+  },
+  "ecran": {
+    "proteines": 52,
+    "calories": 350
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "chicken breast, raw",
+      "g": 155,
+      "fdcId": 2646170,
+      "description": "Chicken, breast, boneless, skinless, raw"
+    },
+    {
+      "nom": "nonfat Greek yogurt",
+      "g": 120,
+      "fdcId": 330137,
+      "description": "Yogurt, Greek, plain, nonfat"
+    },
+    {
+      "nom": "reduced-fat Mexican cheese",
+      "g": 15,
+      "fdcId": 172216,
+      "description": "Cheese, Mexican, blend, reduced fat"
+    },
+    {
+      "nom": "hot sauce (Frank's style)",
+      "g": 30,
+      "fdcId": 174527,
+      "description": "Sauce, ready-to-serve, pepper or hot"
+    },
+    {
+      "nom": "celery sticks",
+      "g": 100,
+      "fdcId": 169988,
+      "description": "Celery, raw"
+    },
+    {
+      "nom": "carrot sticks",
+      "g": 100,
+      "fdcId": 170393,
+      "description": "Carrots, raw"
+    }
+  ]
+}

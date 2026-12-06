@@ -1,0 +1,76 @@
+{
+  "slug": "jour19-smoked-salmon-bites",
+  "recette": "recettes/jour19-smoked-salmon-bites.json",
+  "titre": "Smoked Salmon Cucumber Bites",
+  "jour": "Jeudi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "New Year's Eve snack, 47g protein",
+      "recherche": "new years eve party table"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "smoked salmon cucumber appetizer"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Thick cucumber rounds",
+      "recherche": "slicing cucumber knife"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Pat them dry",
+      "recherche": "cucumber slices"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Greek yogurt + dill + lemon",
+      "recherche": "fresh dill"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "3. Fold the smoked salmon",
+      "recherche": "smoked salmon slices"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Everything seasoning",
+      "recherche": "everything bagel seasoning"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "appetizer platter party"
+    }
+  ],
+  "voix_texte": "Bringing a snack to a New Year's Eve party? These smoked salmon cucumber bites have 47 grams of protein for about 325 calories per plate. Cut thick cucumber rounds and pat them dry so the topping doesn't slide. Add Greek yogurt with dill and lemon instead of cream cheese, fold the smoked salmon on top and finish with everything seasoning. Recipe in the comments!",
+  "legende": "Smoked Salmon Cucumber Bites 🥂 47g protein • 325 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

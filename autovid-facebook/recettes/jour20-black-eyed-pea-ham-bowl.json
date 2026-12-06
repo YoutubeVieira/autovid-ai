@@ -1,0 +1,61 @@
+{
+  "slug": "jour20-black-eyed-pea-ham-bowl",
+  "titre": "New Year's Ham & Black-Eyed Pea Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 43,
+    "calories": 415
+  },
+  "ingredients": [
+    {
+      "nom": "extra-lean ham, diced",
+      "us": "6.5 oz",
+      "g": 185,
+      "usda": "ham smoked extra lean low sodium",
+      "fdc": 173881
+    },
+    {
+      "nom": "black-eyed peas, cooked",
+      "us": "1/2 cup",
+      "g": 85,
+      "usda": "cowpeas blackeyes mature cooked",
+      "fdc": 175252
+    },
+    {
+      "nom": "collard greens, chopped",
+      "us": "2 cups",
+      "g": 72,
+      "usda": "collards raw",
+      "fdc": 170406
+    },
+    {
+      "nom": "yellow onion, diced",
+      "us": "1/4 cup",
+      "g": 40,
+      "usda": "onions yellow raw",
+      "fdc": 790646
+    },
+    {
+      "nom": "chicken broth",
+      "us": "1/4 cup",
+      "g": 60,
+      "usda": "chicken broth",
+      "fdc": 174536
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1/2 tsp smoked paprika, 1 tsp apple cider vinegar, red pepper flakes (optional)",
+  "etapes": [
+    "Brown the diced ham and onion in a sprayed pot, 4 min.",
+    "Add collards and broth, cover and cook 6–7 min until tender.",
+    "Stir in the black-eyed peas and vinegar, heat 2 min. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge",
+  "allergenes": "none of the major allergens (check your ham and broth labels)"
+}

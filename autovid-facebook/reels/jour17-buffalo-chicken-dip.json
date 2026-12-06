@@ -1,0 +1,76 @@
+{
+  "slug": "jour17-buffalo-chicken-dip",
+  "recette": "recettes/jour17-buffalo-chicken-dip.json",
+  "titre": "High-Protein Buffalo Chicken Dip",
+  "jour": "Mardi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "A dip with 52g protein",
+      "recherche": "buffalo chicken dip"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "celery carrot sticks dip"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Poach the chicken",
+      "recherche": "poaching chicken breast pot"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "165°F inside",
+      "recherche": "meat thermometer chicken"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Shred with two forks",
+      "recherche": "shredding chicken forks"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. Greek yogurt + hot sauce",
+      "recherche": "greek yogurt bowl spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Celery + carrot sticks",
+      "recherche": "celery sticks"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "packing lunch box"
+    }
+  ],
+  "voix_texte": "This buffalo chicken dip has 52 grams of protein for about 350 calories, because the base is Greek yogurt instead of cream cheese and ranch. Poach the chicken until it hits 165, shred it with two forks, then stir in Greek yogurt, hot sauce and a little cheese. Pack it with celery and carrot sticks. It works warm or cold. Recipe in the comments!",
+  "legende": "High-Protein Buffalo Chicken Dip 🌶️ 52g protein • 350 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

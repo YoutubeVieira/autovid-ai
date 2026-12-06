@@ -1,0 +1,47 @@
+{
+  "slug": "jour22-greek-yogurt-power-bowl",
+  "titre": "5-Minute Greek Yogurt Power Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 43,
+    "calories": 390
+  },
+  "ingredients": [
+    {
+      "nom": "nonfat Greek yogurt",
+      "us": "1 1/2 cups",
+      "g": 350,
+      "usda": "yogurt greek plain nonfat",
+      "fdc": 330137
+    },
+    {
+      "nom": "hulled hemp seeds",
+      "us": "2 tbsp",
+      "g": 20,
+      "usda": "hemp seeds hulled",
+      "fdc": 170148
+    },
+    {
+      "nom": "raspberries",
+      "us": "2/3 cup",
+      "g": 80,
+      "usda": "raspberries raw",
+      "fdc": 167755
+    },
+    {
+      "nom": "honey",
+      "us": "1 tsp",
+      "g": 7,
+      "usda": "honey",
+      "fdc": 169640
+    }
+  ],
+  "epices": "1/2 tsp cinnamon, 1/4 tsp vanilla extract (optional)",
+  "etapes": [
+    "Spoon the Greek yogurt into a jar or bowl; stir in vanilla and cinnamon.",
+    "Top with raspberries and hemp seeds.",
+    "Drizzle with honey. Prep 4 jars at once (toppings in a small bag); keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge (hemp seeds packed separately)",
+  "allergenes": "milk"
+}

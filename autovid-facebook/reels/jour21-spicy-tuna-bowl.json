@@ -1,0 +1,76 @@
+{
+  "slug": "jour21-spicy-tuna-bowl",
+  "recette": "recettes/jour21-spicy-tuna-bowl.json",
+  "titre": "Spicy Tuna Sushi Bowl",
+  "jour": "Samedi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Sushi bowl from 2 cans of tuna",
+      "recherche": "canned tuna"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "tuna rice bowl edamame"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Drain the tuna",
+      "recherche": "draining canned tuna"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Light mayo + sriracha",
+      "recherche": "sriracha sauce bottle"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Edamame, 2 min",
+      "recherche": "shelled edamame"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Dice the cucumber",
+      "recherche": "dicing cucumber"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Over rice + soy sauce",
+      "recherche": "pouring soy sauce"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "packing lunch container"
+    }
+  ],
+  "voix_texte": "Spicy tuna roll flavor, made from two cans of tuna: 47 grams of protein for about 415 calories. Drain the tuna well and mix it with one tablespoon of light mayo and sriracha. Microwave the edamame for two minutes, dice the cucumber and pack everything over half a cup of rice with a little soy sauce. No cooking, no fish counter. Recipe in the comments!",
+  "legende": "Spicy Tuna Sushi Bowl 🍣 47g protein • 415 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

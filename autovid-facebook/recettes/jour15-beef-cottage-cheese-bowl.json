@@ -1,0 +1,61 @@
+{
+  "slug": "jour15-beef-cottage-cheese-bowl",
+  "titre": "Beef, Cottage Cheese & Sweet Potato Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 50,
+    "calories": 410
+  },
+  "ingredients": [
+    {
+      "nom": "95% lean ground beef, raw",
+      "us": "5.5 oz",
+      "g": 155,
+      "usda": "beef ground 95% lean raw",
+      "fdc": 171790
+    },
+    {
+      "nom": "1% low-fat cottage cheese",
+      "us": "1/2 cup",
+      "g": 113,
+      "usda": "cheese cottage lowfat 1% milkfat",
+      "fdc": 173417
+    },
+    {
+      "nom": "sweet potato, cooked",
+      "us": "1/2 cup",
+      "g": 100,
+      "usda": "sweet potato cooked baked",
+      "fdc": 168483
+    },
+    {
+      "nom": "salsa",
+      "us": "2 tbsp",
+      "g": 30,
+      "usda": "salsa",
+      "fdc": 174524
+    },
+    {
+      "nom": "baby spinach",
+      "us": "1 cup",
+      "g": 30,
+      "usda": "spinach raw",
+      "fdc": 168462
+    },
+    {
+      "nom": "olive oil spray",
+      "us": "1 sec spray",
+      "g": 1,
+      "usda": "olive oil",
+      "fdc": 171413
+    }
+  ],
+  "epices": "1 tsp chili powder, 1/2 tsp cumin, 1/2 tsp garlic powder, salt",
+  "etapes": [
+    "Brown the beef with the spices in a sprayed skillet, 6–7 min, until no pink remains (160°F).",
+    "Microwave the cubed sweet potato 4–5 min until tender.",
+    "Layer spinach, sweet potato and beef; add cottage cheese and salsa on top or in a side cup. Keeps 4 days in the fridge."
+  ],
+  "conservation": "4 days in the fridge (cottage cheese and salsa in a small cup)",
+  "allergenes": "milk"
+}

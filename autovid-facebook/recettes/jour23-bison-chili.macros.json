@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 388.5,
+    "proteines": 44.0,
+    "glucides": 24.2,
+    "lipides": 13.7
+  },
+  "ecran": {
+    "proteines": 43,
+    "calories": 390
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "grass-fed ground bison, raw",
+      "g": 170,
+      "fdcId": 175293,
+      "description": "Bison, ground, grass-fed, raw"
+    },
+    {
+      "nom": "red kidney beans, canned, drained",
+      "g": 60,
+      "fdcId": 174285,
+      "description": "Beans, kidney, red, mature seeds, canned, drained solids"
+    },
+    {
+      "nom": "canned diced tomatoes",
+      "g": 120,
+      "fdcId": 333281,
+      "description": "Tomatoes, canned, red, ripe, diced"
+    },
+    {
+      "nom": "yellow onion, diced",
+      "g": 40,
+      "fdcId": 790646,
+      "description": "Onions, yellow, raw"
+    },
+    {
+      "nom": "red bell pepper",
+      "g": 40,
+      "fdcId": 2258590,
+      "description": "Peppers, bell, red, raw"
+    },
+    {
+      "nom": "nonfat Greek yogurt (topping)",
+      "g": 30,
+      "fdcId": 330137,
+      "description": "Yogurt, Greek, plain, nonfat"
+    }
+  ]
+}

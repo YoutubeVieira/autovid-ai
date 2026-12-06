@@ -10,6 +10,17 @@
    "proteines": 0.35
   }
  },
+ "167755": {
+  "dataType": "SR Legacy",
+  "description": "Raspberries, raw",
+  "fdcId": 167755,
+  "pour_100g": {
+   "calories": 52.0,
+   "glucides": 11.94,
+   "lipides": 0.65,
+   "proteines": 1.2
+  }
+ },
  "168156": {
   "dataType": "SR Legacy",
   "description": "Lime juice, raw",
@@ -30,6 +41,17 @@
    "glucides": 3.63,
    "lipides": 0.11,
    "proteines": 0.65
+  }
+ },
+ "168411": {
+  "dataType": "SR Legacy",
+  "description": "Edamame, frozen, prepared",
+  "fdcId": 168411,
+  "pour_100g": {
+   "calories": 121.0,
+   "glucides": 8.91,
+   "lipides": 5.2,
+   "proteines": 11.91
   }
  },
  "168462": {
@@ -131,6 +153,61 @@
    "proteines": 1.92
   }
  },
+ "169988": {
+  "dataType": "SR Legacy",
+  "description": "Celery, raw",
+  "fdcId": 169988,
+  "pour_100g": {
+   "calories": 14.0,
+   "glucides": 2.97,
+   "lipides": 0.17,
+   "proteines": 0.69
+  }
+ },
+ "170148": {
+  "dataType": "SR Legacy",
+  "description": "Seeds, hemp seed, hulled",
+  "fdcId": 170148,
+  "pour_100g": {
+   "calories": 553.0,
+   "glucides": 8.67,
+   "lipides": 48.75,
+   "proteines": 31.56
+  }
+ },
+ "170393": {
+  "dataType": "SR Legacy",
+  "description": "Carrots, raw",
+  "fdcId": 170393,
+  "pour_100g": {
+   "calories": 41.0,
+   "glucides": 9.58,
+   "lipides": 0.24,
+   "proteines": 0.93
+  }
+ },
+ "170406": {
+  "dataType": "SR Legacy",
+  "description": "Collards, raw",
+  "fdcId": 170406,
+  "pour_100g": {
+   "calories": 32.0,
+   "glucides": 5.42,
+   "lipides": 0.61,
+   "proteines": 3.02
+  }
+ },
+ "171186": {
+  "dataType": "SR Legacy",
+  "description": "Sauce, hot chile, sriracha",
+  "fdcId": 171186,
+  "pour_100g": {
+   "calories": 93.0,
+   "glucides": 19.16,
+   "lipides": 0.93,
+   "proteines": 1.93
+  }
+ },
  "171247": {
   "dataType": "SR Legacy",
   "description": "Cheese, parmesan, grated",
@@ -140,6 +217,17 @@
    "glucides": 13.91,
    "lipides": 27.84,
    "proteines": 28.42
+  }
+ },
+ "171287": {
+  "dataType": "SR Legacy",
+  "description": "Egg, whole, raw, fresh",
+  "fdcId": 171287,
+  "pour_100g": {
+   "calories": 143.0,
+   "glucides": 0.72,
+   "lipides": 9.51,
+   "proteines": 12.56
   }
  },
  "171413": {
@@ -153,6 +241,28 @@
    "proteines": 0.0
   }
  },
+ "171711": {
+  "dataType": "SR Legacy",
+  "description": "Blueberries, raw",
+  "fdcId": 171711,
+  "pour_100g": {
+   "calories": 57.0,
+   "glucides": 14.49,
+   "lipides": 0.33,
+   "proteines": 0.74
+  }
+ },
+ "171790": {
+  "dataType": "SR Legacy",
+  "description": "Beef, ground, 95% lean meat / 5% fat, raw",
+  "fdcId": 171790,
+  "pour_100g": {
+   "calories": 137.0,
+   "glucides": 0.0,
+   "lipides": 5.0,
+   "proteines": 21.41
+  }
+ },
  "171955": {
   "dataType": "SR Legacy",
   "description": "Fish, cod, Atlantic, raw",
@@ -162,6 +272,17 @@
    "glucides": 0.0,
    "lipides": 0.67,
    "proteines": 17.81
+  }
+ },
+ "171985": {
+  "dataType": "SR Legacy",
+  "description": "Fish, salmon, chinook, smoked, (lox), regular",
+  "fdcId": 171985,
+  "pour_100g": {
+   "calories": 117.0,
+   "glucides": 0.0,
+   "lipides": 4.32,
+   "proteines": 18.28
   }
  },
  "172183": {
@@ -219,6 +340,17 @@
    "proteines": 18.73
   }
  },
+ "173417": {
+  "dataType": "SR Legacy",
+  "description": "Cheese, cottage, lowfat, 1% milkfat",
+  "fdcId": 173417,
+  "pour_100g": {
+   "calories": 72.0,
+   "glucides": 2.72,
+   "lipides": 1.02,
+   "proteines": 12.39
+  }
+ },
  "173420": {
   "dataType": "SR Legacy",
   "description": "Cheese, feta",
@@ -228,6 +360,50 @@
    "glucides": 3.88,
    "lipides": 21.49,
    "proteines": 14.21
+  }
+ },
+ "173594": {
+  "dataType": "SR Legacy",
+  "description": "Salad dressing, mayonnaise, light",
+  "fdcId": 173594,
+  "pour_100g": {
+   "calories": 238.0,
+   "glucides": 9.23,
+   "lipides": 22.22,
+   "proteines": 0.37
+  }
+ },
+ "173881": {
+  "dataType": "SR Legacy",
+  "description": "Ham, smoked, extra lean, low sodium",
+  "fdcId": 173881,
+  "pour_100g": {
+   "calories": 141.0,
+   "glucides": 10.7,
+   "lipides": 2.71,
+   "proteines": 18.52
+  }
+ },
+ "173904": {
+  "dataType": "SR Legacy",
+  "description": "Cereals, oats, regular and quick, not fortified, dry",
+  "fdcId": 173904,
+  "pour_100g": {
+   "calories": 379.0,
+   "glucides": 67.7,
+   "lipides": 6.52,
+   "proteines": 13.15
+  }
+ },
+ "174285": {
+  "dataType": "SR Legacy",
+  "description": "Beans, kidney, red, mature seeds, canned, drained solids",
+  "fdcId": 174285,
+  "pour_100g": {
+   "calories": 124.0,
+   "glucides": 21.49,
+   "lipides": 1.05,
+   "proteines": 7.98
   }
  },
  "174524": {
@@ -241,6 +417,17 @@
    "proteines": 1.52
   }
  },
+ "174527": {
+  "dataType": "SR Legacy",
+  "description": "Sauce, ready-to-serve, pepper or hot",
+  "fdcId": 174527,
+  "pour_100g": {
+   "calories": 11.0,
+   "glucides": 1.75,
+   "lipides": 0.37,
+   "proteines": 0.51
+  }
+ },
  "174536": {
   "dataType": "SR Legacy",
   "description": "Soup, chicken broth, ready-to-serve",
@@ -250,6 +437,17 @@
    "glucides": 0.44,
    "lipides": 0.21,
    "proteines": 0.64
+  }
+ },
+ "174572": {
+  "dataType": "SR Legacy",
+  "description": "Turkey breast, low salt, prepackaged or deli, luncheon meat",
+  "fdcId": 174572,
+  "pour_100g": {
+   "calories": 109.0,
+   "glucides": 3.51,
+   "lipides": 0.83,
+   "proteines": 21.81
   }
  },
  "174617": {
@@ -272,6 +470,28 @@
    "glucides": 0.0,
    "lipides": 0.51,
    "proteines": 20.1
+  }
+ },
+ "175252": {
+  "dataType": "SR Legacy",
+  "description": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, with salt",
+  "fdcId": 175252,
+  "pour_100g": {
+   "calories": 116.0,
+   "glucides": 20.76,
+   "lipides": 0.53,
+   "proteines": 7.73
+  }
+ },
+ "175293": {
+  "dataType": "SR Legacy",
+  "description": "Bison, ground, grass-fed, raw",
+  "fdcId": 175293,
+  "pour_100g": {
+   "calories": 146.0,
+   "glucides": 0.05,
+   "lipides": 7.21,
+   "proteines": 20.23
   }
  },
  "2258590": {
@@ -362,6 +582,28 @@
    "proteines": 10.3
   }
  },
+ "333281": {
+  "dataType": "Foundation",
+  "description": "Tomatoes, canned, red, ripe, diced",
+  "fdcId": 333281,
+  "pour_100g": {
+   "calories": 18.0,
+   "glucides": 3.32,
+   "lipides": 0.5,
+   "proteines": 0.84
+  }
+ },
+ "334194": {
+  "dataType": "Foundation",
+  "description": "Fish, tuna, light, canned in water, drained solids",
+  "fdcId": 334194,
+  "pour_100g": {
+   "calories": 90.0,
+   "glucides": 0.08,
+   "lipides": 0.94,
+   "proteines": 19.0
+  }
+ },
  "747447": {
   "dataType": "Foundation",
   "description": "Broccoli, raw",
@@ -382,6 +624,17 @@
    "glucides": 9.93,
    "lipides": 0.1,
    "proteines": 0.94
+  }
+ },
+ "790646": {
+  "dataType": "Foundation",
+  "description": "Onions, yellow, raw",
+  "fdcId": 790646,
+  "pour_100g": {
+   "calories": 38.0,
+   "glucides": 8.61,
+   "lipides": 0.05,
+   "proteines": 0.83
   }
  }
 }

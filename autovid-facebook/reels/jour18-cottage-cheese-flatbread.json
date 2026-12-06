@@ -1,0 +1,76 @@
+{
+  "slug": "jour18-cottage-cheese-flatbread",
+  "recette": "recettes/jour18-cottage-cheese-flatbread.json",
+  "titre": "Cottage Cheese Flatbread Turkey Wrap",
+  "jour": "Mercredi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "A wrap made of cottage cheese",
+      "recherche": "cottage cheese close up"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "turkey spinach wrap"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Cottage cheese + 2 eggs",
+      "recherche": "cracking eggs into blender"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Blend smooth",
+      "recherche": "blender batter"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Spread thin, 400°F",
+      "recherche": "parchment paper baking sheet"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "18–20 min, golden",
+      "recherche": "golden flatbread oven"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Turkey + spinach + tomato",
+      "recherche": "sliced turkey breast"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "rolling a wrap"
+    }
+  ],
+  "voix_texte": "This wrap is made from cottage cheese and two eggs, and it has 46 grams of protein for about 350 calories. Blend them smooth, spread the batter thin on parchment and bake at 400 for about twenty minutes, until golden. Let it cool five minutes so it doesn't tear, then fill it with turkey, spinach and tomato and roll it up. Recipe in the comments!",
+  "legende": "Cottage Cheese Flatbread Turkey Wrap 🌯 46g protein • 350 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

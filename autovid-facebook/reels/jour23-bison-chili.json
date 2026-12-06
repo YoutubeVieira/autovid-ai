@@ -1,0 +1,76 @@
+{
+  "slug": "jour23-bison-chili",
+  "recette": "recettes/jour23-bison-chili.json",
+  "titre": "15-Minute Bison Chili",
+  "jour": "Lundi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Chili in 15 minutes",
+      "recherche": "bowl of chili"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "chili with beans bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Brown ground bison",
+      "recherche": "browning ground meat pot"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "+ onion + bell pepper",
+      "recherche": "diced onion bell pepper"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Chili powder + cumin",
+      "recherche": "chili powder spice spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Tomatoes + kidney beans",
+      "recherche": "red kidney beans"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Greek yogurt on top",
+      "recherche": "dollop of yogurt on chili"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "freezer containers food"
+    }
+  ],
+  "voix_texte": "Chili doesn't have to simmer all day. This bison chili is ready in fifteen minutes with 43 grams of protein for about 390 calories. Brown ground bison with onion and pepper, add chili powder and cumin, then the tomatoes and kidney beans and simmer eight minutes. Top it with Greek yogurt instead of sour cream. It freezes for three months. Recipe in the comments!",
+  "legende": "15-Minute Bison Chili 🦬 43g protein • 390 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

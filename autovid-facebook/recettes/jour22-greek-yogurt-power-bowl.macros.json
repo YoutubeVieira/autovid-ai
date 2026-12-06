@@ -1,0 +1,39 @@
+{
+  "par_portion": {
+    "calories": 387.0,
+    "proteines": 43.3,
+    "glucides": 29.8,
+    "lipides": 11.6
+  },
+  "ecran": {
+    "proteines": 43,
+    "calories": 390
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "nonfat Greek yogurt",
+      "g": 350,
+      "fdcId": 330137,
+      "description": "Yogurt, Greek, plain, nonfat"
+    },
+    {
+      "nom": "hulled hemp seeds",
+      "g": 20,
+      "fdcId": 170148,
+      "description": "Seeds, hemp seed, hulled"
+    },
+    {
+      "nom": "raspberries",
+      "g": 80,
+      "fdcId": 167755,
+      "description": "Raspberries, raw"
+    },
+    {
+      "nom": "honey",
+      "g": 7,
+      "fdcId": 169640,
+      "description": "Honey"
+    }
+  ]
+}

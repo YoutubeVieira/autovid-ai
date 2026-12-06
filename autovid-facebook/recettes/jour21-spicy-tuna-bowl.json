@@ -1,0 +1,68 @@
+{
+  "slug": "jour21-spicy-tuna-bowl",
+  "titre": "Spicy Tuna Sushi Bowl",
+  "portions": 1,
+  "annonce": {
+    "proteines": 47,
+    "calories": 415
+  },
+  "ingredients": [
+    {
+      "nom": "light tuna in water, drained",
+      "us": "2 cans (5 oz each), drained",
+      "g": 200,
+      "usda": "tuna light canned water drained",
+      "fdc": 334194
+    },
+    {
+      "nom": "shelled edamame, cooked",
+      "us": "1/3 cup",
+      "g": 50,
+      "usda": "edamame frozen prepared",
+      "fdc": 168411
+    },
+    {
+      "nom": "cooked jasmine rice",
+      "us": "1/2 cup",
+      "g": 90,
+      "usda": "rice white long-grain cooked",
+      "fdc": 168878
+    },
+    {
+      "nom": "cucumber, diced",
+      "us": "1/2 cup",
+      "g": 70,
+      "usda": "cucumber with peel raw",
+      "fdc": 168409
+    },
+    {
+      "nom": "light mayonnaise",
+      "us": "1 tbsp",
+      "g": 15,
+      "usda": "mayonnaise light",
+      "fdc": 173594
+    },
+    {
+      "nom": "sriracha",
+      "us": "1 tsp",
+      "g": 6,
+      "usda": "sriracha",
+      "fdc": 171186
+    },
+    {
+      "nom": "low-sodium soy sauce",
+      "us": "1 tsp",
+      "g": 5,
+      "usda": "soy sauce low sodium",
+      "fdc": 172473
+    }
+  ],
+  "epices": "1/2 tsp rice vinegar, green onion to finish",
+  "etapes": [
+    "Mix the drained tuna with light mayo and sriracha.",
+    "Microwave the frozen edamame 2 min; dice the cucumber.",
+    "Pack over rice with edamame and cucumber, drizzle with soy sauce. Keeps 3 days in the fridge."
+  ],
+  "conservation": "3 days in the fridge",
+  "allergenes": "fish, soy, egg, wheat"
+}

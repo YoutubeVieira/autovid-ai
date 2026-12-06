@@ -1,0 +1,51 @@
+{
+  "par_portion": {
+    "calories": 410.1,
+    "proteines": 43.7,
+    "glucides": 45.1,
+    "lipides": 7.0
+  },
+  "ecran": {
+    "proteines": 43,
+    "calories": 415
+  },
+  "source": "USDA FoodData Central",
+  "aliments": [
+    {
+      "nom": "extra-lean ham, diced",
+      "g": 185,
+      "fdcId": 173881,
+      "description": "Ham, smoked, extra lean, low sodium"
+    },
+    {
+      "nom": "black-eyed peas, cooked",
+      "g": 85,
+      "fdcId": 175252,
+      "description": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, cooked, boiled, with salt"
+    },
+    {
+      "nom": "collard greens, chopped",
+      "g": 72,
+      "fdcId": 170406,
+      "description": "Collards, raw"
+    },
+    {
+      "nom": "yellow onion, diced",
+      "g": 40,
+      "fdcId": 790646,
+      "description": "Onions, yellow, raw"
+    },
+    {
+      "nom": "chicken broth",
+      "g": 60,
+      "fdcId": 174536,
+      "description": "Soup, chicken broth, ready-to-serve"
+    },
+    {
+      "nom": "olive oil spray",
+      "g": 1,
+      "fdcId": 171413,
+      "description": "Oil, olive, salad or cooking"
+    }
+  ]
+}

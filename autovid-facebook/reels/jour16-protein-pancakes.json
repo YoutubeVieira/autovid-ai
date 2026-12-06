@@ -1,0 +1,76 @@
+{
+  "slug": "jour16-protein-pancakes",
+  "recette": "recettes/jour16-protein-pancakes.json",
+  "titre": "3-Ingredient Protein Pancakes",
+  "jour": "Lundi — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "Pancakes with 46g protein?",
+      "recherche": "stack of pancakes"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "pancakes with blueberries"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Cottage cheese",
+      "recherche": "cottage cheese spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "+ egg whites + oats",
+      "recherche": "rolled oats spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "Blend until smooth",
+      "recherche": "blender pancake batter"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "2. 2 min per side",
+      "recherche": "flipping pancake pan"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Top with blueberries",
+      "recherche": "fresh blueberries"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "pancakes breakfast plate"
+    }
+  ],
+  "voix_texte": "Three ingredients, 46 grams of protein, about 430 calories. Blend cottage cheese, egg whites and oats until smooth, then let the batter rest two minutes so the oats thicken it. Cook small pancakes over medium heat, two minutes per side, and top with blueberries. Make a full batch on Sunday: they freeze for two months. Recipe in the comments!",
+  "legende": "3-Ingredient Protein Pancakes 🥞 46g protein • 430 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "jour15-beef-cottage-cheese-bowl",
+  "recette": "recettes/jour15-beef-cottage-cheese-bowl.json",
+  "titre": "Beef, Cottage Cheese & Sweet Potato Bowl",
+  "jour": "Dimanche — 19:00 (Paris) / 13:00 (New York)",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "accroche",
+      "texte": "The viral cottage cheese bowl",
+      "recherche": "cottage cheese bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "macros",
+      "texte": "{macros}",
+      "recherche": "ground beef sweet potato bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "1. Brown 95% lean beef",
+      "recherche": "browning ground beef skillet"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Chili + cumin",
+      "recherche": "chili powder spice spoon"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "2. Microwave sweet potato",
+      "recherche": "cubed sweet potato"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "etape",
+      "texte": "Spinach on the bottom",
+      "recherche": "baby spinach bowl"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "etape",
+      "texte": "3. Cottage cheese + salsa",
+      "recherche": "spooning cottage cheese"
+    },
+    {
+      "type": "stock",
+      "duree": 2.0,
+      "style": "cta",
+      "texte": "Full recipe in comments ↓",
+      "recherche": "meal prep containers lunch"
+    }
+  ],
+  "voix_texte": "This is the beef, cottage cheese and sweet potato bowl that went viral on TikTok, with 50 grams of protein for about 410 calories. Brown 95 percent lean beef with chili and cumin, microwave the sweet potato, and layer it all over spinach. Pack the cottage cheese and salsa in a small cup so the bowl reheats without curdling. Recipe in the comments!",
+  "legende": "Beef, Cottage Cheese & Sweet Potato Bowl 🥩 50g protein • 410 calories. Save it for your next meal prep! Full recipe & macros in the pinned comment 👇",
+  "hashtags": [
+    "#highprotein",
+    "#mealprep",
+    "#healthyrecipes",
+    "#proteinrecipes",
+    "#caloriedeficit"
+  ],
+  "liens": []
+}
