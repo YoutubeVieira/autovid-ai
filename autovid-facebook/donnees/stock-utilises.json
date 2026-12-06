@@ -1842,5 +1842,809 @@
     "page_canva": 9
    }
   ]
+ },
+ "jour15-beef-cottage-cheese-bowl": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 6753769,
+    "page": "https://www.pexels.com/video/close-up-shot-of-food-in-the-bowl-6753769/",
+    "auteur": "Anton Uniqueton",
+    "titre": "close-up-shot-of-food-in-the-bowl-6753769",
+    "mp4": "https://videos.pexels.com/video-files/6753769/6753769-hd_1080_1920_30fps.mp4",
+    "duree": 13,
+    "requete": "healthy bowl ground beef sweet potato"
+   },
+   {
+    "source": "pexels",
+    "id": 3298480,
+    "page": "https://www.pexels.com/video/sprinkle-of-sesame-seeds-on-top-of-a-beef-bowl-3298480/",
+    "auteur": "cottonbro studio",
+    "titre": "sprinkle-of-sesame-seeds-on-top-of-a-beef-bowl-3298480",
+    "mp4": "https://videos.pexels.com/video-files/3298480/3298480-hd_1080_2048_25fps.mp4",
+    "duree": 12,
+    "requete": "ground beef sweet potato bowl",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 40547040,
+    "page": "https://www.pexels.com/video/stirring-garlic-in-a-skillet-for-cooking-40547040/",
+    "auteur": "Max Griss",
+    "titre": "stirring-garlic-in-a-skillet-for-cooking-40547040",
+    "mp4": "https://videos.pexels.com/video-files/40547040/17323871_1080_1920_25fps.mp4",
+    "duree": 8,
+    "requete": "browning ground beef skillet",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 4902158,
+    "page": "https://www.pexels.com/video/a-spoonful-of-spice-over-a-wooden-board-4902158/",
+    "auteur": "kaboompics",
+    "titre": "a-spoonful-of-spice-over-a-wooden-board-4902158",
+    "mp4": "https://videos.pexels.com/video-files/4902158/4902158-hd_1080_1920_30fps.mp4",
+    "duree": 6,
+    "requete": "chili powder spice spoon",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 13152669,
+    "page": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
+    "auteur": "Ira Po",
+    "titre": "cutting-potato-on-board-13152669",
+    "mp4": "https://videos.pexels.com/video-files/13152669/13152669-hd_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "sweet potato cubes cutting board"
+   },
+   {
+    "source": "pexels",
+    "id": 37320955,
+    "page": "https://www.pexels.com/video/indonesian-chef-cooking-vegan-spinach-pecel-dish-37320955/",
+    "auteur": "Bima Kuntoaji Adhitya",
+    "titre": "indonesian-chef-cooking-vegan-spinach-pecel-dish-37320955",
+    "mp4": "https://videos.pexels.com/video-files/37320955/15807821_1080_1920_60fps.mp4",
+    "duree": 11,
+    "requete": "baby spinach bowl",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 37836402,
+    "page": "https://www.pexels.com/video/slicing-cheese-in-a-cozy-kitchen-setting-37836402/",
+    "auteur": "Ardina Setiorini",
+    "titre": "slicing-cheese-in-a-cozy-kitchen-setting-37836402",
+    "mp4": "https://videos.pexels.com/video-files/37836402/16049253_1080_1920_24fps.mp4",
+    "duree": 17,
+    "requete": "cottage cheese spoon"
+   },
+   {
+    "source": "pexels",
+    "id": 7876532,
+    "page": "https://www.pexels.com/video/healthy-foods-in-a-basket-7876532/",
+    "auteur": "Tima Miroshnichenko",
+    "titre": "healthy-foods-in-a-basket-7876532",
+    "mp4": "https://videos.pexels.com/video-files/7876532/7876532-hd_1080_2048_25fps.mp4",
+    "duree": 18,
+    "requete": "meal prep containers healthy food"
+   }
+  ]
+ },
+ "jour16-protein-pancakes": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 7936192,
+    "page": "https://www.pexels.com/video/a-person-pouring-syrup-on-a-stack-of-pancakes-7936192/",
+    "auteur": "Nicola Barts",
+    "titre": "a-person-pouring-syrup-on-a-stack-of-pancakes-7936192",
+    "mp4": "https://videos.pexels.com/video-files/7936192/7936192-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "pancakes stack syrup"
+   },
+   {
+    "source": "pexels",
+    "id": 5674746,
+    "page": "https://www.pexels.com/video/a-person-putting-blueberries-on-a-plate-with-a-stack-of-pancakes-5674746/",
+    "auteur": "cottonbro studio",
+    "titre": "a-person-putting-blueberries-on-a-plate-with-a-stack-of-pancakes-5674746",
+    "mp4": "https://videos.pexels.com/video-files/5674746/5674746-hd_1080_1920_25fps.mp4",
+    "duree": 35,
+    "requete": "pancakes blueberries plate"
+   },
+   {
+    "source": "pixabay",
+    "id": 180939,
+    "page": "https://pixabay.com/videos/id-180939/",
+    "auteur": "redzy",
+    "titre": "id-180939",
+    "mp4": "https://cdn.pixabay.com/video/2023/09/16/180939-865223880_large.mp4",
+    "duree": 7,
+    "requete": "cottage cheese"
+   },
+   {
+    "source": "pexels",
+    "id": 8107728,
+    "page": "https://www.pexels.com/video/a-person-placing-a-wooden-spoon-in-a-jar-of-oats-8107728/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "a-person-placing-a-wooden-spoon-in-a-jar-of-oats-8107728",
+    "mp4": "https://videos.pexels.com/video-files/8107728/8107728-hd_1080_2048_25fps.mp4",
+    "duree": 12,
+    "requete": "rolled oats spoon",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 40547047,
+    "page": "https://www.pexels.com/video/smooth-batter-mixing-process-in-kitchen-40547047/",
+    "auteur": "Max Griss",
+    "titre": "smooth-batter-mixing-process-in-kitchen-40547047",
+    "mp4": "https://videos.pexels.com/video-files/40547047/17323895_1080_1920_25fps.mp4",
+    "duree": 10,
+    "requete": "blender mixing batter"
+   },
+   {
+    "source": "pexels",
+    "id": 3704774,
+    "page": "https://www.pexels.com/video/flipping-a-pancake-from-the-pan-using-fork-3704774/",
+    "auteur": "cottonbro studio",
+    "titre": "flipping-a-pancake-from-the-pan-using-fork-3704774",
+    "mp4": "https://videos.pexels.com/video-files/3704774/3704774-hd_1080_2048_25fps.mp4",
+    "duree": 28,
+    "requete": "flipping pancake pan",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 7930818,
+    "page": "https://www.pexels.com/video/fresh-blueberries-and-strawberries-in-a-bowl-7930818/",
+    "auteur": "Nicola Barts",
+    "titre": "fresh-blueberries-and-strawberries-in-a-bowl-7930818",
+    "mp4": "https://videos.pexels.com/video-files/7930818/7930818-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "fresh blueberries bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 7141597,
+    "page": "https://www.pexels.com/video/pancakes-and-strawberries-on-a-plate-7141597/",
+    "auteur": "Monstera Production",
+    "titre": "pancakes-and-strawberries-on-a-plate-7141597",
+    "mp4": "https://videos.pexels.com/video-files/7141597/7141597-hd_1080_2048_30fps.mp4",
+    "duree": 22,
+    "requete": "pancakes breakfast plate",
+    "page_canva": 8
+   }
+  ]
+ },
+ "jour17-buffalo-chicken-dip": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 36695819,
+    "page": "https://www.pexels.com/video/crispy-chicken-wings-with-dipping-sauce-36695819/",
+    "auteur": "Max Griss",
+    "titre": "crispy-chicken-wings-with-dipping-sauce-36695819",
+    "mp4": "https://videos.pexels.com/video-files/36695819/15555517_1080_1920_25fps.mp4",
+    "duree": 5,
+    "requete": "chicken dip celery"
+   },
+   {
+    "source": "pexels",
+    "id": 35717191,
+    "page": "https://www.pexels.com/video/vegan-vegetable-prep-cauliflower-and-carrots-35717191/",
+    "auteur": "Paul Seling",
+    "titre": "vegan-vegetable-prep-cauliflower-and-carrots-35717191",
+    "mp4": "https://videos.pexels.com/video-files/35717191/15137631_1080_1920_50fps.mp4",
+    "duree": 21,
+    "requete": "celery carrot sticks dip",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 29526816,
+    "page": "https://www.pexels.com/video/fresh-chicken-soup-in-a-steel-pot-29526816/",
+    "auteur": "SHOX ART",
+    "titre": "fresh-chicken-soup-in-a-steel-pot-29526816",
+    "mp4": "https://videos.pexels.com/video-files/29526816/12710256_1080_1920_16fps.mp4",
+    "duree": 5,
+    "requete": "raw chicken breast pot"
+   },
+   {
+    "source": "pexels",
+    "id": 36979321,
+    "page": "https://www.pexels.com/video/indonesian-cooking-stirring-chicken-in-a-pan-36979321/",
+    "auteur": "setengah lima sore",
+    "titre": "indonesian-cooking-stirring-chicken-in-a-pan-36979321",
+    "mp4": "https://videos.pexels.com/video-files/36979321/15666434_1080_1920_30fps.mp4",
+    "duree": 18,
+    "requete": "chicken breast cooking pan"
+   },
+   {
+    "source": "pexels",
+    "id": 10040079,
+    "page": "https://www.pexels.com/video/a-worker-tossing-shredded-agave-plants-10040079/",
+    "auteur": "Los Muertos Crew",
+    "titre": "a-worker-tossing-shredded-agave-plants-10040079",
+    "mp4": "https://videos.pexels.com/video-files/10040079/10040079-hd_1080_1920_24fps.mp4",
+    "duree": 16,
+    "requete": "shredding chicken forks",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 39216245,
+    "page": "https://www.pexels.com/video/preparing-creamy-yogurt-dip-with-fresh-fruits-39216245/",
+    "auteur": "Thanaa Rabbaa",
+    "titre": "preparing-creamy-yogurt-dip-with-fresh-fruits-39216245",
+    "mp4": "https://videos.pexels.com/video-files/39216245/16686969_1080_1920_60fps.mp4",
+    "duree": 5,
+    "requete": "greek yogurt spoon"
+   },
+   {
+    "source": "pexels",
+    "id": 8801863,
+    "page": "https://www.pexels.com/video/a-person-chopping-celery-8801863/",
+    "auteur": "Mike Jones",
+    "titre": "a-person-chopping-celery-8801863",
+    "mp4": "https://videos.pexels.com/video-files/8801863/8801863-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "celery sticks chopping"
+   },
+   {
+    "source": "pexels",
+    "id": 37320881,
+    "page": "https://www.pexels.com/video/close-up-of-grilled-sandwich-preparation-37320881/",
+    "auteur": "Ummu",
+    "titre": "close-up-of-grilled-sandwich-preparation-37320881",
+    "mp4": "https://videos.pexels.com/video-files/37320881/15807707_1080_1920_30fps.mp4",
+    "duree": 9,
+    "requete": "lunch box meal prep"
+   }
+  ]
+ },
+ "jour18-cottage-cheese-flatbread": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pixabay",
+    "id": 198764,
+    "page": "https://pixabay.com/videos/id-198764/",
+    "auteur": "deeanaarts",
+    "titre": "id-198764",
+    "mp4": "https://cdn.pixabay.com/video/2024/02/01/198764-908485578_large.mp4",
+    "duree": 10,
+    "requete": "white cheese bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 19575437,
+    "page": "https://www.pexels.com/video/the-pastry-chef-wraps-the-dough-19575437/",
+    "auteur": "SuperEVG",
+    "titre": "the-pastry-chef-wraps-the-dough-19575437",
+    "mp4": "https://videos.pexels.com/video-files/19575437/19575437-hd_1080_1920_25fps.mp4",
+    "duree": 19,
+    "requete": "turkey spinach wrap",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 6288843,
+    "page": "https://www.pexels.com/video/quail-eggshell-being-cracked-over-frying-pan-6288843/",
+    "auteur": "Klaus Nielsen",
+    "titre": "quail-eggshell-being-cracked-over-frying-pan-6288843",
+    "mp4": "https://videos.pexels.com/video-files/6288843/6288843-hd_1080_1920_25fps.mp4",
+    "duree": 5,
+    "requete": "cracking eggs into blender",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 34164115,
+    "page": "https://www.pexels.com/video/blending-ingredients-in-a-modern-kitchen-34164115/",
+    "auteur": "Airam Dato-on",
+    "titre": "blending-ingredients-in-a-modern-kitchen-34164115",
+    "mp4": "https://videos.pexels.com/video-files/34164115/14483884_1080_1920_24fps.mp4",
+    "duree": 29,
+    "requete": "blender batter",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 7965211,
+    "page": "https://www.pexels.com/video/person-baking-bread-in-oven-7965211/",
+    "auteur": "Felicity Tai",
+    "titre": "person-baking-bread-in-oven-7965211",
+    "mp4": "https://videos.pexels.com/video-files/7965211/7965211-hd_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "baking sheet parchment oven"
+   },
+   {
+    "source": "pexels",
+    "id": 31011014,
+    "page": "https://www.pexels.com/video/traditional-flatbread-baking-in-clay-oven-31011014/",
+    "auteur": "Mehmet Altıntaş",
+    "titre": "traditional-flatbread-baking-in-clay-oven-31011014",
+    "mp4": "https://videos.pexels.com/video-files/31011014/13255317_1080_1920_60fps.mp4",
+    "duree": 6,
+    "requete": "flatbread baking"
+   },
+   {
+    "source": "pixabay",
+    "id": 227128,
+    "page": "https://pixabay.com/videos/id-227128/",
+    "auteur": "kurt_BID",
+    "titre": "id-227128",
+    "mp4": "https://cdn.pixabay.com/video/2024/08/18/227128_large.mp4",
+    "duree": 6,
+    "requete": "turkey sandwich slices"
+   },
+   {
+    "source": "pexels",
+    "id": 8064378,
+    "page": "https://www.pexels.com/video/a-person-cooking-tortilla-wrap-8064378/",
+    "auteur": "Los Muertos Crew",
+    "titre": "a-person-cooking-tortilla-wrap-8064378",
+    "mp4": "https://videos.pexels.com/video-files/8064378/8064378-hd_1080_1920_24fps.mp4",
+    "duree": 11,
+    "requete": "rolling a tortilla wrap"
+   }
+  ]
+ },
+ "jour19-smoked-salmon-bites": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 5751104,
+    "page": "https://www.pexels.com/video/celebrating-new-year-with-a-party-5751104/",
+    "auteur": "kaboompics",
+    "titre": "celebrating-new-year-with-a-party-5751104",
+    "mp4": "https://videos.pexels.com/video-files/5751104/5751104-hd_1080_1920_25fps.mp4",
+    "duree": 40,
+    "requete": "new years eve party table",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 9011484,
+    "page": "https://www.pexels.com/video/close-up-video-of-a-cooking-salmon-9011484/",
+    "auteur": "Kindel Media",
+    "titre": "close-up-video-of-a-cooking-salmon-9011484",
+    "mp4": "https://videos.pexels.com/video-files/9011484/9011484-hd_1080_1920_30fps.mp4",
+    "duree": 14,
+    "requete": "smoked salmon cucumber appetizer",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 9001862,
+    "page": "https://www.pexels.com/video/person-slicing-cucumber-with-a-knife-9001862/",
+    "auteur": "olia danilevich",
+    "titre": "person-slicing-cucumber-with-a-knife-9001862",
+    "mp4": "https://videos.pexels.com/video-files/9001862/9001862-hd_1080_1920_25fps.mp4",
+    "duree": 11,
+    "requete": "slicing cucumber knife",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 8625859,
+    "page": "https://www.pexels.com/video/a-cucumber-sliced-thinly-8625859/",
+    "auteur": "Kampus Production",
+    "titre": "a-cucumber-sliced-thinly-8625859",
+    "mp4": "https://videos.pexels.com/video-files/8625859/8625859-hd_1080_1920_25fps.mp4",
+    "duree": 13,
+    "requete": "cucumber slices",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 12691859,
+    "page": "https://www.pexels.com/video/a-person-washing-a-bunch-of-fresh-herbs-in-the-kitchen-sink-12691859/",
+    "auteur": "Anna Shvets",
+    "titre": "a-person-washing-a-bunch-of-fresh-herbs-in-the-kitchen-sink-12691859",
+    "mp4": "https://videos.pexels.com/video-files/12691859/12691859-hd_1080_1920_60fps.mp4",
+    "duree": 17,
+    "requete": "fresh dill",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 33391486,
+    "page": "https://www.pexels.com/video/delicious-smoked-salmon-on-fresh-croissant-33391486/",
+    "auteur": "Nadin Sh",
+    "titre": "delicious-smoked-salmon-on-fresh-croissant-33391486",
+    "mp4": "https://videos.pexels.com/video-files/33391486/14214899_1080_1920_25fps.mp4",
+    "duree": 6,
+    "requete": "smoked salmon slices",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 6221669,
+    "page": "https://www.pexels.com/video/adding-seasonings-to-the-food-6221669/",
+    "auteur": "Antonius Ferret",
+    "titre": "adding-seasonings-to-the-food-6221669",
+    "mp4": "https://videos.pexels.com/video-files/6221669/6221669-hd_1080_1920_24fps.mp4",
+    "duree": 15,
+    "requete": "sprinkling seasoning food"
+   },
+   {
+    "source": "pexels",
+    "id": 40304297,
+    "page": "https://www.pexels.com/video/delicious-dutch-snacks-platter-with-dips-40304297/",
+    "auteur": "Anh Nguyen",
+    "titre": "delicious-dutch-snacks-platter-with-dips-40304297",
+    "mp4": "https://videos.pexels.com/video-files/40304297/17216310_1080_1920_30fps.mp4",
+    "duree": 5,
+    "requete": "appetizer platter party",
+    "page_canva": 8
+   }
+  ]
+ },
+ "jour20-black-eyed-pea-ham-bowl": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 8935795,
+    "page": "https://www.pexels.com/video/roasted-coffee-beans-falling-in-a-bowl-8935795/",
+    "auteur": "Thirdman",
+    "titre": "roasted-coffee-beans-falling-in-a-bowl-8935795",
+    "mp4": "https://videos.pexels.com/video-files/8935795/8935795-hd_1080_1920_25fps.mp4",
+    "duree": 9,
+    "requete": "beans in a bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 36475571,
+    "page": "https://www.pexels.com/video/outdoor-cooking-scene-with-large-pot-of-stew-36475571/",
+    "auteur": "Hanna M",
+    "titre": "outdoor-cooking-scene-with-large-pot-of-stew-36475571",
+    "mp4": "https://videos.pexels.com/video-files/36475571/15467329_1080_1920_30fps.mp4",
+    "duree": 5,
+    "requete": "ham and beans stew bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 9615645,
+    "page": "https://www.pexels.com/video/person-cooking-using-frying-pan-9615645/",
+    "auteur": "Ron Lach",
+    "titre": "person-cooking-using-frying-pan-9615645",
+    "mp4": "https://videos.pexels.com/video-files/9615645/9615645-hd_1080_2048_25fps.mp4",
+    "duree": 31,
+    "requete": "diced ham pan",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 9015587,
+    "page": "https://www.pexels.com/video/person-cooking-onions-on-a-frying-pan-9015587/",
+    "auteur": "Kevin  Malik",
+    "titre": "person-cooking-onions-on-a-frying-pan-9015587",
+    "mp4": "https://videos.pexels.com/video-files/9015587/9015587-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "diced onion pan",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 7199052,
+    "page": "https://www.pexels.com/video/holding-a-bundle-of-greens-7199052/",
+    "auteur": "SHVETS production",
+    "titre": "holding-a-bundle-of-greens-7199052",
+    "mp4": "https://videos.pexels.com/video-files/7199052/7199052-hd_1080_1920_25fps.mp4",
+    "duree": 9,
+    "requete": "collard greens",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 20188112,
+    "page": "https://www.pexels.com/video/a-man-is-cooking-food-in-a-pot-on-a-stove-20188112/",
+    "auteur": "Muhammad  Khawar Nazir",
+    "titre": "a-man-is-cooking-food-in-a-pot-on-a-stove-20188112",
+    "mp4": "https://videos.pexels.com/video-files/20188112/20188112-hd_1080_1920_30fps.mp4",
+    "duree": 28,
+    "requete": "pot with lid stove",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 34228520,
+    "page": "https://www.pexels.com/video/mixing-dijon-mustard-with-balsamic-vinegar-34228520/",
+    "auteur": "Evgenij Mikhailov",
+    "titre": "mixing-dijon-mustard-with-balsamic-vinegar-34228520",
+    "mp4": "https://videos.pexels.com/video-files/34228520/14506618_1080_1920_60fps.mp4",
+    "duree": 7,
+    "requete": "pouring vinegar"
+   },
+   {
+    "source": "pexels",
+    "id": 8107923,
+    "page": "https://www.pexels.com/video/oatmeal-inside-a-glass-jar-8107923/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "oatmeal-inside-a-glass-jar-8107923",
+    "mp4": "https://videos.pexels.com/video-files/8107923/8107923-hd_1080_2048_25fps.mp4",
+    "duree": 17,
+    "requete": "glass meal prep containers",
+    "page_canva": 8
+   }
+  ]
+ },
+ "jour21-spicy-tuna-bowl": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 8351855,
+    "page": "https://www.pexels.com/video/a-butcher-cutting-tuna-8351855/",
+    "auteur": "Kindel Media",
+    "titre": "a-butcher-cutting-tuna-8351855",
+    "mp4": "https://videos.pexels.com/video-files/8351855/8351855-hd_1080_1920_30fps.mp4",
+    "duree": 11,
+    "requete": "tuna can opening"
+   },
+   {
+    "source": "pexels",
+    "id": 7656172,
+    "page": "https://www.pexels.com/video/people-eating-rice-bowl-together-7656172/",
+    "auteur": "Cup of  Couple",
+    "titre": "people-eating-rice-bowl-together-7656172",
+    "mp4": "https://videos.pexels.com/video-files/7656172/7656172-hd_1080_1920_25fps.mp4",
+    "duree": 11,
+    "requete": "tuna rice bowl edamame",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 3298788,
+    "page": "https://www.pexels.com/video/draining-excess-water-from-a-boiled-soybean-pod-in-a-strainer-3298788/",
+    "auteur": "cottonbro studio",
+    "titre": "draining-excess-water-from-a-boiled-soybean-pod-in-a-strainer-3298788",
+    "mp4": "https://videos.pexels.com/video-files/3298788/3298788-hd_1080_2048_25fps.mp4",
+    "duree": 15,
+    "requete": "draining canned tuna",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 27730893,
+    "page": "https://www.pexels.com/video/a-bottle-of-ketchup-sits-on-a-table-27730893/",
+    "auteur": "Kuiyibo Campos",
+    "titre": "a-bottle-of-ketchup-sits-on-a-table-27730893",
+    "mp4": "https://videos.pexels.com/video-files/27730893/12213684_1080_1920_30fps.mp4",
+    "duree": 17,
+    "requete": "sriracha sauce bottle",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 29966861,
+    "page": "https://www.pexels.com/video/bowl-of-fresh-edamame-beans-on-table-29966861/",
+    "auteur": "khezez  | خزاز",
+    "titre": "bowl-of-fresh-edamame-beans-on-table-29966861",
+    "mp4": "https://videos.pexels.com/video-files/29966861/12860204_1080_1920_30fps.mp4",
+    "duree": 4,
+    "requete": "shelled edamame",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 6595450,
+    "page": "https://www.pexels.com/video/a-person-cutting-a-cucumber-6595450/",
+    "auteur": "Anna Shvets",
+    "titre": "a-person-cutting-a-cucumber-6595450",
+    "mp4": "https://videos.pexels.com/video-files/6595450/6595450-hd_1080_1920_30fps.mp4",
+    "duree": 21,
+    "requete": "dicing cucumber",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 10200314,
+    "page": "https://www.pexels.com/video/sauce-pouring-over-rice-meal-10200314/",
+    "auteur": "宇航 钱",
+    "titre": "sauce-pouring-over-rice-meal-10200314",
+    "mp4": "https://videos.pexels.com/video-files/10200314/10200314-hd_1080_1920_25fps.mp4",
+    "duree": 4,
+    "requete": "soy sauce pouring bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 37514469,
+    "page": "https://www.pexels.com/video/pouring-rice-in-a-clear-container-view-37514469/",
+    "auteur": "Ravi Kant",
+    "titre": "pouring-rice-in-a-clear-container-view-37514469",
+    "mp4": "https://videos.pexels.com/video-files/37514469/15893550_1080_1920_30fps.mp4",
+    "duree": 12,
+    "requete": "meal prep container rice"
+   }
+  ]
+ },
+ "jour22-greek-yogurt-power-bowl": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 7930803,
+    "page": "https://www.pexels.com/video/healthy-smoothie-bowls-7930803/",
+    "auteur": "Nicola Barts",
+    "titre": "healthy-smoothie-bowls-7930803",
+    "mp4": "https://videos.pexels.com/video-files/7930803/7930803-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "greek yogurt bowl",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 30109324,
+    "page": "https://www.pexels.com/video/delicious-yogurt-with-fresh-raspberries-30109324/",
+    "auteur": "Studio Layana",
+    "titre": "delicious-yogurt-with-fresh-raspberries-30109324",
+    "mp4": "https://videos.pexels.com/video-files/30109324/12914362_1080_1920_30fps.mp4",
+    "duree": 8,
+    "requete": "yogurt raspberries bowl",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 31542661,
+    "page": "https://www.pexels.com/video/delicious-strawberry-yogurt-dessert-with-fresh-berries-31542661/",
+    "auteur": "Esra Afşar",
+    "titre": "delicious-strawberry-yogurt-dessert-with-fresh-berries-31542661",
+    "mp4": "https://videos.pexels.com/video-files/31542661/13443441_1080_1920_32fps.mp4",
+    "duree": 4,
+    "requete": "spooning greek yogurt",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 9075535,
+    "page": "https://www.pexels.com/video/garnishing-a-cinnamon-roll-with-powdered-sugar-9075535/",
+    "auteur": "Anna Bondarenko",
+    "titre": "garnishing-a-cinnamon-roll-with-powdered-sugar-9075535",
+    "mp4": "https://videos.pexels.com/video-files/9075535/9075535-hd_1080_1920_30fps.mp4",
+    "duree": 5,
+    "requete": "cinnamon powder"
+   },
+   {
+    "source": "pexels",
+    "id": 7930775,
+    "page": "https://www.pexels.com/video/person-pouring-milk-on-fresh-raspberries-7930775/",
+    "auteur": "Nicola Barts",
+    "titre": "person-pouring-milk-on-fresh-raspberries-7930775",
+    "mp4": "https://videos.pexels.com/video-files/7930775/7930775-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "fresh raspberries",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 18831517,
+    "page": "https://www.pexels.com/video/a-bowl-of-yogurt-with-granola-and-berries-18831517/",
+    "auteur": "Deeana Arts 🇵🇷",
+    "titre": "a-bowl-of-yogurt-with-granola-and-berries-18831517",
+    "mp4": "https://videos.pexels.com/video-files/18831517/18831517-hd_1080_1920_60fps.mp4",
+    "duree": 12,
+    "requete": "seeds on yogurt bowl"
+   },
+   {
+    "source": "pexels",
+    "id": 8190839,
+    "page": "https://www.pexels.com/video/a-person-holding-a-honey-dipper-dripping-with-honey-8190839/",
+    "auteur": "Ron Lach",
+    "titre": "a-person-holding-a-honey-dipper-dripping-with-honey-8190839",
+    "mp4": "https://videos.pexels.com/video-files/8190839/8190839-hd_1080_2048_25fps.mp4",
+    "duree": 22,
+    "requete": "honey dripping spoon"
+   },
+   {
+    "source": "pexels",
+    "id": 4443523,
+    "page": "https://www.pexels.com/video/a-person-taking-fresh-strawberry-from-the-fridge-4443523/",
+    "auteur": "Polina Tankilevitch",
+    "titre": "a-person-taking-fresh-strawberry-from-the-fridge-4443523",
+    "mp4": "https://videos.pexels.com/video-files/4443523/4443523-hd_1080_1920_25fps.mp4",
+    "duree": 3,
+    "requete": "yogurt jars fridge",
+    "page_canva": 8
+   }
+  ]
+ },
+ "jour23-bison-chili": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 19148892,
+    "page": "https://www.pexels.com/video/a-person-stirring-food-in-a-bowl-19148892/",
+    "auteur": "Kuiyibo Campos",
+    "titre": "a-person-stirring-food-in-a-bowl-19148892",
+    "mp4": "https://videos.pexels.com/video-files/19148892/19148892-hd_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "bowl of chili",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 8107917,
+    "page": "https://www.pexels.com/video/kidney-beans-in-a-bowl-8107917/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "kidney-beans-in-a-bowl-8107917",
+    "mp4": "https://videos.pexels.com/video-files/8107917/8107917-hd_1080_2048_25fps.mp4",
+    "duree": 20,
+    "requete": "chili with beans bowl",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 35449104,
+    "page": "https://www.pexels.com/video/delicious-bengali-beef-curry-in-traditional-pot-35449104/",
+    "auteur": "Nafees Faysal",
+    "titre": "delicious-bengali-beef-curry-in-traditional-pot-35449104",
+    "mp4": "https://videos.pexels.com/video-files/35449104/15018518_1080_1920_30fps.mp4",
+    "duree": 5,
+    "requete": "browning ground beef pot"
+   },
+   {
+    "source": "pexels",
+    "id": 32259635,
+    "page": "https://www.pexels.com/video/slicing-a-red-bell-pepper-on-wooden-board-32259635/",
+    "auteur": "Nadin Sh",
+    "titre": "slicing-a-red-bell-pepper-on-wooden-board-32259635",
+    "mp4": "https://videos.pexels.com/video-files/32259635/13758052_1080_1920_30fps.mp4",
+    "duree": 6,
+    "requete": "diced onion bell pepper",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 36994145,
+    "page": "https://www.pexels.com/video/outdoor-indonesian-cooking-with-aromatic-spices-36994145/",
+    "auteur": "setengah lima sore",
+    "titre": "outdoor-indonesian-cooking-with-aromatic-spices-36994145",
+    "mp4": "https://videos.pexels.com/video-files/36994145/15671917_1080_1920_30fps.mp4",
+    "duree": 11,
+    "requete": "spices spoon cooking"
+   },
+   {
+    "source": "pexels",
+    "id": 8107666,
+    "page": "https://www.pexels.com/video/a-close-up-of-kidney-beans-in-a-bowl-8107666/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "a-close-up-of-kidney-beans-in-a-bowl-8107666",
+    "mp4": "https://videos.pexels.com/video-files/8107666/8107666-hd_1080_2048_25fps.mp4",
+    "duree": 23,
+    "requete": "red kidney beans",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 7141507,
+    "page": "https://www.pexels.com/video/a-bowl-of-cream-7141507/",
+    "auteur": "Monstera Production",
+    "titre": "a-bowl-of-cream-7141507",
+    "mp4": "https://videos.pexels.com/video-files/7141507/7141507-hd_1080_2048_30fps.mp4",
+    "duree": 20,
+    "requete": "chili bowl sour cream"
+   },
+   {
+    "source": "pexels",
+    "id": 7876534,
+    "page": "https://www.pexels.com/video/healthy-foods-and-a-basket-7876534/",
+    "auteur": "Tima Miroshnichenko",
+    "titre": "healthy-foods-and-a-basket-7876534",
+    "mp4": "https://videos.pexels.com/video-files/7876534/7876534-hd_1080_2048_25fps.mp4",
+    "duree": 27,
+    "requete": "freezer containers food",
+    "page_canva": 8
+   }
+  ]
  }
 }
