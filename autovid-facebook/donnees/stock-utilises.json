@@ -1137,103 +1137,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6326821,
-    "page": "https://www.pexels.com/video/woman-squatting-using-a-workout-band-6326821/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-squatting-using-a-workout-band-6326821/",
     "titre": "woman-squatting-using-a-workout-band-6326821",
     "mp4": "https://videos.pexels.com/video-files/6326821/6326821-hd_1080_1920_25fps.mp4",
-    "duree": 17,
-    "requete": "woman bodyweight squat",
-    "page_canva": 1
+    "duree": 17
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8893507,
-    "page": "https://www.pexels.com/video/a-woman-squatting-with-resistance-band-8893507/",
     "auteur": "Jill Burrow",
+    "page": "https://www.pexels.com/video/a-woman-squatting-with-resistance-band-8893507/",
     "titre": "a-woman-squatting-with-resistance-band-8893507",
     "mp4": "https://videos.pexels.com/video-files/8893507/8893507-hd_1080_2048_24fps.mp4",
-    "duree": 24,
-    "requete": "squat exercise legs",
-    "page_canva": 2
+    "duree": 24
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 9001924,
-    "page": "https://www.pexels.com/video/a-woman-doing-squats-9001924/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/a-woman-doing-squats-9001924/",
     "titre": "a-woman-doing-squats-9001924",
     "mp4": "https://videos.pexels.com/video-files/9001924/9001924-hd_1080_1920_25fps.mp4",
-    "duree": 22,
-    "requete": "woman squat workout home",
-    "page_canva": 3
+    "duree": 22
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 5025965,
-    "page": "https://www.pexels.com/video/woman-doing-a-squat-exercise-5025965/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/woman-doing-a-squat-exercise-5025965/",
     "titre": "woman-doing-a-squat-exercise-5025965",
     "mp4": "https://videos.pexels.com/video-files/5025965/5025965-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "squat side view",
-    "page_canva": 4
+    "duree": 16
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 8837221,
-    "page": "https://www.pexels.com/video/a-woman-in-activewear-doing-squats-at-home-8837221/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-woman-in-activewear-doing-squats-at-home-8837221/",
     "titre": "a-woman-in-activewear-doing-squats-at-home-8837221",
     "mp4": "https://videos.pexels.com/video-files/8837221/8837221-hd_1080_2048_25fps.mp4",
-    "duree": 26,
-    "requete": "squat to chair",
-    "page_canva": 5
+    "duree": 26
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 4838220,
-    "page": "https://www.pexels.com/video/woman-doing-squats-4838220/",
     "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/woman-doing-squats-4838220/",
     "titre": "woman-doing-squats-4838220",
     "mp4": "https://videos.pexels.com/video-files/4838220/4838220-hd_1080_1920_24fps.mp4",
-    "duree": 13,
-    "requete": "squat close up legs",
-    "page_canva": 6
+    "duree": 13
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8026940,
-    "page": "https://www.pexels.com/video/a-woman-doing-single-leg-squats-at-home-8026940/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-woman-doing-single-leg-squats-at-home-8026940/",
     "titre": "a-woman-doing-single-leg-squats-at-home-8026940",
     "mp4": "https://videos.pexels.com/video-files/8026940/8026940-hd_1080_2048_25fps.mp4",
-    "duree": 19,
-    "requete": "fitness woman squat home",
-    "page_canva": 7
+    "duree": 19
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 35585574,
-    "page": "https://www.pexels.com/video/man-performing-squats-in-gym-with-equipment-35585574/",
     "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/man-performing-squats-in-gym-with-equipment-35585574/",
     "titre": "man-performing-squats-in-gym-with-equipment-35585574",
     "mp4": "https://videos.pexels.com/video-files/35585574/15079385_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "athlete squat workout",
-    "page_canva": 8
+    "duree": 14
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7246501,
-    "page": "https://www.pexels.com/video/a-person-putting-a-fresh-parsley-in-a-spaghetti-7246501/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/a-person-putting-a-fresh-parsley-in-a-spaghetti-7246501/",
     "titre": "a-person-putting-a-fresh-parsley-in-a-spaghetti-7246501",
     "mp4": "https://videos.pexels.com/video-files/7246501/7246501-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "healthy meal prep container",
-    "page_canva": 9
+    "duree": 11
    }
   ]
  },
