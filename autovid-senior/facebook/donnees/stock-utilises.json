@@ -1657,99 +1657,88 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6414087,
-    "page": "https://www.pexels.com/video/an-elderly-woman-on-a-video-call-6414087/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-on-a-video-call-6414087/",
     "titre": "an-elderly-woman-on-a-video-call-6414087",
     "mp4": "https://videos.pexels.com/video-files/6414087/6414087-hd_1080_1920_24fps.mp4",
-    "duree": 14,
-    "requete": "senior woman seated knee lift",
-    "page_canva": 1
+    "duree": 14
    },
    {
     "source": "pexels",
     "id": 8939145,
-    "page": "https://www.pexels.com/video/man-sitting-on-yoga-mat-using-laptop-8939145/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/man-sitting-on-yoga-mat-using-laptop-8939145/",
     "titre": "man-sitting-on-yoga-mat-using-laptop-8939145",
     "mp4": "https://videos.pexels.com/video-files/8939145/8939145-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "elderly man sitting exercise"
+    "duree": 10
    },
    {
+    "page_canva": 1,
     "source": "pexels",
-    "id": 7260701,
-    "page": "https://www.pexels.com/video/a-woman-chilling-in-a-hammock-chair-7260701/",
-    "auteur": "Los Muertos Crew",
-    "titre": "a-woman-chilling-in-a-hammock-chair-7260701",
-    "mp4": "https://videos.pexels.com/video-files/7260701/7260701-hd_1080_1920_24fps.mp4",
-    "duree": 15,
-    "requete": "senior sitting tall chair",
-    "page_canva": 3
-   },
-   {
-    "source": "pexels",
-    "id": 8939206,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-8939206/",
-    "auteur": "Vlada Karpovich",
-    "titre": "elderly-woman-doing-yoga-8939206",
-    "mp4": "https://videos.pexels.com/video-files/8939206/8939206-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior woman seated exercise home",
-    "page_canva": 4
+    "id": 6414087,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-on-a-video-call-6414087/",
+    "titre": "an-elderly-woman-on-a-video-call-6414087",
+    "mp4": "https://videos.pexels.com/video-files/6414087/6414087-hd_1080_1920_24fps.mp4",
+    "duree": 14
    },
    {
     "source": "pexels",
     "id": 7927848,
-    "page": "https://www.pexels.com/video/woman-doing-exercising-7927848/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-doing-exercising-7927848/",
     "titre": "woman-doing-exercising-7927848",
     "mp4": "https://videos.pexels.com/video-files/7927848/7927848-hd_1080_2048_25fps.mp4",
-    "duree": 8,
-    "requete": "senior woman exercise on chair"
+    "duree": 8
+   },
+   {
+    "source": "pexels",
+    "id": 7927848,
+    "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-doing-exercising-7927848/",
+    "titre": "woman-doing-exercising-7927848",
+    "mp4": "https://videos.pexels.com/video-files/7927848/7927848-hd_1080_2048_25fps.mp4",
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 4838147,
-    "page": "https://www.pexels.com/video/woman-exercising-4838147/",
     "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/woman-exercising-4838147/",
     "titre": "woman-exercising-4838147",
     "mp4": "https://videos.pexels.com/video-files/4838147/4838147-hd_1080_1920_24fps.mp4",
-    "duree": 20,
-    "requete": "old woman leg exercise"
+    "duree": 20
    },
    {
     "source": "pexels",
-    "id": 5102942,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-outdoors-5102942/",
-    "auteur": "Gustavo Fring",
-    "titre": "elderly-woman-exercising-outdoors-5102942",
-    "mp4": "https://videos.pexels.com/video-files/5102942/5102942-hd_1080_1920_30fps.mp4",
-    "duree": 18,
-    "requete": "senior gentle seated exercise",
-    "page_canva": 7
+    "id": 4838147,
+    "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/woman-exercising-4838147/",
+    "titre": "woman-exercising-4838147",
+    "mp4": "https://videos.pexels.com/video-files/4838147/4838147-hd_1080_1920_24fps.mp4",
+    "duree": 20
    },
    {
     "source": "pexels",
     "id": 8173005,
-    "page": "https://www.pexels.com/video/an-elderly-woman-holding-a-tumbler-and-yoga-mat-8173005/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-holding-a-tumbler-and-yoga-mat-8173005/",
     "titre": "an-elderly-woman-holding-a-tumbler-and-yoga-mat-8173005",
     "mp4": "https://videos.pexels.com/video-files/8173005/8173005-hd_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "elderly woman yoga"
+    "duree": 9
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7477425,
-    "page": "https://www.pexels.com/video/elderly-couple-dancing-at-home-7477425/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-couple-dancing-at-home-7477425/",
     "titre": "elderly-couple-dancing-at-home-7477425",
     "mp4": "https://videos.pexels.com/video-files/7477425/7477425-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "senior couple holiday home smiling",
-    "page_canva": 9
+    "duree": 11
    }
   ]
  },
