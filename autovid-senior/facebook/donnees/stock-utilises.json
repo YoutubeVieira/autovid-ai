@@ -460,101 +460,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8539261,
-    "page": "https://www.pexels.com/video/side-view-of-women-doing-yoga-at-a-park-8539261/",
     "auteur": "Polina Tankilevitch",
+    "page": "https://www.pexels.com/video/side-view-of-women-doing-yoga-at-a-park-8539261/",
     "titre": "side-view-of-women-doing-yoga-at-a-park-8539261",
     "mp4": "https://videos.pexels.com/video-files/8539261/8539261-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior woman side leg raise",
-    "page_canva": 1
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 5510143,
-    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-leg-and-hip-exercise-5510143/",
     "auteur": "Maksim Goncharenok",
+    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-leg-and-hip-exercise-5510143/",
     "titre": "woman-in-black-activewear-doing-leg-and-hip-exercise-5510143",
     "mp4": "https://videos.pexels.com/video-files/5510143/5510143-hd_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "senior woman leg exercise standing"
+    "duree": 18
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 9058264,
-    "page": "https://www.pexels.com/video/an-elderly-man-doing-exercise-9058264/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/an-elderly-man-doing-exercise-9058264/",
     "titre": "an-elderly-man-doing-exercise-9058264",
     "mp4": "https://videos.pexels.com/video-files/9058264/9058264-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior holding chair back exercise",
-    "page_canva": 3
+    "duree": 14
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 10198642,
-    "page": "https://www.pexels.com/video/a-woman-posing-while-standing-on-a-chair-10198642/",
     "auteur": "ROMAN ODINTSOV",
+    "page": "https://www.pexels.com/video/a-woman-posing-while-standing-on-a-chair-10198642/",
     "titre": "a-woman-posing-while-standing-on-a-chair-10198642",
     "mp4": "https://videos.pexels.com/video-files/10198642/10198642-hd_1080_2048_30fps.mp4",
-    "duree": 12,
-    "requete": "senior standing tall chair",
-    "page_canva": 4
+    "duree": 12
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7865959,
-    "page": "https://www.pexels.com/video/elderly-man-stretching-his-leg-7865959/",
     "auteur": "Barbara Olsen",
+    "page": "https://www.pexels.com/video/elderly-man-stretching-his-leg-7865959/",
     "titre": "elderly-man-stretching-his-leg-7865959",
     "mp4": "https://videos.pexels.com/video-files/7865959/7865959-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "older adult side leg lift",
-    "page_canva": 5
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8038003,
-    "page": "https://www.pexels.com/video/a-person-touching-legs-with-flower-8038003/",
     "auteur": "Thirdman",
+    "page": "https://www.pexels.com/video/a-person-touching-legs-with-flower-8038003/",
     "titre": "a-person-touching-legs-with-flower-8038003",
     "mp4": "https://videos.pexels.com/video-files/8038003/8038003-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior lowering leg chair support",
-    "page_canva": 6
+    "duree": 15
    },
    {
     "source": "pexels",
     "id": 8308608,
-    "page": "https://www.pexels.com/video/a-grandmother-and-a-granddaughter-exercising-together-8308608/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/a-grandmother-and-a-granddaughter-exercising-together-8308608/",
     "titre": "a-grandmother-and-a-granddaughter-exercising-together-8308608",
     "mp4": "https://videos.pexels.com/video-files/8308608/8308608-hd_1080_1920_25fps.mp4",
-    "duree": 25,
-    "requete": "elderly woman balance exercise home"
+    "duree": 25
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8939220,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-8939220/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-8939220/",
     "titre": "elderly-woman-doing-yoga-8939220",
     "mp4": "https://videos.pexels.com/video-files/8939220/8939220-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior balance class chair",
-    "page_canva": 8
+    "duree": 8
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 41141072,
-    "page": "https://www.pexels.com/video/senior-adults-walking-in-a-park-during-autumn-41141072/",
     "auteur": "Hao Le",
+    "page": "https://www.pexels.com/video/senior-adults-walking-in-a-park-during-autumn-41141072/",
     "titre": "senior-adults-walking-in-a-park-during-autumn-41141072",
     "mp4": "https://videos.pexels.com/video-files/41141072/17620040_1080_1920_60fps.mp4",
-    "duree": 21,
-    "requete": "senior woman walking park",
-    "page_canva": 9
+    "duree": 21
    }
   ]
  },
