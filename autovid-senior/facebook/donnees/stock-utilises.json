@@ -279,101 +279,90 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8939143,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8939143/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8939143/",
     "titre": "elderly-man-doing-yoga-8939143",
     "mp4": "https://videos.pexels.com/video-files/8939143/8939143-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior seated leg extension exercise",
-    "page_canva": 1
+    "duree": 8
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 7927851,
-    "page": "https://www.pexels.com/video/woman-doing-exercising-7927851/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-doing-exercising-7927851/",
     "titre": "woman-doing-exercising-7927851",
     "mp4": "https://videos.pexels.com/video-files/7927851/7927851-hd_1080_2048_25fps.mp4",
-    "duree": 39,
-    "requete": "senior woman thigh exercise chair",
-    "page_canva": 2
+    "duree": 39
    },
    {
     "source": "pexels",
     "id": 10222966,
-    "page": "https://www.pexels.com/video/a-woman-stretching-on-a-yoga-mat-10222966/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/a-woman-stretching-on-a-yoga-mat-10222966/",
     "titre": "a-woman-stretching-on-a-yoga-mat-10222966",
     "mp4": "https://videos.pexels.com/video-files/10222966/10222966-hd_1080_2048_25fps.mp4",
-    "duree": 34,
-    "requete": "senior woman stretching legs sitting"
+    "duree": 34
    },
    {
     "source": "pexels",
-    "id": 7583177,
-    "page": "https://www.pexels.com/video/a-happy-woman-holding-glass-of-champagne-7583177/",
-    "auteur": "Vlada Karpovich",
-    "titre": "a-happy-woman-holding-glass-of-champagne-7583177",
-    "mp4": "https://videos.pexels.com/video-files/7583177/7583177-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior holding chair seat exercise",
-    "page_canva": 4
+    "id": 6872032,
+    "auteur": "Teona Swift",
+    "page": "https://www.pexels.com/video/elderly-woman-sitting-6872032/",
+    "titre": "elderly-woman-sitting-6872032",
+    "mp4": "https://videos.pexels.com/video-files/6872032/6872032-hd_1080_1920_24fps.mp4",
+    "duree": 10
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 6892079,
-    "page": "https://www.pexels.com/video/an-elderly-man-using-a-tablet-in-the-gym-6892079/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/an-elderly-man-using-a-tablet-in-the-gym-6892079/",
     "titre": "an-elderly-man-using-a-tablet-in-the-gym-6892079",
     "mp4": "https://videos.pexels.com/video-files/6892079/6892079-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "older adult straightening knee seated",
-    "page_canva": 5
+    "duree": 11
    },
    {
     "source": "pexels",
-    "id": 8944266,
-    "page": "https://www.pexels.com/video/elderly-woman-sitting-on-a-chair-8944266/",
-    "auteur": "Kampus Production",
-    "titre": "elderly-woman-sitting-on-a-chair-8944266",
-    "mp4": "https://videos.pexels.com/video-files/8944266/8944266-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "senior woman lowering leg chair",
-    "page_canva": 6
+    "id": 6326950,
+    "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/a-man-looking-at-a-laptop-while-stretching-6326950/",
+    "titre": "a-man-looking-at-a-laptop-while-stretching-6326950",
+    "mp4": "https://videos.pexels.com/video-files/6326950/6326950-hd_1080_1920_25fps.mp4",
+    "duree": 20
    },
    {
     "source": "pexels",
-    "id": 7531377,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-7531377/",
-    "auteur": "Mikhail Nilov",
-    "titre": "elderly-woman-doing-yoga-7531377",
-    "mp4": "https://videos.pexels.com/video-files/7531377/7531377-hd_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "elderly woman exercising at home"
+    "id": 7393735,
+    "auteur": "Ivan S",
+    "page": "https://www.pexels.com/video/elderly-woman-holding-a-cup-7393735/",
+    "titre": "elderly-woman-holding-a-cup-7393735",
+    "mp4": "https://videos.pexels.com/video-files/7393735/7393735-hd_1080_1920_25fps.mp4",
+    "duree": 12
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7530521,
-    "page": "https://www.pexels.com/video/elderly-couple-doing-yoga-7530521/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-couple-doing-yoga-7530521/",
     "titre": "elderly-couple-doing-yoga-7530521",
     "mp4": "https://videos.pexels.com/video-files/7530521/7530521-hd_1080_1920_25fps.mp4",
-    "duree": 20,
-    "requete": "senior chair workout class",
-    "page_canva": 8
+    "duree": 20
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7477601,
-    "page": "https://www.pexels.com/video/elderly-couple-looking-at-camera-7477601/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-couple-looking-at-camera-7477601/",
     "titre": "elderly-couple-looking-at-camera-7477601",
     "mp4": "https://videos.pexels.com/video-files/7477601/7477601-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "senior couple relaxing home",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },
