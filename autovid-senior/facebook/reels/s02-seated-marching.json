@@ -1,0 +1,82 @@
+{
+  "slug": "s02-seated-marching",
+  "type_contenu": "exercice",
+  "titre": "Seated Marching",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Want to get your legs moving without leaving your chair?",
+      "recherche": "senior woman seated marching exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: hip flexors • thighs • belly • back",
+      "recherche": "senior man chair leg exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Sit tall, feet flat",
+      "recherche": "senior woman sitting tall chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Hold the sides of the seat",
+      "recherche": "senior holding chair seat exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lift one knee, lower softly",
+      "recherche": "senior seated knee lift exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Switch legs, keep a rhythm",
+      "recherche": "older adult seated marching"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: lift just your heels",
+      "recherche": "senior seated heel raises"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 30 seconds",
+      "recherche": "senior chair exercise class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "happy senior woman home"
+    }
+  ],
+  "voix_texte": "Want to get your legs moving without leaving your chair? Try seated marching. It works your hip flexors, your thighs, your belly and your back muscles. Sit tall near the front of a sturdy chair, with your feet flat. Hold the sides of the seat lightly. Lift your right knee a few inches, then lower your foot softly. Now lift your left knee, and keep switching at a steady, comfortable pace. Want it easier? Just lift your heels and keep your toes down. Do two sets of thirty seconds, and rest in between.",
+  "legende": "Seated Marching: Want to get your legs moving without leaving your chair? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

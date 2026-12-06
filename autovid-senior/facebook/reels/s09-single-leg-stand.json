@@ -1,0 +1,82 @@
+{
+  "slug": "s09-single-leg-stand",
+  "type_contenu": "exercice",
+  "titre": "Single-Leg Stand",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "How long can you stand on one foot?",
+      "recherche": "senior single leg stand chair"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: side hips • thighs • calves • core",
+      "recherche": "senior balance exercise legs"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hold the back of a chair",
+      "recherche": "senior holding chair back balance"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Stand tall, weight even",
+      "recherche": "senior woman standing tall home"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lift one foot slightly",
+      "recherche": "older adult standing one foot"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Hold 10 sec, switch legs",
+      "recherche": "senior balance hold chair support"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: toes touch the floor",
+      "recherche": "senior toe touch balance"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 holds of 10 sec per leg",
+      "recherche": "senior balance class chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior man smiling outdoors"
+    }
+  ],
+  "voix_texte": "How long can you stand on one foot? Let's find out, safely, with the single-leg stand. It works your side hip muscles, your thighs, your calves and your core. Stand behind a sturdy chair and hold the backrest with both hands. Stand tall with your weight even. Shift your weight to your left leg and lift your right foot just a little. Hold for up to ten seconds, then lower your foot and switch legs. Want it easier? Keep your toes lightly touching the floor. Do three holds on each leg, and rest between them.",
+  "legende": "Single-Leg Stand: How long can you stand on one foot? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

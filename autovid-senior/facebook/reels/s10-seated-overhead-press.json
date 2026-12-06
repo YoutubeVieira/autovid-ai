@@ -1,0 +1,82 @@
+{
+  "slug": "s10-seated-overhead-press",
+  "type_contenu": "exercice",
+  "titre": "Seated Overhead Press",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Reaching the top shelf starts with your shoulders",
+      "recherche": "senior seated overhead press"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: shoulders • triceps • upper back • core",
+      "recherche": "senior woman shoulder exercise weights"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Sit tall, bottles in hand",
+      "recherche": "senior sitting chair holding bottles"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Hands at shoulder height",
+      "recherche": "senior hands shoulder height exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Press up, elbows soft",
+      "recherche": "older adult pressing weights overhead"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Lower slowly to shoulders",
+      "recherche": "senior lowering dumbbells chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: no weights",
+      "recherche": "senior seated arm raises"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 8 reps",
+      "recherche": "senior strength training class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior reaching top shelf"
+    }
+  ],
+  "voix_texte": "Reaching the top shelf starts with strong shoulders. Let's do the seated overhead press. It works your shoulders, your triceps, your upper back and your core. Sit tall in a sturdy chair, holding a light weight or a water bottle in each hand. Bring your hands to shoulder height, palms facing forward. Slowly press both arms up, stopping just before your elbows lock. Then lower them back to shoulder height with control. Want it easier? Use no weights, or press one arm at a time. Do two sets of eight, and rest for a minute between sets.",
+  "legende": "Seated Overhead Press: Reaching the top shelf starts with your shoulders 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

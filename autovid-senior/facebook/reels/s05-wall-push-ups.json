@@ -1,0 +1,82 @@
+{
+  "slug": "s05-wall-push-ups",
+  "type_contenu": "exercice",
+  "titre": "Wall Push-Ups",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Carrying groceries just got a little easier",
+      "recherche": "senior woman wall push ups"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: chest • triceps • shoulders • core",
+      "recherche": "senior man arm strength exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Arm's length from the wall",
+      "recherche": "senior standing facing wall"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Palms flat, shoulder height",
+      "recherche": "senior hands on wall exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Bend elbows, chest to wall",
+      "recherche": "older adult wall push up"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Push back, body straight",
+      "recherche": "senior pushing away from wall"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: stand closer",
+      "recherche": "senior gentle wall exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 10 reps",
+      "recherche": "senior strength training class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior carrying groceries smiling"
+    }
+  ],
+  "voix_texte": "Carrying groceries can feel a little easier with stronger arms. Let's try wall push-ups. They work your chest, your triceps, your shoulders and your core. Stand about an arm's length from a wall, with your feet hip-width apart. Place your palms flat on the wall at shoulder height. Bend your elbows and slowly bring your chest toward the wall. Then push gently back to the start, keeping your body straight. Want it easier? Just stand a little closer to the wall. Do two sets of ten, and rest for a minute between sets.",
+  "legende": "Wall Push-Ups: Carrying groceries just got a little easier 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "s08-heel-to-toe-walk",
+  "type_contenu": "exercice",
+  "titre": "Heel-to-Toe Walk",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Can you walk a straight line like a tightrope walker?",
+      "recherche": "senior heel to toe walk"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: calves • shins • side hips • core",
+      "recherche": "senior balance walking exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hand on a wall or counter",
+      "recherche": "senior woman hand on counter"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Heel in front of your toes",
+      "recherche": "senior careful step heel toe"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Shift weight, next step",
+      "recherche": "older adult balance walk wall"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. 10 slow steps, eyes ahead",
+      "recherche": "senior walking slowly hallway"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: feet slightly apart",
+      "recherche": "senior walking with support"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 walks of 10 steps",
+      "recherche": "senior balance class exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman smiling kitchen"
+    }
+  ],
+  "voix_texte": "Can you walk a straight line, like a tightrope walker? Let's practice the heel-to-toe walk. It works your calves, your shins, the side hip muscles and your core, all of which support your balance. Stand next to a wall or kitchen counter, with one hand resting on it. Place your right heel just in front of your left toes. Shift your weight forward and bring your left heel in front of your right toes. Take ten slow steps, looking ahead. Want it easier? Keep your feet slightly apart. Do two walks, and rest between them.",
+  "legende": "Heel-to-Toe Walk: Can you walk a straight line like a tightrope walker? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}
