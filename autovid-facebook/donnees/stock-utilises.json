@@ -1517,103 +1517,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6525477,
-    "page": "https://www.pexels.com/video/side-view-of-woman-exercising-legs-6525477/",
     "auteur": "Polina Tankilevitch",
+    "page": "https://www.pexels.com/video/side-view-of-woman-exercising-legs-6525477/",
     "titre": "side-view-of-woman-exercising-legs-6525477",
     "mp4": "https://videos.pexels.com/video-files/6525477/6525477-hd_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "plank exercise",
-    "page_canva": 1
+    "duree": 8
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 7589753,
-    "page": "https://www.pexels.com/video/woman-exercising-at-home-7589753/",
     "auteur": "Miriam Alonso",
+    "page": "https://www.pexels.com/video/woman-exercising-at-home-7589753/",
     "titre": "woman-exercising-at-home-7589753",
     "mp4": "https://videos.pexels.com/video-files/7589753/7589753-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "forearm plank woman",
-    "page_canva": 2
+    "duree": 14
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 4327205,
-    "page": "https://www.pexels.com/video/woman-doing-a-plank-4327205/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/woman-doing-a-plank-4327205/",
     "titre": "woman-doing-a-plank-4327205",
     "mp4": "https://videos.pexels.com/video-files/4327205/4327205-hd_1080_2048_25fps.mp4",
-    "duree": 20,
-    "requete": "elbows under shoulders plank",
-    "page_canva": 3
+    "duree": 20
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 6437947,
-    "page": "https://www.pexels.com/video/woman-doing-an-exercise-position-6437947/",
     "auteur": "Marta Wave",
+    "page": "https://www.pexels.com/video/woman-doing-an-exercise-position-6437947/",
     "titre": "woman-doing-an-exercise-position-6437947",
     "mp4": "https://videos.pexels.com/video-files/6437947/6437947-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "plank side view",
-    "page_canva": 4
+    "duree": 10
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7589748,
-    "page": "https://www.pexels.com/video/woman-doing-physical-exercise-7589748/",
     "auteur": "Miriam Alonso",
+    "page": "https://www.pexels.com/video/woman-doing-physical-exercise-7589748/",
     "titre": "woman-doing-physical-exercise-7589748",
     "mp4": "https://videos.pexels.com/video-files/7589748/7589748-hd_1080_1920_25fps.mp4",
-    "duree": 4,
-    "requete": "plank core workout",
-    "page_canva": 5
+    "duree": 4
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 7117437,
-    "page": "https://www.pexels.com/video/video-of-a-man-exercising-7117437/",
     "auteur": "KATRIN  BOLOVTSOVA",
+    "page": "https://www.pexels.com/video/video-of-a-man-exercising-7117437/",
     "titre": "video-of-a-man-exercising-7117437",
     "mp4": "https://videos.pexels.com/video-files/7117437/7117437-hd_1080_2048_30fps.mp4",
-    "duree": 20,
-    "requete": "knee plank",
-    "page_canva": 6
+    "duree": 20
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6437916,
-    "page": "https://www.pexels.com/video/woman-doing-a-plank-position-6437916/",
     "auteur": "Marta Wave",
+    "page": "https://www.pexels.com/video/woman-doing-a-plank-position-6437916/",
     "titre": "woman-doing-a-plank-position-6437916",
     "mp4": "https://videos.pexels.com/video-files/6437916/6437916-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "plank hold workout",
-    "page_canva": 7
+    "duree": 10
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6455078,
-    "page": "https://www.pexels.com/video/a-man-doing-planking-6455078/",
     "auteur": "Julia Larson",
+    "page": "https://www.pexels.com/video/a-man-doing-planking-6455078/",
     "titre": "a-man-doing-planking-6455078",
     "mp4": "https://videos.pexels.com/video-files/6455078/6455078-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "man plank workout",
-    "page_canva": 8
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 40063704,
-    "page": "https://www.pexels.com/video/delicious-crepe-and-coffee-by-riverside-40063704/",
     "auteur": "Georgie Mortimer",
+    "page": "https://www.pexels.com/video/delicious-crepe-and-coffee-by-riverside-40063704/",
     "titre": "delicious-crepe-and-coffee-by-riverside-40063704",
     "mp4": "https://videos.pexels.com/video-files/40063704/17101835_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "breakfast burrito",
-    "page_canva": 9
+    "duree": 10
    }
   ]
  },
