@@ -94,101 +94,91 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7531379,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-7531379/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-7531379/",
     "titre": "elderly-woman-exercising-7531379",
     "mp4": "https://videos.pexels.com/video-files/7531379/7531379-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior woman seated marching exercise",
-    "page_canva": 1
+    "duree": 14
    },
    {
     "source": "pexels",
-    "id": 4159060,
-    "page": "https://www.pexels.com/video/a-couple-doing-ste-up-exercise-using-a-chair-4159060/",
-    "auteur": "Michelangelo Buonarroti",
-    "titre": "a-couple-doing-ste-up-exercise-using-a-chair-4159060",
-    "mp4": "https://videos.pexels.com/video-files/4159060/4159060-hd_1080_1920_24fps.mp4",
-    "duree": 4,
-    "requete": "senior man chair leg exercise",
-    "page_canva": 2
+    "id": 5381485,
+    "auteur": "Monstera Production",
+    "page": "https://www.pexels.com/video/a-woman-yoga-exercises-at-home-5381485/",
+    "titre": "a-woman-yoga-exercises-at-home-5381485",
+    "mp4": "https://videos.pexels.com/video-files/5381485/5381485-hd_1080_2048_30fps.mp4",
+    "duree": 22
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 4800060,
-    "page": "https://www.pexels.com/video/woman-sitting-on-chair-while-looking-at-her-cellphone-4800060/",
     "auteur": "Artem Podrez",
+    "page": "https://www.pexels.com/video/woman-sitting-on-chair-while-looking-at-her-cellphone-4800060/",
     "titre": "woman-sitting-on-chair-while-looking-at-her-cellphone-4800060",
     "mp4": "https://videos.pexels.com/video-files/4800060/4800060-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "senior woman sitting tall chair",
-    "page_canva": 3
+    "duree": 13
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 40421974,
-    "page": "https://www.pexels.com/video/old-man-sitting-on-a-chair-outdoors-40421974/",
     "auteur": "HÜSEYİN AVCI",
+    "page": "https://www.pexels.com/video/old-man-sitting-on-a-chair-outdoors-40421974/",
     "titre": "old-man-sitting-on-a-chair-outdoors-40421974",
     "mp4": "https://videos.pexels.com/video-files/40421974/17272940_1080_1920_50fps.mp4",
-    "duree": 16,
-    "requete": "senior holding chair seat exercise",
-    "page_canva": 4
+    "duree": 16
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 5025964,
-    "page": "https://www.pexels.com/video/woman-doing-high-knees-exercise-5025964/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/woman-doing-high-knees-exercise-5025964/",
     "titre": "woman-doing-high-knees-exercise-5025964",
     "mp4": "https://videos.pexels.com/video-files/5025964/5025964-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior seated knee lift exercise",
-    "page_canva": 5
+    "duree": 15
    },
    {
     "source": "pexels",
     "id": 8625269,
-    "page": "https://www.pexels.com/video/a-person-sitting-on-a-wooden-high-chair-8625269/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/a-person-sitting-on-a-wooden-high-chair-8625269/",
     "titre": "a-person-sitting-on-a-wooden-high-chair-8625269",
     "mp4": "https://videos.pexels.com/video-files/8625269/8625269-hd_1080_2048_25fps.mp4",
-    "duree": 52,
-    "requete": "senior woman sitting chair lifting knees"
+    "duree": 52
    },
    {
     "source": "pexels",
     "id": 7546742,
-    "page": "https://www.pexels.com/video/elderly-couple-dancing-together-7546742/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/elderly-couple-dancing-together-7546742/",
     "titre": "elderly-couple-dancing-together-7546742",
     "mp4": "https://videos.pexels.com/video-files/7546742/7546742-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "elderly couple exercising together"
+    "duree": 9
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6892546,
-    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892546/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892546/",
     "titre": "elderly-man-doing-exercise-at-the-gym-6892546",
     "mp4": "https://videos.pexels.com/video-files/6892546/6892546-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "senior chair exercise class",
-    "page_canva": 8
+    "duree": 13
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 6873747,
-    "page": "https://www.pexels.com/video/a-happy-elderly-couple-dancing-together-6873747/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-happy-elderly-couple-dancing-together-6873747/",
     "titre": "a-happy-elderly-couple-dancing-together-6873747",
     "mp4": "https://videos.pexels.com/video-files/6873747/6873747-hd_1080_2048_25fps.mp4",
-    "duree": 27,
-    "requete": "happy senior woman home",
-    "page_canva": 9
+    "duree": 27
    }
   ]
  },
