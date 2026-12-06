@@ -1198,101 +1198,91 @@
   "mode": "auto",
   "clips": [
    {
-    "source": "pexels",
-    "id": 8456859,
-    "page": "https://www.pexels.com/video/woman-stretching-her-leg-8456859/",
-    "auteur": "Mikhail Nilov",
-    "titre": "woman-stretching-her-leg-8456859",
-    "mp4": "https://videos.pexels.com/video-files/8456859/8456859-hd_1080_1920_25fps.mp4",
-    "duree": 17,
-    "requete": "senior woman stretching leg on mat"
-   },
-   {
-    "source": "pexels",
-    "id": 12169681,
-    "page": "https://www.pexels.com/video/close-up-of-a-man-doing-stretching-exercises-on-the-beach-12169681/",
-    "auteur": "RDNE Stock project",
-    "titre": "close-up-of-a-man-doing-stretching-exercises-on-the-beach-12169681",
-    "mp4": "https://videos.pexels.com/video-files/12169681/12169681-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "elderly man hamstring stretch"
-   },
-   {
-    "source": "pexels",
-    "id": 4800065,
-    "page": "https://www.pexels.com/video/woman-sitting-on-orange-chair-while-using-her-smartphone-4800065/",
-    "auteur": "Artem Podrez",
-    "titre": "woman-sitting-on-orange-chair-while-using-her-smartphone-4800065",
-    "mp4": "https://videos.pexels.com/video-files/4800065/4800065-hd_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "senior woman sitting front chair",
-    "page_canva": 3
-   },
-   {
-    "source": "pexels",
-    "id": 8279676,
-    "page": "https://www.pexels.com/video/elderly-woman-wearing-heels-8279676/",
-    "auteur": "RDNE Stock project",
-    "titre": "elderly-woman-wearing-heels-8279676",
-    "mp4": "https://videos.pexels.com/video-files/8279676/8279676-hd_1080_1920_24fps.mp4",
-    "duree": 15,
-    "requete": "older adult leg extended heel floor",
-    "page_canva": 4
-   },
-   {
-    "source": "pexels",
-    "id": 8374156,
-    "page": "https://www.pexels.com/video/women-doing-stretching-at-home-8374156/",
-    "auteur": "Darina Belonogova",
-    "titre": "women-doing-stretching-at-home-8374156",
-    "mp4": "https://videos.pexels.com/video-files/8374156/8374156-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior leaning forward stretch chair",
-    "page_canva": 5
-   },
-   {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6294936,
-    "page": "https://www.pexels.com/video/elderly-woman-stretching-outdoor-6294936/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-woman-stretching-outdoor-6294936/",
     "titre": "elderly-woman-stretching-outdoor-6294936",
     "mp4": "https://videos.pexels.com/video-files/6294936/6294936-hd_1080_2048_25fps.mp4",
-    "duree": 41,
-    "requete": "senior seated stretch breathing",
-    "page_canva": 6
+    "duree": 41
    },
    {
     "source": "pexels",
-    "id": 35585565,
-    "page": "https://www.pexels.com/video/athlete-stretching-leg-in-gym-35585565/",
-    "auteur": "khezez  | خزاز",
-    "titre": "athlete-stretching-leg-in-gym-35585565",
-    "mp4": "https://videos.pexels.com/video-files/35585565/15079428_1080_1920_30fps.mp4",
-    "duree": 5,
-    "requete": "senior gentle seated leg stretch",
-    "page_canva": 7
+    "id": 8173031,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-together-8173031/",
+    "titre": "elderly-people-doing-yoga-together-8173031",
+    "mp4": "https://videos.pexels.com/video-files/8173031/8173031-hd_1080_1920_30fps.mp4",
+    "duree": 14
    },
    {
-    "source": "pexels",
-    "id": 6326791,
-    "page": "https://www.pexels.com/video/people-stretching-on-a-mat-6326791/",
-    "auteur": "Pavel Danilyuk",
-    "titre": "people-stretching-on-a-mat-6326791",
-    "mp4": "https://videos.pexels.com/video-files/6326791/6326791-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior stretching class chairs",
-    "page_canva": 8
-   },
-   {
+    "page_canva": 9,
     "source": "pexels",
     "id": 6875327,
-    "page": "https://www.pexels.com/video/elderly-woman-talking-on-the-phone-6875327/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/elderly-woman-talking-on-the-phone-6875327/",
     "titre": "elderly-woman-talking-on-the-phone-6875327",
     "mp4": "https://videos.pexels.com/video-files/6875327/6875327-hd_1080_1920_25fps.mp4",
-    "duree": 24,
-    "requete": "relaxed senior woman home",
-    "page_canva": 9
+    "duree": 24
+   },
+   {
+    "source": "pexels",
+    "id": 6452549,
+    "auteur": "Marta Wave",
+    "page": "https://www.pexels.com/video/a-woman-stretching-her-legs-while-smiling-6452549/",
+    "titre": "a-woman-stretching-her-legs-while-smiling-6452549",
+    "mp4": "https://videos.pexels.com/video-files/6452549/6452549-hd_1080_1920_30fps.mp4",
+    "duree": 10
+   },
+   {
+    "page_canva": 5,
+    "source": "pexels",
+    "id": 8374156,
+    "auteur": "Darina Belonogova",
+    "page": "https://www.pexels.com/video/women-doing-stretching-at-home-8374156/",
+    "titre": "women-doing-stretching-at-home-8374156",
+    "mp4": "https://videos.pexels.com/video-files/8374156/8374156-hd_1080_1920_25fps.mp4",
+    "duree": 10
+   },
+   {
+    "page_canva": 6,
+    "source": "pexels",
+    "id": 6294936,
+    "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-woman-stretching-outdoor-6294936/",
+    "titre": "elderly-woman-stretching-outdoor-6294936",
+    "mp4": "https://videos.pexels.com/video-files/6294936/6294936-hd_1080_2048_25fps.mp4",
+    "duree": 41
+   },
+   {
+    "page_canva": 5,
+    "source": "pexels",
+    "id": 8374156,
+    "auteur": "Darina Belonogova",
+    "page": "https://www.pexels.com/video/women-doing-stretching-at-home-8374156/",
+    "titre": "women-doing-stretching-at-home-8374156",
+    "mp4": "https://videos.pexels.com/video-files/8374156/8374156-hd_1080_1920_25fps.mp4",
+    "duree": 10
+   },
+   {
+    "source": "pexels",
+    "id": 8173031,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-together-8173031/",
+    "titre": "elderly-people-doing-yoga-together-8173031",
+    "mp4": "https://videos.pexels.com/video-files/8173031/8173031-hd_1080_1920_30fps.mp4",
+    "duree": 14
+   },
+   {
+    "page_canva": 9,
+    "source": "pexels",
+    "id": 6875327,
+    "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/elderly-woman-talking-on-the-phone-6875327/",
+    "titre": "elderly-woman-talking-on-the-phone-6875327",
+    "mp4": "https://videos.pexels.com/video-files/6875327/6875327-hd_1080_1920_25fps.mp4",
+    "duree": 24
    }
   ]
  },
