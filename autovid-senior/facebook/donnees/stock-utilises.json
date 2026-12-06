@@ -371,100 +371,88 @@
   "clips": [
    {
     "source": "pexels",
-    "id": 7319994,
-    "page": "https://www.pexels.com/video/elderly-man-doing-push-ups-7319994/",
-    "auteur": "Alena Darmel",
-    "titre": "elderly-man-doing-push-ups-7319994",
-    "mp4": "https://videos.pexels.com/video-files/7319994/7319994-hd_1080_1920_25fps.mp4",
-    "duree": 6,
-    "requete": "senior woman wall push ups",
-    "page_canva": 1
+    "id": 8416565,
+    "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/woman-leaning-on-a-wall-8416565/",
+    "titre": "woman-leaning-on-a-wall-8416565",
+    "mp4": "https://videos.pexels.com/video-files/8416565/8416565-hd_1080_1920_25fps.mp4",
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 7319997,
-    "page": "https://www.pexels.com/video/elderly-man-stretching-his-arms-7319997/",
     "auteur": "Alena Darmel",
+    "page": "https://www.pexels.com/video/elderly-man-stretching-his-arms-7319997/",
     "titre": "elderly-man-stretching-his-arms-7319997",
     "mp4": "https://videos.pexels.com/video-files/7319997/7319997-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior man stretching arms indoors"
+    "duree": 15
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 20451469,
-    "page": "https://www.pexels.com/video/a-woman-in-a-blue-shirt-and-red-pants-is-standing-next-to-a-wall-20451469/",
     "auteur": "Ali  Alcántara",
+    "page": "https://www.pexels.com/video/a-woman-in-a-blue-shirt-and-red-pants-is-standing-next-to-a-wall-20451469/",
     "titre": "a-woman-in-a-blue-shirt-and-red-pants-is-standing-next-to-a-wall-20451469",
     "mp4": "https://videos.pexels.com/video-files/20451469/20451469-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior standing facing wall",
-    "page_canva": 3
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 7866030,
-    "page": "https://www.pexels.com/video/elderly-man-leaning-against-building-wall-7866030/",
     "auteur": "Barbara Olsen",
+    "page": "https://www.pexels.com/video/elderly-man-leaning-against-building-wall-7866030/",
     "titre": "elderly-man-leaning-against-building-wall-7866030",
     "mp4": "https://videos.pexels.com/video-files/7866030/7866030-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior woman pushing against wall"
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 37281098,
-    "page": "https://www.pexels.com/video/young-athlete-performing-push-ups-in-gym-37281098/",
-    "auteur": "Dishant Babariya",
-    "titre": "young-athlete-performing-push-ups-in-gym-37281098",
-    "mp4": "https://videos.pexels.com/video-files/37281098/15793600_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "older adult wall push up",
-    "page_canva": 5
+    "id": 6326785,
+    "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/man-stretching-6326785/",
+    "titre": "man-stretching-6326785",
+    "mp4": "https://videos.pexels.com/video-files/6326785/6326785-hd_1080_1920_25fps.mp4",
+    "duree": 9
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8011362,
-    "page": "https://www.pexels.com/video/a-woman-standing-up-and-walking-away-8011362/",
     "auteur": "Thirdman",
+    "page": "https://www.pexels.com/video/a-woman-standing-up-and-walking-away-8011362/",
     "titre": "a-woman-standing-up-and-walking-away-8011362",
     "mp4": "https://videos.pexels.com/video-files/8011362/8011362-hd_1080_1920_25fps.mp4",
-    "duree": 19,
-    "requete": "senior pushing away from wall",
-    "page_canva": 6
+    "duree": 19
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6625526,
-    "page": "https://www.pexels.com/video/an-elderly-couple-doing-yoga-6625526/",
     "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/an-elderly-couple-doing-yoga-6625526/",
     "titre": "an-elderly-couple-doing-yoga-6625526",
     "mp4": "https://videos.pexels.com/video-files/6625526/6625526-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior gentle wall exercise",
-    "page_canva": 7
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 6892548,
-    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-at-the-gym-6892548/",
-    "auteur": "Kampus Production",
-    "titre": "elderly-man-doing-exercise-at-the-gym-6892548",
-    "mp4": "https://videos.pexels.com/video-files/6892548/6892548-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior strength training class",
-    "page_canva": 8
+    "id": 8374162,
+    "auteur": "Darina Belonogova",
+    "page": "https://www.pexels.com/video/elderly-woman-with-gray-hair-smiling-8374162/",
+    "titre": "elderly-woman-with-gray-hair-smiling-8374162",
+    "mp4": "https://videos.pexels.com/video-files/8374162/8374162-hd_1080_1920_25fps.mp4",
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8173113,
-    "page": "https://www.pexels.com/video/an-elderly-woman-posing-while-carrying-a-yoga-mat-8173113/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-posing-while-carrying-a-yoga-mat-8173113/",
     "titre": "an-elderly-woman-posing-while-carrying-a-yoga-mat-8173113",
     "mp4": "https://videos.pexels.com/video-files/8173113/8173113-hd_1080_1920_30fps.mp4",
-    "duree": 7,
-    "requete": "senior carrying groceries smiling",
-    "page_canva": 9
+    "duree": 7
    }
   ]
  },
