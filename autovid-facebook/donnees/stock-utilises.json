@@ -1241,103 +1241,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8188105,
-    "page": "https://www.pexels.com/video/a-man-doing-push-ups-8188105/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/a-man-doing-push-ups-8188105/",
     "titre": "a-man-doing-push-ups-8188105",
     "mp4": "https://videos.pexels.com/video-files/8188105/8188105-hd_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "man push up floor",
-    "page_canva": 1
+    "duree": 7
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 6455340,
-    "page": "https://www.pexels.com/video/a-man-doing-push-ups-6455340/",
     "auteur": "Julia Larson",
+    "page": "https://www.pexels.com/video/a-man-doing-push-ups-6455340/",
     "titre": "a-man-doing-push-ups-6455340",
     "mp4": "https://videos.pexels.com/video-files/6455340/6455340-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "push ups workout",
-    "page_canva": 2
+    "duree": 10
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7589746,
-    "page": "https://www.pexels.com/video/a-woman-in-plank-position-over-yoga-mat-7589746/",
     "auteur": "Miriam Alonso",
+    "page": "https://www.pexels.com/video/a-woman-in-plank-position-over-yoga-mat-7589746/",
     "titre": "a-woman-in-plank-position-over-yoga-mat-7589746",
     "mp4": "https://videos.pexels.com/video-files/7589746/7589746-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "plank position hands",
-    "page_canva": 3
+    "duree": 11
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 6446267,
-    "page": "https://www.pexels.com/video/woman-doing-exercise-6446267/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-doing-exercise-6446267/",
     "titre": "woman-doing-exercise-6446267",
     "mp4": "https://videos.pexels.com/video-files/6446267/6446267-hd_1080_1920_25fps.mp4",
-    "duree": 21,
-    "requete": "push up side view",
-    "page_canva": 4
+    "duree": 21
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 8856808,
-    "page": "https://www.pexels.com/video/man-doing-push-ups-8856808/",
     "auteur": "Mike Jones",
+    "page": "https://www.pexels.com/video/man-doing-push-ups-8856808/",
     "titre": "man-doing-push-ups-8856808",
     "mp4": "https://videos.pexels.com/video-files/8856808/8856808-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "incline push up",
-    "page_canva": 5
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
-    "id": 35585836,
-    "page": "https://www.pexels.com/video/focused-arm-workout-on-gym-machine-35585836/",
-    "auteur": "khezez  | خزاز",
-    "titre": "focused-arm-workout-on-gym-machine-35585836",
-    "mp4": "https://videos.pexels.com/video-files/35585836/15079925_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "push up close up arms",
-    "page_canva": 6
+    "id": 7901510,
+    "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-working-out-at-home-7901510/",
+    "titre": "woman-working-out-at-home-7901510",
+    "mp4": "https://videos.pexels.com/video-files/7901510/7901510-hd_1080_2048_25fps.mp4",
+    "duree": 17
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 7117537,
-    "page": "https://www.pexels.com/video/man-doing-push-ups-7117537/",
     "auteur": "KATRIN  BOLOVTSOVA",
+    "page": "https://www.pexels.com/video/man-doing-push-ups-7117537/",
     "titre": "man-doing-push-ups-7117537",
     "mp4": "https://videos.pexels.com/video-files/7117537/7117537-hd_1080_2048_30fps.mp4",
-    "duree": 20,
-    "requete": "man push ups home",
-    "page_canva": 7
+    "duree": 20
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8456715,
-    "page": "https://www.pexels.com/video/a-woman-doing-push-ups-8456715/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/a-woman-doing-push-ups-8456715/",
     "titre": "a-woman-doing-push-ups-8456715",
     "mp4": "https://videos.pexels.com/video-files/8456715/8456715-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "woman push ups",
-    "page_canva": 8
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 6327114,
-    "page": "https://www.pexels.com/video/vegetables-being-taken-with-a-fork-6327114/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/vegetables-being-taken-with-a-fork-6327114/",
     "titre": "vegetables-being-taken-with-a-fork-6327114",
     "mp4": "https://videos.pexels.com/video-files/6327114/6327114-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "healthy lunch bowl",
-    "page_canva": 9
+    "duree": 13
    }
   ]
  },

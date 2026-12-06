@@ -179,7 +179,10 @@ def main():
         clips = choisir(reel)
     stock = ROOT / 'stock' / slug; stock.mkdir(parents=True, exist_ok=True)
     dv = duree(voix); plans = reel['plans']
-    k = (dv + 1.0) / sum(p['duree'] for p in plans)
+    cible = dv + 1.0
+    if reel.get('type_contenu') == 'exercice':
+        cible = max(cible, 30.0)  # format exercice : 30 s minimum
+    k = cible / sum(p['duree'] for p in plans)
     tmp = Path(tempfile.mkdtemp())
     segs = []
     for i, (p, c) in enumerate(zip(plans, clips), 1):
