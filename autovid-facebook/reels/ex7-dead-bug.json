@@ -1,0 +1,83 @@
+{
+  "slug": "ex7-dead-bug",
+  "recette": "recettes/jour7-pork-sweet-potato.json",
+  "type_contenu": "exercice",
+  "titre": "Dead Bug",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "The core exercise that's easy on your back",
+      "recherche": "dead bug exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: deep core • abs • obliques • hip flexors",
+      "recherche": "core exercise lying on back"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Arms up, on your back",
+      "recherche": "arms up lying mat"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Knees at 90° over hips",
+      "recherche": "dead bug core workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lower opposite arm + leg",
+      "recherche": "woman core workout mat"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Lower back stays down",
+      "recherche": "abs exercise floor"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Go slow, exhale",
+      "recherche": "slow core exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 8 reps per side",
+      "recherche": "man core workout floor"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "pork tenderloin dinner"
+    }
+  ],
+  "voix_texte": "Want strong abs without straining your back? Try the dead bug. It works your deep core, your front abs, your obliques and your hip flexors. Lie on your back with your arms straight up and your knees bent at ninety degrees above your hips. Slowly lower your opposite arm and leg toward the floor while your lower back stays pressed down. Exhale as you extend, come back, and switch sides. Go slow. Do three sets of eight per side.",
+  "legende": "Dead Bug: The core exercise that's easy on your back 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

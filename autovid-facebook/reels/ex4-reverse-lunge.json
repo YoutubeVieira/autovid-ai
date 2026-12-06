@@ -1,0 +1,83 @@
+{
+  "slug": "ex4-reverse-lunge",
+  "recette": "recettes/jour4-beef-broccoli.json",
+  "type_contenu": "exercice",
+  "titre": "Reverse Lunge",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Lunges hurt your knees? Try reverse",
+      "recherche": "reverse lunge exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: quads • glutes • hamstrings • calves",
+      "recherche": "lunge workout legs"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Stand tall",
+      "recherche": "standing tall fitness"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Step back about 2 feet",
+      "recherche": "stepping back lunge"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Both knees at 90°",
+      "recherche": "lunge side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Push through the front heel",
+      "recherche": "woman lunges balance"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Need balance? Hold a chair",
+      "recherche": "lunge with dumbbells"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 10 reps per leg",
+      "recherche": "man lunges workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "meal prep beef broccoli"
+    }
+  ],
+  "voix_texte": "Do regular lunges bother your knees? Try the reverse lunge. It works your quads, your glutes, your hamstrings, and your calves and core for balance. Stand tall, then step one foot back about two feet and lower until both knees bend to about ninety degrees. Keep your torso tall and your front knee over the middle of your foot. Push through your front heel to come back up, then switch legs. Need balance? Hold a chair. Do three sets of ten per leg.",
+  "legende": "Reverse Lunge: Lunges hurt your knees? Try reverse 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

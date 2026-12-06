@@ -1,0 +1,83 @@
+{
+  "slug": "ex5-plank",
+  "recette": "recettes/jour5-egg-white-burrito.json",
+  "type_contenu": "exercice",
+  "titre": "Plank",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "A stronger core in 30 seconds a day",
+      "recherche": "plank exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: abs • deep core • obliques • shoulders",
+      "recherche": "forearm plank woman"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Elbows under shoulders",
+      "recherche": "elbows under shoulders plank"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Legs straight, on your toes",
+      "recherche": "plank side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Straight line, squeeze",
+      "recherche": "plank core workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Breathe normally",
+      "recherche": "knee plank"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Beginner: knees down",
+      "recherche": "plank close up"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 holds of 20–40 s",
+      "recherche": "man plank workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "breakfast burrito"
+    }
+  ],
+  "voix_texte": "Want a stronger core in just a few minutes a day? Master the plank. It trains your six-pack muscle, the deep core that braces your spine, your obliques, and your shoulders and glutes. Put your forearms on the floor with your elbows under your shoulders, legs straight, and make one straight line from head to heels. Squeeze your glutes and abs, and breathe normally. Hips not too high, not too low. Beginners, drop to your knees. Hold for twenty to forty seconds, three times.",
+  "legende": "Plank: A stronger core in 30 seconds a day 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

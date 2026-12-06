@@ -1,0 +1,83 @@
+{
+  "slug": "ex2-push-up",
+  "recette": "recettes/jour2-turkey-taco-bowl.json",
+  "type_contenu": "exercice",
+  "titre": "Push-Up",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Can't do a push-up yet? Start here",
+      "recherche": "push up exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: chest • triceps • shoulders • core",
+      "recherche": "push up chest workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hands a bit wider than shoulders",
+      "recherche": "plank position hands"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. One straight line",
+      "recherche": "push up side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Elbows at 45°",
+      "recherche": "incline push up"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Push the floor away",
+      "recherche": "push up close up arms"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Beginner: hands on a counter",
+      "recherche": "man push ups home"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 8–10 reps",
+      "recherche": "woman push ups"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "healthy lunch bowl"
+    }
+  ],
+  "voix_texte": "Can't do a push-up yet? Start here. Push-ups train your chest, your triceps, the front of your shoulders and your core. Place your hands a little wider than your shoulders and keep your body in one straight line from head to heels. Lower your chest toward the floor with your elbows at about forty-five degrees, then push the floor away. If that's too hard, put your hands on a counter or a bench. Do three sets of eight to ten.",
+  "legende": "Push-Up: Can't do a push-up yet? Start here 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

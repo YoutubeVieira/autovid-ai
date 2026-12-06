@@ -1,0 +1,696 @@
+{
+  "_note": "Semaine 3 : exercices (Reels 30–45 s, carrousels muscles/technique, Stories sondages). Contenu vérifié : muscles principaux de manuels d'anatomie usuels, pas de conseil médical.",
+  "calendrier": {
+    "debut": "2026-12-20",
+    "fuseau": "America/New_York",
+    "carrousel": "11:00",
+    "reel": "13:00",
+    "story": "18:00"
+  },
+  "type": "exercice",
+  "jours": [
+    {
+      "slug": "ex1-bodyweight-squat",
+      "titre": "Bodyweight Squat",
+      "recette": "jour1-tuscan-chicken",
+      "accroche": "Stronger legs, zero equipment",
+      "muscles": [
+        [
+          "Quadriceps",
+          "front of the thigh — straightens the knee as you stand up"
+        ],
+        [
+          "Glutes",
+          "your butt muscles — drive the hips forward at the top"
+        ],
+        [
+          "Hamstrings",
+          "back of the thigh — control the way down"
+        ],
+        [
+          "Core",
+          "abs and lower back — keep your torso tall"
+        ]
+      ],
+      "etapes": [
+        "Feet shoulder-width apart, toes slightly out.",
+        "Push your hips back like sitting in a chair.",
+        "Lower until thighs are parallel to the floor, chest up.",
+        "Press through your whole foot to stand tall."
+      ],
+      "erreurs": [
+        "Knees caving in → push them out over your toes",
+        "Heels lifting → keep weight on the whole foot",
+        "Rounding the back → chest proud, eyes forward"
+      ],
+      "debutant": "Squat to a chair: sit down lightly, stand back up.",
+      "avance": "Pause 2 seconds at the bottom.",
+      "programme": "3 sets of 12 reps, 60 s rest",
+      "recherche": [
+        "woman bodyweight squat",
+        "squat exercise legs",
+        "feet shoulder width stance",
+        "squat side view",
+        "squat to chair",
+        "squat close up legs",
+        "fitness woman squat home",
+        "athlete squat workout",
+        "healthy meal prep container"
+      ],
+      "voix": "Want stronger legs with zero equipment? Start with the bodyweight squat. It works your quads, your glutes, your hamstrings and your core. Stand with your feet shoulder-width apart, push your hips back like you're sitting in a chair, and lower until your thighs are parallel to the floor. Keep your chest up and your knees in line with your toes. Then press through your whole foot to stand up. New to this? Squat to a chair. Do three sets of twelve.",
+      "story": [
+        "POLL",
+        "How many squats can you do in a row?",
+        [
+          "Under 10",
+          "10 to 25",
+          "25+"
+        ]
+      ],
+      "seo": "The bodyweight squat is one of the best exercises you can do at home with no equipment. It strengthens the quadriceps, glutes and hamstrings, and it trains your core to keep your torso upright. Stand with your feet shoulder-width apart, push your hips back as if sitting into a chair, lower until your thighs are about parallel to the floor, then press through your whole foot to stand up. Keep your knees tracking over your toes and your chest proud. Beginners can squat to a chair; more advanced lifters can add a two-second pause at the bottom. Start with three sets of twelve reps and one minute of rest. Pair your workout with a high protein meal like our creamy Tuscan chicken meal prep to support your training. Save this squat tutorial for your next leg day and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "squat",
+        "bodyweightsquat",
+        "legday",
+        "legworkout",
+        "glutes",
+        "quads",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "bodyweighttraining",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    },
+    {
+      "slug": "ex2-push-up",
+      "titre": "Push-Up",
+      "recette": "jour2-turkey-taco-bowl",
+      "accroche": "Can't do a push-up yet? Start here",
+      "muscles": [
+        [
+          "Chest",
+          "pectoralis major — pushes you away from the floor"
+        ],
+        [
+          "Triceps",
+          "back of the upper arm — straightens the elbows"
+        ],
+        [
+          "Front shoulders",
+          "anterior deltoids — help press up"
+        ],
+        [
+          "Core",
+          "abs and glutes — keep your body in a straight line"
+        ]
+      ],
+      "etapes": [
+        "Hands slightly wider than your shoulders.",
+        "Body in a straight line from head to heels.",
+        "Lower your chest toward the floor, elbows at about 45°.",
+        "Push the floor away back to the start."
+      ],
+      "erreurs": [
+        "Hips sagging → squeeze glutes and abs",
+        "Elbows flaring out wide → keep them at about 45°",
+        "Half reps → lower until your chest is close to the floor"
+      ],
+      "debutant": "Incline push-up: hands on a counter or bench.",
+      "avance": "Slow 3-second lowering.",
+      "programme": "3 sets of 8–10 reps, 60–90 s rest",
+      "recherche": [
+        "push up exercise",
+        "push up chest workout",
+        "plank position hands",
+        "push up side view",
+        "incline push up",
+        "push up close up arms",
+        "man push ups home",
+        "woman push ups",
+        "healthy lunch bowl"
+      ],
+      "voix": "Can't do a push-up yet? Start here. Push-ups train your chest, your triceps, the front of your shoulders and your core. Place your hands a little wider than your shoulders and keep your body in one straight line from head to heels. Lower your chest toward the floor with your elbows at about forty-five degrees, then push the floor away. If that's too hard, put your hands on a counter or a bench. Do three sets of eight to ten.",
+      "story": [
+        "QUESTION",
+        "What's harder for you?",
+        [
+          "Push-ups",
+          "Squats"
+        ]
+      ],
+      "seo": "The push-up is a classic upper body exercise you can do anywhere. It builds the chest (pectoralis major), the triceps and the front of the shoulders, while your core and glutes work to hold a straight plank position. Place your hands slightly wider than your shoulders, keep your body in one line from head to heels, lower your chest toward the floor with your elbows at about forty-five degrees, and push back up. Common mistakes are sagging hips, elbows flaring out and half reps. If a full push-up is too hard, start with incline push-ups with your hands on a counter or bench, and lower the incline as you get stronger. Try three sets of eight to ten reps. Refuel after your workout with a high protein meal like our turkey taco bowl. Save this push-up guide and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "pushup",
+        "pushups",
+        "chestworkout",
+        "upperbody",
+        "triceps",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "calisthenics",
+        "bodyweighttraining",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    },
+    {
+      "slug": "ex3-glute-bridge",
+      "titre": "Glute Bridge",
+      "recette": "jour3-garlic-shrimp-cauli-rice",
+      "accroche": "Sitting all day? Do this move",
+      "muscles": [
+        [
+          "Glutes",
+          "gluteus maximus — lifts your hips off the floor"
+        ],
+        [
+          "Hamstrings",
+          "back of the thigh — help extend the hips"
+        ],
+        [
+          "Lower back",
+          "erector spinae — stabilize the spine"
+        ],
+        [
+          "Core",
+          "abs — keep the ribs down and the back neutral"
+        ]
+      ],
+      "etapes": [
+        "Lie on your back, knees bent, feet flat, hip-width apart.",
+        "Arms by your sides, palms down.",
+        "Squeeze your glutes and lift your hips until knees, hips and shoulders line up.",
+        "Hold 2 seconds, lower slowly."
+      ],
+      "erreurs": [
+        "Arching the lower back → stop when your body is in a straight line",
+        "Pushing through the toes → press through your heels",
+        "Rushing → hold and squeeze at the top"
+      ],
+      "debutant": "Smaller range of motion, hold 1 second.",
+      "avance": "Single-leg glute bridge.",
+      "programme": "3 sets of 15 reps, 45 s rest",
+      "recherche": [
+        "glute bridge exercise",
+        "woman glute bridge mat",
+        "lying on back knees bent exercise",
+        "hip thrust floor",
+        "glute bridge side view",
+        "stretching mat floor",
+        "single leg glute bridge",
+        "woman workout mat home",
+        "healthy food container"
+      ],
+      "voix": "Sitting all day? Your glutes need this. The glute bridge works your glutes, your hamstrings, your lower back and your core. Lie on your back with your knees bent and your feet flat on the floor. Press through your heels, squeeze your glutes and lift your hips until your knees, hips and shoulders form a straight line. Hold for two seconds, then lower slowly. Don't arch your lower back at the top. Do three sets of fifteen.",
+      "story": [
+        "POLL",
+        "How many hours do you sit per day?",
+        [
+          "Less than 4",
+          "4 to 8",
+          "8+"
+        ]
+      ],
+      "seo": "The glute bridge is a simple floor exercise that strengthens the glutes, especially the gluteus maximus, along with the hamstrings, lower back and core. It is a great move if you sit for long hours. Lie on your back with your knees bent and feet flat, hip-width apart. Press through your heels, squeeze your glutes and lift your hips until your knees, hips and shoulders form a straight line, hold for two seconds, then lower slowly. Avoid arching your lower back at the top and avoid pushing through your toes. Beginners can use a smaller range of motion; to make it harder, try the single-leg glute bridge. Start with three sets of fifteen reps. After your workout, refuel with a lean, high protein meal like our lemon garlic shrimp with cauliflower rice. Save this glute bridge tutorial and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "glutebridge",
+        "glutes",
+        "gluteworkout",
+        "hipthrust",
+        "booty",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "floorworkout",
+        "matworkout",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    },
+    {
+      "slug": "ex4-reverse-lunge",
+      "titre": "Reverse Lunge",
+      "recette": "jour4-beef-broccoli",
+      "accroche": "Lunges hurt your knees? Try reverse",
+      "muscles": [
+        [
+          "Quadriceps",
+          "front of the thigh — straightens the front knee"
+        ],
+        [
+          "Glutes",
+          "drive you back up to standing"
+        ],
+        [
+          "Hamstrings",
+          "back of the thigh — control the movement"
+        ],
+        [
+          "Calves & core",
+          "keep you balanced"
+        ]
+      ],
+      "etapes": [
+        "Stand tall, feet hip-width apart.",
+        "Step one foot back about 2 feet.",
+        "Lower until both knees bend to about 90°.",
+        "Push through the front heel to return. Switch legs."
+      ],
+      "erreurs": [
+        "Front knee collapsing inward → keep it over the middle of the foot",
+        "Leaning forward → keep your torso tall",
+        "Short step → step back far enough for 90° at both knees"
+      ],
+      "debutant": "Hold a wall or chair for balance.",
+      "avance": "Hold a dumbbell or a full water bottle in each hand.",
+      "programme": "3 sets of 10 reps per leg, 60 s rest",
+      "recherche": [
+        "reverse lunge exercise",
+        "lunge workout legs",
+        "standing tall fitness",
+        "stepping back lunge",
+        "lunge side view",
+        "woman lunges balance",
+        "lunge with dumbbells",
+        "man lunges workout",
+        "meal prep beef broccoli"
+      ],
+      "voix": "Do regular lunges bother your knees? Try the reverse lunge. It works your quads, your glutes, your hamstrings, and your calves and core for balance. Stand tall, then step one foot back about two feet and lower until both knees bend to about ninety degrees. Keep your torso tall and your front knee over the middle of your foot. Push through your front heel to come back up, then switch legs. Need balance? Hold a chair. Do three sets of ten per leg.",
+      "story": [
+        "QUESTION",
+        "Leg day: yes or no?",
+        [
+          "Always 💪",
+          "I skip it 😅"
+        ]
+      ],
+      "seo": "The reverse lunge is a lower body exercise that many people find more comfortable on the knees than the forward lunge, because you step back instead of braking forward. It strengthens the quadriceps, glutes and hamstrings, while the calves and core work to keep you balanced. Stand tall, step one foot back about two feet, and lower until both knees bend to about ninety degrees. Keep your torso upright and your front knee in line with the middle of your foot, then push through the front heel to return and switch legs. Hold a wall or chair if you need balance, or hold dumbbells to make it harder. Try three sets of ten reps per leg. Pair your training with a high protein dinner like our 15-minute beef and broccoli. Save this reverse lunge tutorial and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "lunges",
+        "reverselunge",
+        "legday",
+        "legworkout",
+        "glutes",
+        "quads",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "bodyweighttraining",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    },
+    {
+      "slug": "ex5-plank",
+      "titre": "Plank",
+      "recette": "jour5-egg-white-burrito",
+      "accroche": "A stronger core in 30 seconds a day",
+      "muscles": [
+        [
+          "Rectus abdominis",
+          "the 'six-pack' muscle — resists sagging"
+        ],
+        [
+          "Transverse abdominis",
+          "deep core — braces the spine like a belt"
+        ],
+        [
+          "Obliques",
+          "sides of the waist — keep you stable"
+        ],
+        [
+          "Shoulders & glutes",
+          "hold the position"
+        ]
+      ],
+      "etapes": [
+        "Forearms on the floor, elbows under your shoulders.",
+        "Legs straight, on your toes.",
+        "Body in a straight line, squeeze glutes and abs.",
+        "Breathe normally and hold."
+      ],
+      "erreurs": [
+        "Hips too high or too low → straight line from head to heels",
+        "Holding your breath → breathe slowly",
+        "Looking up → neck in line with your spine"
+      ],
+      "debutant": "Knee plank: knees on the floor.",
+      "avance": "Lift one foot for 5 seconds, then switch.",
+      "programme": "3 holds of 20–40 s, 45 s rest",
+      "recherche": [
+        "plank exercise",
+        "forearm plank woman",
+        "elbows under shoulders plank",
+        "plank side view",
+        "plank core workout",
+        "knee plank",
+        "plank close up",
+        "man plank workout",
+        "breakfast burrito"
+      ],
+      "voix": "Want a stronger core in just a few minutes a day? Master the plank. It trains your six-pack muscle, the deep core that braces your spine, your obliques, and your shoulders and glutes. Put your forearms on the floor with your elbows under your shoulders, legs straight, and make one straight line from head to heels. Squeeze your glutes and abs, and breathe normally. Hips not too high, not too low. Beginners, drop to your knees. Hold for twenty to forty seconds, three times.",
+      "story": [
+        "POLL",
+        "How long can you hold a plank?",
+        [
+          "Under 30 s",
+          "30–60 s",
+          "1 min+"
+        ]
+      ],
+      "seo": "The plank is one of the most effective core exercises you can do at home. It works the rectus abdominis, the deep transverse abdominis that braces your spine like a belt, the obliques, and the shoulders and glutes that hold the position. Place your forearms on the floor with your elbows under your shoulders, straighten your legs and make one straight line from head to heels. Squeeze your glutes and abs, keep your neck in line with your spine and breathe normally. The most common mistakes are hips too high or too low and holding your breath. Beginners can do a knee plank; to progress, lift one foot for a few seconds at a time. Start with three holds of twenty to forty seconds. Fuel your morning workout with a high protein breakfast like our egg white breakfast burrito. Save this plank guide and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "plank",
+        "core",
+        "coreworkout",
+        "abs",
+        "absworkout",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "corestrength",
+        "bodyweighttraining",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    },
+    {
+      "slug": "ex6-bent-over-row",
+      "titre": "Bent-Over Row",
+      "recette": "jour6-greek-chicken-bowl",
+      "accroche": "Fix your posture with one move",
+      "muscles": [
+        [
+          "Lats",
+          "latissimus dorsi — pull your elbows back"
+        ],
+        [
+          "Rhomboids & mid traps",
+          "between the shoulder blades — squeeze them together"
+        ],
+        [
+          "Rear shoulders",
+          "posterior deltoids — open up the chest"
+        ],
+        [
+          "Biceps",
+          "bend the elbows"
+        ]
+      ],
+      "etapes": [
+        "Hold a dumbbell or a full backpack in each hand.",
+        "Hinge at the hips, back flat, knees slightly bent.",
+        "Pull the weights toward your lower ribs.",
+        "Squeeze your shoulder blades, lower slowly."
+      ],
+      "erreurs": [
+        "Rounded back → flat back, chest proud",
+        "Shrugging → keep shoulders away from ears",
+        "Swinging the weight → slow and controlled"
+      ],
+      "debutant": "One-arm row with your other hand on a bench or chair.",
+      "avance": "Pause 2 seconds at the top.",
+      "programme": "3 sets of 10–12 reps, 60 s rest",
+      "recherche": [
+        "dumbbell bent over row",
+        "back workout dumbbells",
+        "holding dumbbells gym",
+        "hip hinge exercise",
+        "dumbbell row side view",
+        "one arm dumbbell row bench",
+        "shoulder blades back muscles",
+        "woman dumbbell back workout",
+        "greek chicken bowl"
+      ],
+      "voix": "Spend your day hunched over a phone? Do the bent-over row. It works your lats, the muscles between your shoulder blades, the back of your shoulders and your biceps. Hold a dumbbell or a full backpack in each hand, hinge at your hips with a flat back and soft knees. Pull the weights toward your lower ribs, squeeze your shoulder blades together, then lower slowly. No rounding, no shrugging, no swinging. Do three sets of ten to twelve.",
+      "story": [
+        "QUESTION",
+        "Do you train at home or at the gym?",
+        [
+          "Home 🏠",
+          "Gym 🏋️"
+        ]
+      ],
+      "seo": "The bent-over row is a back exercise that strengthens the muscles that pull your shoulders back, a great counterbalance if you spend hours hunched over a phone or a desk. It works the latissimus dorsi, the rhomboids and middle trapezius between your shoulder blades, the rear deltoids and the biceps. Hold a dumbbell or a full backpack in each hand, hinge at the hips with a flat back and slightly bent knees, then pull the weights toward your lower ribs and squeeze your shoulder blades together before lowering slowly. Avoid rounding your back, shrugging your shoulders or swinging the weight. Beginners can do a one-arm row with the other hand supported on a bench or chair. Try three sets of ten to twelve reps. Refuel with a high protein meal like our Greek chicken gyro bowl. Save this row tutorial and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "backworkout",
+        "dumbbellrow",
+        "bentoverrow",
+        "posture",
+        "upperbody",
+        "dumbbellworkout",
+        "homeworkout",
+        "strengthtraining",
+        "beginnerworkout",
+        "backday",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore",
+        "dailyworkout"
+      ]
+    },
+    {
+      "slug": "ex7-dead-bug",
+      "titre": "Dead Bug",
+      "recette": "jour7-pork-sweet-potato",
+      "accroche": "The core exercise that's easy on your back",
+      "muscles": [
+        [
+          "Transverse abdominis",
+          "deep core — keeps your lower back on the floor"
+        ],
+        [
+          "Rectus abdominis",
+          "front abs — stabilize the trunk"
+        ],
+        [
+          "Obliques",
+          "control rotation"
+        ],
+        [
+          "Hip flexors",
+          "move the legs"
+        ]
+      ],
+      "etapes": [
+        "Lie on your back, arms straight up to the ceiling.",
+        "Knees bent at 90° above your hips.",
+        "Slowly lower your opposite arm and leg toward the floor.",
+        "Return and switch sides, lower back stays down."
+      ],
+      "erreurs": [
+        "Lower back lifting → shorten the range",
+        "Moving too fast → slow and controlled",
+        "Holding your breath → exhale as you extend"
+      ],
+      "debutant": "Move only the legs, arms stay up.",
+      "avance": "Hold a light weight in your hands.",
+      "programme": "3 sets of 8 reps per side, 45 s rest",
+      "recherche": [
+        "dead bug exercise",
+        "core exercise lying on back",
+        "arms up lying mat",
+        "dead bug core workout",
+        "woman core workout mat",
+        "abs exercise floor",
+        "slow core exercise",
+        "man core workout floor",
+        "pork tenderloin dinner"
+      ],
+      "voix": "Want strong abs without straining your back? Try the dead bug. It works your deep core, your front abs, your obliques and your hip flexors. Lie on your back with your arms straight up and your knees bent at ninety degrees above your hips. Slowly lower your opposite arm and leg toward the floor while your lower back stays pressed down. Exhale as you extend, come back, and switch sides. Go slow. Do three sets of eight per side.",
+      "story": [
+        "POLL",
+        "Which workout do you want next?",
+        [
+          "Abs",
+          "Legs",
+          "Upper body"
+        ]
+      ],
+      "seo": "The dead bug is a beginner-friendly core exercise that trains your abs while keeping your lower back supported on the floor. It works the deep transverse abdominis, the rectus abdominis, the obliques and the hip flexors. Lie on your back with your arms straight up toward the ceiling and your knees bent at ninety degrees above your hips. Slowly lower your opposite arm and leg toward the floor, exhale as you extend, then return and switch sides. The key is to keep your lower back pressed down; if it lifts, shorten the movement. Go slow and controlled rather than fast. Beginners can move only the legs; to make it harder, hold a light weight in your hands. Try three sets of eight reps per side. Pair your training with a lean, high protein dinner like our honey mustard pork tenderloin with sweet potato. Save this dead bug tutorial and follow for a new exercise every day.",
+      "hashtags": [
+        "highprotein",
+        "deadbug",
+        "core",
+        "coreworkout",
+        "abs",
+        "absworkout",
+        "backfriendly",
+        "homeworkout",
+        "noequipment",
+        "beginnerworkout",
+        "matworkout",
+        "fitness",
+        "workout",
+        "exercise",
+        "fitnesstips",
+        "workoutathome",
+        "fitover30",
+        "strengthtraining",
+        "healthylifestyle",
+        "fitnessmotivation",
+        "gymtips",
+        "exercisetips",
+        "fitfam",
+        "getfit",
+        "healthyliving",
+        "trainingtips",
+        "musclebuilding",
+        "workoutroutine",
+        "40gproteinprep",
+        "fitnessjourney",
+        "bodyweightworkout",
+        "beginnerfitness",
+        "healthyhabits",
+        "activelifestyle",
+        "fitnessover40",
+        "movemore"
+      ]
+    }
+  ]
+}

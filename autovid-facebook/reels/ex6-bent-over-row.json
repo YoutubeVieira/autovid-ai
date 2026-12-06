@@ -1,0 +1,83 @@
+{
+  "slug": "ex6-bent-over-row",
+  "recette": "recettes/jour6-greek-chicken-bowl.json",
+  "type_contenu": "exercice",
+  "titre": "Bent-Over Row",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Fix your posture with one move",
+      "recherche": "dumbbell bent over row"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: lats • mid back • rear delts • biceps",
+      "recherche": "back workout dumbbells"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Dumbbells or a backpack",
+      "recherche": "holding dumbbells gym"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Hinge, back flat",
+      "recherche": "hip hinge exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Pull to your lower ribs",
+      "recherche": "dumbbell row side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Squeeze, lower slowly",
+      "recherche": "one arm dumbbell row bench"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "No rounding, no shrugging",
+      "recherche": "shoulder blades back muscles"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 10–12 reps",
+      "recherche": "woman dumbbell back workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "greek chicken bowl"
+    }
+  ],
+  "voix_texte": "Spend your day hunched over a phone? Do the bent-over row. It works your lats, the muscles between your shoulder blades, the back of your shoulders and your biceps. Hold a dumbbell or a full backpack in each hand, hinge at your hips with a flat back and soft knees. Pull the weights toward your lower ribs, squeeze your shoulder blades together, then lower slowly. No rounding, no shrugging, no swinging. Do three sets of ten to twelve.",
+  "legende": "Bent-Over Row: Fix your posture with one move 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

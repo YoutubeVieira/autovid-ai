@@ -1,0 +1,83 @@
+{
+  "slug": "ex3-glute-bridge",
+  "recette": "recettes/jour3-garlic-shrimp-cauli-rice.json",
+  "type_contenu": "exercice",
+  "titre": "Glute Bridge",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Sitting all day? Do this move",
+      "recherche": "glute bridge exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: glutes • hamstrings • lower back • core",
+      "recherche": "woman glute bridge mat"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Knees bent, feet flat",
+      "recherche": "lying on back knees bent exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Arms by your sides",
+      "recherche": "hip thrust floor"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Squeeze and lift the hips",
+      "recherche": "glute bridge side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Hold 2 s, lower slowly",
+      "recherche": "stretching mat floor"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Don't arch your lower back",
+      "recherche": "single leg glute bridge"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 15 reps",
+      "recherche": "woman workout mat home"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "healthy food container"
+    }
+  ],
+  "voix_texte": "Sitting all day? Your glutes need this. The glute bridge works your glutes, your hamstrings, your lower back and your core. Lie on your back with your knees bent and your feet flat on the floor. Press through your heels, squeeze your glutes and lift your hips until your knees, hips and shoulders form a straight line. Hold for two seconds, then lower slowly. Don't arch your lower back at the top. Do three sets of fifteen.",
+  "legende": "Glute Bridge: Sitting all day? Do this move 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

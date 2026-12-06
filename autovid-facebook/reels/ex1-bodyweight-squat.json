@@ -1,0 +1,83 @@
+{
+  "slug": "ex1-bodyweight-squat",
+  "recette": "recettes/jour1-tuscan-chicken.json",
+  "type_contenu": "exercice",
+  "titre": "Bodyweight Squat",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Stronger legs, zero equipment",
+      "recherche": "woman bodyweight squat"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: quads • glutes • hamstrings • core",
+      "recherche": "squat exercise legs"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Feet shoulder-width",
+      "recherche": "feet shoulder width stance"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Hips back, like a chair",
+      "recherche": "squat side view"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Thighs parallel, chest up",
+      "recherche": "squat to chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Press through the whole foot",
+      "recherche": "squat close up legs"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Beginner: squat to a chair",
+      "recherche": "fitness woman squat home"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3 sets of 12 reps",
+      "recherche": "athlete squat workout"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full workout in comments ↓",
+      "recherche": "healthy meal prep container"
+    }
+  ],
+  "voix_texte": "Want stronger legs with zero equipment? Start with the bodyweight squat. It works your quads, your glutes, your hamstrings and your core. Stand with your feet shoulder-width apart, push your hips back like you're sitting in a chair, and lower until your thighs are parallel to the floor. Keep your chest up and your knees in line with your toes. Then press through your whole foot to stand up. New to this? Squat to a chair. Do three sets of twelve.",
+  "legende": "Bodyweight Squat: Stronger legs, zero equipment 💪 Muscles worked, form tips and a beginner version — full workout in the pinned comment 👇",
+  "hashtags": [
+    "#homeworkout",
+    "#fitnesstips",
+    "#exercise",
+    "#workout",
+    "#highprotein"
+  ],
+  "liens": []
+}

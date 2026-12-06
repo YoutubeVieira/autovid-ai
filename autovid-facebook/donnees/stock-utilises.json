@@ -1132,5 +1132,733 @@
     "duree": 33
    }
   ]
+ },
+ "ex1-bodyweight-squat": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 6326821,
+    "page": "https://www.pexels.com/video/woman-squatting-using-a-workout-band-6326821/",
+    "auteur": "Pavel Danilyuk",
+    "titre": "woman-squatting-using-a-workout-band-6326821",
+    "mp4": "https://videos.pexels.com/video-files/6326821/6326821-hd_1080_1920_25fps.mp4",
+    "duree": 17,
+    "requete": "woman bodyweight squat",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 8893507,
+    "page": "https://www.pexels.com/video/a-woman-squatting-with-resistance-band-8893507/",
+    "auteur": "Jill Burrow",
+    "titre": "a-woman-squatting-with-resistance-band-8893507",
+    "mp4": "https://videos.pexels.com/video-files/8893507/8893507-hd_1080_2048_24fps.mp4",
+    "duree": 24,
+    "requete": "squat exercise legs",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 9001924,
+    "page": "https://www.pexels.com/video/a-woman-doing-squats-9001924/",
+    "auteur": "olia danilevich",
+    "titre": "a-woman-doing-squats-9001924",
+    "mp4": "https://videos.pexels.com/video-files/9001924/9001924-hd_1080_1920_25fps.mp4",
+    "duree": 22,
+    "requete": "woman squat workout home",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 5025965,
+    "page": "https://www.pexels.com/video/woman-doing-a-squat-exercise-5025965/",
+    "auteur": "olia danilevich",
+    "titre": "woman-doing-a-squat-exercise-5025965",
+    "mp4": "https://videos.pexels.com/video-files/5025965/5025965-hd_1080_1920_25fps.mp4",
+    "duree": 16,
+    "requete": "squat side view",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 8837221,
+    "page": "https://www.pexels.com/video/a-woman-in-activewear-doing-squats-at-home-8837221/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "a-woman-in-activewear-doing-squats-at-home-8837221",
+    "mp4": "https://videos.pexels.com/video-files/8837221/8837221-hd_1080_2048_25fps.mp4",
+    "duree": 26,
+    "requete": "squat to chair",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 4838220,
+    "page": "https://www.pexels.com/video/woman-doing-squats-4838220/",
+    "auteur": "Anna Shvets",
+    "titre": "woman-doing-squats-4838220",
+    "mp4": "https://videos.pexels.com/video-files/4838220/4838220-hd_1080_1920_24fps.mp4",
+    "duree": 13,
+    "requete": "squat close up legs",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 8026940,
+    "page": "https://www.pexels.com/video/a-woman-doing-single-leg-squats-at-home-8026940/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "a-woman-doing-single-leg-squats-at-home-8026940",
+    "mp4": "https://videos.pexels.com/video-files/8026940/8026940-hd_1080_2048_25fps.mp4",
+    "duree": 19,
+    "requete": "fitness woman squat home",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 35585574,
+    "page": "https://www.pexels.com/video/man-performing-squats-in-gym-with-equipment-35585574/",
+    "auteur": "khezez  | خزاز",
+    "titre": "man-performing-squats-in-gym-with-equipment-35585574",
+    "mp4": "https://videos.pexels.com/video-files/35585574/15079385_1080_1920_30fps.mp4",
+    "duree": 14,
+    "requete": "athlete squat workout",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 7246501,
+    "page": "https://www.pexels.com/video/a-person-putting-a-fresh-parsley-in-a-spaghetti-7246501/",
+    "auteur": "Sarah  Chai",
+    "titre": "a-person-putting-a-fresh-parsley-in-a-spaghetti-7246501",
+    "mp4": "https://videos.pexels.com/video-files/7246501/7246501-hd_1080_1920_25fps.mp4",
+    "duree": 11,
+    "requete": "healthy meal prep container",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex2-push-up": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 8188105,
+    "page": "https://www.pexels.com/video/a-man-doing-push-ups-8188105/",
+    "auteur": "Kampus Production",
+    "titre": "a-man-doing-push-ups-8188105",
+    "mp4": "https://videos.pexels.com/video-files/8188105/8188105-hd_1080_1920_25fps.mp4",
+    "duree": 7,
+    "requete": "man push up floor",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 6455340,
+    "page": "https://www.pexels.com/video/a-man-doing-push-ups-6455340/",
+    "auteur": "Julia Larson",
+    "titre": "a-man-doing-push-ups-6455340",
+    "mp4": "https://videos.pexels.com/video-files/6455340/6455340-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "push ups workout",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 7589746,
+    "page": "https://www.pexels.com/video/a-woman-in-plank-position-over-yoga-mat-7589746/",
+    "auteur": "Miriam Alonso",
+    "titre": "a-woman-in-plank-position-over-yoga-mat-7589746",
+    "mp4": "https://videos.pexels.com/video-files/7589746/7589746-hd_1080_1920_25fps.mp4",
+    "duree": 11,
+    "requete": "plank position hands",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 6446267,
+    "page": "https://www.pexels.com/video/woman-doing-exercise-6446267/",
+    "auteur": "Pavel Danilyuk",
+    "titre": "woman-doing-exercise-6446267",
+    "mp4": "https://videos.pexels.com/video-files/6446267/6446267-hd_1080_1920_25fps.mp4",
+    "duree": 21,
+    "requete": "push up side view",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 8856808,
+    "page": "https://www.pexels.com/video/man-doing-push-ups-8856808/",
+    "auteur": "Mike Jones",
+    "titre": "man-doing-push-ups-8856808",
+    "mp4": "https://videos.pexels.com/video-files/8856808/8856808-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "incline push up",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 35585836,
+    "page": "https://www.pexels.com/video/focused-arm-workout-on-gym-machine-35585836/",
+    "auteur": "khezez  | خزاز",
+    "titre": "focused-arm-workout-on-gym-machine-35585836",
+    "mp4": "https://videos.pexels.com/video-files/35585836/15079925_1080_1920_30fps.mp4",
+    "duree": 12,
+    "requete": "push up close up arms",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 7117537,
+    "page": "https://www.pexels.com/video/man-doing-push-ups-7117537/",
+    "auteur": "KATRIN  BOLOVTSOVA",
+    "titre": "man-doing-push-ups-7117537",
+    "mp4": "https://videos.pexels.com/video-files/7117537/7117537-hd_1080_2048_30fps.mp4",
+    "duree": 20,
+    "requete": "man push ups home",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 8456715,
+    "page": "https://www.pexels.com/video/a-woman-doing-push-ups-8456715/",
+    "auteur": "Mikhail Nilov",
+    "titre": "a-woman-doing-push-ups-8456715",
+    "mp4": "https://videos.pexels.com/video-files/8456715/8456715-hd_1080_1920_25fps.mp4",
+    "duree": 10,
+    "requete": "woman push ups",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 6327114,
+    "page": "https://www.pexels.com/video/vegetables-being-taken-with-a-fork-6327114/",
+    "auteur": "Tima Miroshnichenko",
+    "titre": "vegetables-being-taken-with-a-fork-6327114",
+    "mp4": "https://videos.pexels.com/video-files/6327114/6327114-hd_1080_1920_25fps.mp4",
+    "duree": 13,
+    "requete": "healthy lunch bowl",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex3-glute-bridge": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 6525525,
+    "page": "https://www.pexels.com/video/woman-working-out-6525525/",
+    "auteur": "Polina Tankilevitch",
+    "titre": "woman-working-out-6525525",
+    "mp4": "https://videos.pexels.com/video-files/6525525/6525525-hd_1080_1920_30fps.mp4",
+    "duree": 6,
+    "requete": "glute bridge exercise",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 6326806,
+    "page": "https://www.pexels.com/video/woman-strengthening-the-legs-6326806/",
+    "auteur": "Pavel Danilyuk",
+    "titre": "woman-strengthening-the-legs-6326806",
+    "mp4": "https://videos.pexels.com/video-files/6326806/6326806-hd_1080_1920_25fps.mp4",
+    "duree": 18,
+    "requete": "woman glute bridge mat",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 6955404,
+    "page": "https://www.pexels.com/video/a-woman-doing-yoga-6955404/",
+    "auteur": "Thirdman",
+    "titre": "a-woman-doing-yoga-6955404",
+    "mp4": "https://videos.pexels.com/video-files/6955404/6955404-hd_1080_1920_25fps.mp4",
+    "duree": 25,
+    "requete": "lying on back knees bent exercise",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 7928048,
+    "page": "https://www.pexels.com/video/women-in-retro-outfits-doing-hip-bridges-together-7928048/",
+    "auteur": "Ron Lach",
+    "titre": "women-in-retro-outfits-doing-hip-bridges-together-7928048",
+    "mp4": "https://videos.pexels.com/video-files/7928048/7928048-hd_1080_2048_25fps.mp4",
+    "duree": 18,
+    "page_canva": 4,
+    "requete": "manuel"
+   },
+   {
+    "source": "pexels",
+    "id": 6437980,
+    "page": "https://www.pexels.com/video/a-woman-stretching-6437980/",
+    "auteur": "Marta Wave",
+    "titre": "a-woman-stretching-6437980",
+    "mp4": "https://videos.pexels.com/video-files/6437980/6437980-hd_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "hip bridge exercise mat",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 6297114,
+    "page": "https://www.pexels.com/video/woman-doing-yoga-pose-6297114/",
+    "auteur": "Klaus Nielsen",
+    "titre": "woman-doing-yoga-pose-6297114",
+    "mp4": "https://videos.pexels.com/video-files/6297114/6297114-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "stretching mat floor",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 6297149,
+    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297149/",
+    "auteur": "Klaus Nielsen",
+    "titre": "woman-doing-seated-band-push-6297149",
+    "mp4": "https://videos.pexels.com/video-files/6297149/6297149-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "glute bridge single leg",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 6297148,
+    "page": "https://www.pexels.com/video/woman-with-yoga-mat-6297148/",
+    "auteur": "Klaus Nielsen",
+    "titre": "woman-with-yoga-mat-6297148",
+    "mp4": "https://videos.pexels.com/video-files/6297148/6297148-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "woman workout mat home",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 7250657,
+    "page": "https://www.pexels.com/video/organic-grains-in-glass-jars-7250657/",
+    "auteur": "Sarah  Chai",
+    "titre": "organic-grains-in-glass-jars-7250657",
+    "mp4": "https://videos.pexels.com/video-files/7250657/7250657-hd_1080_1920_25fps.mp4",
+    "duree": 8,
+    "requete": "healthy food container",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex4-reverse-lunge": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 8456719,
+    "page": "https://www.pexels.com/video/a-woman-doing-reverse-lunges-8456719/",
+    "auteur": "Mikhail Nilov",
+    "titre": "a-woman-doing-reverse-lunges-8456719",
+    "mp4": "https://videos.pexels.com/video-files/8456719/8456719-hd_1080_1920_25fps.mp4",
+    "duree": 17,
+    "requete": "reverse lunge exercise",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 4488004,
+    "page": "https://www.pexels.com/video/woman-doing-leg-lunges-4488004/",
+    "auteur": "olia danilevich",
+    "titre": "woman-doing-leg-lunges-4488004",
+    "mp4": "https://videos.pexels.com/video-files/4488004/4488004-hd_1080_1920_25fps.mp4",
+    "duree": 13,
+    "requete": "lunge workout legs",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 6389830,
+    "page": "https://www.pexels.com/video/a-man-holding-a-steel-bar-6389830/",
+    "auteur": "Tima Miroshnichenko",
+    "titre": "a-man-holding-a-steel-bar-6389830",
+    "mp4": "https://videos.pexels.com/video-files/6389830/6389830-hd_1080_1920_25fps.mp4",
+    "duree": 14,
+    "requete": "standing tall fitness",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 5510124,
+    "page": "https://www.pexels.com/video/a-woman-doing-lunges-5510124/",
+    "auteur": "Maksim Goncharenok",
+    "titre": "a-woman-doing-lunges-5510124",
+    "mp4": "https://videos.pexels.com/video-files/5510124/5510124-hd_1080_1920_25fps.mp4",
+    "duree": 21,
+    "requete": "stepping back lunge",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 8233047,
+    "page": "https://www.pexels.com/video/woman-doing-lunges-exercise-8233047/",
+    "auteur": "ROMAN ODINTSOV",
+    "titre": "woman-doing-lunges-exercise-8233047",
+    "mp4": "https://videos.pexels.com/video-files/8233047/8233047-hd_1080_2048_25fps.mp4",
+    "duree": 45,
+    "requete": "lunge side view",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 8233635,
+    "page": "https://www.pexels.com/video/a-woman-exercising-outdoors-8233635/",
+    "auteur": "ROMAN ODINTSOV",
+    "titre": "a-woman-exercising-outdoors-8233635",
+    "mp4": "https://videos.pexels.com/video-files/8233635/8233635-hd_1080_2048_25fps.mp4",
+    "duree": 21,
+    "requete": "woman lunges balance",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 35585591,
+    "page": "https://www.pexels.com/video/man-performing-dumbbell-lunges-in-gym-35585591/",
+    "auteur": "khezez  | خزاز",
+    "titre": "man-performing-dumbbell-lunges-in-gym-35585591",
+    "mp4": "https://videos.pexels.com/video-files/35585591/15079561_1080_1920_30fps.mp4",
+    "duree": 12,
+    "requete": "lunge with dumbbells",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 6326756,
+    "page": "https://www.pexels.com/video/people-doing-exercise-6326756/",
+    "auteur": "Pavel Danilyuk",
+    "titre": "people-doing-exercise-6326756",
+    "mp4": "https://videos.pexels.com/video-files/6326756/6326756-hd_1080_1920_25fps.mp4",
+    "duree": 14,
+    "requete": "man lunges workout",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 37836406,
+    "page": "https://www.pexels.com/video/home-cooking-with-fresh-broccoli-preparation-37836406/",
+    "auteur": "Ardina Setiorini",
+    "titre": "home-cooking-with-fresh-broccoli-preparation-37836406",
+    "mp4": "https://videos.pexels.com/video-files/37836406/16049249_1080_1920_24fps.mp4",
+    "duree": 12,
+    "requete": "meal prep beef broccoli",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex5-plank": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 6525477,
+    "page": "https://www.pexels.com/video/side-view-of-woman-exercising-legs-6525477/",
+    "auteur": "Polina Tankilevitch",
+    "titre": "side-view-of-woman-exercising-legs-6525477",
+    "mp4": "https://videos.pexels.com/video-files/6525477/6525477-hd_1080_1920_30fps.mp4",
+    "duree": 8,
+    "requete": "plank exercise",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 7589753,
+    "page": "https://www.pexels.com/video/woman-exercising-at-home-7589753/",
+    "auteur": "Miriam Alonso",
+    "titre": "woman-exercising-at-home-7589753",
+    "mp4": "https://videos.pexels.com/video-files/7589753/7589753-hd_1080_1920_25fps.mp4",
+    "duree": 14,
+    "requete": "forearm plank woman",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 4327205,
+    "page": "https://www.pexels.com/video/woman-doing-a-plank-4327205/",
+    "auteur": "cottonbro studio",
+    "titre": "woman-doing-a-plank-4327205",
+    "mp4": "https://videos.pexels.com/video-files/4327205/4327205-hd_1080_2048_25fps.mp4",
+    "duree": 20,
+    "requete": "elbows under shoulders plank",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 6437947,
+    "page": "https://www.pexels.com/video/woman-doing-an-exercise-position-6437947/",
+    "auteur": "Marta Wave",
+    "titre": "woman-doing-an-exercise-position-6437947",
+    "mp4": "https://videos.pexels.com/video-files/6437947/6437947-hd_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "plank side view",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 7589748,
+    "page": "https://www.pexels.com/video/woman-doing-physical-exercise-7589748/",
+    "auteur": "Miriam Alonso",
+    "titre": "woman-doing-physical-exercise-7589748",
+    "mp4": "https://videos.pexels.com/video-files/7589748/7589748-hd_1080_1920_25fps.mp4",
+    "duree": 4,
+    "requete": "plank core workout",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 7117437,
+    "page": "https://www.pexels.com/video/video-of-a-man-exercising-7117437/",
+    "auteur": "KATRIN  BOLOVTSOVA",
+    "titre": "video-of-a-man-exercising-7117437",
+    "mp4": "https://videos.pexels.com/video-files/7117437/7117437-hd_1080_2048_30fps.mp4",
+    "duree": 20,
+    "requete": "knee plank",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 6437916,
+    "page": "https://www.pexels.com/video/woman-doing-a-plank-position-6437916/",
+    "auteur": "Marta Wave",
+    "titre": "woman-doing-a-plank-position-6437916",
+    "mp4": "https://videos.pexels.com/video-files/6437916/6437916-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "plank hold workout",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 6455078,
+    "page": "https://www.pexels.com/video/a-man-doing-planking-6455078/",
+    "auteur": "Julia Larson",
+    "titre": "a-man-doing-planking-6455078",
+    "mp4": "https://videos.pexels.com/video-files/6455078/6455078-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "man plank workout",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 40063704,
+    "page": "https://www.pexels.com/video/delicious-crepe-and-coffee-by-riverside-40063704/",
+    "auteur": "Georgie Mortimer",
+    "titre": "delicious-crepe-and-coffee-by-riverside-40063704",
+    "mp4": "https://videos.pexels.com/video-files/40063704/17101835_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "breakfast burrito",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex6-bent-over-row": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 29354833,
+    "page": "https://www.pexels.com/video/dynamic-workout-session-at-modern-gym-29354833/",
+    "auteur": "Edgaras Krasavcevas",
+    "titre": "dynamic-workout-session-at-modern-gym-29354833",
+    "mp4": "https://videos.pexels.com/video-files/29354833/12650382_1080_1920_30fps.mp4",
+    "duree": 31,
+    "requete": "dumbbell bent over row",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 20535458,
+    "page": "https://www.pexels.com/video/a-girl-at-the-gym-doing-dumbbells-20535458/",
+    "auteur": "Павел Лобашкин",
+    "titre": "a-girl-at-the-gym-doing-dumbbells-20535458",
+    "mp4": "https://videos.pexels.com/video-files/20535458/20535458-hd_1080_1920_50fps.mp4",
+    "duree": 21,
+    "requete": "back workout dumbbells",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 4921655,
+    "page": "https://www.pexels.com/video/man-working-out-4921655/",
+    "auteur": "Antoni Shkraba",
+    "titre": "man-working-out-4921655",
+    "mp4": "https://videos.pexels.com/video-files/4921655/4921655-hd_1066_1920_25fps.mp4",
+    "duree": 9,
+    "page_canva": 3,
+    "requete": "manuel"
+   },
+   {
+    "source": "pexels",
+    "id": 5510119,
+    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-a-knee-exercise-5510119/",
+    "auteur": "Maksim Goncharenok",
+    "titre": "woman-in-black-activewear-doing-a-knee-exercise-5510119",
+    "mp4": "https://videos.pexels.com/video-files/5510119/5510119-hd_1080_1920_25fps.mp4",
+    "duree": 12,
+    "requete": "hip hinge exercise",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 6454295,
+    "page": "https://www.pexels.com/video/a-woman-is-lifting-dumbbell-while-her-trainer-is-watching-6454295/",
+    "auteur": "Julia Larson",
+    "titre": "a-woman-is-lifting-dumbbell-while-her-trainer-is-watching-6454295",
+    "mp4": "https://videos.pexels.com/video-files/6454295/6454295-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "dumbbell row side view",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 6454294,
+    "page": "https://www.pexels.com/video/woman-doing-workout-with-her-trainer-6454294/",
+    "auteur": "Julia Larson",
+    "titre": "woman-doing-workout-with-her-trainer-6454294",
+    "mp4": "https://videos.pexels.com/video-files/6454294/6454294-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "one arm dumbbell row bench",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 8056360,
+    "page": "https://www.pexels.com/video/back-view-of-the-shirtless-man-8056360/",
+    "auteur": "Hanna Pad",
+    "titre": "back-view-of-the-shirtless-man-8056360",
+    "mp4": "https://videos.pexels.com/video-files/8056360/8056360-hd_1080_1920_30fps.mp4",
+    "duree": 9,
+    "requete": "shoulder blades back muscles",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 6547993,
+    "page": "https://www.pexels.com/video/a-woman-exercising-6547993/",
+    "auteur": "Andres  Ayrton",
+    "titre": "a-woman-exercising-6547993",
+    "mp4": "https://videos.pexels.com/video-files/6547993/6547993-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "page_canva": 8,
+    "requete": "manuel"
+   },
+   {
+    "source": "pexels",
+    "id": 34453034,
+    "page": "https://www.pexels.com/video/deliciously-plated-gourmet-chicken-and-rice-dish-34453034/",
+    "auteur": "Evgenij Mikhailov",
+    "titre": "deliciously-plated-gourmet-chicken-and-rice-dish-34453034",
+    "mp4": "https://videos.pexels.com/video-files/34453034/14599355_1080_1920_60fps.mp4",
+    "duree": 23,
+    "requete": "greek chicken bowl",
+    "page_canva": 9
+   }
+  ]
+ },
+ "ex7-dead-bug": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 8026529,
+    "page": "https://www.pexels.com/video/man-doing-curl-ups-8026529/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "man-doing-curl-ups-8026529",
+    "mp4": "https://videos.pexels.com/video-files/8026529/8026529-hd_1080_2048_25fps.mp4",
+    "duree": 20,
+    "requete": "dead bug exercise",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 8026951,
+    "page": "https://www.pexels.com/video/man-working-out-8026951/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "man-working-out-8026951",
+    "mp4": "https://videos.pexels.com/video-files/8026951/8026951-hd_1080_2048_25fps.mp4",
+    "duree": 18,
+    "requete": "lying core exercise mat",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 8502433,
+    "page": "https://www.pexels.com/video/woman-stretching-her-arms-8502433/",
+    "auteur": "Ivan S",
+    "titre": "woman-stretching-her-arms-8502433",
+    "mp4": "https://videos.pexels.com/video-files/8502433/8502433-hd_1080_1920_25fps.mp4",
+    "duree": 10,
+    "requete": "arms up lying mat",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 35585545,
+    "page": "https://www.pexels.com/video/man-performing-stretching-exercise-in-gym-35585545/",
+    "auteur": "khezez  | خزاز",
+    "titre": "man-performing-stretching-exercise-in-gym-35585545",
+    "mp4": "https://videos.pexels.com/video-files/35585545/15079529_1080_1920_30fps.mp4",
+    "duree": 6,
+    "requete": "dead bug core workout",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 6525474,
+    "page": "https://www.pexels.com/video/woman-doing-abs-workout-6525474/",
+    "auteur": "Polina Tankilevitch",
+    "titre": "woman-doing-abs-workout-6525474",
+    "mp4": "https://videos.pexels.com/video-files/6525474/6525474-hd_1080_1920_30fps.mp4",
+    "duree": 4,
+    "requete": "woman core workout mat",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 8027705,
+    "page": "https://www.pexels.com/video/man-doing-workout-8027705/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "man-doing-workout-8027705",
+    "mp4": "https://videos.pexels.com/video-files/8027705/8027705-hd_1080_2048_25fps.mp4",
+    "duree": 18,
+    "requete": "abs exercise floor",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 8893542,
+    "page": "https://www.pexels.com/video/closeup-video-of-a-female-working-out-8893542/",
+    "auteur": "Jill Burrow",
+    "titre": "closeup-video-of-a-female-working-out-8893542",
+    "mp4": "https://videos.pexels.com/video-files/8893542/8893542-hd_1080_2048_24fps.mp4",
+    "duree": 14,
+    "requete": "abs exercise lying mat",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 8027231,
+    "page": "https://www.pexels.com/video/man-working-out-8027231/",
+    "auteur": "MART  PRODUCTION",
+    "titre": "man-working-out-8027231",
+    "mp4": "https://videos.pexels.com/video-files/8027231/8027231-hd_1080_2048_25fps.mp4",
+    "duree": 24,
+    "requete": "man core workout floor",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 27641917,
+    "page": "https://www.pexels.com/video/a-person-in-black-gloves-cutting-up-a-piece-of-meat-27641917/",
+    "auteur": "Kuiyibo Campos",
+    "titre": "a-person-in-black-gloves-cutting-up-a-piece-of-meat-27641917",
+    "mp4": "https://videos.pexels.com/video-files/27641917/12192316_1080_1920_30fps.mp4",
+    "duree": 53,
+    "requete": "pork tenderloin dinner",
+    "page_canva": 9
+   }
+  ]
  }
 }

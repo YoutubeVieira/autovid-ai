@@ -127,6 +127,15 @@ def calque(p, macros, chemin):
             w = d.textlength(l, font=f)
             d.rounded_rectangle(((W - w) / 2 - 36, y - 16, (W + w) / 2 + 36, y + 92), radius=22, fill=JAUNE)
             d.text((W / 2, y), l, font=f, fill=NOIR, anchor='ma'); y += 120
+    elif style == 'muscles':
+        noms = [m.strip() for m in texte.split(':', 1)[-1].split('•')]
+        d.rounded_rectangle((W / 2 - 330, 640, W / 2 + 330, 740), radius=22, fill=JAUNE)
+        d.text((W / 2, 660), 'MUSCLES WORKED', font=police(60, 900), fill=NOIR, anchor='ma')
+        y = 790; f = police(66, 800)
+        for nm in noms:
+            w = d.textlength(nm.upper(), font=f)
+            d.rounded_rectangle(((W - w) / 2 - 30, y - 14, (W + w) / 2 + 30, y + 86), radius=20, fill=(0, 0, 0, 200))
+            d.text((W / 2, y), nm.upper(), font=f, fill=BLANC, anchor='ma'); y += 118
     else:  # étape
         f = police(70, 800); ls = lignes(d, texte, f, W - 200); y = 1180
         hb = len(ls) * 90 + 40
