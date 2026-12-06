@@ -1105,101 +1105,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6625025,
-    "page": "https://www.pexels.com/video/elderly-man-lying-on-purple-floor-6625025/",
     "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/elderly-man-lying-on-purple-floor-6625025/",
     "titre": "elderly-man-lying-on-purple-floor-6625025",
     "mp4": "https://videos.pexels.com/video-files/6625025/6625025-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior shoulder blade squeeze",
-    "page_canva": 1
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 5102937,
-    "page": "https://www.pexels.com/video/woman-stretching-her-body-5102937/",
     "auteur": "Gustavo Fring",
+    "page": "https://www.pexels.com/video/woman-stretching-her-body-5102937/",
     "titre": "woman-stretching-her-body-5102937",
     "mp4": "https://videos.pexels.com/video-files/5102937/5102937-hd_1080_1920_30fps.mp4",
-    "duree": 18,
-    "requete": "senior woman shoulder stretch"
+    "duree": 18
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7475268,
-    "page": "https://www.pexels.com/video/elderly-woman-drinking-tea-and-writing-on-her-notebook-while-sitting-on-the-couch-7475268/",
     "auteur": "Antoni Shkraba",
+    "page": "https://www.pexels.com/video/elderly-woman-drinking-tea-and-writing-on-her-notebook-while-sitting-on-the-couch-7475268/",
     "titre": "elderly-woman-drinking-tea-and-writing-on-her-notebook-while-sitting-on-the-couch-7475268",
     "mp4": "https://videos.pexels.com/video-files/7475268/7475268-hd_1066_1920_25fps.mp4",
-    "duree": 20,
-    "requete": "senior woman sitting tall chair",
-    "page_canva": 3
+    "duree": 20
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 33497357,
-    "page": "https://www.pexels.com/video/senior-man-relaxing-outdoors-at-cafe-33497357/",
     "auteur": "Ebahir",
+    "page": "https://www.pexels.com/video/senior-man-relaxing-outdoors-at-cafe-33497357/",
     "titre": "senior-man-relaxing-outdoors-at-cafe-33497357",
     "mp4": "https://videos.pexels.com/video-files/33497357/14248168_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "senior arms relaxed seated",
-    "page_canva": 4
+    "duree": 6
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 8173126,
-    "page": "https://www.pexels.com/video/an-elderly-man-doing-a-yoga-pose-8173126/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-man-doing-a-yoga-pose-8173126/",
     "titre": "an-elderly-man-doing-a-yoga-pose-8173126",
     "mp4": "https://videos.pexels.com/video-files/8173126/8173126-hd_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "older adult posture squeeze seated",
-    "page_canva": 5
+    "duree": 8
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 36643087,
-    "page": "https://www.pexels.com/video/senior-woman-relaxing-with-tablet-indoors-36643087/",
     "auteur": "PresetsPix™ |  15% off with code PEXELS15",
+    "page": "https://www.pexels.com/video/senior-woman-relaxing-with-tablet-indoors-36643087/",
     "titre": "senior-woman-relaxing-with-tablet-indoors-36643087",
     "mp4": "https://videos.pexels.com/video-files/36643087/15535111_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "senior relaxing shoulders chair",
-    "page_canva": 6
+    "duree": 6
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6668691,
-    "page": "https://www.pexels.com/video/an-elderly-woman-sitting-on-a-yoga-mat-while-holding-a-burning-incense-6668691/",
     "auteur": "Nataliya Vaitkevich",
+    "page": "https://www.pexels.com/video/an-elderly-woman-sitting-on-a-yoga-mat-while-holding-a-burning-incense-6668691/",
     "titre": "an-elderly-woman-sitting-on-a-yoga-mat-while-holding-a-burning-incense-6668691",
     "mp4": "https://videos.pexels.com/video-files/6668691/6668691-hd_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "senior gentle seated posture",
-    "page_canva": 7
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 8939350,
-    "page": "https://www.pexels.com/video/an-elderly-man-doing-yoga-in-the-park-8939350/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-man-doing-yoga-in-the-park-8939350/",
     "titre": "an-elderly-man-doing-yoga-in-the-park-8939350",
     "mp4": "https://videos.pexels.com/video-files/8939350/8939350-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "elderly man posture exercise"
+    "duree": 12
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5271503,
-    "page": "https://www.pexels.com/video/an-elderly-woman-smiling-5271503/",
     "auteur": "Moe Magners",
+    "page": "https://www.pexels.com/video/an-elderly-woman-smiling-5271503/",
     "titre": "an-elderly-woman-smiling-5271503",
     "mp4": "https://videos.pexels.com/video-files/5271503/5271503-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "confident senior man smiling",
-    "page_canva": 9
+    "duree": 14
    }
   ]
  },
