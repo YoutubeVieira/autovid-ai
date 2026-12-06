@@ -1290,101 +1290,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8939152,
-    "page": "https://www.pexels.com/video/a-woman-holding-a-yoga-mat-8939152/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/a-woman-holding-a-yoga-mat-8939152/",
     "titre": "a-woman-holding-a-yoga-mat-8939152",
     "mp4": "https://videos.pexels.com/video-files/8939152/8939152-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior woman holding chair exercise",
-    "page_canva": 1
+    "duree": 8
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8416669,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-on-the-street-8416669/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-on-the-street-8416669/",
     "titre": "elderly-woman-exercising-on-the-street-8416669",
     "mp4": "https://videos.pexels.com/video-files/8416669/8416669-hd_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "senior glute exercise standing",
-    "page_canva": 2
+    "duree": 7
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 5271500,
-    "page": "https://www.pexels.com/video/fashionable-old-woman-posing-with-hand-behind-her-head-5271500/",
     "auteur": "Moe Magners",
+    "page": "https://www.pexels.com/video/fashionable-old-woman-posing-with-hand-behind-her-head-5271500/",
     "titre": "fashionable-old-woman-posing-with-hand-behind-her-head-5271500",
     "mp4": "https://videos.pexels.com/video-files/5271500/5271500-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior standing behind chair",
-    "page_canva": 3
+    "duree": 8
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 4098941,
-    "page": "https://www.pexels.com/video/a-woman-sitting-in-a-chair-in-a-room-4098941/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-woman-sitting-in-a-chair-in-a-room-4098941/",
     "titre": "a-woman-sitting-in-a-chair-in-a-room-4098941",
     "mp4": "https://videos.pexels.com/video-files/4098941/4098941-hd_1080_2048_25fps.mp4",
-    "duree": 44,
-    "requete": "senior woman balance chair support",
-    "page_canva": 4
+    "duree": 44
    },
    {
     "source": "pexels",
     "id": 8308607,
-    "page": "https://www.pexels.com/video/an-elderly-woman-teaching-a-young-girl-doing-a-yoga-8308607/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/an-elderly-woman-teaching-a-young-girl-doing-a-yoga-8308607/",
     "titre": "an-elderly-woman-teaching-a-young-girl-doing-a-yoga-8308607",
     "mp4": "https://videos.pexels.com/video-files/8308607/8308607-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "elderly woman exercising at home"
+    "duree": 15
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6293009,
-    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293009/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293009/",
     "titre": "elderly-man-exercising-biceps-6293009",
     "mp4": "https://videos.pexels.com/video-files/6293009/6293009-hd_1080_2048_25fps.mp4",
-    "duree": 15,
-    "requete": "senior man leg exercise chair",
-    "page_canva": 6
+    "duree": 15
    },
    {
     "source": "pexels",
     "id": 6326818,
-    "page": "https://www.pexels.com/video/woman-stretching-using-exercise-band-6326818/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-stretching-using-exercise-band-6326818/",
     "titre": "woman-stretching-using-exercise-band-6326818",
     "mp4": "https://videos.pexels.com/video-files/6326818/6326818-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior woman leg exercise standing"
+    "duree": 14
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8939288,
-    "page": "https://www.pexels.com/video/man-and-woman-holding-yoga-mat-talking-to-each-other-8939288/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/man-and-woman-holding-yoga-mat-talking-to-each-other-8939288/",
     "titre": "man-and-woman-holding-yoga-mat-talking-to-each-other-8939288",
     "mp4": "https://videos.pexels.com/video-files/8939288/8939288-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior fitness class chair",
-    "page_canva": 8
+    "duree": 8
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8939439,
-    "page": "https://www.pexels.com/video/an-elderly-woman-carrying-tumbler-and-yoga-mat-while-smiling-at-camera-8939439/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-woman-carrying-tumbler-and-yoga-mat-while-smiling-at-camera-8939439/",
     "titre": "an-elderly-woman-carrying-tumbler-and-yoga-mat-while-smiling-at-camera-8939439",
     "mp4": "https://videos.pexels.com/video-files/8939439/8939439-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior woman smiling after exercise",
-    "page_canva": 9
+    "duree": 9
    }
   ]
  },
