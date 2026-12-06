@@ -51,3 +51,11 @@ d.text((x + 40, 540), 'A new chair-friendly workout every day', font=police(28, 
 d.text((x + 40, 584), 'Balance • Mobility • Strength • Ages 60+', font=police(28, 500, 'Inter'), fill=GRIS)
 cov.save(OUT / 'couverture-1640x856.png')
 print('ok', OUT)
+
+# Couverture simple : fond uni, texte centré (lisible mobile + ordinateur)
+cs = Image.new('RGB', (W, H), FOND); d = ImageDraw.Draw(cs)
+centre(d, 290, 'GENTLE SENIOR FITNESS', police(84), W, (255, 255, 255))
+d.rectangle((W // 2 - 90, 412, W // 2 + 90, 420), fill=ACC)
+centre(d, 450, 'Move today, stay independent tomorrow!', police(48, 700), W, ACC)
+centre(d, 540, 'Gentle chair-friendly workouts for ages 60+', police(32, 500, 'Inter'), W, GRIS)
+cs.save(OUT / 'couverture-simple-1640x856.png')
