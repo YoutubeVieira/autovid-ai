@@ -1707,103 +1707,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8026529,
-    "page": "https://www.pexels.com/video/man-doing-curl-ups-8026529/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/man-doing-curl-ups-8026529/",
     "titre": "man-doing-curl-ups-8026529",
     "mp4": "https://videos.pexels.com/video-files/8026529/8026529-hd_1080_2048_25fps.mp4",
-    "duree": 20,
-    "requete": "dead bug exercise",
-    "page_canva": 1
+    "duree": 20
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8026951,
-    "page": "https://www.pexels.com/video/man-working-out-8026951/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/man-working-out-8026951/",
     "titre": "man-working-out-8026951",
     "mp4": "https://videos.pexels.com/video-files/8026951/8026951-hd_1080_2048_25fps.mp4",
-    "duree": 18,
-    "requete": "lying core exercise mat",
-    "page_canva": 2
+    "duree": 18
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8502433,
-    "page": "https://www.pexels.com/video/woman-stretching-her-arms-8502433/",
     "auteur": "Ivan S",
+    "page": "https://www.pexels.com/video/woman-stretching-her-arms-8502433/",
     "titre": "woman-stretching-her-arms-8502433",
     "mp4": "https://videos.pexels.com/video-files/8502433/8502433-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "arms up lying mat",
-    "page_canva": 3
+    "duree": 10
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 35585545,
-    "page": "https://www.pexels.com/video/man-performing-stretching-exercise-in-gym-35585545/",
     "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/man-performing-stretching-exercise-in-gym-35585545/",
     "titre": "man-performing-stretching-exercise-in-gym-35585545",
     "mp4": "https://videos.pexels.com/video-files/35585545/15079529_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "dead bug core workout",
-    "page_canva": 4
+    "duree": 6
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 6525474,
-    "page": "https://www.pexels.com/video/woman-doing-abs-workout-6525474/",
     "auteur": "Polina Tankilevitch",
+    "page": "https://www.pexels.com/video/woman-doing-abs-workout-6525474/",
     "titre": "woman-doing-abs-workout-6525474",
     "mp4": "https://videos.pexels.com/video-files/6525474/6525474-hd_1080_1920_30fps.mp4",
-    "duree": 4,
-    "requete": "woman core workout mat",
-    "page_canva": 5
+    "duree": 4
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8027705,
-    "page": "https://www.pexels.com/video/man-doing-workout-8027705/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/man-doing-workout-8027705/",
     "titre": "man-doing-workout-8027705",
     "mp4": "https://videos.pexels.com/video-files/8027705/8027705-hd_1080_2048_25fps.mp4",
-    "duree": 18,
-    "requete": "abs exercise floor",
-    "page_canva": 6
+    "duree": 18
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8893542,
-    "page": "https://www.pexels.com/video/closeup-video-of-a-female-working-out-8893542/",
     "auteur": "Jill Burrow",
+    "page": "https://www.pexels.com/video/closeup-video-of-a-female-working-out-8893542/",
     "titre": "closeup-video-of-a-female-working-out-8893542",
     "mp4": "https://videos.pexels.com/video-files/8893542/8893542-hd_1080_2048_24fps.mp4",
-    "duree": 14,
-    "requete": "abs exercise lying mat",
-    "page_canva": 7
+    "duree": 14
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8027231,
-    "page": "https://www.pexels.com/video/man-working-out-8027231/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/man-working-out-8027231/",
     "titre": "man-working-out-8027231",
     "mp4": "https://videos.pexels.com/video-files/8027231/8027231-hd_1080_2048_25fps.mp4",
-    "duree": 24,
-    "requete": "man core workout floor",
-    "page_canva": 8
+    "duree": 24
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 27641917,
-    "page": "https://www.pexels.com/video/a-person-in-black-gloves-cutting-up-a-piece-of-meat-27641917/",
     "auteur": "Kuiyibo Campos",
+    "page": "https://www.pexels.com/video/a-person-in-black-gloves-cutting-up-a-piece-of-meat-27641917/",
     "titre": "a-person-in-black-gloves-cutting-up-a-piece-of-meat-27641917",
     "mp4": "https://videos.pexels.com/video-files/27641917/12192316_1080_1920_30fps.mp4",
-    "duree": 53,
-    "requete": "pork tenderloin dinner",
-    "page_canva": 9
+    "duree": 53
    }
   ]
  },
