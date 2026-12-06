@@ -2255,5 +2255,213 @@
     "page_canva": 9
    }
   ]
+ },
+ "s23-wall-angels": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 10222961,
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-10222961/",
+    "auteur": "Ron Lach",
+    "titre": "an-elderly-woman-doing-yoga-10222961",
+    "mp4": "https://videos.pexels.com/video-files/10222961/10222961-hd_1080_2048_25fps.mp4",
+    "duree": 24,
+    "requete": "senior woman posture exercise wall",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 35585700,
+    "page": "https://www.pexels.com/video/intense-gym-workout-back-pull-exercises-35585700/",
+    "auteur": "khezez  | خزاز",
+    "titre": "intense-gym-workout-back-pull-exercises-35585700",
+    "mp4": "https://videos.pexels.com/video-files/35585700/15079798_1080_1920_30fps.mp4",
+    "duree": 11,
+    "requete": "senior upper back exercise",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 8126476,
+    "page": "https://www.pexels.com/video/an-elderly-stylish-man-standing-by-the-wall-8126476/",
+    "auteur": "RDNE Stock project",
+    "titre": "an-elderly-stylish-man-standing-by-the-wall-8126476",
+    "mp4": "https://videos.pexels.com/video-files/8126476/8126476-hd_1080_1920_30fps.mp4",
+    "duree": 11,
+    "requete": "senior standing against wall",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 8939280,
+    "page": "https://www.pexels.com/video/man-and-woman-talking-while-holding-yoga-mats-8939280/",
+    "auteur": "Vlada Karpovich",
+    "titre": "man-and-woman-talking-while-holding-yoga-mats-8939280",
+    "mp4": "https://videos.pexels.com/video-files/8939280/8939280-hd_1080_1920_25fps.mp4",
+    "duree": 10,
+    "requete": "senior arms goalpost position",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 7531574,
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531574/",
+    "auteur": "Mikhail Nilov",
+    "titre": "elderly-man-doing-yoga-7531574",
+    "mp4": "https://videos.pexels.com/video-files/7531574/7531574-hd_1080_1920_25fps.mp4",
+    "duree": 19,
+    "requete": "senior wall slide exercise",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 5510091,
+    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-shoulder-rotation-exercise-5510091/",
+    "auteur": "Maksim Goncharenok",
+    "titre": "woman-in-black-activewear-doing-shoulder-rotation-exercise-5510091",
+    "mp4": "https://videos.pexels.com/video-files/5510091/5510091-hd_1080_1920_25fps.mp4",
+    "duree": 11,
+    "requete": "senior shoulder exercise wall",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 30352919,
+    "page": "https://www.pexels.com/video/physical-therapy-hand-exercise-session-30352919/",
+    "auteur": "Cansu Hangül",
+    "titre": "physical-therapy-hand-exercise-session-30352919",
+    "mp4": "https://videos.pexels.com/video-files/30352919/13010430_1080_1920_50fps.mp4",
+    "duree": 11,
+    "requete": "senior seated arm exercise",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 8173069,
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-together-8173069/",
+    "auteur": "RDNE Stock project",
+    "titre": "elderly-people-doing-yoga-together-8173069",
+    "mp4": "https://videos.pexels.com/video-files/8173069/8173069-hd_1080_1920_30fps.mp4",
+    "duree": 16,
+    "requete": "senior posture class",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 5271439,
+    "page": "https://www.pexels.com/video/stylish-elderly-woman-standing-and-working-on-laptop-5271439/",
+    "auteur": "Moe Magners",
+    "titre": "stylish-elderly-woman-standing-and-working-on-laptop-5271439",
+    "mp4": "https://videos.pexels.com/video-files/5271439/5271439-hd_1080_1920_25fps.mp4",
+    "duree": 9,
+    "requete": "senior woman standing tall smiling",
+    "page_canva": 9
+   }
+  ]
+ },
+ "s24-seated-side-bends": {
+  "mode": "auto",
+  "clips": [
+   {
+    "source": "pexels",
+    "id": 7531380,
+    "page": "https://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/",
+    "auteur": "Mikhail Nilov",
+    "titre": "video-of-a-woman-doing-stretching-7531380",
+    "mp4": "https://videos.pexels.com/video-files/7531380/7531380-hd_1080_1920_25fps.mp4",
+    "duree": 25,
+    "requete": "senior woman seated side stretch",
+    "page_canva": 1
+   },
+   {
+    "source": "pexels",
+    "id": 8480819,
+    "page": "https://www.pexels.com/video/an-elderly-woman-rolling-out-a-yoga-mat-on-the-floor-8480819/",
+    "auteur": "Yan Krukau",
+    "titre": "an-elderly-woman-rolling-out-a-yoga-mat-on-the-floor-8480819",
+    "mp4": "https://videos.pexels.com/video-files/8480819/8480819-hd_1080_1920_25fps.mp4",
+    "duree": 31,
+    "requete": "senior side body stretch",
+    "page_canva": 2
+   },
+   {
+    "source": "pexels",
+    "id": 6624521,
+    "page": "https://www.pexels.com/video/elderly-couple-wearing-matching-outfit-6624521/",
+    "auteur": "Alex Green",
+    "titre": "elderly-couple-wearing-matching-outfit-6624521",
+    "mp4": "https://videos.pexels.com/video-files/6624521/6624521-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "senior sitting tall chair",
+    "page_canva": 3
+   },
+   {
+    "source": "pexels",
+    "id": 36049395,
+    "page": "https://www.pexels.com/video/outdoor-seating-with-wooden-chairs-on-patio-36049395/",
+    "auteur": "azra melek",
+    "titre": "outdoor-seating-with-wooden-chairs-on-patio-36049395",
+    "mp4": "https://videos.pexels.com/video-files/36049395/15288373_1080_1920_30fps.mp4",
+    "duree": 10,
+    "requete": "senior hand on chair seat",
+    "page_canva": 4
+   },
+   {
+    "source": "pexels",
+    "id": 7263148,
+    "page": "https://www.pexels.com/video/two-people-stretching-their-arms-while-talking-7263148/",
+    "auteur": "Sarah  Chai",
+    "titre": "two-people-stretching-their-arms-while-talking-7263148",
+    "mp4": "https://videos.pexels.com/video-files/7263148/7263148-hd_1080_1920_24fps.mp4",
+    "duree": 10,
+    "requete": "senior arm overhead stretch",
+    "page_canva": 5
+   },
+   {
+    "source": "pexels",
+    "id": 5102938,
+    "page": "https://www.pexels.com/video/elderly-couple-unrolling-yoga-mats-5102938/",
+    "auteur": "Gustavo Fring",
+    "titre": "elderly-couple-unrolling-yoga-mats-5102938",
+    "mp4": "https://videos.pexels.com/video-files/5102938/5102938-hd_1080_1920_30fps.mp4",
+    "duree": 26,
+    "requete": "senior leaning sideways stretch",
+    "page_canva": 6
+   },
+   {
+    "source": "pexels",
+    "id": 7531421,
+    "page": "https://www.pexels.com/video/elderly-couple-lying-down-on-a-yoga-mat-7531421/",
+    "auteur": "Mikhail Nilov",
+    "titre": "elderly-couple-lying-down-on-a-yoga-mat-7531421",
+    "mp4": "https://videos.pexels.com/video-files/7531421/7531421-hd_1080_1920_25fps.mp4",
+    "duree": 31,
+    "requete": "senior gentle seated stretch",
+    "page_canva": 7
+   },
+   {
+    "source": "pexels",
+    "id": 39351145,
+    "page": "https://www.pexels.com/video/morning-yoga-class-in-a-sunny-park-39351145/",
+    "auteur": "Yuliya Duzhaya",
+    "titre": "morning-yoga-class-in-a-sunny-park-39351145",
+    "mp4": "https://videos.pexels.com/video-files/39351145/16749868_1080_1920_60fps.mp4",
+    "duree": 12,
+    "requete": "senior stretching class seated",
+    "page_canva": 8
+   },
+   {
+    "source": "pexels",
+    "id": 5934350,
+    "page": "https://www.pexels.com/video/close-up-video-of-an-elderly-woman-smiling-5934350/",
+    "auteur": "cottonbro studio",
+    "titre": "close-up-video-of-an-elderly-woman-smiling-5934350",
+    "mp4": "https://videos.pexels.com/video-files/5934350/5934350-hd_1080_2048_25fps.mp4",
+    "duree": 15,
+    "requete": "senior woman relaxed smiling",
+    "page_canva": 9
+   }
+  ]
  }
 }
