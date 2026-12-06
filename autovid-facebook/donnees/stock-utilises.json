@@ -1804,86 +1804,78 @@
    {
     "source": "pexels",
     "id": 6753769,
-    "page": "https://www.pexels.com/video/close-up-shot-of-food-in-the-bowl-6753769/",
     "auteur": "Anton Uniqueton",
+    "page": "https://www.pexels.com/video/close-up-shot-of-food-in-the-bowl-6753769/",
     "titre": "close-up-shot-of-food-in-the-bowl-6753769",
     "mp4": "https://videos.pexels.com/video-files/6753769/6753769-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "healthy bowl ground beef sweet potato"
+    "duree": 13
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 3298480,
-    "page": "https://www.pexels.com/video/sprinkle-of-sesame-seeds-on-top-of-a-beef-bowl-3298480/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/sprinkle-of-sesame-seeds-on-top-of-a-beef-bowl-3298480/",
     "titre": "sprinkle-of-sesame-seeds-on-top-of-a-beef-bowl-3298480",
     "mp4": "https://videos.pexels.com/video-files/3298480/3298480-hd_1080_2048_25fps.mp4",
-    "duree": 12,
-    "requete": "ground beef sweet potato bowl",
-    "page_canva": 2
+    "duree": 12
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 40547040,
-    "page": "https://www.pexels.com/video/stirring-garlic-in-a-skillet-for-cooking-40547040/",
     "auteur": "Max Griss",
+    "page": "https://www.pexels.com/video/stirring-garlic-in-a-skillet-for-cooking-40547040/",
     "titre": "stirring-garlic-in-a-skillet-for-cooking-40547040",
     "mp4": "https://videos.pexels.com/video-files/40547040/17323871_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "browning ground beef skillet",
-    "page_canva": 3
+    "duree": 8
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 4902158,
-    "page": "https://www.pexels.com/video/a-spoonful-of-spice-over-a-wooden-board-4902158/",
     "auteur": "kaboompics",
+    "page": "https://www.pexels.com/video/a-spoonful-of-spice-over-a-wooden-board-4902158/",
     "titre": "a-spoonful-of-spice-over-a-wooden-board-4902158",
     "mp4": "https://videos.pexels.com/video-files/4902158/4902158-hd_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "chili powder spice spoon",
-    "page_canva": 4
+    "duree": 6
    },
    {
     "source": "pexels",
     "id": 13152669,
-    "page": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
     "auteur": "Ira Po",
+    "page": "https://www.pexels.com/video/cutting-potato-on-board-13152669/",
     "titre": "cutting-potato-on-board-13152669",
     "mp4": "https://videos.pexels.com/video-files/13152669/13152669-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "sweet potato cubes cutting board"
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 37320955,
-    "page": "https://www.pexels.com/video/indonesian-chef-cooking-vegan-spinach-pecel-dish-37320955/",
     "auteur": "Bima Kuntoaji Adhitya",
+    "page": "https://www.pexels.com/video/indonesian-chef-cooking-vegan-spinach-pecel-dish-37320955/",
     "titre": "indonesian-chef-cooking-vegan-spinach-pecel-dish-37320955",
     "mp4": "https://videos.pexels.com/video-files/37320955/15807821_1080_1920_60fps.mp4",
-    "duree": 11,
-    "requete": "baby spinach bowl",
-    "page_canva": 6
+    "duree": 11
    },
    {
     "source": "pexels",
     "id": 37836402,
-    "page": "https://www.pexels.com/video/slicing-cheese-in-a-cozy-kitchen-setting-37836402/",
     "auteur": "Ardina Setiorini",
+    "page": "https://www.pexels.com/video/slicing-cheese-in-a-cozy-kitchen-setting-37836402/",
     "titre": "slicing-cheese-in-a-cozy-kitchen-setting-37836402",
     "mp4": "https://videos.pexels.com/video-files/37836402/16049253_1080_1920_24fps.mp4",
-    "duree": 17,
-    "requete": "cottage cheese spoon"
+    "duree": 17
    },
    {
     "source": "pexels",
     "id": 7876532,
-    "page": "https://www.pexels.com/video/healthy-foods-in-a-basket-7876532/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/healthy-foods-in-a-basket-7876532/",
     "titre": "healthy-foods-in-a-basket-7876532",
     "mp4": "https://videos.pexels.com/video-files/7876532/7876532-hd_1080_2048_25fps.mp4",
-    "duree": 18,
-    "requete": "meal prep containers healthy food"
+    "duree": 18
    }
   ]
  },
