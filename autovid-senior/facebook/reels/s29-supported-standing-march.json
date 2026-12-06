@@ -1,0 +1,82 @@
+{
+  "slug": "s29-supported-standing-march",
+  "type_contenu": "exercice",
+  "titre": "Supported Standing March",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Can you march in place for 30 seconds?",
+      "recherche": "senior woman marching in place"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: hip flexors • thighs • side hips • core",
+      "recherche": "senior leg muscles exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hold the back of a chair",
+      "recherche": "senior holding chair standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Stand tall, feet apart",
+      "recherche": "senior standing tall exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lift right knee, lower",
+      "recherche": "senior lifting knee standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Lift left knee, keep going",
+      "recherche": "senior marching chair support"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: march while seated",
+      "recherche": "senior seated marching exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 20 steps",
+      "recherche": "senior fitness class marching"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman walking outdoors smiling"
+    }
+  ],
+  "voix_texte": "Can you march in place for thirty seconds? Let's try it with support. The standing march works your hip flexors, your thighs, your side hips and your core. Stand behind a sturdy chair with both hands on the backrest. Stand tall with your feet hip-width apart. Lift your right knee as high as comfortable, then lower it with control. Lift your left knee, and keep marching at a steady pace. Keep your chest tall. For an easier version, march seated in your chair. Do two sets of twenty steps, and rest whenever you need.",
+  "legende": "Supported Standing March: Can you march in place for 30 seconds? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

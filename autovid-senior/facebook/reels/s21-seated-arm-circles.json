@@ -1,0 +1,82 @@
+{
+  "slug": "s21-seated-arm-circles",
+  "type_contenu": "exercice",
+  "titre": "Seated Arm Circles",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Why do your shoulders feel tight in winter?",
+      "recherche": "senior woman arm circles seated"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: shoulders • rotator cuff • upper back • side ribs",
+      "recherche": "senior shoulder exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Sit tall, feet flat",
+      "recherche": "senior sitting tall chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Arms out to the sides",
+      "recherche": "senior arms out sideways"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Small circles forward",
+      "recherche": "senior arm circles forward"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Small circles backward",
+      "recherche": "senior arm circles exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: one arm at a time",
+      "recherche": "senior one arm exercise seated"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 10 circles each way",
+      "recherche": "senior fitness class arms"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman smiling stretching"
+    }
+  ],
+  "voix_texte": "Do your shoulders feel tight when it's cold out? Try seated arm circles. They work your shoulder muscles, your rotator cuff, your upper back and the muscles along your ribs. Sit tall in a sturdy chair with no armrests. Raise your arms out to the sides, at shoulder height or lower. Draw small, slow circles forward ten times. Then switch direction and circle backward ten times. Keep your shoulders relaxed and the circles small. For an easier version, do one arm at a time with your elbows bent. Do two sets of ten circles each way.",
+  "legende": "Seated Arm Circles: Why do your shoulders feel tight in winter? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "s28-seated-band-row",
+  "type_contenu": "exercice",
+  "titre": "Seated Band Row",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Want an easier time opening heavy doors?",
+      "recherche": "senior woman resistance band row"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: upper back • mid back • side back • biceps",
+      "recherche": "senior back muscles exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Sit tall, legs out in front",
+      "recherche": "senior sitting chair legs extended"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Band around your feet",
+      "recherche": "senior resistance band feet"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Pull elbows back, squeeze",
+      "recherche": "senior pulling band seated"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Return slowly",
+      "recherche": "senior band exercise slowly"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: lighter band or no band",
+      "recherche": "senior shoulder squeeze seated"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 10 reps",
+      "recherche": "senior resistance band class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior man smiling home"
+    }
+  ],
+  "voix_texte": "Want an easier time opening heavy doors? Try the seated band row. It works your upper back, your middle back, the large muscles on the side of your back and your biceps. Sit tall in a sturdy chair with your legs out in front, knees slightly bent. Loop a resistance band around your feet and hold one end in each hand. Pull your elbows back close to your sides, squeezing your shoulder blades. Then let your arms return slowly. For an easier version, use a lighter band or no band at all. Do two sets of ten.",
+  "legende": "Seated Band Row: Want an easier time opening heavy doors? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "s27-clock-reach",
+  "type_contenu": "exercice",
+  "titre": "Clock Reach",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "New year, new move: can you reach around the clock?",
+      "recherche": "senior woman balance reach chair"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: side hips • core • shoulders • calves",
+      "recherche": "senior core balance exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. One hand on a chair",
+      "recherche": "senior hand on chair standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Free arm forward to 12",
+      "recherche": "senior arm reaching forward"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Out to the side, eyes follow",
+      "recherche": "senior reaching arm sideways"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Reach back gently, switch",
+      "recherche": "senior gentle twist standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: do it seated",
+      "recherche": "senior seated reaching exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "5 clock reaches per arm",
+      "recherche": "senior balance class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior couple new year smiling"
+    }
+  ],
+  "voix_texte": "New year, new move: the clock reach. It works your side hips, your core, your shoulders and your calves. Stand beside a sturdy chair with one hand on the backrest. Raise your free arm forward to twelve o'clock. Move it out to the side, to three or nine o'clock, and follow it with your eyes. Then reach back toward six, only as far as comfortable, and return to twelve. Keep both feet on the floor. For an easier version, do it seated, reaching forward and to the side. Do five clock reaches with each arm.",
+  "legende": "Clock Reach: New year, new move: can you reach around the clock? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "s23-wall-angels",
+  "type_contenu": "exercice",
+  "titre": "Modified Wall Angels",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Curious how to stand a little taller?",
+      "recherche": "senior woman posture exercise wall"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: mid back • upper back • rotator cuff • side ribs",
+      "recherche": "senior upper back exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Back against a wall",
+      "recherche": "senior standing against wall"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Arms in a low goalpost",
+      "recherche": "senior arms goalpost position"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Slide arms up a little",
+      "recherche": "senior wall slide exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Slide down slowly",
+      "recherche": "senior shoulder exercise wall"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: do it seated",
+      "recherche": "senior seated arm exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 8 slides",
+      "recherche": "senior posture class"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman standing tall smiling"
+    }
+  ],
+  "voix_texte": "Curious how to stand a little taller? Try modified wall angels. They work your middle back, the muscles between your shoulder blades, your rotator cuff and the muscles along your ribs. Stand with your back against a wall, feet a small step forward. Bend your elbows and raise your arms into a low goalpost. Slowly slide your arms up a few inches, only as far as comfortable. Then slide them back down. Your hands don't need to touch the wall. For an easier version, do the same arm motion seated in a chair. Do two sets of eight slides.",
+  "legende": "Modified Wall Angels: Curious how to stand a little taller? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

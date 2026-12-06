@@ -1,0 +1,82 @@
+{
+  "slug": "s25-toe-raises",
+  "type_contenu": "exercice",
+  "titre": "Toe Raises",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Ever catch your toe on a rug?",
+      "recherche": "senior woman toe raises chair"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: shins • toe lifters • thighs • core",
+      "recherche": "senior shin muscles exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hold the back of a chair",
+      "recherche": "senior holding chair standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Stand tall, weight on heels",
+      "recherche": "senior standing tall exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Lift your toes slowly",
+      "recherche": "senior lifting toes exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Lower them with control",
+      "recherche": "senior feet exercise slowly"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: toe lifts while seated",
+      "recherche": "senior seated foot exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 10 reps",
+      "recherche": "senior balance class chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman walking home smiling"
+    }
+  ],
+  "voix_texte": "Ever catch your toe on a rug? Toe raises train the muscles that lift your feet as you walk. They work your shins, your toe lifters, the front of your thighs and your core. Stand behind a sturdy chair with both hands on the backrest. Stand tall, feet hip-width apart, with your weight on your heels. Slowly lift your toes and the front of your feet. Then lower them down with control. Keep your hips over your feet. For an easier version, do it seated, heels on the floor. Do two sets of ten.",
+  "legende": "Toe Raises: Ever catch your toe on a rug? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}

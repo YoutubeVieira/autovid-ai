@@ -1,0 +1,82 @@
+{
+  "slug": "s15-standing-hip-extension",
+  "type_contenu": "exercice",
+  "titre": "Standing Hip Extension",
+  "mode": "auto",
+  "voix_ia": "Chatterbox (Resemble AI)",
+  "plans": [
+    {
+      "type": "stock",
+      "duree": 2.5,
+      "style": "accroche",
+      "texte": "Want an easier time climbing stairs?",
+      "recherche": "senior woman holding chair exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 4.0,
+      "style": "muscles",
+      "texte": "Works: glutes • hamstrings • side hips • core",
+      "recherche": "senior glute exercise standing"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "1. Hold the back of a chair",
+      "recherche": "senior standing behind chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2. Weight on one leg",
+      "recherche": "senior woman balance chair support"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "3. Move other leg back slowly",
+      "recherche": "older adult leg back exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "4. Return, then switch sides",
+      "recherche": "senior man leg exercise chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "Easier: keep toes on the floor",
+      "recherche": "senior woman gentle leg exercise"
+    },
+    {
+      "type": "stock",
+      "duree": 3.5,
+      "style": "etape",
+      "texte": "2 sets of 8 reps per leg",
+      "recherche": "senior fitness class chair"
+    },
+    {
+      "type": "stock",
+      "duree": 3.0,
+      "style": "cta",
+      "texte": "Full guide in comments ↓",
+      "recherche": "senior woman smiling after exercise"
+    }
+  ],
+  "voix_texte": "Want an easier time on the stairs? Try the standing hip extension. It works your glutes, your hamstrings, your side hip muscles and your core. Stand behind a sturdy chair and hold the backrest. Shift your weight onto one leg, keeping that knee soft. Slowly move the other leg straight back a few inches, staying tall. Then bring it back and switch sides when you finish. If that feels like a lot, keep your toes touching the floor. Do two sets of eight on each leg, and rest as needed.",
+  "legende": "Standing Hip Extension: Want an easier time climbing stairs? 💚 Muscles worked, step by step, with a chair option. Full guide in the pinned comment 👇",
+  "hashtags": [
+    "#seniorfitness",
+    "#chairexercise",
+    "#over60",
+    "#healthyaging",
+    "#gentleexercise"
+  ],
+  "liens": []
+}
