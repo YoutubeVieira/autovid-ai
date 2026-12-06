@@ -1472,99 +1472,90 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8416666,
-    "page": "https://www.pexels.com/video/a-woman-exercising-with-a-resistance-band-8416666/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/a-woman-exercising-with-a-resistance-band-8416666/",
     "titre": "a-woman-exercising-with-a-resistance-band-8416666",
     "mp4": "https://videos.pexels.com/video-files/8416666/8416666-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior woman side step exercise",
-    "page_canva": 1
+    "duree": 9
    },
    {
     "source": "pexels",
     "id": 7017875,
-    "page": "https://www.pexels.com/video/an-elderly-woman-doing-aerobics-exercise-7017875/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-aerobics-exercise-7017875/",
     "titre": "an-elderly-woman-doing-aerobics-exercise-7017875",
     "mp4": "https://videos.pexels.com/video-files/7017875/7017875-hd_1080_1920_24fps.mp4",
-    "duree": 11,
-    "requete": "elderly woman stepping exercise"
+    "duree": 11
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8217085,
-    "page": "https://www.pexels.com/video/a-man-holding-a-woman-s-hands-8217085/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/a-man-holding-a-woman-s-hands-8217085/",
     "titre": "a-man-holding-a-woman-s-hands-8217085",
     "mp4": "https://videos.pexels.com/video-files/8217085/8217085-hd_1080_1920_30fps.mp4",
-    "duree": 7,
-    "requete": "senior holding chair standing",
-    "page_canva": 3
+    "duree": 7
    },
    {
+    "page_canva": 1,
     "source": "pexels",
-    "id": 3795835,
-    "page": "https://www.pexels.com/video/an-elderly-woman-in-black-under-garments-posing-for-art-3795835/",
-    "auteur": "cottonbro studio",
-    "titre": "an-elderly-woman-in-black-under-garments-posing-for-art-3795835",
-    "mp4": "https://videos.pexels.com/video-files/3795835/3795835-hd_1080_2048_25fps.mp4",
-    "duree": 26,
-    "requete": "senior woman standing tall chair",
-    "page_canva": 4
+    "id": 8416666,
+    "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/a-woman-exercising-with-a-resistance-band-8416666/",
+    "titre": "a-woman-exercising-with-a-resistance-band-8416666",
+    "mp4": "https://videos.pexels.com/video-files/8416666/8416666-hd_1080_1920_25fps.mp4",
+    "duree": 9
    },
    {
     "source": "pexels",
     "id": 6875571,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-outside-during-winter-6875571/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-outside-during-winter-6875571/",
     "titre": "elderly-woman-exercising-outside-during-winter-6875571",
     "mp4": "https://videos.pexels.com/video-files/6875571/6875571-hd_1080_1920_25fps.mp4",
-    "duree": 30,
-    "requete": "senior woman walking exercise"
+    "duree": 30
    },
    {
     "source": "pexels",
-    "id": 8939209,
-    "page": "https://www.pexels.com/video/man-talking-on-the-phone-while-holding-yoga-mat-8939209/",
-    "auteur": "Vlada Karpovich",
-    "titre": "man-talking-on-the-phone-while-holding-yoga-mat-8939209",
-    "mp4": "https://videos.pexels.com/video-files/8939209/8939209-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "old man exercising outdoors"
+    "id": 6875571,
+    "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-outside-during-winter-6875571/",
+    "titre": "elderly-woman-exercising-outside-during-winter-6875571",
+    "mp4": "https://videos.pexels.com/video-files/6875571/6875571-hd_1080_1920_25fps.mp4",
+    "duree": 30
    },
    {
+    "page_canva": 3,
     "source": "pexels",
-    "id": 8308606,
-    "page": "https://www.pexels.com/video/a-woman-doing-yoga-with-granddaughter-8308606/",
-    "auteur": "Mikhail Nilov",
-    "titre": "a-woman-doing-yoga-with-granddaughter-8308606",
-    "mp4": "https://videos.pexels.com/video-files/8308606/8308606-hd_1080_1920_25fps.mp4",
-    "duree": 28,
-    "requete": "senior seated leg exercise",
-    "page_canva": 7
+    "id": 8217085,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/a-man-holding-a-woman-s-hands-8217085/",
+    "titre": "a-man-holding-a-woman-s-hands-8217085",
+    "mp4": "https://videos.pexels.com/video-files/8217085/8217085-hd_1080_1920_30fps.mp4",
+    "duree": 7
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8173079,
-    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-at-a-park-8173079/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-at-a-park-8173079/",
     "titre": "elderly-people-doing-yoga-at-a-park-8173079",
     "mp4": "https://videos.pexels.com/video-files/8173079/8173079-hd_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "senior fitness class stepping",
-    "page_canva": 8
+    "duree": 9
    },
    {
     "source": "pexels",
     "id": 6318211,
-    "page": "https://www.pexels.com/video/woman-stretching-outdoor-6318211/",
     "auteur": "Vanessa Garcia",
+    "page": "https://www.pexels.com/video/woman-stretching-outdoor-6318211/",
     "titre": "woman-stretching-outdoor-6318211",
     "mp4": "https://videos.pexels.com/video-files/6318211/6318211-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "elderly woman stretching outdoors"
+    "duree": 9
    }
   ]
  },
