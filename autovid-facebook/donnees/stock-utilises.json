@@ -1327,103 +1327,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6525525,
-    "page": "https://www.pexels.com/video/woman-working-out-6525525/",
     "auteur": "Polina Tankilevitch",
+    "page": "https://www.pexels.com/video/woman-working-out-6525525/",
     "titre": "woman-working-out-6525525",
     "mp4": "https://videos.pexels.com/video-files/6525525/6525525-hd_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "glute bridge exercise",
-    "page_canva": 1
+    "duree": 6
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 6326806,
-    "page": "https://www.pexels.com/video/woman-strengthening-the-legs-6326806/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-strengthening-the-legs-6326806/",
     "titre": "woman-strengthening-the-legs-6326806",
     "mp4": "https://videos.pexels.com/video-files/6326806/6326806-hd_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "woman glute bridge mat",
-    "page_canva": 2
+    "duree": 18
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 6955404,
-    "page": "https://www.pexels.com/video/a-woman-doing-yoga-6955404/",
     "auteur": "Thirdman",
+    "page": "https://www.pexels.com/video/a-woman-doing-yoga-6955404/",
     "titre": "a-woman-doing-yoga-6955404",
     "mp4": "https://videos.pexels.com/video-files/6955404/6955404-hd_1080_1920_25fps.mp4",
-    "duree": 25,
-    "requete": "lying on back knees bent exercise",
-    "page_canva": 3
+    "duree": 25
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 7928048,
-    "page": "https://www.pexels.com/video/women-in-retro-outfits-doing-hip-bridges-together-7928048/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/women-in-retro-outfits-doing-hip-bridges-together-7928048/",
     "titre": "women-in-retro-outfits-doing-hip-bridges-together-7928048",
     "mp4": "https://videos.pexels.com/video-files/7928048/7928048-hd_1080_2048_25fps.mp4",
-    "duree": 18,
-    "page_canva": 4,
-    "requete": "manuel"
+    "duree": 18
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 6437980,
-    "page": "https://www.pexels.com/video/a-woman-stretching-6437980/",
     "auteur": "Marta Wave",
+    "page": "https://www.pexels.com/video/a-woman-stretching-6437980/",
     "titre": "a-woman-stretching-6437980",
     "mp4": "https://videos.pexels.com/video-files/6437980/6437980-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "hip bridge exercise mat",
-    "page_canva": 5
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6297114,
-    "page": "https://www.pexels.com/video/woman-doing-yoga-pose-6297114/",
     "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/woman-doing-yoga-pose-6297114/",
     "titre": "woman-doing-yoga-pose-6297114",
     "mp4": "https://videos.pexels.com/video-files/6297114/6297114-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "stretching mat floor",
-    "page_canva": 6
+    "duree": 10
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 6297149,
-    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297149/",
     "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297149/",
     "titre": "woman-doing-seated-band-push-6297149",
     "mp4": "https://videos.pexels.com/video-files/6297149/6297149-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "glute bridge single leg",
-    "page_canva": 7
+    "duree": 10
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6297148,
-    "page": "https://www.pexels.com/video/woman-with-yoga-mat-6297148/",
     "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/woman-with-yoga-mat-6297148/",
     "titre": "woman-with-yoga-mat-6297148",
     "mp4": "https://videos.pexels.com/video-files/6297148/6297148-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "woman workout mat home",
-    "page_canva": 8
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7250657,
-    "page": "https://www.pexels.com/video/organic-grains-in-glass-jars-7250657/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/organic-grains-in-glass-jars-7250657/",
     "titre": "organic-grains-in-glass-jars-7250657",
     "mp4": "https://videos.pexels.com/video-files/7250657/7250657-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "healthy food container",
-    "page_canva": 9
+    "duree": 8
    }
   ]
  },
@@ -1431,103 +1422,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8456719,
-    "page": "https://www.pexels.com/video/a-woman-doing-reverse-lunges-8456719/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/a-woman-doing-reverse-lunges-8456719/",
     "titre": "a-woman-doing-reverse-lunges-8456719",
     "mp4": "https://videos.pexels.com/video-files/8456719/8456719-hd_1080_1920_25fps.mp4",
-    "duree": 17,
-    "requete": "reverse lunge exercise",
-    "page_canva": 1
+    "duree": 17
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 4488004,
-    "page": "https://www.pexels.com/video/woman-doing-leg-lunges-4488004/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/woman-doing-leg-lunges-4488004/",
     "titre": "woman-doing-leg-lunges-4488004",
     "mp4": "https://videos.pexels.com/video-files/4488004/4488004-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "lunge workout legs",
-    "page_canva": 2
+    "duree": 13
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 6389830,
-    "page": "https://www.pexels.com/video/a-man-holding-a-steel-bar-6389830/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/a-man-holding-a-steel-bar-6389830/",
     "titre": "a-man-holding-a-steel-bar-6389830",
     "mp4": "https://videos.pexels.com/video-files/6389830/6389830-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "standing tall fitness",
-    "page_canva": 3
+    "duree": 14
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 5510124,
-    "page": "https://www.pexels.com/video/a-woman-doing-lunges-5510124/",
     "auteur": "Maksim Goncharenok",
+    "page": "https://www.pexels.com/video/a-woman-doing-lunges-5510124/",
     "titre": "a-woman-doing-lunges-5510124",
     "mp4": "https://videos.pexels.com/video-files/5510124/5510124-hd_1080_1920_25fps.mp4",
-    "duree": 21,
-    "requete": "stepping back lunge",
-    "page_canva": 4
+    "duree": 21
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 8233047,
-    "page": "https://www.pexels.com/video/woman-doing-lunges-exercise-8233047/",
     "auteur": "ROMAN ODINTSOV",
+    "page": "https://www.pexels.com/video/woman-doing-lunges-exercise-8233047/",
     "titre": "woman-doing-lunges-exercise-8233047",
     "mp4": "https://videos.pexels.com/video-files/8233047/8233047-hd_1080_2048_25fps.mp4",
-    "duree": 45,
-    "requete": "lunge side view",
-    "page_canva": 5
+    "duree": 45
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8233635,
-    "page": "https://www.pexels.com/video/a-woman-exercising-outdoors-8233635/",
     "auteur": "ROMAN ODINTSOV",
+    "page": "https://www.pexels.com/video/a-woman-exercising-outdoors-8233635/",
     "titre": "a-woman-exercising-outdoors-8233635",
     "mp4": "https://videos.pexels.com/video-files/8233635/8233635-hd_1080_2048_25fps.mp4",
-    "duree": 21,
-    "requete": "woman lunges balance",
-    "page_canva": 6
+    "duree": 21
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 35585591,
-    "page": "https://www.pexels.com/video/man-performing-dumbbell-lunges-in-gym-35585591/",
     "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/man-performing-dumbbell-lunges-in-gym-35585591/",
     "titre": "man-performing-dumbbell-lunges-in-gym-35585591",
     "mp4": "https://videos.pexels.com/video-files/35585591/15079561_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "lunge with dumbbells",
-    "page_canva": 7
+    "duree": 12
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6326756,
-    "page": "https://www.pexels.com/video/people-doing-exercise-6326756/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/people-doing-exercise-6326756/",
     "titre": "people-doing-exercise-6326756",
     "mp4": "https://videos.pexels.com/video-files/6326756/6326756-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "man lunges workout",
-    "page_canva": 8
+    "duree": 14
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 37836406,
-    "page": "https://www.pexels.com/video/home-cooking-with-fresh-broccoli-preparation-37836406/",
     "auteur": "Ardina Setiorini",
+    "page": "https://www.pexels.com/video/home-cooking-with-fresh-broccoli-preparation-37836406/",
     "titre": "home-cooking-with-fresh-broccoli-preparation-37836406",
     "mp4": "https://videos.pexels.com/video-files/37836406/16049249_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "meal prep beef broccoli",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },

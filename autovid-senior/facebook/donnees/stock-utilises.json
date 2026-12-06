@@ -1383,97 +1383,88 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8939278,
-    "page": "https://www.pexels.com/video/an-elderly-woman-carrying-a-yoga-mat-and-a-water-bottle-8939278/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-woman-carrying-a-yoga-mat-and-a-water-bottle-8939278/",
     "titre": "an-elderly-woman-carrying-a-yoga-mat-and-a-water-bottle-8939278",
     "mp4": "https://videos.pexels.com/video-files/8939278/8939278-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior woman lifting water bottles",
-    "page_canva": 1
+    "duree": 9
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 6293113,
-    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293113/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293113/",
     "titre": "elderly-man-exercising-biceps-6293113",
     "mp4": "https://videos.pexels.com/video-files/6293113/6293113-hd_1080_2048_25fps.mp4",
-    "duree": 27,
-    "requete": "senior arm exercise biceps",
-    "page_canva": 2
+    "duree": 27
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7927852,
-    "page": "https://www.pexels.com/video/woman-doing-exercising-7927852/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/woman-doing-exercising-7927852/",
     "titre": "woman-doing-exercising-7927852",
     "mp4": "https://videos.pexels.com/video-files/7927852/7927852-hd_1080_2048_25fps.mp4",
-    "duree": 27,
-    "requete": "senior woman sitting chair exercise",
-    "page_canva": 3
+    "duree": 27
    },
    {
     "source": "pexels",
     "id": 8836851,
-    "page": "https://www.pexels.com/video/a-man-training-with-dumbbells-at-home-8836851/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-man-training-with-dumbbells-at-home-8836851/",
     "titre": "a-man-training-with-dumbbells-at-home-8836851",
     "mp4": "https://videos.pexels.com/video-files/8836851/8836851-hd_1080_2048_25fps.mp4",
-    "duree": 32,
-    "requete": "grandmother exercising with dumbbells"
+    "duree": 32
    },
    {
     "source": "pexels",
-    "id": 29569378,
-    "page": "https://www.pexels.com/video/intense-weight-training-on-bench-with-dumbbells-29569378/",
-    "auteur": "JULLIAN PRODUCTION",
-    "titre": "intense-weight-training-on-bench-with-dumbbells-29569378",
-    "mp4": "https://videos.pexels.com/video-files/29569378/12727709_1080_1920_60fps.mp4",
-    "duree": 20,
-    "requete": "senior fitness class dumbbells"
+    "id": 35075300,
+    "auteur": "Instituto Alpha  Fitness",
+    "page": "https://www.pexels.com/video/intense-gym-workout-with-dumbbells-35075300/",
+    "titre": "intense-gym-workout-with-dumbbells-35075300",
+    "mp4": "https://videos.pexels.com/video-files/35075300/14858243_1080_1920_60fps.mp4",
+    "duree": 43
    },
    {
     "source": "pexels",
     "id": 8837223,
-    "page": "https://www.pexels.com/video/a-woman-doing-exercise-using-a-dumbbells-8837223/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-woman-doing-exercise-using-a-dumbbells-8837223/",
     "titre": "a-woman-doing-exercise-using-a-dumbbells-8837223",
     "mp4": "https://videos.pexels.com/video-files/8837223/8837223-hd_1080_2048_25fps.mp4",
-    "duree": 22,
-    "requete": "old woman exercise with weights"
+    "duree": 22
    },
    {
     "source": "pexels",
     "id": 8173063,
-    "page": "https://www.pexels.com/video/elderly-woman-holding-yoga-mat-8173063/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-woman-holding-yoga-mat-8173063/",
     "titre": "elderly-woman-holding-yoga-mat-8173063",
     "mp4": "https://videos.pexels.com/video-files/8173063/8173063-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "senior woman holding dumbbells"
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 7477406,
-    "page": "https://www.pexels.com/video/elderly-couple-having-fun-dancing-7477406/",
-    "auteur": "Kampus Production",
-    "titre": "elderly-couple-having-fun-dancing-7477406",
-    "mp4": "https://videos.pexels.com/video-files/7477406/7477406-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "elderly couple exercising at home"
+    "id": 8836851,
+    "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-man-training-with-dumbbells-at-home-8836851/",
+    "titre": "a-man-training-with-dumbbells-at-home-8836851",
+    "mp4": "https://videos.pexels.com/video-files/8836851/8836851-hd_1080_2048_25fps.mp4",
+    "duree": 32
    },
    {
     "source": "pexels",
     "id": 5271427,
-    "page": "https://www.pexels.com/video/style-elderly-female-model-smiling-and-touching-her-hairs-5271427/",
     "auteur": "Moe Magners",
+    "page": "https://www.pexels.com/video/style-elderly-female-model-smiling-and-touching-her-hairs-5271427/",
     "titre": "style-elderly-female-model-smiling-and-touching-her-hairs-5271427",
     "mp4": "https://videos.pexels.com/video-files/5271427/5271427-hd_1080_1920_25fps.mp4",
-    "duree": 24,
-    "requete": "senior woman smiling after workout"
+    "duree": 24
    }
   ]
  },
