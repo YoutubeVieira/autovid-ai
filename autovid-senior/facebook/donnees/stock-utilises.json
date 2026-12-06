@@ -188,99 +188,90 @@
    {
     "source": "pexels",
     "id": 7017946,
-    "page": "https://www.pexels.com/video/an-elderly-woman-exercising-7017946/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-exercising-7017946/",
     "titre": "an-elderly-woman-exercising-7017946",
     "mp4": "https://videos.pexels.com/video-files/7017946/7017946-hd_1080_1920_30fps.mp4",
-    "duree": 19,
-    "requete": "elderly woman doing exercise"
+    "duree": 19
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 6293011,
-    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293011/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-man-exercising-biceps-6293011/",
     "titre": "elderly-man-exercising-biceps-6293011",
     "mp4": "https://videos.pexels.com/video-files/6293011/6293011-hd_1080_2048_25fps.mp4",
-    "duree": 13,
-    "requete": "senior calf raise exercise",
-    "page_canva": 2
+    "duree": 13
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8173724,
-    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-8173724/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-man-doing-exercise-8173724/",
     "titre": "elderly-man-doing-exercise-8173724",
     "mp4": "https://videos.pexels.com/video-files/8173724/8173724-hd_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "senior holding chair back exercise",
-    "page_canva": 3
+    "duree": 13
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 7516767,
-    "page": "https://www.pexels.com/video/elderly-man-sitting-on-the-chair-7516767/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-man-sitting-on-the-chair-7516767/",
     "titre": "elderly-man-sitting-on-the-chair-7516767",
     "mp4": "https://videos.pexels.com/video-files/7516767/7516767-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior standing tall chair support",
-    "page_canva": 4
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 7530522,
-    "page": "https://www.pexels.com/video/an-elderly-woman-smiling-while-holding-a-yoga-mat-7530522/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/an-elderly-woman-smiling-while-holding-a-yoga-mat-7530522/",
     "titre": "an-elderly-woman-smiling-while-holding-a-yoga-mat-7530522",
     "mp4": "https://videos.pexels.com/video-files/7530522/7530522-hd_1080_1920_25fps.mp4",
-    "duree": 21,
-    "requete": "senior woman standing holding chair exercise"
+    "duree": 21
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8480301,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-abdominal-breathing-exercise-8480301/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/elderly-woman-doing-abdominal-breathing-exercise-8480301/",
     "titre": "elderly-woman-doing-abdominal-breathing-exercise-8480301",
     "mp4": "https://videos.pexels.com/video-files/8480301/8480301-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "senior woman lowering heels exercise",
-    "page_canva": 6
+    "duree": 13
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8939140,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8939140/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8939140/",
     "titre": "elderly-man-doing-yoga-8939140",
     "mp4": "https://videos.pexels.com/video-files/8939140/8939140-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior seated heel raises",
-    "page_canva": 7
+    "duree": 14
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8809590,
-    "page": "https://www.pexels.com/video/elderly-woman-exercising-8809590/",
     "auteur": "Los Muertos Crew",
+    "page": "https://www.pexels.com/video/elderly-woman-exercising-8809590/",
     "titre": "elderly-woman-exercising-8809590",
     "mp4": "https://videos.pexels.com/video-files/8809590/8809590-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior balance exercise class",
-    "page_canva": 8
+    "duree": 12
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7516761,
-    "page": "https://www.pexels.com/video/elderly-man-sitting-on-a-chair-talking-7516761/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-man-sitting-on-a-chair-talking-7516761/",
     "titre": "elderly-man-sitting-on-a-chair-talking-7516761",
     "mp4": "https://videos.pexels.com/video-files/7516761/7516761-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "smiling senior man home",
-    "page_canva": 9
+    "duree": 8
    }
   ]
  },
