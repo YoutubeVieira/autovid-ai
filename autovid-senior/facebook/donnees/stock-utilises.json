@@ -1563,102 +1563,93 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6639914,
-    "page": "https://www.pexels.com/video/woman-stretching-neck-6639914/",
     "auteur": "kaboompics",
+    "page": "https://www.pexels.com/video/woman-stretching-neck-6639914/",
     "titre": "woman-stretching-neck-6639914",
     "mp4": "https://videos.pexels.com/video-files/6639914/6639914-hd_1080_2048_25fps.mp4",
-    "duree": 22,
-    "requete": "senior woman neck stretch seated",
-    "page_canva": 1
+    "duree": 22
    },
    {
     "source": "pexels",
     "id": 8625274,
-    "page": "https://www.pexels.com/video/close-up-video-of-a-elderly-woman-8625274/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/close-up-video-of-a-elderly-woman-8625274/",
     "titre": "close-up-video-of-a-elderly-woman-8625274",
     "mp4": "https://videos.pexels.com/video-files/8625274/8625274-hd_1080_2048_25fps.mp4",
-    "duree": 84,
-    "requete": "elderly man neck stretch"
+    "duree": 84
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7017772,
-    "page": "https://www.pexels.com/video/an-elderly-woman-sitting-in-the-outdoor-seat-7017772/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-sitting-in-the-outdoor-seat-7017772/",
     "titre": "an-elderly-woman-sitting-in-the-outdoor-seat-7017772",
     "mp4": "https://videos.pexels.com/video-files/7017772/7017772-hd_1080_1920_24fps.mp4",
-    "duree": 16,
-    "requete": "senior woman sitting tall chair",
-    "page_canva": 3
+    "duree": 16
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 10627293,
-    "page": "https://www.pexels.com/video/close-up-of-an-elderly-woman-in-a-headscarf-10627293/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/close-up-of-an-elderly-woman-in-a-headscarf-10627293/",
     "titre": "close-up-of-an-elderly-woman-in-a-headscarf-10627293",
     "mp4": "https://videos.pexels.com/video-files/10627293/10627293-hd_1080_2048_25fps.mp4",
-    "duree": 35,
-    "requete": "senior turning head slowly",
-    "page_canva": 4
+    "duree": 35
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 9465551,
-    "page": "https://www.pexels.com/video/woman-holding-her-ear-to-her-neck-9465551/",
     "auteur": "ROCKETMANN TEAM",
+    "page": "https://www.pexels.com/video/woman-holding-her-ear-to-her-neck-9465551/",
     "titre": "woman-holding-her-ear-to-her-neck-9465551",
     "mp4": "https://videos.pexels.com/video-files/9465551/9465551-hd_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "senior gentle neck tilt",
-    "page_canva": 5
+    "duree": 18
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6624523,
-    "page": "https://www.pexels.com/video/elderly-couple-sitting-in-yoga-position-6624523/",
     "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/elderly-couple-sitting-in-yoga-position-6624523/",
     "titre": "elderly-couple-sitting-in-yoga-position-6624523",
     "mp4": "https://videos.pexels.com/video-files/6624523/6624523-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior shoulder rolls seated",
-    "page_canva": 6
+    "duree": 10
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 36643088,
-    "page": "https://www.pexels.com/video/senior-woman-relaxing-at-home-reading-36643088/",
     "auteur": "PresetsPix™ |  15% off with code PEXELS15",
+    "page": "https://www.pexels.com/video/senior-woman-relaxing-at-home-reading-36643088/",
     "titre": "senior-woman-relaxing-at-home-reading-36643088",
     "mp4": "https://videos.pexels.com/video-files/36643088/15535115_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "senior woman relaxing shoulders chair",
-    "page_canva": 7
+    "duree": 10
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8173073,
-    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-at-a-park-8173073/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-at-a-park-8173073/",
     "titre": "elderly-people-doing-yoga-at-a-park-8173073",
     "mp4": "https://videos.pexels.com/video-files/8173073/8173073-hd_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "senior stretching class seated",
-    "page_canva": 8
+    "duree": 11
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7477608,
-    "page": "https://www.pexels.com/video/elderly-woman-smiling-to-the-camera-7477608/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-woman-smiling-to-the-camera-7477608/",
     "titre": "elderly-woman-smiling-to-the-camera-7477608",
     "mp4": "https://videos.pexels.com/video-files/7477608/7477608-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior woman calm smiling home",
-    "page_canva": 9
+    "duree": 10
    }
   ]
  },
