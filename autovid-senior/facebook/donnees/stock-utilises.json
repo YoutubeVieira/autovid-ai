@@ -2660,102 +2660,94 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 8795954,
-    "page": "https://www.pexels.com/video/an-elderly-woman-deep-breathing-8795954/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/an-elderly-woman-deep-breathing-8795954/",
     "titre": "an-elderly-woman-deep-breathing-8795954",
     "mp4": "https://videos.pexels.com/video-files/8795954/8795954-hd_1080_2048_24fps.mp4",
-    "duree": 13,
-    "requete": "senior woman deep breathing seated",
-    "page_canva": 1
+    "duree": 13
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8939426,
-    "page": "https://www.pexels.com/video/elderly-people-in-yoga-pose-doing-deep-breathing-8939426/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-people-in-yoga-pose-doing-deep-breathing-8939426/",
     "titre": "elderly-people-in-yoga-pose-doing-deep-breathing-8939426",
     "mp4": "https://videos.pexels.com/video-files/8939426/8939426-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "senior breathing exercise calm",
-    "page_canva": 2
+    "duree": 13
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8023975,
-    "page": "https://www.pexels.com/video/pregnant-woman-holding-her-belly-8023975/",
     "auteur": "Ivan S",
+    "page": "https://www.pexels.com/video/pregnant-woman-holding-her-belly-8023975/",
     "titre": "pregnant-woman-holding-her-belly-8023975",
     "mp4": "https://videos.pexels.com/video-files/8023975/8023975-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior hand on belly seated",
-    "page_canva": 3
+    "duree": 14
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8939355,
-    "page": "https://www.pexels.com/video/side-view-of-elderly-people-doing-yoga-8939355/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/side-view-of-elderly-people-doing-yoga-8939355/",
     "titre": "side-view-of-elderly-people-doing-yoga-8939355",
     "mp4": "https://videos.pexels.com/video-files/8939355/8939355-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior breathing in nose",
-    "page_canva": 4
+    "duree": 14
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 8939201,
-    "page": "https://www.pexels.com/video/elderly-woman-meditating-8939201/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-woman-meditating-8939201/",
     "titre": "elderly-woman-meditating-8939201",
     "mp4": "https://videos.pexels.com/video-files/8939201/8939201-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "senior breathing out slowly",
-    "page_canva": 5
+    "duree": 11
    },
    {
+    "page_canva": 5,
     "source": "pexels",
-    "id": 35405411,
-    "page": "https://www.pexels.com/video/elderly-man-sitting-on-bench-outdoors-35405411/",
-    "auteur": "SERKAN BOLAT",
-    "titre": "elderly-man-sitting-on-bench-outdoors-35405411",
-    "mp4": "https://videos.pexels.com/video-files/35405411/15000870_1080_2048_60fps.mp4",
-    "duree": 72,
-    "requete": "senior sitting tall posture",
-    "page_canva": 6
+    "id": 8939201,
+    "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-woman-meditating-8939201/",
+    "titre": "elderly-woman-meditating-8939201",
+    "mp4": "https://videos.pexels.com/video-files/8939201/8939201-hd_1080_1920_25fps.mp4",
+    "duree": 11
    },
    {
-    "source": "pixabay",
-    "id": 171183,
-    "page": "https://pixabay.com/videos/id-171183/",
-    "auteur": "MozoMozo",
-    "titre": "id-171183",
-    "mp4": "https://cdn.pixabay.com/video/2023/07/12/171183-844787978_large.mp4",
-    "duree": 21,
-    "requete": "elderly woman breathing meditation"
+    "page_canva": 4,
+    "source": "pexels",
+    "id": 8939355,
+    "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/side-view-of-elderly-people-doing-yoga-8939355/",
+    "titre": "side-view-of-elderly-people-doing-yoga-8939355",
+    "mp4": "https://videos.pexels.com/video-files/8939355/8939355-hd_1080_1920_25fps.mp4",
+    "duree": 14
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6293232,
-    "page": "https://www.pexels.com/video/elderly-meditating-on-wooden-stairs-6293232/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-meditating-on-wooden-stairs-6293232/",
     "titre": "elderly-meditating-on-wooden-stairs-6293232",
     "mp4": "https://videos.pexels.com/video-files/6293232/6293232-hd_1080_2048_25fps.mp4",
-    "duree": 21,
-    "requete": "senior meditation class seated",
-    "page_canva": 8
+    "duree": 21
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8527862,
-    "page": "https://www.pexels.com/video/smiling-elderly-woman-eating-cereal-on-a-bowl-8527862/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/smiling-elderly-woman-eating-cereal-on-a-bowl-8527862/",
     "titre": "smiling-elderly-woman-eating-cereal-on-a-bowl-8527862",
     "mp4": "https://videos.pexels.com/video-files/8527862/8527862-hd_1080_2048_25fps.mp4",
-    "duree": 40,
-    "requete": "senior woman peaceful smiling home",
-    "page_canva": 9
+    "duree": 40
    }
   ]
  }
