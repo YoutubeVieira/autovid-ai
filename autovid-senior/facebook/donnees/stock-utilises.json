@@ -2391,100 +2391,89 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 3196116,
-    "page": "https://www.pexels.com/video/a-girl-steps-on-a-wooden-chair-to-reach-and-fix-the-garland-hanging-from-the-kitchen-cabinet-3196116/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-girl-steps-on-a-wooden-chair-to-reach-and-fix-the-garland-hanging-from-the-kitchen-cabinet-3196116/",
     "titre": "a-girl-steps-on-a-wooden-chair-to-reach-and-fix-the-garland-hanging-from-the-kitchen-cabinet-3196116",
     "mp4": "https://videos.pexels.com/video-files/3196116/3196116-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "senior woman balance reach chair",
-    "page_canva": 1
+    "duree": 11
    },
    {
     "source": "pexels",
     "id": 6967426,
-    "page": "https://www.pexels.com/video/a-woman-stretching-her-arms-6967426/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/a-woman-stretching-her-arms-6967426/",
     "titre": "a-woman-stretching-her-arms-6967426",
     "mp4": "https://videos.pexels.com/video-files/6967426/6967426-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "elderly woman stretching arms"
+    "duree": 13
    },
    {
+    "page_canva": 8,
     "source": "pexels",
-    "id": 6800263,
-    "page": "https://www.pexels.com/video/back-view-of-a-woman-stretching-6800263/",
-    "auteur": "cottonbro studio",
-    "titre": "back-view-of-a-woman-stretching-6800263",
-    "mp4": "https://videos.pexels.com/video-files/6800263/6800263-hd_1080_2048_25fps.mp4",
-    "duree": 31,
-    "requete": "senior woman balance arm stretch"
+    "id": 6815493,
+    "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-hula-hoop-6815493/",
+    "titre": "an-elderly-woman-doing-hula-hoop-6815493",
+    "mp4": "https://videos.pexels.com/video-files/6815493/6815493-hd_1080_1920_25fps.mp4",
+    "duree": 15
    },
    {
     "source": "pexels",
     "id": 7866006,
-    "page": "https://www.pexels.com/video/a-man-doing-stretching-7866006/",
     "auteur": "Barbara Olsen",
+    "page": "https://www.pexels.com/video/a-man-doing-stretching-7866006/",
     "titre": "a-man-doing-stretching-7866006",
     "mp4": "https://videos.pexels.com/video-files/7866006/7866006-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "old man arm stretch exercise"
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 36656154,
-    "page": "https://www.pexels.com/video/confident-senior-man-in-stylish-office-attire-36656154/",
-    "auteur": "GIUSEPPE DE BERGOLIS",
-    "titre": "confident-senior-man-in-stylish-office-attire-36656154",
-    "mp4": "https://videos.pexels.com/video-files/36656154/15539849_1080_1920_30fps.mp4",
-    "duree": 13,
-    "requete": "senior reaching arm sideways",
-    "page_canva": 5
+    "id": 7866006,
+    "auteur": "Barbara Olsen",
+    "page": "https://www.pexels.com/video/a-man-doing-stretching-7866006/",
+    "titre": "a-man-doing-stretching-7866006",
+    "mp4": "https://videos.pexels.com/video-files/7866006/7866006-hd_1080_1920_24fps.mp4",
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 7546659,
-    "page": "https://www.pexels.com/video/an-elderly-couple-hugging-7546659/",
+    "id": 6967426,
     "auteur": "SHVETS production",
-    "titre": "an-elderly-couple-hugging-7546659",
-    "mp4": "https://videos.pexels.com/video-files/7546659/7546659-hd_1080_1920_25fps.mp4",
-    "duree": 6,
-    "requete": "senior gentle twist standing",
-    "page_canva": 6
+    "page": "https://www.pexels.com/video/a-woman-stretching-her-arms-6967426/",
+    "titre": "a-woman-stretching-her-arms-6967426",
+    "mp4": "https://videos.pexels.com/video-files/6967426/6967426-hd_1080_1920_25fps.mp4",
+    "duree": 13
    },
    {
     "source": "pexels",
-    "id": 27575321,
-    "page": "https://www.pexels.com/video/morning-exercise-by-the-lake-27575321/",
-    "auteur": "Celeste 2305",
-    "titre": "morning-exercise-by-the-lake-27575321",
-    "mp4": "https://videos.pexels.com/video-files/27575321/12172778_1080_1920_30fps.mp4",
-    "duree": 15,
-    "requete": "senior seated reaching exercise",
-    "page_canva": 7
+    "id": 6967426,
+    "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/a-woman-stretching-her-arms-6967426/",
+    "titre": "a-woman-stretching-her-arms-6967426",
+    "mp4": "https://videos.pexels.com/video-files/6967426/6967426-hd_1080_1920_25fps.mp4",
+    "duree": 13
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6815493,
-    "page": "https://www.pexels.com/video/an-elderly-woman-doing-hula-hoop-6815493/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-hula-hoop-6815493/",
     "titre": "an-elderly-woman-doing-hula-hoop-6815493",
     "mp4": "https://videos.pexels.com/video-files/6815493/6815493-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior balance class",
-    "page_canva": 8
+    "duree": 15
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5684421,
-    "page": "https://www.pexels.com/video/elderly-couple-using-laptops-5684421/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/elderly-couple-using-laptops-5684421/",
     "titre": "elderly-couple-using-laptops-5684421",
     "mp4": "https://videos.pexels.com/video-files/5684421/5684421-hd_1080_1920_25fps.mp4",
-    "duree": 19,
-    "requete": "senior couple new year smiling",
-    "page_canva": 9
+    "duree": 19
    }
   ]
  },
