@@ -2481,98 +2481,87 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6326805,
-    "page": "https://www.pexels.com/video/a-person-squatting-with-a-resistance-band-6326805/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/a-person-squatting-with-a-resistance-band-6326805/",
     "titre": "a-person-squatting-with-a-resistance-band-6326805",
     "mp4": "https://videos.pexels.com/video-files/6326805/6326805-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior woman resistance band row",
-    "page_canva": 1
+    "duree": 16
    },
    {
     "source": "pexels",
     "id": 37206555,
-    "page": "https://www.pexels.com/video/home-gym-workout-with-resistance-bands-37206555/",
     "auteur": "JULLIAN PRODUCTION",
+    "page": "https://www.pexels.com/video/home-gym-workout-with-resistance-bands-37206555/",
     "titre": "home-gym-workout-with-resistance-bands-37206555",
     "mp4": "https://videos.pexels.com/video-files/37206555/15761473_1080_1920_25fps.mp4",
-    "duree": 19,
-    "requete": "elderly woman resistance band"
-   },
-   {
-    "source": "pexels",
-    "id": 35585827,
-    "page": "https://www.pexels.com/video/focused-indoor-workout-with-resistance-bands-35585827/",
-    "auteur": "khezez  | خزاز",
-    "titre": "focused-indoor-workout-with-resistance-bands-35585827",
-    "mp4": "https://videos.pexels.com/video-files/35585827/15079895_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "senior man resistance band exercise"
+    "duree": 19
    },
    {
     "source": "pexels",
     "id": 6297140,
-    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297140/",
     "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297140/",
     "titre": "woman-doing-seated-band-push-6297140",
     "mp4": "https://videos.pexels.com/video-files/6297140/6297140-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior exercise band seated"
+    "duree": 12
+   },
+   {
+    "source": "pexels",
+    "id": 6297140,
+    "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/woman-doing-seated-band-push-6297140/",
+    "titre": "woman-doing-seated-band-push-6297140",
+    "mp4": "https://videos.pexels.com/video-files/6297140/6297140-hd_1080_1920_24fps.mp4",
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 8171388,
-    "page": "https://www.pexels.com/video/man-and-woman-exercising-at-home-8171388/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/man-and-woman-exercising-at-home-8171388/",
     "titre": "man-and-woman-exercising-at-home-8171388",
     "mp4": "https://videos.pexels.com/video-files/8171388/8171388-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "old woman exercising with band"
+    "duree": 11
    },
    {
     "source": "pexels",
-    "id": 8837122,
-    "page": "https://www.pexels.com/video/person-doing-exercise-8837122/",
+    "id": 34491185,
+    "auteur": "Pexels User",
+    "page": "https://www.pexels.com/video/woman-performing-squats-with-resistance-bands-34491185/",
+    "titre": "woman-performing-squats-with-resistance-bands-34491185",
+    "mp4": "https://videos.pexels.com/video-files/34491185/14614270_1080_1920_30fps.mp4",
+    "duree": 7
+   },
+   {
+    "source": "pexels",
+    "id": 8836979,
     "auteur": "MART  PRODUCTION",
-    "titre": "person-doing-exercise-8837122",
-    "mp4": "https://videos.pexels.com/video-files/8837122/8837122-hd_1080_2048_25fps.mp4",
-    "duree": 23,
-    "requete": "senior band exercise slowly",
-    "page_canva": 6
+    "page": "https://www.pexels.com/video/a-woman-working-out-using-a-resistance-band-8836979/",
+    "titre": "a-woman-working-out-using-a-resistance-band-8836979",
+    "mp4": "https://videos.pexels.com/video-files/8836979/8836979-hd_1080_2048_25fps.mp4",
+    "duree": 27
    },
    {
     "source": "pexels",
-    "id": 41083548,
-    "page": "https://www.pexels.com/video/elderly-man-eating-on-train-journey-41083548/",
-    "auteur": "Kowsar  Ahmed",
-    "titre": "elderly-man-eating-on-train-journey-41083548",
-    "mp4": "https://videos.pexels.com/video-files/41083548/17586846_1080_1920_60fps.mp4",
-    "duree": 12,
-    "requete": "senior shoulder squeeze seated",
-    "page_canva": 7
+    "id": 5149322,
+    "auteur": "Antoni Shkraba",
+    "page": "https://www.pexels.com/video/a-woman-using-elastic-rubber-in-exercising-5149322/",
+    "titre": "a-woman-using-elastic-rubber-in-exercising-5149322",
+    "mp4": "https://videos.pexels.com/video-files/5149322/5149322-hd_1080_1896_25fps.mp4",
+    "duree": 11
    },
    {
-    "source": "pexels",
-    "id": 6624532,
-    "page": "https://www.pexels.com/video/elderly-couple-wearing-red-sweater-dancing-6624532/",
-    "auteur": "Alex Green",
-    "titre": "elderly-couple-wearing-red-sweater-dancing-6624532",
-    "mp4": "https://videos.pexels.com/video-files/6624532/6624532-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "elderly couple exercise band"
-   },
-   {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5798607,
-    "page": "https://www.pexels.com/video/elderly-man-drinking-water-5798607/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/elderly-man-drinking-water-5798607/",
     "titre": "elderly-man-drinking-water-5798607",
     "mp4": "https://videos.pexels.com/video-files/5798607/5798607-hd_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "senior man smiling home",
-    "page_canva": 9
+    "duree": 7
    }
   ]
  },

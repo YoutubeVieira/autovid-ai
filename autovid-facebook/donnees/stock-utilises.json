@@ -2368,89 +2368,81 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7930803,
-    "page": "https://www.pexels.com/video/healthy-smoothie-bowls-7930803/",
     "auteur": "Nicola Barts",
+    "page": "https://www.pexels.com/video/healthy-smoothie-bowls-7930803/",
     "titre": "healthy-smoothie-bowls-7930803",
     "mp4": "https://videos.pexels.com/video-files/7930803/7930803-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "greek yogurt bowl",
-    "page_canva": 1
+    "duree": 10
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 30109324,
-    "page": "https://www.pexels.com/video/delicious-yogurt-with-fresh-raspberries-30109324/",
     "auteur": "Studio Layana",
+    "page": "https://www.pexels.com/video/delicious-yogurt-with-fresh-raspberries-30109324/",
     "titre": "delicious-yogurt-with-fresh-raspberries-30109324",
     "mp4": "https://videos.pexels.com/video-files/30109324/12914362_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "yogurt raspberries bowl",
-    "page_canva": 2
+    "duree": 8
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 31542661,
-    "page": "https://www.pexels.com/video/delicious-strawberry-yogurt-dessert-with-fresh-berries-31542661/",
     "auteur": "Esra Afşar",
+    "page": "https://www.pexels.com/video/delicious-strawberry-yogurt-dessert-with-fresh-berries-31542661/",
     "titre": "delicious-strawberry-yogurt-dessert-with-fresh-berries-31542661",
     "mp4": "https://videos.pexels.com/video-files/31542661/13443441_1080_1920_32fps.mp4",
-    "duree": 4,
-    "requete": "spooning greek yogurt",
-    "page_canva": 3
+    "duree": 4
    },
    {
     "source": "pexels",
     "id": 5491469,
-    "page": "https://www.pexels.com/video/a-person-putting-a-cinnamon-stick-in-a-cooking-pot-5491469/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-person-putting-a-cinnamon-stick-in-a-cooking-pot-5491469/",
     "titre": "a-person-putting-a-cinnamon-stick-in-a-cooking-pot-5491469",
     "mp4": "https://videos.pexels.com/video-files/5491469/5491469-hd_1080_2048_25fps.mp4",
-    "duree": 8,
-    "requete": "ground cinnamon"
+    "duree": 8
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7930775,
-    "page": "https://www.pexels.com/video/person-pouring-milk-on-fresh-raspberries-7930775/",
     "auteur": "Nicola Barts",
+    "page": "https://www.pexels.com/video/person-pouring-milk-on-fresh-raspberries-7930775/",
     "titre": "person-pouring-milk-on-fresh-raspberries-7930775",
     "mp4": "https://videos.pexels.com/video-files/7930775/7930775-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "fresh raspberries",
-    "page_canva": 5
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 18831517,
-    "page": "https://www.pexels.com/video/a-bowl-of-yogurt-with-granola-and-berries-18831517/",
     "auteur": "Deeana Arts 🇵🇷",
+    "page": "https://www.pexels.com/video/a-bowl-of-yogurt-with-granola-and-berries-18831517/",
     "titre": "a-bowl-of-yogurt-with-granola-and-berries-18831517",
     "mp4": "https://videos.pexels.com/video-files/18831517/18831517-hd_1080_1920_60fps.mp4",
-    "duree": 12,
-    "requete": "seeds on yogurt bowl"
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 8190839,
-    "page": "https://www.pexels.com/video/a-person-holding-a-honey-dipper-dripping-with-honey-8190839/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/a-person-holding-a-honey-dipper-dripping-with-honey-8190839/",
     "titre": "a-person-holding-a-honey-dipper-dripping-with-honey-8190839",
     "mp4": "https://videos.pexels.com/video-files/8190839/8190839-hd_1080_2048_25fps.mp4",
-    "duree": 22,
-    "requete": "honey dripping spoon"
+    "duree": 22
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 4443523,
-    "page": "https://www.pexels.com/video/a-person-taking-fresh-strawberry-from-the-fridge-4443523/",
     "auteur": "Polina Tankilevitch",
+    "page": "https://www.pexels.com/video/a-person-taking-fresh-strawberry-from-the-fridge-4443523/",
     "titre": "a-person-taking-fresh-strawberry-from-the-fridge-4443523",
     "mp4": "https://videos.pexels.com/video-files/4443523/4443523-hd_1080_1920_25fps.mp4",
-    "duree": 3,
-    "requete": "yogurt jars fridge",
-    "page_canva": 8
+    "duree": 3
    }
   ]
  },
