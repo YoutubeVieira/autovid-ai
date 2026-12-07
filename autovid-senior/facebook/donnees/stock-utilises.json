@@ -2018,101 +2018,93 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 10222961,
-    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-10222961/",
     "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-10222961/",
     "titre": "an-elderly-woman-doing-yoga-10222961",
     "mp4": "https://videos.pexels.com/video-files/10222961/10222961-hd_1080_2048_25fps.mp4",
-    "duree": 24,
-    "requete": "senior woman posture exercise wall",
-    "page_canva": 1
+    "duree": 24
    },
    {
     "source": "pexels",
     "id": 6980135,
-    "page": "https://www.pexels.com/video/man-doing-stretching-6980135/",
     "auteur": "Monstera Production",
+    "page": "https://www.pexels.com/video/man-doing-stretching-6980135/",
     "titre": "man-doing-stretching-6980135",
     "mp4": "https://videos.pexels.com/video-files/6980135/6980135-hd_1080_2048_30fps.mp4",
-    "duree": 29,
-    "requete": "senior man stretching arms wall"
+    "duree": 29
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8126476,
-    "page": "https://www.pexels.com/video/an-elderly-stylish-man-standing-by-the-wall-8126476/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-stylish-man-standing-by-the-wall-8126476/",
     "titre": "an-elderly-stylish-man-standing-by-the-wall-8126476",
     "mp4": "https://videos.pexels.com/video-files/8126476/8126476-hd_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "senior standing against wall",
-    "page_canva": 3
+    "duree": 11
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8939280,
-    "page": "https://www.pexels.com/video/man-and-woman-talking-while-holding-yoga-mats-8939280/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/man-and-woman-talking-while-holding-yoga-mats-8939280/",
     "titre": "man-and-woman-talking-while-holding-yoga-mats-8939280",
     "mp4": "https://videos.pexels.com/video-files/8939280/8939280-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior arms goalpost position",
-    "page_canva": 4
+    "duree": 10
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7531574,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531574/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531574/",
     "titre": "elderly-man-doing-yoga-7531574",
     "mp4": "https://videos.pexels.com/video-files/7531574/7531574-hd_1080_1920_25fps.mp4",
-    "duree": 19,
-    "requete": "senior wall slide exercise",
-    "page_canva": 5
+    "duree": 19
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 5510091,
-    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-shoulder-rotation-exercise-5510091/",
     "auteur": "Maksim Goncharenok",
+    "page": "https://www.pexels.com/video/woman-in-black-activewear-doing-shoulder-rotation-exercise-5510091/",
     "titre": "woman-in-black-activewear-doing-shoulder-rotation-exercise-5510091",
     "mp4": "https://videos.pexels.com/video-files/5510091/5510091-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "senior shoulder exercise wall",
-    "page_canva": 6
+    "duree": 11
    },
    {
+    "page_canva": 5,
     "source": "pexels",
-    "id": 7320035,
-    "page": "https://www.pexels.com/video/elderly-men-raising-their-arms-up-7320035/",
-    "auteur": "Alena Darmel",
-    "titre": "elderly-men-raising-their-arms-up-7320035",
-    "mp4": "https://videos.pexels.com/video-files/7320035/7320035-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "elderly woman arms raised exercise"
+    "id": 7531574,
+    "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531574/",
+    "titre": "elderly-man-doing-yoga-7531574",
+    "mp4": "https://videos.pexels.com/video-files/7531574/7531574-hd_1080_1920_25fps.mp4",
+    "duree": 19
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8173069,
-    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-together-8173069/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-people-doing-yoga-together-8173069/",
     "titre": "elderly-people-doing-yoga-together-8173069",
     "mp4": "https://videos.pexels.com/video-files/8173069/8173069-hd_1080_1920_30fps.mp4",
-    "duree": 16,
-    "requete": "senior posture class",
-    "page_canva": 8
+    "duree": 16
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5271439,
-    "page": "https://www.pexels.com/video/stylish-elderly-woman-standing-and-working-on-laptop-5271439/",
     "auteur": "Moe Magners",
+    "page": "https://www.pexels.com/video/stylish-elderly-woman-standing-and-working-on-laptop-5271439/",
     "titre": "stylish-elderly-woman-standing-and-working-on-laptop-5271439",
     "mp4": "https://videos.pexels.com/video-files/5271439/5271439-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior woman standing tall smiling",
-    "page_canva": 9
+    "duree": 9
    }
   ]
  },
