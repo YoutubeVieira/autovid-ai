@@ -2205,101 +2205,91 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7278689,
-    "page": "https://www.pexels.com/video/woman-sitting-on-a-chair-while-reading-a-book-7278689/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/woman-sitting-on-a-chair-while-reading-a-book-7278689/",
     "titre": "woman-sitting-on-a-chair-while-reading-a-book-7278689",
     "mp4": "https://videos.pexels.com/video-files/7278689/7278689-hd_1080_2048_24fps.mp4",
-    "duree": 15,
-    "requete": "senior woman toe raises chair",
-    "page_canva": 1
+    "duree": 15
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8171392,
-    "page": "https://www.pexels.com/video/a-man-exercising-at-home-8171392/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/a-man-exercising-at-home-8171392/",
     "titre": "a-man-exercising-at-home-8171392",
     "mp4": "https://videos.pexels.com/video-files/8171392/8171392-hd_1080_1920_25fps.mp4",
-    "duree": 18,
-    "requete": "senior shin muscles exercise",
-    "page_canva": 2
+    "duree": 18
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 6875170,
-    "page": "https://www.pexels.com/video/elderly-woman-posing-while-holding-magazine-6875170/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/elderly-woman-posing-while-holding-magazine-6875170/",
     "titre": "elderly-woman-posing-while-holding-magazine-6875170",
     "mp4": "https://videos.pexels.com/video-files/6875170/6875170-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior holding chair standing",
-    "page_canva": 3
+    "duree": 15
    },
    {
     "source": "pexels",
-    "id": 6875544,
-    "page": "https://www.pexels.com/video/an-elderly-woman-posing-in-front-of-a-mirror-6875544/",
-    "auteur": "Pavel Danilyuk",
-    "titre": "an-elderly-woman-posing-in-front-of-a-mirror-6875544",
-    "mp4": "https://videos.pexels.com/video-files/6875544/6875544-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "elderly woman standing chair"
+    "id": 13770893,
+    "auteur": "Mizuno K",
+    "page": "https://www.pexels.com/video/close-up-of-barefoot-tattooed-feet-13770893/",
+    "titre": "close-up-of-barefoot-tattooed-feet-13770893",
+    "mp4": "https://videos.pexels.com/video-files/13770893/13770893-hd_1080_1920_24fps.mp4",
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 5510139,
-    "page": "https://www.pexels.com/video/a-woman-doing-warm-up-exercise-5510139/",
-    "auteur": "Maksim Goncharenok",
-    "titre": "a-woman-doing-warm-up-exercise-5510139",
-    "mp4": "https://videos.pexels.com/video-files/5510139/5510139-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior lifting toes exercise",
-    "page_canva": 5
+    "id": 8933630,
+    "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/a-ballerina-stretching-her-feet-8933630/",
+    "titre": "a-ballerina-stretching-her-feet-8933630",
+    "mp4": "https://videos.pexels.com/video-files/8933630/8933630-hd_1080_1920_25fps.mp4",
+    "duree": 21
    },
    {
     "source": "pexels",
-    "id": 8480267,
-    "page": "https://www.pexels.com/video/a-woman-rolling-out-a-yoga-mat-8480267/",
-    "auteur": "Yan Krukau",
-    "titre": "a-woman-rolling-out-a-yoga-mat-8480267",
-    "mp4": "https://videos.pexels.com/video-files/8480267/8480267-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "senior woman feet exercise"
+    "id": 7477903,
+    "auteur": "Angela Roma",
+    "page": "https://www.pexels.com/video/people-stretching-their-feet-7477903/",
+    "titre": "people-stretching-their-feet-7477903",
+    "mp4": "https://videos.pexels.com/video-files/7477903/7477903-hd_1080_1920_24fps.mp4",
+    "duree": 10
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 7545936,
-    "page": "https://www.pexels.com/video/elderly-woman-using-a-cellphone-7545936/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/elderly-woman-using-a-cellphone-7545936/",
     "titre": "elderly-woman-using-a-cellphone-7545936",
     "mp4": "https://videos.pexels.com/video-files/7545936/7545936-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior seated foot exercise",
-    "page_canva": 7
+    "duree": 9
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8939349,
-    "page": "https://www.pexels.com/video/an-elderly-couple-doing-yoga-at-a-park-8939349/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-couple-doing-yoga-at-a-park-8939349/",
     "titre": "an-elderly-couple-doing-yoga-at-a-park-8939349",
     "mp4": "https://videos.pexels.com/video-files/8939349/8939349-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior balance class chair",
-    "page_canva": 8
+    "duree": 16
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8813045,
-    "page": "https://www.pexels.com/video/an-elderly-couple-walking-while-hugging-each-other-8813045/",
     "auteur": "Mike Jones",
+    "page": "https://www.pexels.com/video/an-elderly-couple-walking-while-hugging-each-other-8813045/",
     "titre": "an-elderly-couple-walking-while-hugging-each-other-8813045",
     "mp4": "https://videos.pexels.com/video-files/8813045/8813045-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior woman walking home smiling",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },

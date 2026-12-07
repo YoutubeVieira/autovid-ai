@@ -2121,91 +2121,83 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 5751104,
-    "page": "https://www.pexels.com/video/celebrating-new-year-with-a-party-5751104/",
     "auteur": "kaboompics",
+    "page": "https://www.pexels.com/video/celebrating-new-year-with-a-party-5751104/",
     "titre": "celebrating-new-year-with-a-party-5751104",
     "mp4": "https://videos.pexels.com/video-files/5751104/5751104-hd_1080_1920_25fps.mp4",
-    "duree": 40,
-    "requete": "new years eve party table",
-    "page_canva": 1
+    "duree": 40
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 9011484,
-    "page": "https://www.pexels.com/video/close-up-video-of-a-cooking-salmon-9011484/",
     "auteur": "Kindel Media",
+    "page": "https://www.pexels.com/video/close-up-video-of-a-cooking-salmon-9011484/",
     "titre": "close-up-video-of-a-cooking-salmon-9011484",
     "mp4": "https://videos.pexels.com/video-files/9011484/9011484-hd_1080_1920_30fps.mp4",
-    "duree": 14,
-    "requete": "smoked salmon cucumber appetizer",
-    "page_canva": 2
+    "duree": 14
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 9001862,
-    "page": "https://www.pexels.com/video/person-slicing-cucumber-with-a-knife-9001862/",
     "auteur": "olia danilevich",
+    "page": "https://www.pexels.com/video/person-slicing-cucumber-with-a-knife-9001862/",
     "titre": "person-slicing-cucumber-with-a-knife-9001862",
     "mp4": "https://videos.pexels.com/video-files/9001862/9001862-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "slicing cucumber knife",
-    "page_canva": 3
+    "duree": 11
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8625859,
-    "page": "https://www.pexels.com/video/a-cucumber-sliced-thinly-8625859/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/a-cucumber-sliced-thinly-8625859/",
     "titre": "a-cucumber-sliced-thinly-8625859",
     "mp4": "https://videos.pexels.com/video-files/8625859/8625859-hd_1080_1920_25fps.mp4",
-    "duree": 13,
-    "requete": "cucumber slices",
-    "page_canva": 4
+    "duree": 13
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 12691859,
-    "page": "https://www.pexels.com/video/a-person-washing-a-bunch-of-fresh-herbs-in-the-kitchen-sink-12691859/",
     "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/a-person-washing-a-bunch-of-fresh-herbs-in-the-kitchen-sink-12691859/",
     "titre": "a-person-washing-a-bunch-of-fresh-herbs-in-the-kitchen-sink-12691859",
     "mp4": "https://videos.pexels.com/video-files/12691859/12691859-hd_1080_1920_60fps.mp4",
-    "duree": 17,
-    "requete": "fresh dill",
-    "page_canva": 5
+    "duree": 17
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 33391486,
-    "page": "https://www.pexels.com/video/delicious-smoked-salmon-on-fresh-croissant-33391486/",
     "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/delicious-smoked-salmon-on-fresh-croissant-33391486/",
     "titre": "delicious-smoked-salmon-on-fresh-croissant-33391486",
     "mp4": "https://videos.pexels.com/video-files/33391486/14214899_1080_1920_25fps.mp4",
-    "duree": 6,
-    "requete": "smoked salmon slices",
-    "page_canva": 6
+    "duree": 6
    },
    {
     "source": "pexels",
     "id": 6221669,
-    "page": "https://www.pexels.com/video/adding-seasonings-to-the-food-6221669/",
     "auteur": "Antonius Ferret",
+    "page": "https://www.pexels.com/video/adding-seasonings-to-the-food-6221669/",
     "titre": "adding-seasonings-to-the-food-6221669",
     "mp4": "https://videos.pexels.com/video-files/6221669/6221669-hd_1080_1920_24fps.mp4",
-    "duree": 15,
-    "requete": "sprinkling seasoning food"
+    "duree": 15
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 40304297,
-    "page": "https://www.pexels.com/video/delicious-dutch-snacks-platter-with-dips-40304297/",
     "auteur": "Anh Nguyen",
+    "page": "https://www.pexels.com/video/delicious-dutch-snacks-platter-with-dips-40304297/",
     "titre": "delicious-dutch-snacks-platter-with-dips-40304297",
     "mp4": "https://videos.pexels.com/video-files/40304297/17216310_1080_1920_30fps.mp4",
-    "duree": 5,
-    "requete": "appetizer platter party",
-    "page_canva": 8
+    "duree": 5
    }
   ]
  },
