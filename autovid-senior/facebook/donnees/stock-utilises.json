@@ -2297,102 +2297,93 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6294935,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-outdoor-6294935/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-outdoor-6294935/",
     "titre": "elderly-woman-doing-yoga-outdoor-6294935",
     "mp4": "https://videos.pexels.com/video-files/6294935/6294935-hd_1080_2048_25fps.mp4",
-    "duree": 51,
-    "requete": "senior woman chest stretch seated",
-    "page_canva": 1
+    "duree": 51
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 7299359,
-    "page": "https://www.pexels.com/video/elderly-man-doing-jumping-jacks-outside-7299359/",
     "auteur": "Kindel Media",
+    "page": "https://www.pexels.com/video/elderly-man-doing-jumping-jacks-outside-7299359/",
     "titre": "elderly-man-doing-jumping-jacks-outside-7299359",
     "mp4": "https://videos.pexels.com/video-files/7299359/7299359-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "senior chest shoulder stretch",
-    "page_canva": 2
+    "duree": 10
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 8124069,
-    "page": "https://www.pexels.com/video/a-elderly-businessman-posing-8124069/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/a-elderly-businessman-posing-8124069/",
     "titre": "a-elderly-businessman-posing-8124069",
     "mp4": "https://videos.pexels.com/video-files/8124069/8124069-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "senior sitting tall chair",
-    "page_canva": 3
+    "duree": 10
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 40002547,
-    "page": "https://www.pexels.com/video/senior-man-strolling-along-pathway-outdoors-40002547/",
     "auteur": "HÜSEYİN AVCI",
+    "page": "https://www.pexels.com/video/senior-man-strolling-along-pathway-outdoors-40002547/",
     "titre": "senior-man-strolling-along-pathway-outdoors-40002547",
     "mp4": "https://videos.pexels.com/video-files/40002547/17072409_1080_1920_60fps.mp4",
-    "duree": 20,
-    "requete": "senior hands behind back stretch",
-    "page_canva": 4
+    "duree": 20
    },
    {
     "source": "pexels",
-    "id": 8836738,
-    "page": "https://www.pexels.com/video/a-young-man-doing-stretching-exercises-at-home-8836738/",
-    "auteur": "MART  PRODUCTION",
-    "titre": "a-young-man-doing-stretching-exercises-at-home-8836738",
-    "mp4": "https://videos.pexels.com/video-files/8836738/8836738-hd_1080_2048_25fps.mp4",
-    "duree": 53,
-    "requete": "senior man chest stretch"
+    "id": 10222971,
+    "auteur": "Ron Lach",
+    "page": "https://www.pexels.com/video/a-flexible-woman-stretching-her-arms-10222971/",
+    "titre": "a-flexible-woman-stretching-her-arms-10222971",
+    "mp4": "https://videos.pexels.com/video-files/10222971/10222971-hd_1080_2048_25fps.mp4",
+    "duree": 31
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8939142,
-    "page": "https://www.pexels.com/video/an-elderly-man-doing-yoga-8939142/",
     "auteur": "Vlada Karpovich",
+    "page": "https://www.pexels.com/video/an-elderly-man-doing-yoga-8939142/",
     "titre": "an-elderly-man-doing-yoga-8939142",
     "mp4": "https://videos.pexels.com/video-files/8939142/8939142-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior deep breathing seated",
-    "page_canva": 6
+    "duree": 9
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 8795419,
-    "page": "https://www.pexels.com/video/an-elderly-woman-hands-on-waist-while-deep-breathing-8795419/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/an-elderly-woman-hands-on-waist-while-deep-breathing-8795419/",
     "titre": "an-elderly-woman-hands-on-waist-while-deep-breathing-8795419",
     "mp4": "https://videos.pexels.com/video-files/8795419/8795419-hd_1080_2048_24fps.mp4",
-    "duree": 23,
-    "requete": "senior hands on hips seated",
-    "page_canva": 7
+    "duree": 23
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 6689960,
-    "page": "https://www.pexels.com/video/woman-doing-online-yoga-class-6689960/",
     "auteur": "Tim  Samuel",
+    "page": "https://www.pexels.com/video/woman-doing-online-yoga-class-6689960/",
     "titre": "woman-doing-online-yoga-class-6689960",
     "mp4": "https://videos.pexels.com/video-files/6689960/6689960-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior stretching class",
-    "page_canva": 8
+    "duree": 10
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 7866841,
-    "page": "https://www.pexels.com/video/a-couple-celebrating-their-anniversary-7866841/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/a-couple-celebrating-their-anniversary-7866841/",
     "titre": "a-couple-celebrating-their-anniversary-7866841",
     "mp4": "https://videos.pexels.com/video-files/7866841/7866841-hd_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "senior couple celebrating new year",
-    "page_canva": 9
+    "duree": 6
    }
   ]
  },
