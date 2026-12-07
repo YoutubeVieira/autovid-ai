@@ -1965,84 +1965,75 @@
    {
     "source": "pexels",
     "id": 36695819,
-    "page": "https://www.pexels.com/video/crispy-chicken-wings-with-dipping-sauce-36695819/",
     "auteur": "Max Griss",
+    "page": "https://www.pexels.com/video/crispy-chicken-wings-with-dipping-sauce-36695819/",
     "titre": "crispy-chicken-wings-with-dipping-sauce-36695819",
     "mp4": "https://videos.pexels.com/video-files/36695819/15555517_1080_1920_25fps.mp4",
-    "duree": 5,
-    "requete": "chicken dip celery"
+    "duree": 5
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 35717191,
-    "page": "https://www.pexels.com/video/vegan-vegetable-prep-cauliflower-and-carrots-35717191/",
     "auteur": "Paul Seling",
+    "page": "https://www.pexels.com/video/vegan-vegetable-prep-cauliflower-and-carrots-35717191/",
     "titre": "vegan-vegetable-prep-cauliflower-and-carrots-35717191",
     "mp4": "https://videos.pexels.com/video-files/35717191/15137631_1080_1920_50fps.mp4",
-    "duree": 21,
-    "requete": "celery carrot sticks dip",
-    "page_canva": 2
+    "duree": 21
    },
    {
     "source": "pexels",
     "id": 29526816,
-    "page": "https://www.pexels.com/video/fresh-chicken-soup-in-a-steel-pot-29526816/",
     "auteur": "SHOX ART",
+    "page": "https://www.pexels.com/video/fresh-chicken-soup-in-a-steel-pot-29526816/",
     "titre": "fresh-chicken-soup-in-a-steel-pot-29526816",
     "mp4": "https://videos.pexels.com/video-files/29526816/12710256_1080_1920_16fps.mp4",
-    "duree": 5,
-    "requete": "raw chicken breast pot"
+    "duree": 5
    },
    {
     "source": "pexels",
     "id": 36979321,
-    "page": "https://www.pexels.com/video/indonesian-cooking-stirring-chicken-in-a-pan-36979321/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/indonesian-cooking-stirring-chicken-in-a-pan-36979321/",
     "titre": "indonesian-cooking-stirring-chicken-in-a-pan-36979321",
     "mp4": "https://videos.pexels.com/video-files/36979321/15666434_1080_1920_30fps.mp4",
-    "duree": 18,
-    "requete": "chicken breast cooking pan"
+    "duree": 18
    },
    {
     "source": "pexels",
-    "id": 10040079,
-    "page": "https://www.pexels.com/video/a-worker-tossing-shredded-agave-plants-10040079/",
-    "auteur": "Los Muertos Crew",
-    "titre": "a-worker-tossing-shredded-agave-plants-10040079",
-    "mp4": "https://videos.pexels.com/video-files/10040079/10040079-hd_1080_1920_24fps.mp4",
-    "duree": 16,
-    "requete": "shredding chicken forks",
-    "page_canva": 5
+    "id": 6645816,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/grilled-chicken-with-rice-and-vegetables-6645816/",
+    "titre": "grilled-chicken-with-rice-and-vegetables-6645816",
+    "mp4": "https://videos.pexels.com/video-files/6645816/6645816-hd_1080_1920_30fps.mp4",
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 39216245,
-    "page": "https://www.pexels.com/video/preparing-creamy-yogurt-dip-with-fresh-fruits-39216245/",
     "auteur": "Thanaa Rabbaa",
+    "page": "https://www.pexels.com/video/preparing-creamy-yogurt-dip-with-fresh-fruits-39216245/",
     "titre": "preparing-creamy-yogurt-dip-with-fresh-fruits-39216245",
     "mp4": "https://videos.pexels.com/video-files/39216245/16686969_1080_1920_60fps.mp4",
-    "duree": 5,
-    "requete": "greek yogurt spoon"
+    "duree": 5
    },
    {
     "source": "pexels",
     "id": 8801863,
-    "page": "https://www.pexels.com/video/a-person-chopping-celery-8801863/",
     "auteur": "Mike Jones",
+    "page": "https://www.pexels.com/video/a-person-chopping-celery-8801863/",
     "titre": "a-person-chopping-celery-8801863",
     "mp4": "https://videos.pexels.com/video-files/8801863/8801863-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "celery sticks chopping"
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 7250251,
-    "page": "https://www.pexels.com/video/placing-almond-nuts-on-a-food-storage-7250251/",
-    "auteur": "Sarah  Chai",
-    "titre": "placing-almond-nuts-on-a-food-storage-7250251",
-    "mp4": "https://videos.pexels.com/video-files/7250251/7250251-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "food storage containers fridge"
+    "id": 36695819,
+    "auteur": "Max Griss",
+    "page": "https://www.pexels.com/video/crispy-chicken-wings-with-dipping-sauce-36695819/",
+    "titre": "crispy-chicken-wings-with-dipping-sauce-36695819",
+    "mp4": "https://videos.pexels.com/video-files/36695819/15555517_1080_1920_25fps.mp4",
+    "duree": 5
    }
   ]
  },
