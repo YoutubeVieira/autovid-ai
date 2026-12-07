@@ -1885,85 +1885,77 @@
    {
     "source": "pexels",
     "id": 7936192,
-    "page": "https://www.pexels.com/video/a-person-pouring-syrup-on-a-stack-of-pancakes-7936192/",
     "auteur": "Nicola Barts",
+    "page": "https://www.pexels.com/video/a-person-pouring-syrup-on-a-stack-of-pancakes-7936192/",
     "titre": "a-person-pouring-syrup-on-a-stack-of-pancakes-7936192",
     "mp4": "https://videos.pexels.com/video-files/7936192/7936192-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "pancakes stack syrup"
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 5674746,
-    "page": "https://www.pexels.com/video/a-person-putting-blueberries-on-a-plate-with-a-stack-of-pancakes-5674746/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/a-person-putting-blueberries-on-a-plate-with-a-stack-of-pancakes-5674746/",
     "titre": "a-person-putting-blueberries-on-a-plate-with-a-stack-of-pancakes-5674746",
     "mp4": "https://videos.pexels.com/video-files/5674746/5674746-hd_1080_1920_25fps.mp4",
-    "duree": 35,
-    "requete": "pancakes blueberries plate"
+    "duree": 35
    },
    {
     "source": "pexels",
     "id": 34458463,
-    "page": "https://www.pexels.com/video/hands-preparing-homemade-cheese-balls-in-kitchen-34458463/",
     "auteur": "Rumeysa Sürücüoğlu",
+    "page": "https://www.pexels.com/video/hands-preparing-homemade-cheese-balls-in-kitchen-34458463/",
     "titre": "hands-preparing-homemade-cheese-balls-in-kitchen-34458463",
     "mp4": "https://videos.pexels.com/video-files/34458463/14601155_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "scooping cottage cheese"
+    "duree": 12
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8107728,
-    "page": "https://www.pexels.com/video/a-person-placing-a-wooden-spoon-in-a-jar-of-oats-8107728/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-person-placing-a-wooden-spoon-in-a-jar-of-oats-8107728/",
     "titre": "a-person-placing-a-wooden-spoon-in-a-jar-of-oats-8107728",
     "mp4": "https://videos.pexels.com/video-files/8107728/8107728-hd_1080_2048_25fps.mp4",
-    "duree": 12,
-    "requete": "rolled oats spoon",
-    "page_canva": 4
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 40547047,
-    "page": "https://www.pexels.com/video/smooth-batter-mixing-process-in-kitchen-40547047/",
     "auteur": "Max Griss",
+    "page": "https://www.pexels.com/video/smooth-batter-mixing-process-in-kitchen-40547047/",
     "titre": "smooth-batter-mixing-process-in-kitchen-40547047",
     "mp4": "https://videos.pexels.com/video-files/40547047/17323895_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "blender mixing batter"
+    "duree": 10
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 3704774,
-    "page": "https://www.pexels.com/video/flipping-a-pancake-from-the-pan-using-fork-3704774/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/flipping-a-pancake-from-the-pan-using-fork-3704774/",
     "titre": "flipping-a-pancake-from-the-pan-using-fork-3704774",
     "mp4": "https://videos.pexels.com/video-files/3704774/3704774-hd_1080_2048_25fps.mp4",
-    "duree": 28,
-    "requete": "flipping pancake pan",
-    "page_canva": 6
+    "duree": 28
    },
    {
     "source": "pexels",
     "id": 7930818,
-    "page": "https://www.pexels.com/video/fresh-blueberries-and-strawberries-in-a-bowl-7930818/",
     "auteur": "Nicola Barts",
+    "page": "https://www.pexels.com/video/fresh-blueberries-and-strawberries-in-a-bowl-7930818/",
     "titre": "fresh-blueberries-and-strawberries-in-a-bowl-7930818",
     "mp4": "https://videos.pexels.com/video-files/7930818/7930818-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "fresh blueberries bowl"
+    "duree": 10
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7141597,
-    "page": "https://www.pexels.com/video/pancakes-and-strawberries-on-a-plate-7141597/",
     "auteur": "Monstera Production",
+    "page": "https://www.pexels.com/video/pancakes-and-strawberries-on-a-plate-7141597/",
     "titre": "pancakes-and-strawberries-on-a-plate-7141597",
     "mp4": "https://videos.pexels.com/video-files/7141597/7141597-hd_1080_2048_30fps.mp4",
-    "duree": 22,
-    "requete": "pancakes breakfast plate",
-    "page_canva": 8
+    "duree": 22
    }
   ]
  },
