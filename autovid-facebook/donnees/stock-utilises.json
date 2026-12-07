@@ -2450,89 +2450,81 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 19148892,
-    "page": "https://www.pexels.com/video/a-person-stirring-food-in-a-bowl-19148892/",
     "auteur": "Kuiyibo Campos",
+    "page": "https://www.pexels.com/video/a-person-stirring-food-in-a-bowl-19148892/",
     "titre": "a-person-stirring-food-in-a-bowl-19148892",
     "mp4": "https://videos.pexels.com/video-files/19148892/19148892-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "bowl of chili",
-    "page_canva": 1
+    "duree": 10
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8107917,
-    "page": "https://www.pexels.com/video/kidney-beans-in-a-bowl-8107917/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/kidney-beans-in-a-bowl-8107917/",
     "titre": "kidney-beans-in-a-bowl-8107917",
     "mp4": "https://videos.pexels.com/video-files/8107917/8107917-hd_1080_2048_25fps.mp4",
-    "duree": 20,
-    "requete": "chili with beans bowl",
-    "page_canva": 2
+    "duree": 20
    },
    {
     "source": "pexels",
     "id": 35449104,
-    "page": "https://www.pexels.com/video/delicious-bengali-beef-curry-in-traditional-pot-35449104/",
     "auteur": "Nafees Faysal",
+    "page": "https://www.pexels.com/video/delicious-bengali-beef-curry-in-traditional-pot-35449104/",
     "titre": "delicious-bengali-beef-curry-in-traditional-pot-35449104",
     "mp4": "https://videos.pexels.com/video-files/35449104/15018518_1080_1920_30fps.mp4",
-    "duree": 5,
-    "requete": "browning ground beef pot"
+    "duree": 5
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 32259635,
-    "page": "https://www.pexels.com/video/slicing-a-red-bell-pepper-on-wooden-board-32259635/",
     "auteur": "Nadin Sh",
+    "page": "https://www.pexels.com/video/slicing-a-red-bell-pepper-on-wooden-board-32259635/",
     "titre": "slicing-a-red-bell-pepper-on-wooden-board-32259635",
     "mp4": "https://videos.pexels.com/video-files/32259635/13758052_1080_1920_30fps.mp4",
-    "duree": 6,
-    "requete": "diced onion bell pepper",
-    "page_canva": 4
+    "duree": 6
    },
    {
     "source": "pexels",
     "id": 36994145,
-    "page": "https://www.pexels.com/video/outdoor-indonesian-cooking-with-aromatic-spices-36994145/",
     "auteur": "setengah lima sore",
+    "page": "https://www.pexels.com/video/outdoor-indonesian-cooking-with-aromatic-spices-36994145/",
     "titre": "outdoor-indonesian-cooking-with-aromatic-spices-36994145",
     "mp4": "https://videos.pexels.com/video-files/36994145/15671917_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "spices spoon cooking"
+    "duree": 11
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 8107666,
-    "page": "https://www.pexels.com/video/a-close-up-of-kidney-beans-in-a-bowl-8107666/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/a-close-up-of-kidney-beans-in-a-bowl-8107666/",
     "titre": "a-close-up-of-kidney-beans-in-a-bowl-8107666",
     "mp4": "https://videos.pexels.com/video-files/8107666/8107666-hd_1080_2048_25fps.mp4",
-    "duree": 23,
-    "requete": "red kidney beans",
-    "page_canva": 6
+    "duree": 23
    },
    {
     "source": "pexels",
     "id": 7141507,
-    "page": "https://www.pexels.com/video/a-bowl-of-cream-7141507/",
     "auteur": "Monstera Production",
+    "page": "https://www.pexels.com/video/a-bowl-of-cream-7141507/",
     "titre": "a-bowl-of-cream-7141507",
     "mp4": "https://videos.pexels.com/video-files/7141507/7141507-hd_1080_2048_30fps.mp4",
-    "duree": 20,
-    "requete": "chili bowl sour cream"
+    "duree": 20
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 7876534,
-    "page": "https://www.pexels.com/video/healthy-foods-and-a-basket-7876534/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/healthy-foods-and-a-basket-7876534/",
     "titre": "healthy-foods-and-a-basket-7876534",
     "mp4": "https://videos.pexels.com/video-files/7876534/7876534-hd_1080_2048_25fps.mp4",
-    "duree": 27,
-    "requete": "freezer containers food",
-    "page_canva": 8
+    "duree": 27
    }
   ]
  }
