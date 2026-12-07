@@ -1837,100 +1837,91 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 6158700,
-    "page": "https://www.pexels.com/video/grandma-sitting-in-the-living-room-6158700/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/grandma-sitting-in-the-living-room-6158700/",
     "titre": "grandma-sitting-in-the-living-room-6158700",
     "mp4": "https://videos.pexels.com/video-files/6158700/6158700-hd_1080_2048_25fps.mp4",
-    "duree": 56,
-    "requete": "senior woman arm circles seated",
-    "page_canva": 1
+    "duree": 56
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 6326787,
-    "page": "https://www.pexels.com/video/woman-stretching-her-shoulders-6326787/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/woman-stretching-her-shoulders-6326787/",
     "titre": "woman-stretching-her-shoulders-6326787",
     "mp4": "https://videos.pexels.com/video-files/6326787/6326787-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior shoulder exercise",
-    "page_canva": 2
+    "duree": 15
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 7279604,
-    "page": "https://www.pexels.com/video/a-woman-using-a-cellphone-on-an-armchair-7279604/",
     "auteur": "Anastasia  Shuraeva",
+    "page": "https://www.pexels.com/video/a-woman-using-a-cellphone-on-an-armchair-7279604/",
     "titre": "a-woman-using-a-cellphone-on-an-armchair-7279604",
     "mp4": "https://videos.pexels.com/video-files/7279604/7279604-hd_1080_2048_24fps.mp4",
-    "duree": 21,
-    "requete": "senior sitting tall chair",
-    "page_canva": 3
+    "duree": 21
    },
    {
     "source": "pexels",
     "id": 7320033,
-    "page": "https://www.pexels.com/video/arm-workout-of-elderly-man-7320033/",
     "auteur": "Alena Darmel",
+    "page": "https://www.pexels.com/video/arm-workout-of-elderly-man-7320033/",
     "titre": "arm-workout-of-elderly-man-7320033",
     "mp4": "https://videos.pexels.com/video-files/7320033/7320033-hd_1080_1920_25fps.mp4",
-    "duree": 4,
-    "requete": "elderly woman arm exercise"
+    "duree": 4
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7320041,
-    "page": "https://www.pexels.com/video/elderly-men-doing-an-arm-wrestling-match-7320041/",
     "auteur": "Alena Darmel",
+    "page": "https://www.pexels.com/video/elderly-men-doing-an-arm-wrestling-match-7320041/",
     "titre": "elderly-men-doing-an-arm-wrestling-match-7320041",
     "mp4": "https://videos.pexels.com/video-files/7320041/7320041-hd_1080_1920_25fps.mp4",
-    "duree": 9,
-    "requete": "senior arm circles forward",
-    "page_canva": 5
+    "duree": 9
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 7320047,
-    "page": "https://www.pexels.com/video/elderly-men-doing-an-arm-wrestling-match-7320047/",
     "auteur": "Alena Darmel",
+    "page": "https://www.pexels.com/video/elderly-men-doing-an-arm-wrestling-match-7320047/",
     "titre": "elderly-men-doing-an-arm-wrestling-match-7320047",
     "mp4": "https://videos.pexels.com/video-files/7320047/7320047-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior arm circles exercise",
-    "page_canva": 6
+    "duree": 8
    },
    {
     "source": "pexels",
     "id": 37264420,
-    "page": "https://www.pexels.com/video/workout-warm-up-arm-stretch-routine-outdoors-37264420/",
     "auteur": "Official Amit",
+    "page": "https://www.pexels.com/video/workout-warm-up-arm-stretch-routine-outdoors-37264420/",
     "titre": "workout-warm-up-arm-stretch-routine-outdoors-37264420",
     "mp4": "https://videos.pexels.com/video-files/37264420/15786512_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "senior man arms stretching"
+    "duree": 7
    },
    {
     "source": "pexels",
     "id": 6446263,
-    "page": "https://www.pexels.com/video/back-view-of-woman-stretching-back-and-arms-6446263/",
     "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/back-view-of-woman-stretching-back-and-arms-6446263/",
     "titre": "back-view-of-woman-stretching-back-and-arms-6446263",
     "mp4": "https://videos.pexels.com/video-files/6446263/6446263-hd_1080_1920_25fps.mp4",
-    "duree": 12,
-    "requete": "elderly woman stretching arms"
+    "duree": 12
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8724460,
-    "page": "https://www.pexels.com/video/elderly-woman-smiling-at-the-camera-8724460/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/elderly-woman-smiling-at-the-camera-8724460/",
     "titre": "elderly-woman-smiling-at-the-camera-8724460",
     "mp4": "https://videos.pexels.com/video-files/8724460/8724460-hd_1080_2048_25fps.mp4",
-    "duree": 27,
-    "requete": "senior woman smiling stretching",
-    "page_canva": 9
+    "duree": 27
    }
   ]
  },
@@ -1940,97 +1931,88 @@
    {
     "source": "pexels",
     "id": 8173736,
-    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-pose-in-the-farm-8173736/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/an-elderly-woman-doing-yoga-pose-in-the-farm-8173736/",
     "titre": "an-elderly-woman-doing-yoga-pose-in-the-farm-8173736",
     "mp4": "https://videos.pexels.com/video-files/8173736/8173736-hd_1080_1920_30fps.mp4",
-    "duree": 9,
-    "requete": "elderly woman balance exercise"
+    "duree": 9
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8173048,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8173048/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8173048/",
     "titre": "elderly-man-doing-yoga-8173048",
     "mp4": "https://videos.pexels.com/video-files/8173048/8173048-hd_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "senior hip muscles balance",
-    "page_canva": 2
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 8724222,
-    "page": "https://www.pexels.com/video/a-woman-standing-with-hands-on-her-waist-8724222/",
     "auteur": "Tima Miroshnichenko",
+    "page": "https://www.pexels.com/video/a-woman-standing-with-hands-on-her-waist-8724222/",
     "titre": "a-woman-standing-with-hands-on-her-waist-8724222",
     "mp4": "https://videos.pexels.com/video-files/8724222/8724222-hd_1080_2048_25fps.mp4",
-    "duree": 55,
-    "requete": "senior woman standing exercise"
+    "duree": 55
    },
    {
+    "page_canva": 2,
     "source": "pexels",
-    "id": 7225161,
-    "page": "https://www.pexels.com/video/an-elderly-woman-standing-by-the-window-and-looking-outside-7225161/",
-    "auteur": "cottonbro studio",
-    "titre": "an-elderly-woman-standing-by-the-window-and-looking-outside-7225161",
-    "mp4": "https://videos.pexels.com/video-files/7225161/7225161-hd_1080_2048_25fps.mp4",
-    "duree": 28,
-    "requete": "senior standing feet apart",
-    "page_canva": 4
+    "id": 8173048,
+    "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-8173048/",
+    "titre": "elderly-man-doing-yoga-8173048",
+    "mp4": "https://videos.pexels.com/video-files/8173048/8173048-hd_1080_1920_30fps.mp4",
+    "duree": 12
    },
    {
     "source": "pexels",
     "id": 6707470,
-    "page": "https://www.pexels.com/video/a-woman-exercising-at-home-6707470/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/a-woman-exercising-at-home-6707470/",
     "titre": "a-woman-exercising-at-home-6707470",
     "mp4": "https://videos.pexels.com/video-files/6707470/6707470-hd_1080_1920_25fps.mp4",
-    "duree": 39,
-    "requete": "old woman doing exercise at home"
+    "duree": 39
    },
    {
     "source": "pexels",
-    "id": 7226846,
-    "page": "https://www.pexels.com/video/a-man-wearing-wireless-headphones-stretching-indoors-7226846/",
-    "auteur": "Thirdman",
-    "titre": "a-man-wearing-wireless-headphones-stretching-indoors-7226846",
-    "mp4": "https://videos.pexels.com/video-files/7226846/7226846-hd_1080_1920_25fps.mp4",
-    "duree": 30,
-    "requete": "elderly man standing stretch"
+    "id": 6707470,
+    "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/a-woman-exercising-at-home-6707470/",
+    "titre": "a-woman-exercising-at-home-6707470",
+    "mp4": "https://videos.pexels.com/video-files/6707470/6707470-hd_1080_1920_25fps.mp4",
+    "duree": 39
    },
    {
+    "page_canva": 7,
     "source": "pexels",
     "id": 7531577,
-    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531577/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-man-doing-yoga-7531577/",
     "titre": "elderly-man-doing-yoga-7531577",
     "mp4": "https://videos.pexels.com/video-files/7531577/7531577-hd_1080_1920_25fps.mp4",
-    "duree": 26,
-    "requete": "senior seated balance exercise",
-    "page_canva": 7
+    "duree": 26
    },
    {
+    "page_canva": 8,
     "source": "pexels",
     "id": 8480319,
-    "page": "https://www.pexels.com/video/an-elderly-woman-rolling-out-a-yoga-mat-8480319/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-elderly-woman-rolling-out-a-yoga-mat-8480319/",
     "titre": "an-elderly-woman-rolling-out-a-yoga-mat-8480319",
     "mp4": "https://videos.pexels.com/video-files/8480319/8480319-hd_1080_1920_25fps.mp4",
-    "duree": 16,
-    "requete": "senior balance class chair",
-    "page_canva": 8
+    "duree": 16
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8806256,
-    "page": "https://www.pexels.com/video/elderly-couple-talking-while-in-the-kitchen-8806256/",
     "auteur": "Mike Jones",
+    "page": "https://www.pexels.com/video/elderly-couple-talking-while-in-the-kitchen-8806256/",
     "titre": "elderly-couple-talking-while-in-the-kitchen-8806256",
     "mp4": "https://videos.pexels.com/video-files/8806256/8806256-hd_1080_1920_24fps.mp4",
-    "duree": 12,
-    "requete": "senior woman kitchen smiling",
-    "page_canva": 9
+    "duree": 12
    }
   ]
  },
