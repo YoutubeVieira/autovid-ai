@@ -2043,85 +2043,77 @@
    {
     "source": "pexels",
     "id": 37025727,
-    "page": "https://www.pexels.com/video/close-up-of-cheesemaking-process-in-kitchen-37025727/",
     "auteur": "Matthew",
+    "page": "https://www.pexels.com/video/close-up-of-cheesemaking-process-in-kitchen-37025727/",
     "titre": "close-up-of-cheesemaking-process-in-kitchen-37025727",
     "mp4": "https://videos.pexels.com/video-files/37025727/15686493_1080_1920_120fps.mp4",
-    "duree": 12,
-    "requete": "cheese curds bowl"
+    "duree": 12
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 19575437,
-    "page": "https://www.pexels.com/video/the-pastry-chef-wraps-the-dough-19575437/",
     "auteur": "SuperEVG",
+    "page": "https://www.pexels.com/video/the-pastry-chef-wraps-the-dough-19575437/",
     "titre": "the-pastry-chef-wraps-the-dough-19575437",
     "mp4": "https://videos.pexels.com/video-files/19575437/19575437-hd_1080_1920_25fps.mp4",
-    "duree": 19,
-    "requete": "turkey spinach wrap",
-    "page_canva": 2
+    "duree": 19
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 6288843,
-    "page": "https://www.pexels.com/video/quail-eggshell-being-cracked-over-frying-pan-6288843/",
     "auteur": "Klaus Nielsen",
+    "page": "https://www.pexels.com/video/quail-eggshell-being-cracked-over-frying-pan-6288843/",
     "titre": "quail-eggshell-being-cracked-over-frying-pan-6288843",
     "mp4": "https://videos.pexels.com/video-files/6288843/6288843-hd_1080_1920_25fps.mp4",
-    "duree": 5,
-    "requete": "cracking eggs into blender",
-    "page_canva": 3
+    "duree": 5
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 34164115,
-    "page": "https://www.pexels.com/video/blending-ingredients-in-a-modern-kitchen-34164115/",
     "auteur": "Airam Dato-on",
+    "page": "https://www.pexels.com/video/blending-ingredients-in-a-modern-kitchen-34164115/",
     "titre": "blending-ingredients-in-a-modern-kitchen-34164115",
     "mp4": "https://videos.pexels.com/video-files/34164115/14483884_1080_1920_24fps.mp4",
-    "duree": 29,
-    "requete": "blender batter",
-    "page_canva": 4
+    "duree": 29
    },
    {
     "source": "pexels",
     "id": 7965211,
-    "page": "https://www.pexels.com/video/person-baking-bread-in-oven-7965211/",
     "auteur": "Felicity Tai",
+    "page": "https://www.pexels.com/video/person-baking-bread-in-oven-7965211/",
     "titre": "person-baking-bread-in-oven-7965211",
     "mp4": "https://videos.pexels.com/video-files/7965211/7965211-hd_1080_1920_30fps.mp4",
-    "duree": 10,
-    "requete": "baking sheet parchment oven"
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 31011014,
-    "page": "https://www.pexels.com/video/traditional-flatbread-baking-in-clay-oven-31011014/",
     "auteur": "Mehmet Altıntaş",
+    "page": "https://www.pexels.com/video/traditional-flatbread-baking-in-clay-oven-31011014/",
     "titre": "traditional-flatbread-baking-in-clay-oven-31011014",
     "mp4": "https://videos.pexels.com/video-files/31011014/13255317_1080_1920_60fps.mp4",
-    "duree": 6,
-    "requete": "flatbread baking"
+    "duree": 6
    },
    {
     "source": "pexels",
     "id": 7657139,
-    "page": "https://www.pexels.com/video/fresh-tomatoes-7657139/",
     "auteur": "Cup of  Couple",
+    "page": "https://www.pexels.com/video/fresh-tomatoes-7657139/",
     "titre": "fresh-tomatoes-7657139",
     "mp4": "https://videos.pexels.com/video-files/7657139/7657139-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "fresh spinach leaves tomato"
+    "duree": 11
    },
    {
     "source": "pexels",
     "id": 8064378,
-    "page": "https://www.pexels.com/video/a-person-cooking-tortilla-wrap-8064378/",
     "auteur": "Los Muertos Crew",
+    "page": "https://www.pexels.com/video/a-person-cooking-tortilla-wrap-8064378/",
     "titre": "a-person-cooking-tortilla-wrap-8064378",
     "mp4": "https://videos.pexels.com/video-files/8064378/8064378-hd_1080_1920_24fps.mp4",
-    "duree": 11,
-    "requete": "rolling a tortilla wrap"
+    "duree": 11
    }
   ]
  },
