@@ -2287,87 +2287,80 @@
    {
     "source": "pexels",
     "id": 8351855,
-    "page": "https://www.pexels.com/video/a-butcher-cutting-tuna-8351855/",
     "auteur": "Kindel Media",
+    "page": "https://www.pexels.com/video/a-butcher-cutting-tuna-8351855/",
     "titre": "a-butcher-cutting-tuna-8351855",
     "mp4": "https://videos.pexels.com/video-files/8351855/8351855-hd_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "tuna can opening"
+    "duree": 11
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 7656172,
-    "page": "https://www.pexels.com/video/people-eating-rice-bowl-together-7656172/",
     "auteur": "Cup of  Couple",
+    "page": "https://www.pexels.com/video/people-eating-rice-bowl-together-7656172/",
     "titre": "people-eating-rice-bowl-together-7656172",
     "mp4": "https://videos.pexels.com/video-files/7656172/7656172-hd_1080_1920_25fps.mp4",
-    "duree": 11,
-    "requete": "tuna rice bowl edamame",
-    "page_canva": 2
+    "duree": 11
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 3298788,
-    "page": "https://www.pexels.com/video/draining-excess-water-from-a-boiled-soybean-pod-in-a-strainer-3298788/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/draining-excess-water-from-a-boiled-soybean-pod-in-a-strainer-3298788/",
     "titre": "draining-excess-water-from-a-boiled-soybean-pod-in-a-strainer-3298788",
     "mp4": "https://videos.pexels.com/video-files/3298788/3298788-hd_1080_2048_25fps.mp4",
-    "duree": 15,
-    "requete": "draining canned tuna",
-    "page_canva": 3
+    "duree": 15
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 27730893,
-    "page": "https://www.pexels.com/video/a-bottle-of-ketchup-sits-on-a-table-27730893/",
     "auteur": "Kuiyibo Campos",
+    "page": "https://www.pexels.com/video/a-bottle-of-ketchup-sits-on-a-table-27730893/",
     "titre": "a-bottle-of-ketchup-sits-on-a-table-27730893",
     "mp4": "https://videos.pexels.com/video-files/27730893/12213684_1080_1920_30fps.mp4",
-    "duree": 17,
-    "requete": "sriracha sauce bottle",
-    "page_canva": 4
+    "duree": 17
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 29966861,
-    "page": "https://www.pexels.com/video/bowl-of-fresh-edamame-beans-on-table-29966861/",
     "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/bowl-of-fresh-edamame-beans-on-table-29966861/",
     "titre": "bowl-of-fresh-edamame-beans-on-table-29966861",
     "mp4": "https://videos.pexels.com/video-files/29966861/12860204_1080_1920_30fps.mp4",
-    "duree": 4,
-    "requete": "shelled edamame",
-    "page_canva": 5
+    "duree": 4
    },
    {
+    "page_canva": 6,
     "source": "pexels",
     "id": 6595450,
-    "page": "https://www.pexels.com/video/a-person-cutting-a-cucumber-6595450/",
     "auteur": "Anna Shvets",
+    "page": "https://www.pexels.com/video/a-person-cutting-a-cucumber-6595450/",
     "titre": "a-person-cutting-a-cucumber-6595450",
     "mp4": "https://videos.pexels.com/video-files/6595450/6595450-hd_1080_1920_30fps.mp4",
-    "duree": 21,
-    "requete": "dicing cucumber",
-    "page_canva": 6
+    "duree": 21
    },
    {
     "source": "pexels",
     "id": 10200314,
-    "page": "https://www.pexels.com/video/sauce-pouring-over-rice-meal-10200314/",
     "auteur": "宇航 钱",
+    "page": "https://www.pexels.com/video/sauce-pouring-over-rice-meal-10200314/",
     "titre": "sauce-pouring-over-rice-meal-10200314",
     "mp4": "https://videos.pexels.com/video-files/10200314/10200314-hd_1080_1920_25fps.mp4",
-    "duree": 4,
-    "requete": "soy sauce pouring bowl"
+    "duree": 4
    },
    {
+    "page_canva": 2,
     "source": "pexels",
-    "id": 37514469,
-    "page": "https://www.pexels.com/video/pouring-rice-in-a-clear-container-view-37514469/",
-    "auteur": "Ravi Kant",
-    "titre": "pouring-rice-in-a-clear-container-view-37514469",
-    "mp4": "https://videos.pexels.com/video-files/37514469/15893550_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "meal prep container rice"
+    "id": 7656172,
+    "auteur": "Cup of  Couple",
+    "page": "https://www.pexels.com/video/people-eating-rice-bowl-together-7656172/",
+    "titre": "people-eating-rice-bowl-together-7656172",
+    "mp4": "https://videos.pexels.com/video-files/7656172/7656172-hd_1080_1920_25fps.mp4",
+    "duree": 11
    }
   ]
  },
