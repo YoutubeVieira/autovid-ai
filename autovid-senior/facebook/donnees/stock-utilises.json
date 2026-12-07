@@ -2112,102 +2112,92 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7531380,
-    "page": "https://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/video-of-a-woman-doing-stretching-7531380/",
     "titre": "video-of-a-woman-doing-stretching-7531380",
     "mp4": "https://videos.pexels.com/video-files/7531380/7531380-hd_1080_1920_25fps.mp4",
-    "duree": 25,
-    "requete": "senior woman seated side stretch",
-    "page_canva": 1
+    "duree": 25
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 8480819,
-    "page": "https://www.pexels.com/video/an-elderly-woman-rolling-out-a-yoga-mat-on-the-floor-8480819/",
     "auteur": "Yan Krukau",
+    "page": "https://www.pexels.com/video/an-elderly-woman-rolling-out-a-yoga-mat-on-the-floor-8480819/",
     "titre": "an-elderly-woman-rolling-out-a-yoga-mat-on-the-floor-8480819",
     "mp4": "https://videos.pexels.com/video-files/8480819/8480819-hd_1080_1920_25fps.mp4",
-    "duree": 31,
-    "requete": "senior side body stretch",
-    "page_canva": 2
+    "duree": 31
    },
    {
+    "page_canva": 3,
     "source": "pexels",
     "id": 6624521,
-    "page": "https://www.pexels.com/video/elderly-couple-wearing-matching-outfit-6624521/",
     "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/elderly-couple-wearing-matching-outfit-6624521/",
     "titre": "elderly-couple-wearing-matching-outfit-6624521",
     "mp4": "https://videos.pexels.com/video-files/6624521/6624521-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior sitting tall chair",
-    "page_canva": 3
+    "duree": 10
    },
    {
     "source": "pexels",
     "id": 7531513,
-    "page": "https://www.pexels.com/video/elderly-woman-meditating-7531513/",
     "auteur": "Mikhail Nilov",
+    "page": "https://www.pexels.com/video/elderly-woman-meditating-7531513/",
     "titre": "elderly-woman-meditating-7531513",
     "mp4": "https://videos.pexels.com/video-files/7531513/7531513-hd_1080_1920_25fps.mp4",
-    "duree": 26,
-    "requete": "senior woman side stretch seated"
+    "duree": 26
    },
    {
+    "page_canva": 5,
     "source": "pexels",
     "id": 7263148,
-    "page": "https://www.pexels.com/video/two-people-stretching-their-arms-while-talking-7263148/",
     "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/two-people-stretching-their-arms-while-talking-7263148/",
     "titre": "two-people-stretching-their-arms-while-talking-7263148",
     "mp4": "https://videos.pexels.com/video-files/7263148/7263148-hd_1080_1920_24fps.mp4",
-    "duree": 10,
-    "requete": "senior arm overhead stretch",
-    "page_canva": 5
+    "duree": 10
+   },
+   {
+    "page_canva": 5,
+    "source": "pexels",
+    "id": 7263148,
+    "auteur": "Sarah  Chai",
+    "page": "https://www.pexels.com/video/two-people-stretching-their-arms-while-talking-7263148/",
+    "titre": "two-people-stretching-their-arms-while-talking-7263148",
+    "mp4": "https://videos.pexels.com/video-files/7263148/7263148-hd_1080_1920_24fps.mp4",
+    "duree": 10
+   },
+   {
+    "page_canva": 3,
+    "source": "pexels",
+    "id": 6624521,
+    "auteur": "Alex Green",
+    "page": "https://www.pexels.com/video/elderly-couple-wearing-matching-outfit-6624521/",
+    "titre": "elderly-couple-wearing-matching-outfit-6624521",
+    "mp4": "https://videos.pexels.com/video-files/6624521/6624521-hd_1080_1920_24fps.mp4",
+    "duree": 10
    },
    {
     "source": "pexels",
-    "id": 5102938,
-    "page": "https://www.pexels.com/video/elderly-couple-unrolling-yoga-mats-5102938/",
-    "auteur": "Gustavo Fring",
-    "titre": "elderly-couple-unrolling-yoga-mats-5102938",
-    "mp4": "https://videos.pexels.com/video-files/5102938/5102938-hd_1080_1920_30fps.mp4",
-    "duree": 26,
-    "requete": "senior leaning sideways stretch",
-    "page_canva": 6
-   },
-   {
-    "source": "pexels",
-    "id": 7531421,
-    "page": "https://www.pexels.com/video/elderly-couple-lying-down-on-a-yoga-mat-7531421/",
+    "id": 7531513,
     "auteur": "Mikhail Nilov",
-    "titre": "elderly-couple-lying-down-on-a-yoga-mat-7531421",
-    "mp4": "https://videos.pexels.com/video-files/7531421/7531421-hd_1080_1920_25fps.mp4",
-    "duree": 31,
-    "requete": "senior gentle seated stretch",
-    "page_canva": 7
+    "page": "https://www.pexels.com/video/elderly-woman-meditating-7531513/",
+    "titre": "elderly-woman-meditating-7531513",
+    "mp4": "https://videos.pexels.com/video-files/7531513/7531513-hd_1080_1920_25fps.mp4",
+    "duree": 26
    },
    {
-    "source": "pexels",
-    "id": 39351145,
-    "page": "https://www.pexels.com/video/morning-yoga-class-in-a-sunny-park-39351145/",
-    "auteur": "Yuliya Duzhaya",
-    "titre": "morning-yoga-class-in-a-sunny-park-39351145",
-    "mp4": "https://videos.pexels.com/video-files/39351145/16749868_1080_1920_60fps.mp4",
-    "duree": 12,
-    "requete": "senior stretching class seated",
-    "page_canva": 8
-   },
-   {
+    "page_canva": 9,
     "source": "pexels",
     "id": 5934350,
-    "page": "https://www.pexels.com/video/close-up-video-of-an-elderly-woman-smiling-5934350/",
     "auteur": "cottonbro studio",
+    "page": "https://www.pexels.com/video/close-up-video-of-an-elderly-woman-smiling-5934350/",
     "titre": "close-up-video-of-an-elderly-woman-smiling-5934350",
     "mp4": "https://videos.pexels.com/video-files/5934350/5934350-hd_1080_2048_25fps.mp4",
-    "duree": 15,
-    "requete": "senior woman relaxed smiling",
-    "page_canva": 9
+    "duree": 15
    }
   ]
  },
