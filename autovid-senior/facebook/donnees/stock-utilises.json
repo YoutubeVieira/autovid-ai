@@ -2569,101 +2569,90 @@
   "mode": "auto",
   "clips": [
    {
+    "page_canva": 1,
     "source": "pexels",
     "id": 7329850,
-    "page": "https://www.pexels.com/video/elderly-man-and-a-woman-having-discussion-in-front-of-camera-7329850/",
     "auteur": "MART  PRODUCTION",
+    "page": "https://www.pexels.com/video/elderly-man-and-a-woman-having-discussion-in-front-of-camera-7329850/",
     "titre": "elderly-man-and-a-woman-having-discussion-in-front-of-camera-7329850",
     "mp4": "https://videos.pexels.com/video-files/7329850/7329850-hd_1080_1920_25fps.mp4",
-    "duree": 29,
-    "requete": "senior woman marching in place",
-    "page_canva": 1
+    "duree": 29
    },
    {
+    "page_canva": 2,
     "source": "pexels",
     "id": 35585828,
-    "page": "https://www.pexels.com/video/man-exercising-in-indoor-gym-setting-35585828/",
     "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/man-exercising-in-indoor-gym-setting-35585828/",
     "titre": "man-exercising-in-indoor-gym-setting-35585828",
     "mp4": "https://videos.pexels.com/video-files/35585828/15080019_1080_1920_30fps.mp4",
-    "duree": 12,
-    "requete": "senior leg muscles exercise",
-    "page_canva": 2
+    "duree": 12
    },
    {
     "source": "pexels",
-    "id": 7199624,
-    "page": "https://www.pexels.com/video/a-woman-holding-a-wooden-bowl-with-colorful-eggs-7199624/",
-    "auteur": "olia danilevich",
-    "titre": "a-woman-holding-a-wooden-bowl-with-colorful-eggs-7199624",
-    "mp4": "https://videos.pexels.com/video-files/7199624/7199624-hd_1080_1920_25fps.mp4",
-    "duree": 15,
-    "requete": "senior holding chair standing",
-    "page_canva": 3
+    "id": 4159060,
+    "auteur": "Michelangelo Buonarroti",
+    "page": "https://www.pexels.com/video/a-couple-doing-ste-up-exercise-using-a-chair-4159060/",
+    "titre": "a-couple-doing-ste-up-exercise-using-a-chair-4159060",
+    "mp4": "https://videos.pexels.com/video-files/4159060/4159060-hd_1080_1920_24fps.mp4",
+    "duree": 4
    },
    {
+    "page_canva": 4,
     "source": "pexels",
     "id": 8173038,
-    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-8173038/",
     "auteur": "RDNE Stock project",
+    "page": "https://www.pexels.com/video/elderly-woman-doing-yoga-8173038/",
     "titre": "elderly-woman-doing-yoga-8173038",
     "mp4": "https://videos.pexels.com/video-files/8173038/8173038-hd_1080_1920_30fps.mp4",
-    "duree": 8,
-    "requete": "senior standing tall exercise",
-    "page_canva": 4
+    "duree": 8
    },
    {
     "source": "pexels",
-    "id": 7320032,
-    "page": "https://www.pexels.com/video/elderly-man-lifting-a-kettlebell-7320032/",
-    "auteur": "Alena Darmel",
-    "titre": "elderly-man-lifting-a-kettlebell-7320032",
-    "mp4": "https://videos.pexels.com/video-files/7320032/7320032-hd_1080_1920_25fps.mp4",
-    "duree": 10,
-    "requete": "senior lifting knee standing",
-    "page_canva": 5
+    "id": 6326808,
+    "auteur": "Pavel Danilyuk",
+    "page": "https://www.pexels.com/video/man-exercising-high-knees-6326808/",
+    "titre": "man-exercising-high-knees-6326808",
+    "mp4": "https://videos.pexels.com/video-files/6326808/6326808-hd_1080_1920_25fps.mp4",
+    "duree": 21
+   },
+   {
+    "page_canva": 2,
+    "source": "pexels",
+    "id": 35585828,
+    "auteur": "khezez  | خزاز",
+    "page": "https://www.pexels.com/video/man-exercising-in-indoor-gym-setting-35585828/",
+    "titre": "man-exercising-in-indoor-gym-setting-35585828",
+    "mp4": "https://videos.pexels.com/video-files/35585828/15080019_1080_1920_30fps.mp4",
+    "duree": 12
    },
    {
     "source": "pexels",
-    "id": 37250207,
-    "page": "https://www.pexels.com/video/senior-woman-walking-in-urban-street-scene-37250207/",
-    "auteur": "celal keser",
-    "titre": "senior-woman-walking-in-urban-street-scene-37250207",
-    "mp4": "https://videos.pexels.com/video-files/37250207/15780558_1080_1920_30fps.mp4",
-    "duree": 11,
-    "requete": "elderly woman marching in place"
-   },
-   {
-    "source": "pexels",
-    "id": 8374165,
-    "page": "https://www.pexels.com/video/elderly-women-meditating-8374165/",
-    "auteur": "Darina Belonogova",
-    "titre": "elderly-women-meditating-8374165",
-    "mp4": "https://videos.pexels.com/video-files/8374165/8374165-hd_1080_1920_25fps.mp4",
-    "duree": 14,
-    "requete": "senior seated marching exercise",
-    "page_canva": 7
+    "id": 4159060,
+    "auteur": "Michelangelo Buonarroti",
+    "page": "https://www.pexels.com/video/a-couple-doing-ste-up-exercise-using-a-chair-4159060/",
+    "titre": "a-couple-doing-ste-up-exercise-using-a-chair-4159060",
+    "mp4": "https://videos.pexels.com/video-files/4159060/4159060-hd_1080_1920_24fps.mp4",
+    "duree": 4
    },
    {
     "source": "pexels",
     "id": 8195086,
-    "page": "https://www.pexels.com/video/elderly-man-walking-on-the-street-8195086/",
     "auteur": "Kampus Production",
+    "page": "https://www.pexels.com/video/elderly-man-walking-on-the-street-8195086/",
     "titre": "elderly-man-walking-on-the-street-8195086",
     "mp4": "https://videos.pexels.com/video-files/8195086/8195086-hd_1080_1920_25fps.mp4",
-    "duree": 7,
-    "requete": "senior man walking in place"
+    "duree": 7
    },
    {
+    "page_canva": 9,
     "source": "pexels",
     "id": 8416570,
-    "page": "https://www.pexels.com/video/fashionable-elderly-woman-smiling-8416570/",
     "auteur": "SHVETS production",
+    "page": "https://www.pexels.com/video/fashionable-elderly-woman-smiling-8416570/",
     "titre": "fashionable-elderly-woman-smiling-8416570",
     "mp4": "https://videos.pexels.com/video-files/8416570/8416570-hd_1080_1920_25fps.mp4",
-    "duree": 8,
-    "requete": "senior woman walking outdoors smiling",
-    "page_canva": 9
+    "duree": 8
    }
   ]
  },
