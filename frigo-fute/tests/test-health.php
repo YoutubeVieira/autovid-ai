@@ -1,0 +1,31 @@
+<?php
+/**
+ * Test autonome (sans WordPress) : php tests/test-health.php
+ * Vérifie la route /health avec de petits doubles de WordPress.
+ */
+define( 'ABSPATH', __DIR__ );
+define( 'FF_VERSION', '0.0.2' );
+
+class WP_REST_Response {
+	public $data; public $status; public $headers = array();
+	public function __construct( $data, $status ) { $this->data = $data; $this->status = $status; }
+	public function header( $k, $v ) { $this->headers[ $k ] = $v; }
+}
+$GLOBALS['routes'] = array();
+function register_rest_route( $ns, $route, $args ) { $GLOBALS['routes'][ $ns . $route ] = $args; }
+
+require __DIR__ . '/../includes/class-ff-api.php';
+
+$fail = 0;
+function check( $label, $cond ) { global $fail; echo ( $cond ? 'OK   ' : 'FAIL ' ) . $label . "\n"; if ( ! $cond ) { $fail++; } }
+
+$api = new FF_API();
+$api->register_routes();
+check( 'route /health enregistrée', isset( $GLOBALS['routes']['frigo-fute/v1/health'] ) );
+$r = $api->health();
+check( 'statut HTTP 200', 200 === $r->status );
+check( 'status = ok', 'ok' === $r->data['data']['status'] );
+check( 'version exposée', FF_VERSION === $r->data['data']['version'] );
+check( 'Cache-Control no-store', 'no-store' === $r->headers['Cache-Control'] );
+check( 'aucune donnée utilisateur', array( 'status', 'plugin', 'version' ) === array_keys( $r->data['data'] ) );
+exit( $fail ? 1 : 0 );
