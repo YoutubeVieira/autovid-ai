@@ -23,31 +23,37 @@ const FFSync=(()=>{
   if(!res.ok)throw Object.assign(new Error('connect'),{code:res.status===401?'auth':res.status===429?'rate':'http',status:res.status});
   return {user:j.data.username,pass:j.data.app_password};
  }
- /** D = données locales {items, gone:[rid]}, ctx = {base,cred,fetch}. Retourne des statistiques. */
- async function run(D,ctx){
-  const st={pushed:0,pulled:0,deleted:0};
-  D.gone=D.gone||[];
+ const toRemoteShop=it=>({name:it.name,category:it.cat,checked:!!it.done});
+ const fromRemoteShop=r=>({name:r.name,cat:r.category,done:!!r.checked});
+ /** Synchronise une collection : plus récent gagne ; suppressions propagées. */
+ async function syncCollection(list,gone,path,toR,fromR,ctx,st){
   const remote=new Map();
   for(let page=1;;page++){
-   const j=await api(ctx,'GET','/items?per_page=100&page='+page);
+   const j=await api(ctx,'GET',path+'?per_page=100&page='+page);
    j.data.forEach(r=>remote.set(r.id,r));
    if(!j.data.length||remote.size>=j.meta.total)break;
   }
-  for(const rid of D.gone.slice()){await api(ctx,'DELETE','/items/'+rid);st.deleted++;remote.delete(rid);}
-  D.gone=[];
+  for(const rid of gone){await api(ctx,'DELETE',path+'/'+rid);st.deleted++;remote.delete(rid);}
   const keep=[];
-  for(const it of D.items){
-   if(!it.rid){const j=await api(ctx,'POST','/items',toRemote(it,ctx.currency));it.rid=j.data.id;it.updated=it.sat=ts(j.data.updated_at);st.pushed++;keep.push(it);continue;}
+  for(const it of list){
+   if(!it.rid){const j=await api(ctx,'POST',path,toR(it,ctx.currency));it.rid=j.data.id;it.updated=it.sat=ts(j.data.updated_at);st.pushed++;keep.push(it);continue;}
    const r=remote.get(it.rid);
-   if(!r){st.deleted++;continue;} // supprimé sur le serveur
+   if(!r){st.deleted++;continue;}
    remote.delete(it.rid);
    const rt=ts(r.updated_at);
-   if(it.updated>(it.sat||0)&&it.updated>=rt){const j=await api(ctx,'PUT','/items/'+it.rid,toRemote(it,ctx.currency));it.updated=it.sat=ts(j.data.updated_at);st.pushed++;}
-   else if(rt>(it.sat||0)){Object.assign(it,fromRemote(r),{updated:rt,sat:rt});st.pulled++;}
+   if((it.updated||0)>(it.sat||0)&&(it.updated||0)>=rt){const j=await api(ctx,'PUT',path+'/'+it.rid,toR(it,ctx.currency));it.updated=it.sat=ts(j.data.updated_at);st.pushed++;}
+   else if(rt>(it.sat||0)){Object.assign(it,fromR(r),{updated:rt,sat:rt});st.pulled++;}
    keep.push(it);
   }
-  for(const r of remote.values()){const t=ts(r.updated_at);keep.push(Object.assign({id:'r'+r.id,rid:r.id,created:t,updated:t,sat:t},fromRemote(r)));st.pulled++;}
-  D.items=keep;
+  for(const r of remote.values()){const t=ts(r.updated_at);keep.push(Object.assign({id:'r'+r.id,rid:r.id,created:t,updated:t,sat:t},fromR(r)));st.pulled++;}
+  return keep;
+ }
+ /** D = données locales {items, shop, gone, goneShop}, ctx = {base,cred,fetch,currency}. */
+ async function run(D,ctx){
+  const st={pushed:0,pulled:0,deleted:0};
+  D.gone=D.gone||[];D.goneShop=D.goneShop||[];D.shop=D.shop||[];
+  D.items=await syncCollection(D.items,D.gone.slice(),'/items',toRemote,fromRemote,ctx,st);D.gone=[];
+  D.shop=await syncCollection(D.shop,D.goneShop.slice(),'/shopping-items',toRemoteShop,fromRemoteShop,ctx,st);D.goneShop=[];
   return st;
  }
  return {run,connect,toRemote,fromRemote,ts};

@@ -9,7 +9,7 @@ const norm=s=>String(s||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae'
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const today=()=>new Date().toISOString().slice(0,10);
 
-function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[],gone:[],cloud:null};}
+function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[],gone:[],goneShop:[],cloud:null};}
 let D=load(); let tab='fridge'; let loc='fridge'; let q=''; let rtab='cook';
 function load(){try{return Object.assign(defaults(),JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){return defaults();}}
 function save(){localStorage.setItem(KEY,JSON.stringify(D));}
@@ -125,15 +125,15 @@ document.addEventListener('click',e=>{
   case'del':if(it&&it.rid)D.gone.push(it.rid);D.items=D.items.filter(x=>x.id!==id);save();closeModal();return render();
   case'inc':it.qty=Math.round((it.qty+1)*100)/100;it.updated=Date.now();save();return render();
   case'dec':it.qty=Math.max(0,Math.round((it.qty-1)*100)/100);it.updated=Date.now();save();return render();
-  case'addmiss':{const r=RECIPES.find(x=>x.id===id);const st=stock();r.ing.filter(k=>!st.has(k)).forEach(k=>{const n=ING[k][D.lang];if(!D.shop.some(s=>!s.done&&norm(s.name)===norm(n)))D.shop.push({id:uid(),name:n,cat:'other',done:false});});save();tab='shopping';return render();}
-  case'clear':D.shop=D.shop.filter(s=>!s.done);save();return render();
+  case'addmiss':{const r=RECIPES.find(x=>x.id===id);const st=stock();r.ing.filter(k=>!st.has(k)).forEach(k=>{const n=ING[k][D.lang];if(!D.shop.some(s=>!s.done&&norm(s.name)===norm(n)))D.shop.push({id:uid(),name:n,cat:'other',done:false,updated:Date.now()});});save();tab='shopping';return render();}
+  case'clear':D.shop.filter(s=>s.done&&s.rid).forEach(s=>D.goneShop.push(s.rid));D.shop=D.shop.filter(s=>!s.done);save();return render();
   case'sync':return doSync();
-  case'disconnect':D.cloud=null;D.items.forEach(i=>{delete i.rid;delete i.sat;});D.gone=[];save();return render();
+  case'disconnect':D.cloud=null;D.items.concat(D.shop).forEach(i=>{delete i.rid;delete i.sat;});D.gone=[];D.goneShop=[];save();return render();
   case'export':{const b=new Blob([JSON.stringify(Object.assign({},D,{cloud:D.cloud?{base:D.cloud.base,user:D.cloud.user}:null}),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='frigo-fute-export.json';a.click();return;}
   case'wipe':if(confirm(T('wipeAsk'))){const l=D.lang,c=D.currency;D=defaults();D.lang=l;D.currency=c;save();render();}return;
  }});
 document.addEventListener('change',e=>{
- if(e.target.dataset.act==='tick'){const s=D.shop.find(x=>x.id===e.target.dataset.id);s.done=e.target.checked;save();return render();}
+ if(e.target.dataset.act==='tick'){const s=D.shop.find(x=>x.id===e.target.dataset.id);s.done=e.target.checked;s.updated=Date.now();save();return render();}
  if(e.target.id==='lang'){D.lang=e.target.value;save();render();}
  if(e.target.id==='cur'){D.currency=e.target.value;save();render();}
  if(e.target.id==='bud'){D.budget=Math.max(0,Number(e.target.value)||0);save();render();}
@@ -152,7 +152,7 @@ document.addEventListener('submit',async e=>{
   try{cmsg=T('syncing');const c=await FFSync.connect(f.base,f.email,f.password,'Android',(u,o)=>fetch(u,o));D.cloud={base:f.base.replace(/\/+$/,''),user:c.user,pass:c.pass,last:0};save();cmsg='';render();doSync();}
   catch(x){cmsg=x.code==='auth'?T('syncAuth'):x.code==='rate'?T('syncRate'):T('syncFail');render();}
   return;}
- if(e.target.id==='sf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.shop.push({id:uid(),name:f.name.trim(),cat:f.cat,done:false});save();render();}
+ if(e.target.id==='sf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.shop.push({id:uid(),name:f.name.trim(),cat:f.cat,done:false,updated:Date.now()});save();render();}
  if(e.target.id==='ef'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.expenses.push({id:uid(),date:today(),amount:Number(f.amount),cat:f.cat,label:''});save();render();}
 });
 render();

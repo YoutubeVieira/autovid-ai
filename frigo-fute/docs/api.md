@@ -20,4 +20,4 @@ Corps `{email, password, device}` → `{data:{user_id, username, app_password}}`
 
 ## Courses (v0.0.7)
 GET/POST `/shopping-lists` · GET/POST `/shopping-items` (`list_id`, `page`, `per_page`) · PUT/DELETE `/shopping-items/{id}`.
-Article : name*, quantity, unit, category (produce|meat|dairy|grocery|frozen|drinks|hygiene|cleaning|other), est_price, checked, source (manual|recipe|missing), list_id (sinon liste par défaut créée automatiquement). Même isolation que les aliments (404 pour l'objet d'autrui). La synchronisation des courses dans l'appli Android n'est pas encore faite.
+Article : name*, quantity, unit, category (produce|meat|dairy|grocery|frozen|drinks|hygiene|cleaning|other), est_price, checked, source (manual|recipe|missing), list_id (sinon liste par défaut créée automatiquement). Même isolation que les aliments (404 pour l'objet d'autrui). Les courses sont aussi synchronisées par l’appli Android.

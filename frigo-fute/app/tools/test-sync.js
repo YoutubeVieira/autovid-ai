@@ -10,6 +10,13 @@ function server(users){ // users: {login:{pass, items:Map}}
   const U=users[u];const res=(s,b)=>({status:s,ok:s<400,json:async()=>b});
   if(!U||U.pass!==p)return res(401,{code:'ff_not_logged_in'});
   const path=url.split('/v1')[1];const body=o.body?JSON.parse(o.body):null;clock+=1000;
+  if(path.includes('shopping-items')){U.shop=U.shop||new Map();const q=path.split('?')[0];if(q==='/shopping-items'&&o.method==='GET'){}}
+  if(path.startsWith('/shopping-items')){U.shop=U.shop||new Map();const sid=+path.split('?')[0].split('/')[2];
+   if(o.method==='GET'){const all=[...U.shop.values()];return res(200,{data:all,meta:{total:all.length}});}
+   if(o.method==='POST'){const id=seq++;const r=Object.assign({id,checked:false,category:'other'},body,{updated_at:fmt(clock)});U.shop.set(id,r);return res(201,{data:r});}
+   if(!U.shop.has(sid))return res(404,{});
+   if(o.method==='PUT'){return res(200,{data:Object.assign(U.shop.get(sid),body,{updated_at:fmt(clock)})});}
+   if(o.method==='DELETE'){U.shop.delete(sid);return res(200,{data:{deleted:true}});}}
   if(path.startsWith('/items?')){const all=[...U.items.values()];return res(200,{data:all,meta:{total:all.length}});}
   if(path==='/items'&&o.method==='POST'){const id=seq++;const r=Object.assign({id,brand:'',barcode:''},body,{updated_at:fmt(clock)});U.items.set(id,r);return res(201,{data:r});}
   const id=+path.split('/')[2];
@@ -49,6 +56,16 @@ function server(users){ // users: {login:{pass, items:Map}}
  // isolation
  const D3={items:[],gone:[]};await FFSync.run(D3,mk('c@d.fr','pw-c'));
  ok('autre compte : liste vide',D3.items.length===0);
+ // courses
+ D.shop=[{id:'s1',name:'Lait',cat:'dairy',done:false,updated:S.clock()+5000}];
+ await FFSync.run(D,mk('a@b.fr','pw-a'));
+ ok('course envoyée au serveur',users['a@b.fr'].shop.size===1&&D.shop[0].rid>0);
+ D.shop[0].done=true;D.shop[0].updated=S.clock()+5000;await FFSync.run(D,mk('a@b.fr','pw-a'));
+ ok('case cochée synchronisée',[...users['a@b.fr'].shop.values()][0].checked===true);
+ const D4={items:[],shop:[],gone:[],goneShop:[]};await FFSync.run(D4,mk('a@b.fr','pw-a'));
+ ok('2e appareil reçoit la course cochée',D4.shop.length===1&&D4.shop[0].done===true&&D4.shop[0].cat==='dairy');
+ D.goneShop.push(D.shop[0].rid);D.shop=[];await FFSync.run(D,mk('a@b.fr','pw-a'));
+ ok('course supprimée côté serveur',users['a@b.fr'].shop.size===0);
  // erreurs
  let e;try{await FFSync.run({items:[],gone:[]},mk('a@b.fr','faux'));}catch(x){e=x;}
  ok('mauvais identifiants → erreur auth',e&&e.code==='auth');
