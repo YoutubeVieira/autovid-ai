@@ -233,6 +233,25 @@ function applyRetakes(words){
   return {removed,info};
 }
 
+// prises ratées sans commande reconnue : la phrase est reprise juste après (le « couper recommencer » est souvent mal transcrit)
+function applyRepeats(words,removed,stok,info){
+  const sn=stok.map(t=>t.n), N=4, MAXW=45;
+  const inScript=g=>{ let c=0; for(let a=0;a+N<=sn.length;a++) if(g.every((x,k)=>feq(sn[a+k],x))) c++; return c; };
+  const live=[]; words.forEach((w,i)=>{ if(!removed[i]) live.push(i); });
+  for(let p=0;p+N<live.length;p++){
+    const g=[0,1,2,3].map(k=>words[live[p+k]].n); if(g.some(x=>!x)) continue;
+    if(inScript(g)>1) continue; // le texte lui-même répète ce passage : ce n'est pas une reprise
+    for(let q=p+N;q<Math.min(live.length-N+1,p+N+MAXW);q++){
+      if(!g.every((x,k)=>feq(words[live[q+k]].n,x))) continue;
+      let a=p, b=q; while(a>0&&b-1>a&&feq(words[live[a-1]].n,words[live[b-1]].n)){ a--; b--; }
+      const from=live[a], to=live[b];
+      for(let t=a;t<b;t++) removed[live[t]]=true;
+      info.push({cmdText:'(phrase reprise, commande non reconnue)',from,cs:to,ce:to,how:`reprise de « ${words[live[q]].t} »`,found:true,
+        bad:live.slice(a,b).map(i=>words[i].t).join(' '),first:words[live[q]].t,t:words[from].s});
+      p=q-1; break; } }
+  info.sort((x,y)=>x.t-y.t);
+}
+
 // ---------- alignement avec le script ----------
 function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spoken index (ou -1)
   const n=spoken.length, m=scriptTok.length, W=m+1;
@@ -375,12 +394,13 @@ $('go').onclick=async()=>{
     if(!words.length) throw new Error('Aucune parole détectée.');
     prog(.9,'Détection des « couper recommencer » et alignement…');
     const {removed,info}=applyRetakes(words);
+    const tokens=cleanScript(script).split(/\s+/).filter(Boolean).map(t=>({t,n:norm(t)}));
+    const stok=tokens.filter(t=>t.n);
+    applyRepeats(words,removed,stok,info);
     // retire aussi les mots de commande isolés restants
     const keep=removed.map(r=>!r); st.keep=keep;
 
     // alignement script <-> prises conservées
-    const tokens=cleanScript(script).split(/\s+/).filter(Boolean).map(t=>({t,n:norm(t)}));
-    const stok=tokens.filter(t=>t.n);
     const idx=[]; words.forEach((w,i)=>{ if(keep[i]) idx.push(i); });
     const map=align(idx.map(i=>words[i].n), stok.map(t=>t.n));
     const wordLabel={}, matchedTok=new Array(stok.length).fill(false), spokenToScript=new Map();
@@ -393,7 +413,9 @@ $('go').onclick=async()=>{
       const ms=[...spokenToScript.keys()]; const lo=Math.min(...ms), hi=Math.max(...ms); let prevN='';
       // longueur de chaque série de mots consécutifs non retrouvés dans le texte
       const run=new Map(); for(let a=0;a<idx.length;){ if(spokenToScript.has(idx[a])){a++;continue;} let b=a; while(b<idx.length&&!spokenToScript.has(idx[b])) b++; for(let q=a;q<b;q++) run.set(idx[q],b-a); a=b; }
-      idx.forEach(i=>{ const w=words[i];
+      idx.forEach((i,ix)=>{ const w=words[i];
+        if(w.n==='parte'&&!spokenToScript.has(i)&&idx[ix+1]!==undefined&&/^(\d+|um|uma|dois|duas|tres|quatro|cinco|seis|sete|oito|nove|dez)$/.test(words[idx[ix+1]].n)){ keep[i]=false; keep[idx[ix+1]]=false; dropped.push(w.t+' '+words[idx[ix+1]].t); prevN=''; return; }
+        if(!keep[i]) return;
         if(!spokenToScript.has(i)){ const inside=i>=lo&&i<=hi;
           const nxt=idx[idx.indexOf(i)+1], nextN=nxt!==undefined?words[nxt].n:'';
           if(FILL.has(w.n)||w.n===prevN||w.n===nextN||!inside||run.get(i)>=4){ keep[i]=false; dropped.push(w.t); } else suspects.push(w.t); }
