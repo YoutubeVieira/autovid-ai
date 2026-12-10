@@ -49,6 +49,15 @@
       <label class="flex flex-col gap-1">Marge autour des mots : <b id="padV">0.10 s</b>
         <input id="pad" type="range" min="0" max="0.4" step="0.02" value="0.1"></label>
     </div>
+    <div class="flex flex-col gap-2 p-3 rounded-xl bg-teal-950/30 border border-teal-500/30 text-xs">
+      <label class="flex items-center gap-2 font-semibold text-teal-200"><input id="senior" type="checkbox" checked class="accent-teal-500"> 🇧🇷 Mode Seniors (50-70 ans+) : audio clair et posé</label>
+      <label class="flex items-center gap-2"><input id="optClean" type="checkbox" checked class="accent-teal-500"> Retirer hésitations (euh, hum…), doublons et mots hors du texte</label>
+      <label class="flex items-center gap-2"><input id="optDenoise" type="checkbox" checked class="accent-teal-500"> Réduire le bruit de fond</label>
+      <label class="flex items-center gap-2"><input id="optVoice" type="checkbox" checked class="accent-teal-500"> Clarté de la voix (filtre graves, présence, compression)</label>
+      <label class="flex items-center gap-2"><input id="optLoud" type="checkbox" checked class="accent-teal-500"> Volume homogène et confortable</label>
+      <label class="flex flex-col gap-1">Pause entre les phrases : <b id="pauseV">0.65 s</b>
+        <input id="pause" type="range" min="0.2" max="1.2" step="0.05" value="0.65"></label>
+    </div>
     <label class="flex items-center gap-2 text-xs text-emerald-300"><input id="auto" type="checkbox" checked class="accent-emerald-500"> Télécharger automatiquement le WAV et le SRT à la fin</label>
     <button id="go" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:opacity-40 font-semibold text-sm">Analyser, couper et générer le SRT</button>
     <div id="progWrap" class="hidden"><div class="h-2 bg-slate-800 rounded"><div id="prog" class="h-2 bg-indigo-500 rounded w-0"></div></div><p id="progTxt" class="text-xs text-slate-400 mt-1"></p></div>
@@ -115,6 +124,7 @@ function toast(t){ status(t); }
 function download(blob,name){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); }
 
 $('gap').oninput=()=>$('gapV').textContent=(+$('gap').value).toFixed(2)+' s';
+$('pause').oninput=()=>$('pauseV').textContent=(+$('pause').value).toFixed(2)+' s';
 $('pad').oninput=()=>$('padV').textContent=(+$('pad').value).toFixed(2)+' s';
 
 // ---------- audio ----------
@@ -202,28 +212,83 @@ function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spok
 }
 
 // ---------- segments audio ----------
-function buildSegs(words,keep,dur){
+function buildSegs(words,keep,dur,wordLabel){
   const pad=+$('pad').value, maxGap=+$('gap').value, raw=[];
   words.forEach((w,i)=>{ if(!keep[i]) return;
     const pe=i>0?words[i-1].e:0, ns=i<words.length-1?words[i+1].s:dur;
     const s=Math.max(w.s-pad,(w.s+Math.min(pe,w.s))/2), e=Math.min(w.e+pad,(w.e+Math.max(ns,w.e))/2);
-    raw.push({s:Math.max(0,s),e:Math.min(dur,e),cut:i>0&&!keep[i-1]}); });
+    raw.push({s:Math.max(0,s),e:Math.min(dur,e),cut:i>0&&!keep[i-1],i}); });
   const segs=[];
   for(const r of raw){ const l=segs[segs.length-1];
-    if(l&&!r.cut&&r.s-l.e<=maxGap){ l.e=Math.max(l.e,r.e); } else segs.push({s:r.s,e:r.e}); }
-  let off=0; for(const g of segs){ g.o=off; off+=g.e-g.s; } return segs;
+    if(l&&!r.cut&&r.s-l.e<=maxGap){ l.e=Math.max(l.e,r.e); l.i=r.i; } else segs.push({s:r.s,e:r.e,i:r.i}); }
+  const senior=$('senior').checked, P=+$('pause').value; let off=0;
+  segs.forEach((g,k)=>{ let pre=0;
+    if(senior&&k>0){ const lab=(wordLabel[segs[k-1].i]||words[segs[k-1].i].t); pre=/[.!?…:]["')»]*$/.test(lab)?P:/[,;]$/.test(lab)?P*0.55:0.15; }
+    g.o=off+pre; off=g.o+(g.e-g.s); });
+  return segs;
 }
 const mapT = (t,segs)=>{ for(const g of segs){ if(t>=g.s&&t<=g.e) return g.o+(t-g.s); if(t<g.s) return g.o; } const l=segs[segs.length-1]; return l?l.o+(l.e-l.s):0; };
 
 function buildBuffer(buf,segs){
-  const sr=buf.sampleRate, ch=Math.min(2,buf.numberOfChannels), total=Math.max(1,Math.round(segs.reduce((a,g)=>a+(g.e-g.s),0)*sr));
+  const sr=buf.sampleRate, ch=Math.min(2,buf.numberOfChannels), L=segs[segs.length-1], total=Math.max(1,Math.round((L.o+L.e-L.s)*sr)+Math.round(0.3*sr));
   const ctx=new (window.AudioContext||window.webkitAudioContext)(), out=ctx.createBuffer(ch,total,sr); ctx.close();
-  const fade=Math.round(0.012*sr); let pos=0;
-  for(const g of segs){ const a=Math.round(g.s*sr), b=Math.min(buf.length,Math.round(g.e*sr)), n=b-a;
+  const fade=Math.round(0.012*sr);
+  for(const g of segs){ const pos=Math.round(g.o*sr), a=Math.round(g.s*sr), b=Math.min(buf.length,Math.round(g.e*sr)), n=b-a;
     for(let c=0;c<ch;c++){ const src=buf.getChannelData(c), dst=out.getChannelData(c);
       for(let i=0;i<n&&pos+i<total;i++){ let v=src[a+i]; if(i<fade) v*=i/fade; else if(n-i<fade) v*=(n-i)/fade; dst[pos+i]=v; } }
-    pos+=n; }
+  }
   return out;
+}
+// ---------- traitement voix (mode Seniors) ----------
+function fft(re,im){ const n=re.length;
+  for(let i=1,j=0;i<n;i++){ let b=n>>1; for(;j&b;b>>=1) j^=b; j^=b; if(i<j){ let t=re[i];re[i]=re[j];re[j]=t; t=im[i];im[i]=im[j];im[j]=t; } }
+  for(let len=2;len<=n;len<<=1){ const a=-2*Math.PI/len, wr=Math.cos(a), wi=Math.sin(a), hl=len>>1;
+    for(let i=0;i<n;i+=len){ let cr=1,ci=0; for(let k=0;k<hl;k++){ const x=i+k,y=x+hl, vr=re[y]*cr-im[y]*ci, vi=re[y]*ci+im[y]*cr;
+      re[y]=re[x]-vr; im[y]=im[x]-vi; re[x]+=vr; im[x]+=vi; const t=cr*wr-ci*wi; ci=cr*wi+ci*wr; cr=t; } } } }
+const NF=1024, HOP=256, HANN=Float32Array.from({length:NF},(_,i)=>0.5-0.5*Math.cos(2*Math.PI*i/NF));
+function noiseProfile(x){ // spectre moyen des 8 % de passages les plus calmes de l'enregistrement d'origine
+  const nfr=Math.floor((x.length-NF)/512); if(nfr<30) return null; const en=new Float32Array(nfr);
+  for(let f=0;f<nfr;f++){ let s=0; for(let i=0;i<NF;i+=4){ const v=x[f*512+i]; s+=v*v; } en[f]=s; }
+  const ord=[...en.keys()].sort((a,b)=>en[a]-en[b]).slice(0,Math.max(15,Math.floor(nfr*.08)));
+  const prof=new Float32Array(NF/2+1), re=new Float32Array(NF), im=new Float32Array(NF);
+  for(const f of ord){ for(let i=0;i<NF;i++){ re[i]=x[f*512+i]*HANN[i]; im[i]=0; } fft(re,im); for(let k=0;k<=NF/2;k++) prof[k]+=Math.hypot(re[k],im[k])/ord.length; }
+  return prof;
+}
+async function denoise(x,prof){
+  const out=new Float32Array(x.length), re=new Float32Array(NF), im=new Float32Array(NF), g=new Float32Array(NF/2+1).fill(1), tg=new Float32Array(NF/2+1);
+  const nfr=Math.floor((x.length-NF)/HOP)+1;
+  for(let f=0;f<nfr;f++){ const o=f*HOP;
+    for(let i=0;i<NF;i++){ re[i]=x[o+i]*HANN[i]; im[i]=0; } fft(re,im);
+    for(let k=0;k<=NF/2;k++){ const m=Math.hypot(re[k],im[k])+1e-9; tg[k]=Math.max(0.12,1-1.7*prof[k]/m); }
+    for(let k=0;k<=NF/2;k++){ const s=(tg[Math.max(0,k-1)]+tg[k]+tg[Math.min(NF/2,k+1)])/3; g[k]=0.5*g[k]+0.5*s; }
+    for(let k=0;k<=NF/2;k++){ re[k]*=g[k]; im[k]*=g[k]; if(k>0&&k<NF/2){ re[NF-k]=re[k]; im[NF-k]=-im[k]; } }
+    fft(im,re); // FFT inverse (parties réelle/imaginaire échangées)
+    for(let i=0;i<NF;i++) out[o+i]+=re[i]/NF*HANN[i]/1.5;
+    if(f%300===0){ prog(.92+.05*f/nfr,'Réduction du bruit de fond…'); await new Promise(r=>setTimeout(r)); }
+  }
+  return out;
+}
+async function polish(buf,orig){
+  const sr=buf.sampleRate; let x=new Float32Array(buf.length);
+  for(let c=0;c<buf.numberOfChannels;c++){ const d=buf.getChannelData(c); for(let i=0;i<x.length;i++) x[i]+=d[i]/buf.numberOfChannels; }
+  if($('optDenoise').checked){ const prof=noiseProfile(orig.getChannelData(0)); if(prof) x=await denoise(x,prof); }
+  let ab=new OfflineAudioContext(1,x.length,sr).createBuffer(1,x.length,sr); ab.copyToChannel(x,0);
+  if($('optVoice').checked){
+    prog(.97,'Clarté de la voix…');
+    const oc=new OfflineAudioContext(1,x.length,sr), src=oc.createBufferSource(); src.buffer=ab;
+    const hp=oc.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=85; hp.Q.value=.7;
+    const pk=oc.createBiquadFilter(); pk.type='peaking'; pk.frequency.value=3000; pk.gain.value=3; pk.Q.value=.9;
+    const hs=oc.createBiquadFilter(); hs.type='highshelf'; hs.frequency.value=6500; hs.gain.value=-2;
+    const cp=oc.createDynamicsCompressor(); cp.threshold.value=-26; cp.knee.value=18; cp.ratio.value=3.5; cp.attack.value=.006; cp.release.value=.18;
+    src.connect(hp); hp.connect(pk); pk.connect(hs); hs.connect(cp); cp.connect(oc.destination); src.start();
+    ab=await oc.startRendering(); x=ab.getChannelData(0);
+  }
+  if($('optLoud').checked){
+    let s=0,n=0; for(let i=0;i<x.length;i+=3){ const v=Math.abs(x[i]); if(v>0.004){ s+=v*v; n++; } }
+    const rms=Math.sqrt(s/Math.max(1,n)), gain=Math.min(8,Math.pow(10,-19/20)/Math.max(rms,1e-5)); const T=0.89;
+    for(let i=0;i<x.length;i++){ let v=x[i]*gain, a=Math.abs(v); if(a>T) v=Math.sign(v)*(T+0.1*Math.tanh((a-T)/0.1)); x[i]=v; }
+  }
+  const out=new OfflineAudioContext(1,x.length,sr).createBuffer(1,x.length,sr); out.copyToChannel(x,0); return out;
 }
 function wavBlob(buf){
   const ch=buf.numberOfChannels, n=buf.length, sr=buf.sampleRate, ab=new ArrayBuffer(44+n*ch*2), v=new DataView(ab);
@@ -282,6 +347,19 @@ $('go').onclick=async()=>{
     const wordLabel={}, matchedTok=new Array(stok.length).fill(false), spokenToScript=new Map();
     map.forEach((si,j)=>{ if(si>=0){ matchedTok[j]=true; wordLabel[idx[si]]=stok[j].t; spokenToScript.set(idx[si],j); } });
 
+    // mode nettoyage : hésitations, doublons et mots hors-texte (uniquement les mots non reconnus dans le script)
+    let dropped=[], suspects=[];
+    if($('optClean').checked){
+      const FILL=new Set(['e','ee','eee','eeee','a','aa','ah','aah','ahn','hum','hmm','hm','uh','uhm','uhn','eh','ne','ta','tipo','entao']);
+      const ms=[...spokenToScript.keys()]; const lo=Math.min(...ms), hi=Math.max(...ms); let prevN='';
+      // longueur de chaque série de mots consécutifs non retrouvés dans le texte
+      const run=new Map(); for(let a=0;a<idx.length;){ if(spokenToScript.has(idx[a])){a++;continue;} let b=a; while(b<idx.length&&!spokenToScript.has(idx[b])) b++; for(let q=a;q<b;q++) run.set(idx[q],b-a); a=b; }
+      idx.forEach(i=>{ const w=words[i];
+        if(!spokenToScript.has(i)){ const inside=i>=lo&&i<=hi;
+          if(FILL.has(w.n)||w.n===prevN||!inside||run.get(i)>=4){ keep[i]=false; dropped.push(w.t); } else suspects.push(w.t); }
+        prevN=w.n; });
+    }
+
     // vérif de chaque coupe : le script doit enchaîner sans trou ni doublon
     info.forEach(r=>{
       let before=-1, after=-1;
@@ -293,8 +371,9 @@ $('go').onclick=async()=>{
     });
 
     // segments, audio, SRT
-    st.segs=buildSegs(words,keep,st.audio.duration);
+    st.segs=buildSegs(words,keep,st.audio.duration,wordLabel);
     st.cutBuf=buildBuffer(st.audio,st.segs);
+    if($('senior').checked) st.cutBuf=await polish(st.cutBuf,st.audio);
     st.srt=buildSrt(words,keep,st.segs,wordLabel);
 
     // texte nettoyé + vue
@@ -315,6 +394,9 @@ $('go').onclick=async()=>{
         <div class="text-xs text-slate-300">Premier mot après la commande : <b>${esc(r.firstWord||r.first||'?')}</b> (${esc(r.how)})</div>
         <div class="text-xs ${r.ok?'text-emerald-300':'text-amber-300'}">${r.gap===null?'Impossible de situer la coupe dans le texte.':r.gap===0?'Le texte s\'enchaîne parfaitement.':r.gap>0?`${r.gap} mot(s) du texte manquent à la jonction.`:`${-r.gap} mot(s) du texte sont répétés à la jonction.`}</div>
       </div>`).join('') : '<p class="text-slate-400 text-sm">Aucun « couper recommencer » détecté. Si vous en avez dit, essayez le modèle Small.</p>';
+    $('report').insertAdjacentHTML('beforeend',`<div class="rounded-xl border border-slate-700 p-3 text-xs text-slate-300">
+      <div><b>Mots retirés</b> (hésitations, doublons, hors-texte) : <span class="text-red-300">${esc(dropped.join(' ')||'aucun')}</span></div>
+      <div class="mt-1"><b>À vérifier</b> (dits mais absents du texte, conservés) : <span class="text-amber-300">${esc(suspects.join(' ')||'aucun')}</span></div></div>`);
     drawWave(); $('result').classList.remove('hidden'); $('result').classList.add('flex');
     prog(1,'Terminé.'); toast('Terminé');
     if($('auto').checked){ download(wavBlob(st.cutBuf),st.name+'_coupe.wav'); setTimeout(()=>download(new Blob([st.srt],{type:'text/plain'}),st.name+'_coupe.srt'),400); }
