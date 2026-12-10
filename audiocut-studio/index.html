@@ -114,7 +114,7 @@ function lev(a,b){ if(a===b) return 0; const m=a.length,n=b.length; if(!m||!n) r
 const feq = (a,b) => a===b || (a.length>=5 && b.length>=5 && lev(a,b)<=1) || (a.length>=8 && b.length>=8 && lev(a,b)<=2);
 const stemEq = (a,b) => { const k=Math.min(4,a.length,b.length); return k>=3 && a.slice(0,k)===b.slice(0,k); };
 const fmt = t => { const m=Math.floor(t/60), s=t-m*60; return String(m).padStart(2,'0')+':'+s.toFixed(1).padStart(4,'0'); };
-const srtT = t => { t=Math.max(0,t); const h=Math.floor(t/3600), m=Math.floor(t%3600/60), s=Math.floor(t%60), ms=Math.round((t-Math.floor(t))*1000);
+const srtT = t => { const T=Math.round(Math.max(0,t)*1000), h=Math.floor(T/3600000), m=Math.floor(T%3600000/60000), s=Math.floor(T%60000/1000), ms=T%1000;
   const p=(n,l=2)=>String(n).padStart(l,'0'); return `${p(h)}:${p(m)}:${p(s)},${p(ms,3)}`; };
 function status(t){ $('status').textContent=t; }
 function prog(p,t){ $('progWrap').classList.remove('hidden'); $('prog').style.width=(p*100)+'%'; $('progTxt').textContent=t; }
