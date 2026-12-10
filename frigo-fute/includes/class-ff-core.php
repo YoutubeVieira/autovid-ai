@@ -15,6 +15,7 @@ class FF_Core {
 	}
 
 	public function run() {
+		add_action( 'plugins_loaded', array( 'FF_Database', 'maybe_upgrade' ) );
 		add_action( 'init', array( $this, 'load_textdomain' ) );
 		add_action( 'rest_api_init', array( new FF_API(), 'register_routes' ) );
 	}

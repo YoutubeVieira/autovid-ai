@@ -4,7 +4,7 @@
  * Vérifie la route /health avec de petits doubles de WordPress.
  */
 define( 'ABSPATH', __DIR__ );
-define( 'FF_VERSION', '0.0.2' );
+define( 'FF_VERSION', '0.0.3' );
 
 class WP_REST_Response {
 	public $data; public $status; public $headers = array();

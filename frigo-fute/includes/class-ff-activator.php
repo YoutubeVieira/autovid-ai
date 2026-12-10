@@ -15,6 +15,7 @@ class FF_Activator {
 				array( 'back_link' => true )
 			);
 		}
+		FF_Database::install();
 		update_option( 'ff_version', FF_VERSION, false );
 	}
 }
