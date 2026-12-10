@@ -27,7 +27,8 @@ async function png(page,html,w,h,out,transparent){await page.setViewportSize({wi
   <div style="margin-left:40px;max-width:600px"><div style="font-size:72px;font-weight:800;line-height:1">Frigo Futé</div><div style="font-size:30px;color:${S};margin-top:14px">Mangez mieux. Gaspillez moins.<br>Économisez plus.</div>
   <div style="margin-top:22px;display:inline-block;background:${Y};color:${K};padding:10px 22px;border-radius:30px;font-size:22px;font-weight:700">Frigo · Recettes · Courses · Budget</div></div></div>`;
  await png(p,feat,1024,500,path.join(STORE,'feature-graphic-1024x500.png'));
- // Splash
+ // Splash : supprime les anciens splash.png (conflit avec splash.xml)
+ (function rm(d){for(const f of fs.readdirSync(d,{withFileTypes:true})){const q=path.join(d,f.name);if(f.isDirectory())rm(q);else if(f.name==='splash.png')fs.unlinkSync(q);}})(RES);
  fs.writeFileSync(path.join(RES,'drawable/splash.xml'),`<?xml version="1.0" encoding="utf-8"?>\n<layer-list xmlns:android="http://schemas.android.com/apk/res/android">\n  <item android:drawable="@color/ic_launcher_background"/>\n  <item android:gravity="center" android:width="160dp" android:height="160dp"><bitmap android:src="@mipmap/ic_launcher_foreground" android:gravity="fill"/></item>\n</layer-list>\n`);
  fs.writeFileSync(path.join(RES,'values/ic_launcher_background.xml'),`<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">${G}</color>\n</resources>\n`);
  for(const n of ['ic_launcher','ic_launcher_round'])fs.writeFileSync(path.join(RES,`mipmap-anydpi-v26/${n}.xml`),`<?xml version="1.0" encoding="utf-8"?>\n<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">\n  <background android:drawable="@color/ic_launcher_background"/>\n  <foreground android:drawable="@mipmap/ic_launcher_foreground"/>\n</adaptive-icon>\n`);
