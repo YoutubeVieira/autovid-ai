@@ -8,6 +8,7 @@ class FF_API {
 	const NAMESPACE_V1 = 'frigo-fute/v1';
 
 	public function register_routes() {
+		( new FF_Auth() )->register_routes();
 		register_rest_route(
 			self::NAMESPACE_V1,
 			'/health',

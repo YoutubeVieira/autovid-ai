@@ -4,7 +4,7 @@
  * Vérifie la route /health avec de petits doubles de WordPress.
  */
 define( 'ABSPATH', __DIR__ );
-define( 'FF_VERSION', '0.0.3' );
+define( 'FF_VERSION', '0.0.4' );
 
 class WP_REST_Response {
 	public $data; public $status; public $headers = array();
@@ -14,6 +14,10 @@ class WP_REST_Response {
 $GLOBALS['routes'] = array();
 function register_rest_route( $ns, $route, $args ) { $GLOBALS['routes'][ $ns . $route ] = $args; }
 
+class WP_Error { public $code; public $data; public function __construct( $c = '', $m = '', $d = '' ) { $this->code = $c; $this->data = $d; } }
+function get_current_user_id() { return 0; }
+require __DIR__ . '/../includes/class-ff-rate-limit.php';
+require __DIR__ . '/../includes/class-ff-auth.php';
 require __DIR__ . '/../includes/class-ff-api.php';
 
 $fail = 0;
@@ -21,6 +25,7 @@ function check( $label, $cond ) { global $fail; echo ( $cond ? 'OK   ' : 'FAIL '
 
 $api = new FF_API();
 $api->register_routes();
+check( 'routes auth enregistrées', isset( $GLOBALS['routes']['frigo-fute/v1/auth/login'], $GLOBALS['routes']['frigo-fute/v1/auth/me'] ) );
 check( 'route /health enregistrée', isset( $GLOBALS['routes']['frigo-fute/v1/health'] ) );
 $r = $api->health();
 check( 'statut HTTP 200', 200 === $r->status );
