@@ -11,8 +11,9 @@ const today=()=>new Date().toISOString().slice(0,10);
 
 function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[],gone:[],goneShop:[],cloud:null};}
 let D=load(); let tab='fridge'; let loc='fridge'; let q=''; let rtab='cook';
+let MEM='{}';
 function load(){try{return Object.assign(defaults(),JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){return defaults();}}
-function save(){localStorage.setItem(KEY,JSON.stringify(D));}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D));}catch(e){MEM=JSON.stringify(D);}}
 const T=k=>(I18N[D.lang][k]??I18N.fr[k]??k);
 const money=n=>(Number(n)||0).toFixed(2)+' '+CUR[D.currency];
 

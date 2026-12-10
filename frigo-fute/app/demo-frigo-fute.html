@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#173F35">
+<title>Frigo Futé</title>
+<meta name="claude:search" content="Application mobile Frigo Futé : suivre les aliments du frigo, du congélateur et du placard avec leurs dates, voir des recettes avec ce qu'on a, gérer une liste de courses par rayon et un budget mensuel. Interface verte et crème en français, anglais et portugais. Proche d'une appli anti-gaspillage ou de suivi de garde-manger.">
+<style>
+:root{--forest:#173F35;--soft:#C9E8B8;--cream:#FFF7E9;--yellow:#F4B942;--ink:#29343A;--white:#fff;--red:#B3261E}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--cream);color:var(--ink);padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.top{background:var(--forest);color:var(--white);display:flex;gap:12px;align-items:center;padding:calc(14px + env(safe-area-inset-top)) 18px 16px}
+.logo{background:var(--soft);border-radius:14px;width:46px;height:46px;display:grid;place-items:center;font-size:26px}
+h1{margin:0;font-size:22px}.top p{margin:0;opacity:.85;font-size:14px}
+main{padding:14px;max-width:640px;margin:auto;outline:none}
+.tabs{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--white);border-top:1px solid #ddd;padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{flex:1;border:0;background:none;padding:8px 2px;font-size:11px;color:var(--ink);min-height:56px}
+.tabs button span{display:block;font-size:22px}.tabs button[aria-current=page]{color:var(--forest);font-weight:700;background:var(--soft)}
+.card{background:var(--white);border-radius:18px;padding:14px;margin:10px 0;box-shadow:0 1px 4px #0001}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.seg{display:flex;background:#eee6d6;border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;padding:10px 4px;border-radius:10px;font-size:15px;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--forest);color:var(--white)}
+button,input,select,textarea{font:inherit}
+.btn{background:var(--forest);color:var(--white);border:0;border-radius:14px;padding:12px 16px;min-height:44px}
+.btn.alt{background:var(--soft);color:var(--forest)}.btn.danger{background:var(--red)}
+.fab{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;background:var(--yellow);color:var(--ink);font-size:30px;border:0;box-shadow:0 3px 8px #0003}
+input,select,textarea{width:100%;padding:11px;border:1px solid #bbb;border-radius:12px;background:var(--white);margin:4px 0 10px;min-height:44px}
+label{font-size:14px;font-weight:600}
+.badge{border-radius:99px;padding:4px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.ok{background:#e3f3da;color:#25612c}.warn{background:#fdecc4;color:#7a4b00}.bad{background:#f9d6d3;color:var(--red)}.na{background:#eee;color:#555}
+.small{font-size:13px;opacity:.75}.q button{width:36px;height:36px;border-radius:50%;border:1px solid #bbb;background:var(--white)}
+.modal{position:fixed;inset:0;background:#0007;display:flex;align-items:flex-end;z-index:9}
+.modal[hidden]{display:none}.sheet{background:var(--cream);width:100%;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px;max-width:640px;margin:auto}
+.disc{background:#fff3d6;border-left:4px solid var(--yellow);padding:10px;border-radius:8px;font-size:13px;margin:10px 0}
+.bar{height:10px;background:#e6e0d2;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--forest)}
+.chk{display:flex;gap:12px;align-items:center}.chk input{width:26px;height:26px;margin:0}.done span.n{text-decoration:line-through;opacity:.55}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="logo" aria-hidden="true">🥦</div><div><h1 id="title">Frigo Futé</h1><p id="subtitle"></p></div></header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabs" id="nav" aria-label="Navigation"></nav>
+<div id="modal" class="modal" hidden></div>
+<script>
+const I18N={
+fr:{cloud:'Compte (facultatif)',cloudHelp:'Retrouvez vos aliments sur plusieurs appareils via le serveur Frigo Futé de votre site WordPress. Sans compte, tout reste sur ce téléphone.',server:'Adresse du site (https://…)',password:'Mot de passe',connect:'Se connecter',syncNow:'Synchroniser',disconnect:'Déconnecter',lastSync:'Dernière synchro',syncing:'Synchronisation…',syncOk:'Synchronisé : {a} envoyé(s), {b} reçu(s).',syncAuth:'Identifiants incorrects.',syncFail:'Échec : vérifiez l’adresse et votre connexion.',syncRate:'Trop de tentatives, réessayez plus tard.',httpsOnly:'L’adresse doit commencer par https://',fridge:'Frigo',freezer:'Congélateur',pantry:'Placard',recipes:'Recettes',shopping:'Courses',budget:'Budget',profile:'Profil',
+slogan:'Mangez mieux. Gaspillez moins. Économisez plus.',items:'aliments suivis',search:'Rechercher…',add:'Ajouter',edit:'Modifier',save:'Enregistrer',cancel:'Annuler',del:'Supprimer',
+name:'Nom',qty:'Quantité',unit:'Unité',location:'Emplacement',date:'Date indiquée sur l’emballage',dtype:'Type de date',useby:'À consommer jusqu’au (DLC)',bestbefore:'À consommer de préférence avant (DDM)',unknown:'Date inconnue',price:'Prix (facultatif)',notes:'Notes',
+d_expired:'Date dépassée',d_today:'Aujourd’hui',d_left:'{n} j',empty:'Rien ici pour le moment.',
+safety:'La date indiquée est une information, pas une garantie : vérifiez toujours l’aspect, l’odeur et les conditions de conservation.',
+cookable:'Réalisables',almost:'Presque',missing:'Manque',have:'Vous avez',servings:'personnes',min:'min',addMissing:'Ajouter les manquants aux courses',steps:'Préparation',allergen:'Allergènes : informations indicatives, contaminations croisées possibles. Vérifiez toujours les étiquettes.',
+noRecipes:'Ajoutez des aliments pour voir des recettes.',useSoon:'À utiliser en priorité',
+category:'Catégorie',cats:{produce:'Fruits et légumes',meat:'Viandes et poissons',dairy:'Produits laitiers',grocery:'Épicerie',frozen:'Surgelés',drinks:'Boissons',hygiene:'Hygiène',cleaning:'Entretien',other:'Autres'},
+clearBought:'Retirer les achats cochés',paid:'Prix payé (facultatif)',spent:'Dépensé',budgetMonth:'Budget mensuel',thisMonth:'Ce mois-ci',byCat:'Par catégorie',lastMonth:'Mois dernier',
+estNote:'Les montants sont ceux que vous saisissez. Aucune économie n’est calculée automatiquement.',
+language:'Langue',currency:'Devise',export:'Exporter mes données',wipe:'Supprimer toutes mes données',wipeAsk:'Supprimer définitivement toutes les données de cet appareil ?',
+privacy:'Vos données restent sur cet appareil. Sans compte facultatif : aucun envoi, aucune publicité.',version:'Version',
+quickAdd:'Ajouter un produit',},
+en:{cloud:'Account (optional)',cloudHelp:'Get your items on several devices through the Frigo Futé server on your WordPress site. Without an account, everything stays on this phone.',server:'Site address (https://…)',password:'Password',connect:'Sign in',syncNow:'Sync now',disconnect:'Disconnect',lastSync:'Last sync',syncing:'Syncing…',syncOk:'Synced: {a} sent, {b} received.',syncAuth:'Wrong credentials.',syncFail:'Failed: check the address and your connection.',syncRate:'Too many attempts, try again later.',httpsOnly:'The address must start with https://',fridge:'Fridge',freezer:'Freezer',pantry:'Pantry',recipes:'Recipes',shopping:'Shopping',budget:'Budget',profile:'Profile',
+slogan:'Eat smarter. Waste less. Save more.',items:'items tracked',search:'Search…',add:'Add',edit:'Edit',save:'Save',cancel:'Cancel',del:'Delete',
+name:'Name',qty:'Quantity',unit:'Unit',location:'Location',date:'Date printed on the package',dtype:'Date type',useby:'Use by',bestbefore:'Best before',unknown:'Unknown date',price:'Price (optional)',notes:'Notes',
+d_expired:'Date passed',d_today:'Today',d_left:'{n} d',empty:'Nothing here yet.',
+safety:'The printed date is information, not a guarantee: always check appearance, smell and storage conditions.',
+cookable:'Ready to cook',almost:'Almost',missing:'Missing',have:'You have',servings:'servings',min:'min',addMissing:'Add missing items to shopping list',steps:'Method',allergen:'Allergens: indicative information, cross-contamination possible. Always check labels.',
+noRecipes:'Add food to see recipes.',useSoon:'Use first',
+category:'Category',cats:{produce:'Fruit & vegetables',meat:'Meat & fish',dairy:'Dairy',grocery:'Pantry goods',frozen:'Frozen',drinks:'Drinks',hygiene:'Hygiene',cleaning:'Cleaning',other:'Other'},
+clearBought:'Remove checked items',paid:'Price paid (optional)',spent:'Spent',budgetMonth:'Monthly budget',thisMonth:'This month',byCat:'By category',lastMonth:'Last month',
+estNote:'Amounts are the ones you enter. No saving is computed automatically.',
+language:'Language',currency:'Currency',export:'Export my data',wipe:'Delete all my data',wipeAsk:'Permanently delete all data on this device?',
+privacy:'Your data stays on this device. No account, no upload, no ads in this version.',version:'Version',quickAdd:'Add an item'},
+pt:{cloud:'Conta (opcional)',cloudHelp:'Tenha seus alimentos em vários aparelhos pelo servidor Frigo Futé do seu site WordPress. Sem conta, tudo fica neste celular.',server:'Endereço do site (https://…)',password:'Senha',connect:'Entrar',syncNow:'Sincronizar',disconnect:'Desconectar',lastSync:'Última sincronização',syncing:'Sincronizando…',syncOk:'Sincronizado: {a} enviado(s), {b} recebido(s).',syncAuth:'Credenciais incorretas.',syncFail:'Falha: verifique o endereço e sua conexão.',syncRate:'Muitas tentativas, tente mais tarde.',httpsOnly:'O endereço deve começar com https://',fridge:'Geladeira',freezer:'Freezer',pantry:'Despensa',recipes:'Receitas',shopping:'Compras',budget:'Orçamento',profile:'Perfil',
+slogan:'Coma melhor. Desperdice menos. Economize mais.',items:'alimentos',search:'Buscar…',add:'Adicionar',edit:'Editar',save:'Salvar',cancel:'Cancelar',del:'Excluir',
+name:'Nome',qty:'Quantidade',unit:'Unidade',location:'Local',date:'Data impressa na embalagem',dtype:'Tipo de data',useby:'Consumir até (validade)',bestbefore:'Consumir de preferência antes de',unknown:'Data desconhecida',price:'Preço (opcional)',notes:'Notas',
+d_expired:'Data vencida',d_today:'Hoje',d_left:'{n} d',empty:'Nada aqui ainda.',
+safety:'A data impressa é uma informação, não uma garantia: verifique sempre aparência, cheiro e conservação.',
+cookable:'Prontas',almost:'Quase',missing:'Falta',have:'Você tem',servings:'porções',min:'min',addMissing:'Adicionar o que falta às compras',steps:'Preparo',allergen:'Alérgenos: informação indicativa, contaminação cruzada possível. Confira sempre os rótulos.',
+noRecipes:'Adicione alimentos para ver receitas.',useSoon:'Usar primeiro',
+category:'Categoria',cats:{produce:'Frutas e legumes',meat:'Carnes e peixes',dairy:'Laticínios',grocery:'Mercearia',frozen:'Congelados',drinks:'Bebidas',hygiene:'Higiene',cleaning:'Limpeza',other:'Outros'},
+clearBought:'Remover itens marcados',paid:'Preço pago (opcional)',spent:'Gasto',budgetMonth:'Orçamento mensal',thisMonth:'Este mês',byCat:'Por categoria',lastMonth:'Mês passado',
+estNote:'Os valores são os que você informa. Nenhuma economia é calculada automaticamente.',
+language:'Idioma',currency:'Moeda',export:'Exportar meus dados',wipe:'Excluir todos os meus dados',wipeAsk:'Excluir definitivamente todos os dados deste aparelho?',
+privacy:'Seus dados ficam neste aparelho. Sem conta, sem envio, sem anúncios nesta versão.',version:'Versão',quickAdd:'Adicionar item'}
+};
+
+</script>
+<script>
+// k = clé d'ingrédient ; w = mots reconnus dans le nom d'un aliment (toutes langues, sans accents).
+const ING={
+egg:{w:['oeuf','egg','ovo'],fr:'œufs',en:'eggs',pt:'ovos'},tomato:{w:['tomate','tomato'],fr:'tomates',en:'tomatoes',pt:'tomates'},
+onion:{w:['oignon','onion','cebola'],fr:'oignon',en:'onion',pt:'cebola'},rice:{w:['riz','rice','arroz'],fr:'riz',en:'rice',pt:'arroz'},
+pasta:{w:['pate','pasta','macarr','spaghetti','massa'],fr:'pâtes',en:'pasta',pt:'massa'},cheese:{w:['fromage','cheese','queijo','cheddar','gruy'],fr:'fromage',en:'cheese',pt:'queijo'},
+potato:{w:['pomme de terre','potato','batata'],fr:'pommes de terre',en:'potatoes',pt:'batatas'},milk:{w:['lait','milk','leite'],fr:'lait',en:'milk',pt:'leite'},
+spinach:{w:['epinard','spinach','espinafre'],fr:'épinards',en:'spinach',pt:'espinafre'},bread:{w:['pain','bread','pao'],fr:'pain',en:'bread',pt:'pão'},
+yogurt:{w:['yaourt','yogurt','iogurte'],fr:'yaourt',en:'yogurt',pt:'iogurte'},carrot:{w:['carotte','carrot','cenoura'],fr:'carottes',en:'carrots',pt:'cenouras'},
+chicken:{w:['poulet','chicken','frango'],fr:'poulet',en:'chicken',pt:'frango'},flour:{w:['farine','flour','farinha'],fr:'farine',en:'flour',pt:'farinha'}};
+const RECIPES=[
+{id:'omelette',n:{fr:'Omelette au fromage',en:'Cheese omelette',pt:'Omelete de queijo'},ing:['egg','cheese'],serv:2,prep:5,cook:5,
+ s:{fr:['Battre les œufs.','Cuire à la poêle.','Ajouter le fromage et plier.'],en:['Beat the eggs.','Cook in a pan.','Add cheese and fold.'],pt:['Bata os ovos.','Cozinhe na frigideira.','Adicione o queijo e dobre.']}},
+{id:'tomrice',n:{fr:'Riz à la tomate',en:'Tomato rice',pt:'Arroz com tomate'},ing:['rice','tomato','onion'],serv:3,prep:10,cook:20,
+ s:{fr:['Faire revenir l’oignon.','Ajouter les tomates puis le riz.','Couvrir d’eau et cuire 15 min.'],en:['Soften the onion.','Add tomatoes then rice.','Cover with water, cook 15 min.'],pt:['Refogue a cebola.','Adicione tomates e o arroz.','Cubra com água e cozinhe 15 min.']}},
+{id:'shak',n:{fr:'Œufs à la tomate',en:'Eggs in tomato',pt:'Ovos com tomate'},ing:['egg','tomato','onion'],serv:2,prep:10,cook:15,
+ s:{fr:['Cuire oignon et tomates.','Casser les œufs dessus.','Couvrir jusqu’à cuisson.'],en:['Cook onion and tomatoes.','Crack eggs on top.','Cover until set.'],pt:['Cozinhe cebola e tomates.','Quebre os ovos por cima.','Tampe até firmar.']}},
+{id:'pastach',n:{fr:'Pâtes au fromage',en:'Cheesy pasta',pt:'Massa ao queijo'},ing:['pasta','cheese'],serv:2,prep:5,cook:12,
+ s:{fr:['Cuire les pâtes.','Égoutter, ajouter le fromage.','Mélanger.'],en:['Boil pasta.','Drain, stir in cheese.','Mix.'],pt:['Cozinhe a massa.','Escorra e misture o queijo.','Mexa.']}},
+{id:'gratin',n:{fr:'Gratin de pommes de terre',en:'Potato gratin',pt:'Gratinado de batata'},ing:['potato','milk','cheese'],serv:4,prep:15,cook:45,
+ s:{fr:['Trancher les pommes de terre.','Couvrir de lait et de fromage.','Cuire 45 min à 180 °C.'],en:['Slice potatoes.','Cover with milk and cheese.','Bake 45 min at 180 °C.'],pt:['Fatie as batatas.','Cubra com leite e queijo.','Asse 45 min a 180 °C.']}},
+{id:'spomel',n:{fr:'Omelette aux épinards',en:'Spinach omelette',pt:'Omelete de espinafre'},ing:['egg','spinach'],serv:2,prep:5,cook:8,
+ s:{fr:['Faire tomber les épinards.','Ajouter les œufs battus.','Cuire des deux côtés.'],en:['Wilt the spinach.','Add beaten eggs.','Cook both sides.'],pt:['Murche o espinafre.','Adicione os ovos batidos.','Doure dos dois lados.']}},
+{id:'tartine',n:{fr:'Tartine gratinée',en:'Cheese toast',pt:'Torrada de queijo'},ing:['bread','cheese'],serv:1,prep:2,cook:5,
+ s:{fr:['Poser le fromage sur le pain.','Gratiner 5 min.'],en:['Top bread with cheese.','Grill 5 min.'],pt:['Cubra o pão com queijo.','Grelhe 5 min.']}},
+{id:'pouletriz',n:{fr:'Poulet aux carottes et riz',en:'Chicken, carrots and rice',pt:'Frango com cenoura e arroz'},ing:['chicken','carrot','rice'],serv:4,prep:15,cook:30,
+ s:{fr:['Dorer le poulet.','Ajouter carottes et riz.','Couvrir d’eau, cuire 20 min.'],en:['Brown the chicken.','Add carrots and rice.','Cover with water, cook 20 min.'],pt:['Doure o frango.','Adicione cenouras e arroz.','Cubra com água, cozinhe 20 min.']}}];
+
+</script>
+<script>
+'use strict';
+/* Synchronisation facultative avec le plugin WordPress (aliments uniquement).
+   Stratégie : le plus récent gagne, élément par élément. Fonctionne dans le navigateur et sous Node (tests). */
+const FFSync=(()=>{
+ const DT={useby:'use_by',bestbefore:'best_before',unknown:'unknown'};
+ const DTR={use_by:'useby',best_before:'bestbefore',unknown:'unknown'};
+ const ts=s=>Date.parse(String(s).replace(' ','T')+'Z');
+ const b64=s=>typeof btoa==='function'?btoa(unescape(encodeURIComponent(s))):Buffer.from(s,'utf8').toString('base64');
+ const toRemote=(it,cur)=>({name:it.name,quantity:Number(it.qty)||0,unit:it.unit||'',location:it.loc,date_type:DT[it.dtype]||'unknown',date_value:it.date||null,price:it.price===''||it.price==null?null:Number(it.price),currency:cur,notes:it.notes||''});
+ const fromRemote=r=>({name:r.name,qty:r.quantity,unit:r.unit||'',loc:['fridge','freezer','pantry'].includes(r.location)?r.location:'pantry',dtype:DTR[r.date_type]||'unknown',date:r.date_value||'',price:r.price==null?'':r.price,notes:r.notes||''});
+ const authHeader=c=>'Basic '+b64(c.user+':'+c.pass);
+
+ async function api(ctx,method,path,body){
+  const res=await ctx.fetch(ctx.base.replace(/\/+$/,'')+'/wp-json/frigo-fute/v1'+path,{method,headers:Object.assign({'Authorization':authHeader(ctx.cred),'Accept':'application/json'},body?{'Content-Type':'application/json'}:{}),body:body?JSON.stringify(body):undefined});
+  let json=null;try{json=await res.json();}catch(e){}
+  if(res.status===401)throw Object.assign(new Error('auth'),{code:'auth'});
+  if(!res.ok&&!(method==='DELETE'&&res.status===404))throw Object.assign(new Error('http '+res.status),{code:'http',status:res.status});
+  return json;
+ }
+ async function connect(base,email,password,device,fetchFn){
+  const res=await fetchFn(base.replace(/\/+$/,'')+'/wp-json/frigo-fute/v1/auth/app-token',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password,device})});
+  const j=await res.json().catch(()=>null);
+  if(!res.ok)throw Object.assign(new Error('connect'),{code:res.status===401?'auth':res.status===429?'rate':'http',status:res.status});
+  return {user:j.data.username,pass:j.data.app_password};
+ }
+ const toRemoteShop=it=>({name:it.name,category:it.cat,checked:!!it.done});
+ const fromRemoteShop=r=>({name:r.name,cat:r.category,done:!!r.checked});
+ /** Synchronise une collection : plus récent gagne ; suppressions propagées. */
+ async function syncCollection(list,gone,path,toR,fromR,ctx,st){
+  const remote=new Map();
+  for(let page=1;;page++){
+   const j=await api(ctx,'GET',path+'?per_page=100&page='+page);
+   j.data.forEach(r=>remote.set(r.id,r));
+   if(!j.data.length||remote.size>=j.meta.total)break;
+  }
+  for(const rid of gone){await api(ctx,'DELETE',path+'/'+rid);st.deleted++;remote.delete(rid);}
+  const keep=[];
+  for(const it of list){
+   if(!it.rid){const j=await api(ctx,'POST',path,toR(it,ctx.currency));it.rid=j.data.id;it.updated=it.sat=ts(j.data.updated_at);st.pushed++;keep.push(it);continue;}
+   const r=remote.get(it.rid);
+   if(!r){st.deleted++;continue;}
+   remote.delete(it.rid);
+   const rt=ts(r.updated_at);
+   if((it.updated||0)>(it.sat||0)&&(it.updated||0)>=rt){const j=await api(ctx,'PUT',path+'/'+it.rid,toR(it,ctx.currency));it.updated=it.sat=ts(j.data.updated_at);st.pushed++;}
+   else if(rt>(it.sat||0)){Object.assign(it,fromR(r),{updated:rt,sat:rt});st.pulled++;}
+   keep.push(it);
+  }
+  for(const r of remote.values()){const t=ts(r.updated_at);keep.push(Object.assign({id:'r'+r.id,rid:r.id,created:t,updated:t,sat:t},fromR(r)));st.pulled++;}
+  return keep;
+ }
+ /** D = données locales {items, shop, gone, goneShop}, ctx = {base,cred,fetch,currency}. */
+ async function run(D,ctx){
+  const st={pushed:0,pulled:0,deleted:0};
+  D.gone=D.gone||[];D.goneShop=D.goneShop||[];D.shop=D.shop||[];
+  D.items=await syncCollection(D.items,D.gone.slice(),'/items',toRemote,fromRemote,ctx,st);D.gone=[];
+  D.shop=await syncCollection(D.shop,D.goneShop.slice(),'/shopping-items',toRemoteShop,fromRemoteShop,ctx,st);D.goneShop=[];
+  return st;
+ }
+ return {run,connect,toRemote,fromRemote,ts};
+})();
+if(typeof module!=='undefined')module.exports=FFSync;
+
+</script>
+<script>
+'use strict';
+const KEY='ff_data_v1';
+const LOCS=['fridge','freezer','pantry'];
+const CATS=['produce','meat','dairy','grocery','frozen','drinks','hygiene','cleaning','other'];
+const CUR={EUR:'€',USD:'$',BRL:'R$'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[̀-ͯ]/g,'');
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const today=()=>new Date().toISOString().slice(0,10);
+
+function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[],gone:[],goneShop:[],cloud:null};}
+let D=load(); let tab='fridge'; let loc='fridge'; let q=''; let rtab='cook';
+let MEM='{}';
+function load(){try{return Object.assign(defaults(),JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){return defaults();}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D));}catch(e){MEM=JSON.stringify(D);}}
+const T=k=>(I18N[D.lang][k]??I18N.fr[k]??k);
+const money=n=>(Number(n)||0).toFixed(2)+' '+CUR[D.currency];
+
+function days(date){if(!date)return null;return Math.round((new Date(date+'T00:00:00')-new Date(today()+'T00:00:00'))/864e5);}
+function badge(it){const d=days(it.date);
+ if(d===null)return`<span class="badge na">?</span>`;
+ if(d<0)return`<span class="badge bad">⚠ ${esc(T('d_expired'))}</span>`;
+ if(d===0)return`<span class="badge warn">⚠ ${esc(T('d_today'))}</span>`;
+ return`<span class="badge ${d<=3?'warn':'ok'}">${d<=3?'⚠ ':''}${esc(T('d_left').replace('{n}',d))}</span>`;}
+
+const TABS=[['fridge','🧊','fridge'],['recipes','🍳','recipes'],['shopping','🛒','shopping'],['budget','💶','budget'],['profile','👤','profile']];
+function render(){
+ document.documentElement.lang=D.lang;
+ $('#subtitle').textContent=D.items.length+' '+T('items');
+ $('#nav').innerHTML=TABS.map(([id,ic,k])=>`<button data-tab="${id}" ${tab===id?'aria-current="page"':''}><span aria-hidden="true">${ic}</span>${esc(T(k))}</button>`).join('');
+ const v=$('#view');
+ v.innerHTML=({fridge:vInv,recipes:vRec,shopping:vShop,budget:vBud,profile:vProf})[tab]();
+}
+function vInv(){
+ const list=D.items.filter(i=>i.loc===loc&&(!q||norm(i.name).includes(norm(q)))).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+ return`<div class="seg" role="group">${LOCS.map(l=>`<button data-loc="${l}" aria-pressed="${loc===l}">${esc(T(l))}</button>`).join('')}</div>
+ <input id="q" type="search" placeholder="${esc(T('search'))}" value="${esc(q)}" aria-label="${esc(T('search'))}" style="margin-top:10px">
+ ${list.length?list.map(i=>`<div class="card"><div class="row"><div><b>${esc(i.name)}</b><div class="small">${esc(i.qty)} ${esc(i.unit)}${i.date?' · '+esc(i.date):''}</div></div>${badge(i)}</div>
+ <div class="row" style="margin-top:8px"><span class="q"><button data-act="dec" data-id="${i.id}" aria-label="−">−</button> <button data-act="inc" data-id="${i.id}" aria-label="+">+</button></span>
+ <span><button class="btn alt" data-act="edit" data-id="${i.id}">${esc(T('edit'))}</button></span></div></div>`).join(''):`<p class="small">${esc(T('empty'))}</p>`}
+ <div class="disc">${esc(T('safety'))}</div><button class="fab" data-act="new" aria-label="${esc(T('add'))}">+</button>`;
+}
+function itemForm(it){it=it||{name:'',qty:1,unit:'',loc,dtype:'useby',date:'',price:'',notes:''};
+ $('#modal').hidden=false;$('#modal').innerHTML=`<form class="sheet" id="f"><h2>${esc(it.id?T('edit'):T('add'))}</h2>
+ <label>${esc(T('name'))}<input name="name" required maxlength="80" value="${esc(it.name)}"></label>
+ <div class="row"><label style="flex:1">${esc(T('qty'))}<input name="qty" type="number" step="any" min="0" value="${esc(it.qty)}"></label><label style="flex:1">${esc(T('unit'))}<input name="unit" maxlength="12" value="${esc(it.unit)}"></label></div>
+ <label>${esc(T('location'))}<select name="loc">${LOCS.map(l=>`<option value="${l}" ${it.loc===l?'selected':''}>${esc(T(l))}</option>`).join('')}</select></label>
+ <label>${esc(T('dtype'))}<select name="dtype"><option value="useby" ${it.dtype==='useby'?'selected':''}>${esc(T('useby'))}</option><option value="bestbefore" ${it.dtype==='bestbefore'?'selected':''}>${esc(T('bestbefore'))}</option><option value="unknown" ${it.dtype==='unknown'?'selected':''}>${esc(T('unknown'))}</option></select></label>
+ <label>${esc(T('date'))}<input name="date" type="date" value="${esc(it.date)}"></label>
+ <label>${esc(T('price'))}<input name="price" type="number" step="0.01" min="0" value="${esc(it.price)}"></label>
+ <label>${esc(T('notes'))}<textarea name="notes" maxlength="300">${esc(it.notes)}</textarea></label>
+ <div class="row"><button class="btn" type="submit">${esc(T('save'))}</button><button class="btn alt" type="button" data-act="close">${esc(T('cancel'))}</button>${it.id?`<button class="btn danger" type="button" data-act="del" data-id="${it.id}">${esc(T('del'))}</button>`:''}</div></form>`;
+ $('#f').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+  const o={name:f.name.trim(),qty:Number(f.qty)||0,unit:f.unit.trim(),loc:f.loc,dtype:f.dtype,date:f.dtype==='unknown'?'':f.date,price:f.price===''?'':Number(f.price),notes:f.notes.trim()};
+  if(it.id)Object.assign(D.items.find(x=>x.id===it.id),o,{updated:Date.now()});else D.items.push(Object.assign({id:uid(),created:Date.now(),updated:Date.now()},o));
+  if(!it.id&&o.price!==''&&o.price>0)D.expenses.push({id:uid(),date:today(),amount:o.price,cat:'grocery',label:o.name});
+  save();loc=o.loc;closeModal();render();};
+}
+function closeModal(){$('#modal').hidden=true;$('#modal').innerHTML='';}
+
+function matchKey(name){const n=norm(name);return Object.keys(ING).filter(k=>ING[k].w.some(w=>n.includes(w)));}
+function stock(){const s=new Map();D.items.forEach(i=>{if(i.qty>0)matchKey(i.name).forEach(k=>s.set(k,Math.min(s.get(k)??9e9,days(i.date)??9e9)));});return s;}
+function vRec(){
+ if(!D.items.length)return`<p class="small">${esc(T('noRecipes'))}</p>`;
+ const st=stock();
+ const rows=RECIPES.map(r=>{const have=r.ing.filter(k=>st.has(k)),miss=r.ing.filter(k=>!st.has(k));const urg=Math.min(...have.map(k=>st.get(k)),9e9);return{r,have,miss,urg};})
+  .filter(x=>x.have.length);
+ const cook=rows.filter(x=>!x.miss.length).sort((a,b)=>a.urg-b.urg),alm=rows.filter(x=>x.miss.length).sort((a,b)=>a.miss.length-b.miss.length);
+ const sel=rtab==='cook'?cook:alm;
+ return`<div class="seg"><button data-rtab="cook" aria-pressed="${rtab==='cook'}">${esc(T('cookable'))} (${cook.length})</button><button data-rtab="almost" aria-pressed="${rtab==='almost'}">${esc(T('almost'))} (${alm.length})</button></div>
+ ${sel.length?sel.map(({r,have,miss,urg})=>`<div class="card"><div class="row"><b>${esc(r.n[D.lang])}</b>${urg<=3?`<span class="badge warn">${esc(T('useSoon'))}</span>`:''}</div>
+ <div class="small">${r.serv} ${esc(T('servings'))} · ${r.prep+r.cook} ${esc(T('min'))}</div>
+ <p>✅ ${esc(have.map(k=>ING[k][D.lang]).join(', '))}</p>${miss.length?`<p>❌ ${esc(T('missing'))} : ${esc(miss.map(k=>ING[k][D.lang]).join(', '))}</p><button class="btn alt" data-act="addmiss" data-id="${r.id}">${esc(T('addMissing'))}</button>`:''}
+ <details><summary>${esc(T('steps'))}</summary><ol>${r.s[D.lang].map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details></div>`).join(''):`<p class="small">${esc(T('empty'))}</p>`}
+ <div class="disc">${esc(T('allergen'))}</div>`;
+}
+function vShop(){
+ const groups=CATS.map(c=>[c,D.shop.filter(s=>s.cat===c)]).filter(g=>g[1].length);
+ return`<form id="sf" class="card"><div class="row"><input name="name" required maxlength="80" placeholder="${esc(T('quickAdd'))}" aria-label="${esc(T('quickAdd'))}" style="margin:0"><select name="cat" style="width:auto;margin:0" aria-label="${esc(T('category'))}">${CATS.map(c=>`<option value="${c}">${esc(T('cats')[c])}</option>`).join('')}</select><button class="btn" aria-label="${esc(T('add'))}">+</button></div></form>
+ ${groups.map(([c,l])=>`<h3>${esc(T('cats')[c])}</h3>`+l.map(s=>`<div class="card chk ${s.done?'done':''}"><input type="checkbox" data-act="tick" data-id="${s.id}" ${s.done?'checked':''} aria-label="${esc(s.name)}"><span class="n" style="flex:1">${esc(s.name)}</span></div>`).join('')).join('')||`<p class="small">${esc(T('empty'))}</p>`}
+ ${D.shop.some(s=>s.done)?`<button class="btn" data-act="clear">${esc(T('clearBought'))}</button>`:''}`;
+}
+const monthKey=d=>d.slice(0,7);
+function vBud(){
+ const now=today(),mk=monthKey(now);const pd=new Date();pd.setMonth(pd.getMonth()-1);const pk=monthKey(pd.toISOString());
+ const sum=k=>D.expenses.filter(e=>monthKey(e.date)===k).reduce((a,e)=>a+e.amount,0);
+ const spent=sum(mk),prev=sum(pk),pct=Math.min(100,D.budget?spent/D.budget*100:0);
+ const by={};D.expenses.filter(e=>monthKey(e.date)===mk).forEach(e=>by[e.cat]=(by[e.cat]||0)+e.amount);
+ const R=70,C=2*Math.PI*R;
+ return`<div class="card" style="text-align:center"><svg viewBox="0 0 180 180" width="180" role="img" aria-label="${esc(T('spent'))} ${esc(money(spent))}"><circle cx="90" cy="90" r="${R}" fill="none" stroke="#e6e0d2" stroke-width="18"/><circle cx="90" cy="90" r="${R}" fill="none" stroke="${spent>D.budget?'#B3261E':'#173F35'}" stroke-width="18" stroke-dasharray="${C*pct/100} ${C}" transform="rotate(-90 90 90)"/><text x="90" y="88" text-anchor="middle" font-size="12">${esc(T('spent'))}</text><text x="90" y="110" text-anchor="middle" font-size="20" font-weight="700">${esc(money(spent))}</text></svg>
+ <div class="small">${esc(T('thisMonth'))} · ${esc(T('lastMonth'))} : ${esc(money(prev))}</div></div>
+ <div class="card"><label>${esc(T('budgetMonth'))} (${CUR[D.currency]})<input id="bud" type="number" min="0" step="1" value="${D.budget}"></label></div>
+ <div class="card"><b>${esc(T('byCat'))}</b>${Object.keys(by).map(c=>`<div class="row small"><span>${esc(T('cats')[c]||c)}</span><span>${esc(money(by[c]))}</span></div><div class="bar"><i style="width:${spent?by[c]/spent*100:0}%"></i></div>`).join('')||`<p class="small">${esc(T('empty'))}</p>`}</div>
+ <form id="ef" class="card"><div class="row"><input name="amount" type="number" min="0.01" step="0.01" required placeholder="${esc(T('spent'))}" style="margin:0"><select name="cat" style="width:auto;margin:0">${CATS.map(c=>`<option value="${c}">${esc(T('cats')[c])}</option>`).join('')}</select><button class="btn">+</button></div></form>
+ <div class="disc">${esc(T('estNote'))}</div>`;
+}
+function vCloud(){
+ if(D.cloud)return`<div class="card"><b>☁️ ${esc(T('cloud'))}</b><p class="small">${esc(D.cloud.user)} · ${esc(D.cloud.base)}${D.cloud.last?'<br>'+esc(T('lastSync'))+' : '+esc(new Date(D.cloud.last).toLocaleString()):''}</p><p id="cmsg" class="small" role="status">${esc(cmsg)}</p><div class="row"><button class="btn" data-act="sync">${esc(T('syncNow'))}</button><button class="btn alt" data-act="disconnect">${esc(T('disconnect'))}</button></div></div>`;
+ return`<form id="cf" class="card"><b>☁️ ${esc(T('cloud'))}</b><p class="small">${esc(T('cloudHelp'))}</p>
+ <label>${esc(T('server'))}<input name="base" type="url" required placeholder="https://" autocomplete="url"></label>
+ <label>E-mail<input name="email" type="email" required autocomplete="username"></label>
+ <label>${esc(T('password'))}<input name="password" type="password" required autocomplete="current-password"></label>
+ <p id="cmsg" class="small" role="status">${esc(cmsg)}</p><button class="btn">${esc(T('connect'))}</button></form>`;
+}
+let cmsg='';
+function vProf(){
+ return`<div class="card"><label>${esc(T('language'))}<select id="lang"><option value="fr" ${D.lang==='fr'?'selected':''}>Français</option><option value="en" ${D.lang==='en'?'selected':''}>English</option><option value="pt" ${D.lang==='pt'?'selected':''}>Português (BR)</option></select></label>
+ <label>${esc(T('currency'))}<select id="cur">${Object.keys(CUR).map(c=>`<option ${D.currency===c?'selected':''}>${c}</option>`).join('')}</select></label></div>
+ ${vCloud()}
+ <div class="disc">${esc(T('privacy'))}</div>
+ <p><button class="btn alt" data-act="export">${esc(T('export'))}</button></p><p><button class="btn danger" data-act="wipe">${esc(T('wipe'))}</button></p>
+ <p class="small">${esc(T('slogan'))}<br>${esc(T('version'))} 0.1.0</p>`;
+}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-tab],[data-loc],[data-rtab],[data-act]');if(!t)return;
+ if(t.dataset.tab){tab=t.dataset.tab;return render();}
+ if(t.dataset.loc){loc=t.dataset.loc;return render();}
+ if(t.dataset.rtab){rtab=t.dataset.rtab;return render();}
+ const id=t.dataset.id,it=D.items.find(x=>x.id===id);
+ switch(t.dataset.act){
+  case'new':return itemForm();
+  case'edit':return itemForm(it);
+  case'close':return closeModal();
+  case'del':if(it&&it.rid)D.gone.push(it.rid);D.items=D.items.filter(x=>x.id!==id);save();closeModal();return render();
+  case'inc':it.qty=Math.round((it.qty+1)*100)/100;it.updated=Date.now();save();return render();
+  case'dec':it.qty=Math.max(0,Math.round((it.qty-1)*100)/100);it.updated=Date.now();save();return render();
+  case'addmiss':{const r=RECIPES.find(x=>x.id===id);const st=stock();r.ing.filter(k=>!st.has(k)).forEach(k=>{const n=ING[k][D.lang];if(!D.shop.some(s=>!s.done&&norm(s.name)===norm(n)))D.shop.push({id:uid(),name:n,cat:'other',done:false,updated:Date.now()});});save();tab='shopping';return render();}
+  case'clear':D.shop.filter(s=>s.done&&s.rid).forEach(s=>D.goneShop.push(s.rid));D.shop=D.shop.filter(s=>!s.done);save();return render();
+  case'sync':return doSync();
+  case'disconnect':D.cloud=null;D.items.concat(D.shop).forEach(i=>{delete i.rid;delete i.sat;});D.gone=[];D.goneShop=[];save();return render();
+  case'export':{const b=new Blob([JSON.stringify(Object.assign({},D,{cloud:D.cloud?{base:D.cloud.base,user:D.cloud.user}:null}),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='frigo-fute-export.json';a.click();return;}
+  case'wipe':if(confirm(T('wipeAsk'))){const l=D.lang,c=D.currency;D=defaults();D.lang=l;D.currency=c;save();render();}return;
+ }});
+document.addEventListener('change',e=>{
+ if(e.target.dataset.act==='tick'){const s=D.shop.find(x=>x.id===e.target.dataset.id);s.done=e.target.checked;s.updated=Date.now();save();return render();}
+ if(e.target.id==='lang'){D.lang=e.target.value;save();render();}
+ if(e.target.id==='cur'){D.currency=e.target.value;save();render();}
+ if(e.target.id==='bud'){D.budget=Math.max(0,Number(e.target.value)||0);save();render();}
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;const p=e.target.selectionStart;render();const n=$('#q');n.focus();n.setSelectionRange(p,p);}});
+async function doSync(){
+ cmsg=T('syncing');render();
+ try{const st=await FFSync.run(D,{base:D.cloud.base,cred:{user:D.cloud.user,pass:D.cloud.pass},fetch:(u,o)=>fetch(u,o),currency:D.currency});
+  D.cloud.last=Date.now();save();cmsg=T('syncOk').replace('{a}',st.pushed).replace('{b}',st.pulled);
+ }catch(e){cmsg=e.code==='auth'?T('syncAuth'):T('syncFail');}
+ render();
+}
+document.addEventListener('submit',async e=>{
+ if(e.target.id==='cf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+  if(!/^https:\/\//i.test(f.base)){cmsg=T('httpsOnly');return render();}
+  try{cmsg=T('syncing');const c=await FFSync.connect(f.base,f.email,f.password,'Android',(u,o)=>fetch(u,o));D.cloud={base:f.base.replace(/\/+$/,''),user:c.user,pass:c.pass,last:0};save();cmsg='';render();doSync();}
+  catch(x){cmsg=x.code==='auth'?T('syncAuth'):x.code==='rate'?T('syncRate'):T('syncFail');render();}
+  return;}
+ if(e.target.id==='sf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.shop.push({id:uid(),name:f.name.trim(),cat:f.cat,done:false,updated:Date.now()});save();render();}
+ if(e.target.id==='ef'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.expenses.push({id:uid(),date:today(),amount:Number(f.amount),cat:f.cat,label:''});save();render();}
+});
+render();
+
+</script>
+</body>
+</html>
