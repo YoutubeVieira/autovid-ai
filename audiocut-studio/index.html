@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AudioCut Studio – Bonnes prises + SRT de contrôle</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  ::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-thumb{background:#334155;border-radius:3px}
+  .gone{color:#f87171;text-decoration:line-through;opacity:.8}
+  .ok{color:#e2e8f0}
+</style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+<header class="border-b border-slate-800 bg-slate-900/70 sticky top-0 z-10">
+  <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
+    <h1 class="font-bold">✂️ AudioCut Studio <span class="text-xs font-normal text-slate-400 ml-2">audio + texte → bonnes prises + SRT</span></h1>
+    <span id="status" class="text-xs text-slate-400"></span>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-6 flex flex-col gap-6">
+
+<section class="grid md:grid-cols-2 gap-4">
+  <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col gap-2">
+    <label class="text-xs font-semibold text-indigo-300 uppercase">1. Votre texte (script)</label>
+    <textarea id="script" rows="10" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-sm focus:outline-none focus:border-indigo-500" placeholder="Collez ici le texte que vous deviez lire…"></textarea>
+  </div>
+  <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col gap-3">
+    <label class="text-xs font-semibold text-indigo-300 uppercase">2. Votre audio (MP3 / M4A / WAV…)</label>
+    <input id="file" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.aac" class="text-sm file:mr-3 file:px-3 file:py-2 file:rounded-lg file:border-0 file:bg-indigo-600 file:text-white">
+    <div class="grid grid-cols-2 gap-2 text-xs">
+      <label class="flex flex-col gap-1">Langue parlée
+        <select id="lang" class="bg-slate-950 border border-slate-700 rounded-lg px-2 py-1.5">
+          <option value="portuguese">Português</option><option value="french">Français</option><option value="english">English</option><option value="spanish">Español</option>
+        </select></label>
+      <label class="flex flex-col gap-1">Modèle de transcription
+        <select id="model" class="bg-slate-950 border border-slate-700 rounded-lg px-2 py-1.5">
+          <option value="Xenova/whisper-tiny">Tiny (rapide, ~40 Mo)</option>
+          <option value="Xenova/whisper-base" selected>Base (~75 Mo)</option>
+          <option value="Xenova/whisper-small">Small (précis, ~250 Mo)</option>
+        </select></label>
+    </div>
+    <label class="flex flex-col gap-1 text-xs">Mots de commande (séparés par des virgules)
+      <input id="cmds" value="couper recommencer, coupez recommencez, corta recomeça, cortar recomeçar, cut restart" class="bg-slate-950 border border-slate-700 rounded-lg px-2 py-1.5"></label>
+    <div class="grid grid-cols-2 gap-2 text-xs">
+      <label class="flex flex-col gap-1">Silence max conservé : <b id="gapV">0.60 s</b>
+        <input id="gap" type="range" min="0.2" max="2" step="0.05" value="0.6"></label>
+      <label class="flex flex-col gap-1">Marge autour des mots : <b id="padV">0.10 s</b>
+        <input id="pad" type="range" min="0" max="0.4" step="0.02" value="0.1"></label>
+    </div>
+    <label class="flex items-center gap-2 text-xs text-emerald-300"><input id="auto" type="checkbox" checked class="accent-emerald-500"> Télécharger automatiquement le WAV et le SRT à la fin</label>
+    <button id="go" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:opacity-40 font-semibold text-sm">Analyser, couper et générer le SRT</button>
+    <div id="progWrap" class="hidden"><div class="h-2 bg-slate-800 rounded"><div id="prog" class="h-2 bg-indigo-500 rounded w-0"></div></div><p id="progTxt" class="text-xs text-slate-400 mt-1"></p></div>
+  </div>
+</section>
+
+<section id="result" class="hidden flex-col gap-6">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-3"><div class="text-xs text-slate-400">Durée originale</div><div id="sOrig" class="font-semibold"></div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-3"><div class="text-xs text-slate-400">Durée après coupe</div><div id="sNew" class="font-semibold text-emerald-400"></div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-3"><div class="text-xs text-slate-400">« Couper recommencer » trouvés</div><div id="sCmd" class="font-semibold text-amber-400"></div></div>
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-3"><div class="text-xs text-slate-400">Texte retrouvé dans l'audio</div><div id="sMatch" class="font-semibold text-indigo-400"></div></div>
+  </div>
+
+  <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col gap-3">
+    <div class="flex flex-wrap gap-2">
+      <button id="playCut" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm font-semibold">▶ Écouter le résultat coupé</button>
+      <button id="stop" class="px-3 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm">■ Stop</button>
+      <button id="dlWav" class="px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-sm font-semibold">Exporter l'audio (.WAV)</button>
+      <button id="dlSrt" class="px-3 py-2 rounded-xl bg-purple-600 hover:bg-purple-500 text-sm font-semibold">Exporter le SRT</button>
+      <button id="cpTxt" class="px-3 py-2 rounded-xl bg-slate-800 border border-slate-700 text-sm">Copier le texte nettoyé</button>
+    </div>
+    <canvas id="wave" class="w-full h-36 bg-slate-950 rounded-xl border border-slate-800"></canvas>
+    <div class="text-xs text-slate-400 flex gap-4"><span><span class="text-emerald-400">■</span> conservé</span><span><span class="text-amber-400">■</span> supprimé (prise ratée / commande / silence)</span></div>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+      <h3 class="font-semibold mb-2">Vérification des « couper recommencer »</h3>
+      <div id="report" class="flex flex-col gap-2 text-sm"></div>
+    </div>
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+      <h3 class="font-semibold mb-2">Texte : <span class="text-xs font-normal text-slate-400">en rouge barré = absent de l'audio (retiré)</span></h3>
+      <div id="scriptView" class="text-sm leading-relaxed max-h-80 overflow-auto"></div>
+    </div>
+  </div>
+
+  <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4">
+    <h3 class="font-semibold mb-2">SRT de contrôle (calé sur l'audio coupé)</h3>
+    <textarea id="srtOut" rows="10" readonly class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-mono"></textarea>
+  </div>
+</section>
+</main>
+
+<script type="module">
+import { pipeline, env } from 'https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2';
+env.allowLocalModels = false;
+
+const $ = id => document.getElementById(id);
+const st = {audio:null, name:'audio', words:[], keep:[], segs:[], cutBuf:null, srt:'', cleaned:'', src:null};
+
+// ---------- utilitaires ----------
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'');
+function lev(a,b){ if(a===b) return 0; const m=a.length,n=b.length; if(!m||!n) return Math.max(m,n);
+  let p=Array.from({length:n+1},(_,i)=>i); for(let i=1;i<=m;i++){ let c=[i]; for(let j=1;j<=n;j++) c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1)); p=c; } return p[n]; }
+const feq = (a,b) => a===b || (a.length>=5 && b.length>=5 && lev(a,b)<=1) || (a.length>=8 && b.length>=8 && lev(a,b)<=2);
+const stemEq = (a,b) => { const k=Math.min(4,a.length,b.length); return k>=3 && a.slice(0,k)===b.slice(0,k); };
+const fmt = t => { const m=Math.floor(t/60), s=t-m*60; return String(m).padStart(2,'0')+':'+s.toFixed(1).padStart(4,'0'); };
+const srtT = t => { t=Math.max(0,t); const h=Math.floor(t/3600), m=Math.floor(t%3600/60), s=Math.floor(t%60), ms=Math.round((t-Math.floor(t))*1000);
+  const p=(n,l=2)=>String(n).padStart(l,'0'); return `${p(h)}:${p(m)}:${p(s)},${p(ms,3)}`; };
+function status(t){ $('status').textContent=t; }
+function prog(p,t){ $('progWrap').classList.remove('hidden'); $('prog').style.width=(p*100)+'%'; $('progTxt').textContent=t; }
+function toast(t){ status(t); }
+function download(blob,name){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); }
+
+$('gap').oninput=()=>$('gapV').textContent=(+$('gap').value).toFixed(2)+' s';
+$('pad').oninput=()=>$('padV').textContent=(+$('pad').value).toFixed(2)+' s';
+
+// ---------- audio ----------
+async function decode(file){
+  const ctx = new (window.AudioContext||window.webkitAudioContext)();
+  const buf = await ctx.decodeAudioData(await file.arrayBuffer()); ctx.close(); return buf;
+}
+async function to16kMono(buf){
+  const len = Math.ceil(buf.duration*16000);
+  const oc = new OfflineAudioContext(1,len,16000), s = oc.createBufferSource(); s.buffer=buf; s.connect(oc.destination); s.start();
+  return (await oc.startRendering()).getChannelData(0);
+}
+
+// ---------- transcription ----------
+let asrCache={id:null,pipe:null};
+async function transcribe(buf){
+  const id=$('model').value;
+  if(asrCache.id!==id){
+    prog(.05,'Chargement du modèle de transcription (1re fois : téléchargement)…');
+    asrCache={id, pipe: await pipeline('automatic-speech-recognition', id, {progress_callback:p=>{ if(p.status==='progress') prog(.05+.25*(p.progress/100),'Téléchargement du modèle '+Math.round(p.progress)+'%'); }})};
+  }
+  prog(.3,'Transcription en cours (peut prendre quelques minutes)…');
+  const pcm = await to16kMono(buf);
+  const out = await asrCache.pipe(pcm,{return_timestamps:'word',chunk_length_s:30,stride_length_s:5,language:$('lang').value,task:'transcribe'});
+  const words=[];
+  for(const c of out.chunks){ const t=c.text.trim(); if(!norm(t)) continue;
+    const s=c.timestamp[0]??0; let e=c.timestamp[1]; if(e==null||e<=s) e=s+0.3;
+    words.push({t,n:norm(t),s,e}); }
+  return words;
+}
+
+// ---------- détection des commandes + prises ratées ----------
+function findCommands(words){
+  const phrases=$('cmds').value.split(',').map(p=>p.trim().split(/\s+/).map(norm).filter(Boolean)).filter(p=>p.length);
+  const cmds=[];
+  for(let i=0;i<words.length;i++){
+    for(const ph of phrases){
+      if(i+ph.length>words.length) continue;
+      if(ph.every((w,k)=>stemEq(words[i+k].n,w) || feq(words[i+k].n,w))){ cmds.push({cs:i,ce:i+ph.length}); i+=ph.length-1; break; }
+    }
+  }
+  return cmds;
+}
+function matchAt(words,j,probe){ for(let k=0;k<probe.length;k++){ if(j+k>=words.length||!feq(words[j+k].n,probe[k])) return false; } return true; }
+
+function applyRetakes(words){
+  const cmds=findCommands(words), removed=new Array(words.length).fill(false), info=[];
+  let prevEnd=0;
+  cmds.forEach((c,k)=>{
+    const nextStart=c.ce, nextEnd = k+1<cmds.length ? cmds[k+1].cs : words.length;
+    const after=words.slice(nextStart,Math.min(nextEnd,nextStart+4)).map(w=>w.n);
+    let from=-1, how='';
+    for(const m of [3,2,1]){
+      if(after.length<m) continue; const probe=after.slice(0,m);
+      for(let j=c.cs-m; j>=prevEnd; j--){ if(!removed[j] && matchAt(words,j,probe)){ from=j; break; } }
+      if(from>=0){ how=`premier mot repris : « ${after[0]?words[nextStart].t:''} »`; break; }
+    }
+    if(from<0){ // repli : début de la dernière phrase (pause > 0.7 s)
+      from=c.cs; for(let j=c.cs-1;j>prevEnd;j--){ if(words[j].s-words[j-1].e>0.7){ from=j; break; } if(c.cs-j>40) break; }
+      how='repli : retour à la dernière pause'; 
+    }
+    for(let j=from;j<c.ce;j++) removed[j]=true;
+    info.push({k, cmdText:words.slice(c.cs,c.ce).map(w=>w.t).join(' '), from, cs:c.cs, ce:c.ce, how, found:how.startsWith('premier'),
+      bad:words.slice(from,c.cs).map(w=>w.t).join(' '), first:words[nextStart]?words[nextStart].t:'', t:words[c.cs].s});
+    prevEnd=c.ce;
+  });
+  return {removed,info};
+}
+
+// ---------- alignement avec le script ----------
+function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spoken index (ou -1)
+  const n=spoken.length, m=scriptTok.length, W=m+1;
+  const tb=new Uint8Array((n+1)*W); let prev=new Int32Array(W), cur=new Int32Array(W);
+  for(let j=1;j<=m;j++){ prev[j]=j; tb[j]=2; }
+  for(let i=1;i<=n;i++){ cur[0]=i; tb[i*W]=1;
+    for(let j=1;j<=m;j++){
+      const d=prev[j-1]+(feq(spoken[i-1],scriptTok[j-1])?0:2), u=prev[j]+1, l=cur[j-1]+1;
+      if(d<=u&&d<=l){cur[j]=d;tb[i*W+j]=0;} else if(u<=l){cur[j]=u;tb[i*W+j]=1;} else {cur[j]=l;tb[i*W+j]=2;}
+    } [prev,cur]=[cur,prev]; }
+  const map=new Array(m).fill(-1); let i=n,j=m;
+  while(i>0||j>0){ const d=tb[i*W+j];
+    if(i>0&&j>0&&d===0){ if(feq(spoken[i-1],scriptTok[j-1])) map[j-1]=i-1; i--;j--; } else if(i>0&&(d===1||j===0)) i--; else j--; }
+  return map;
+}
+
+// ---------- segments audio ----------
+function buildSegs(words,keep,dur){
+  const pad=+$('pad').value, maxGap=+$('gap').value, raw=[];
+  words.forEach((w,i)=>{ if(!keep[i]) return;
+    const pe=i>0?words[i-1].e:0, ns=i<words.length-1?words[i+1].s:dur;
+    const s=Math.max(w.s-pad,(w.s+Math.min(pe,w.s))/2), e=Math.min(w.e+pad,(w.e+Math.max(ns,w.e))/2);
+    raw.push({s:Math.max(0,s),e:Math.min(dur,e),cut:i>0&&!keep[i-1]}); });
+  const segs=[];
+  for(const r of raw){ const l=segs[segs.length-1];
+    if(l&&!r.cut&&r.s-l.e<=maxGap){ l.e=Math.max(l.e,r.e); } else segs.push({s:r.s,e:r.e}); }
+  let off=0; for(const g of segs){ g.o=off; off+=g.e-g.s; } return segs;
+}
+const mapT = (t,segs)=>{ for(const g of segs){ if(t>=g.s&&t<=g.e) return g.o+(t-g.s); if(t<g.s) return g.o; } const l=segs[segs.length-1]; return l?l.o+(l.e-l.s):0; };
+
+function buildBuffer(buf,segs){
+  const sr=buf.sampleRate, ch=Math.min(2,buf.numberOfChannels), total=Math.max(1,Math.round(segs.reduce((a,g)=>a+(g.e-g.s),0)*sr));
+  const ctx=new (window.AudioContext||window.webkitAudioContext)(), out=ctx.createBuffer(ch,total,sr); ctx.close();
+  const fade=Math.round(0.012*sr); let pos=0;
+  for(const g of segs){ const a=Math.round(g.s*sr), b=Math.min(buf.length,Math.round(g.e*sr)), n=b-a;
+    for(let c=0;c<ch;c++){ const src=buf.getChannelData(c), dst=out.getChannelData(c);
+      for(let i=0;i<n&&pos+i<total;i++){ let v=src[a+i]; if(i<fade) v*=i/fade; else if(n-i<fade) v*=(n-i)/fade; dst[pos+i]=v; } }
+    pos+=n; }
+  return out;
+}
+function wavBlob(buf){
+  const ch=buf.numberOfChannels, n=buf.length, sr=buf.sampleRate, ab=new ArrayBuffer(44+n*ch*2), v=new DataView(ab);
+  const w=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));
+  w(0,'RIFF');v.setUint32(4,36+n*ch*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,ch,true);
+  v.setUint32(24,sr,true);v.setUint32(28,sr*ch*2,true);v.setUint16(32,ch*2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*ch*2,true);
+  const d=[...Array(ch).keys()].map(c=>buf.getChannelData(c)); let o=44;
+  for(let i=0;i<n;i++) for(let c=0;c<ch;c++){ const x=Math.max(-1,Math.min(1,d[c][i])); v.setInt16(o,x<0?x*0x8000:x*0x7fff,true); o+=2; }
+  return new Blob([ab],{type:'audio/wav'});
+}
+
+// ---------- SRT ----------
+function buildSrt(words,keep,segs,wordLabel){
+  const cues=[]; let cur=null;
+  const flush=()=>{ if(cur&&cur.txt.length) cues.push(cur); cur=null; };
+  words.forEach((w,i)=>{ if(!keep[i]) { flush(); return; }
+    const s=mapT(w.s,segs), e=mapT(w.e,segs), lab=wordLabel[i]||w.t;
+    if(cur && (s-cur.e>0.6 || cur.txt.join(' ').length>38 || cur.txt.length>=9)) flush();
+    if(!cur) cur={s,e,txt:[]};
+    cur.txt.push(lab); cur.e=Math.max(cur.e,e);
+    if(/[.!?…]$/.test(lab)) flush(); });
+  flush();
+  return cues.map((c,i)=>`${i+1}\n${srtT(c.s)} --> ${srtT(Math.max(c.e,c.s+0.2))}\n${c.txt.join(' ')}\n`).join('\n');
+}
+
+// ---------- pipeline ----------
+$('go').onclick=async()=>{
+  const f=$('file').files[0], script=$('script').value.trim();
+  if(!f) return toast('Choisissez un fichier audio.');
+  if(!script) return toast('Collez d\'abord votre texte.');
+  $('go').disabled=true;
+  try{
+    st.name=f.name.replace(/\.[^.]+$/,'');
+    prog(.02,'Décodage de l\'audio…'); st.audio=await decode(f);
+    const words=await transcribe(st.audio); st.words=words;
+    if(!words.length) throw new Error('Aucune parole détectée.');
+    prog(.9,'Détection des « couper recommencer » et alignement…');
+    const {removed,info}=applyRetakes(words);
+    // retire aussi les mots de commande isolés restants
+    const keep=removed.map(r=>!r); st.keep=keep;
+
+    // alignement script <-> prises conservées
+    const tokens=script.split(/\s+/).filter(Boolean).map(t=>({t,n:norm(t)}));
+    const stok=tokens.filter(t=>t.n);
+    const idx=[]; words.forEach((w,i)=>{ if(keep[i]) idx.push(i); });
+    const map=align(idx.map(i=>words[i].n), stok.map(t=>t.n));
+    const wordLabel={}, matchedTok=new Array(stok.length).fill(false), spokenToScript=new Map();
+    map.forEach((si,j)=>{ if(si>=0){ matchedTok[j]=true; wordLabel[idx[si]]=stok[j].t; spokenToScript.set(idx[si],j); } });
+
+    // vérif de chaque coupe : le script doit enchaîner sans trou ni doublon
+    info.forEach(r=>{
+      let before=-1, after=-1;
+      for(let i=r.from-1;i>=0;i--) if(spokenToScript.has(i)){ before=spokenToScript.get(i); r.lastWord=words[i].t; break; }
+      for(let i=r.ce;i<words.length;i++) if(spokenToScript.has(i)){ after=spokenToScript.get(i); r.firstWord=words[i].t; break; }
+      r.gap = (before>=0&&after>=0)? after-before-1 : null;
+      r.lastSentence = before>=0 ? stok.slice(Math.max(0,before-6),before+1).map(t=>t.t).join(' ') : '';
+      r.ok = r.found && r.gap!==null && r.gap<=1 && r.gap>=0;
+    });
+
+    // segments, audio, SRT
+    st.segs=buildSegs(words,keep,st.audio.duration);
+    st.cutBuf=buildBuffer(st.audio,st.segs);
+    st.srt=buildSrt(words,keep,st.segs,wordLabel);
+
+    // texte nettoyé + vue
+    let k=0, html=[], clean=[];
+    for(const t of tokens){ if(!t.n){ html.push(`<span class="ok">${esc(t.t)}</span>`); clean.push(t.t); continue; }
+      const ok=matchedTok[k++]; html.push(`<span class="${ok?'ok':'gone'}">${esc(t.t)}</span>`); if(ok) clean.push(t.t); }
+    st.cleaned=clean.join(' ');
+    $('scriptView').innerHTML=html.join(' ');
+    $('srtOut').value=st.srt;
+    const totalTok=stok.length, ok=matchedTok.filter(Boolean).length;
+    $('sOrig').textContent=fmt(st.audio.duration); $('sNew').textContent=fmt(st.cutBuf.duration)+` (−${Math.round(100-st.cutBuf.duration/st.audio.duration*100)}%)`;
+    $('sCmd').textContent=info.length; $('sMatch').textContent=`${ok}/${totalTok} mots (${Math.round(ok/totalTok*100)}%)`;
+    $('report').innerHTML = info.length ? info.map(r=>`
+      <div class="rounded-xl border ${r.ok?'border-emerald-600/40 bg-emerald-950/20':'border-amber-600/50 bg-amber-950/20'} p-3">
+        <div class="font-semibold">${r.ok?'✅':'⚠️'} ${fmt(r.t)} — « ${esc(r.cmdText)} »</div>
+        <div class="text-xs text-slate-300 mt-1">Prise supprimée : <span class="text-red-300">${esc(r.bad||'(aucun mot)')}</span></div>
+        <div class="text-xs text-slate-300">Dernière phrase gardée avant : <i>…${esc(r.lastSentence||'?')}</i></div>
+        <div class="text-xs text-slate-300">Premier mot après la commande : <b>${esc(r.firstWord||r.first||'?')}</b> (${esc(r.how)})</div>
+        <div class="text-xs ${r.ok?'text-emerald-300':'text-amber-300'}">${r.gap===null?'Impossible de situer la coupe dans le texte.':r.gap===0?'Le texte s\'enchaîne parfaitement.':r.gap>0?`${r.gap} mot(s) du texte manquent à la jonction.`:`${-r.gap} mot(s) du texte sont répétés à la jonction.`}</div>
+      </div>`).join('') : '<p class="text-slate-400 text-sm">Aucun « couper recommencer » détecté. Si vous en avez dit, essayez le modèle Small.</p>';
+    drawWave(); $('result').classList.remove('hidden'); $('result').classList.add('flex');
+    prog(1,'Terminé.'); toast('Terminé');
+    if($('auto').checked){ download(wavBlob(st.cutBuf),st.name+'_coupe.wav'); setTimeout(()=>download(new Blob([st.srt],{type:'text/plain'}),st.name+'_coupe.srt'),400); }
+  }catch(e){ console.error(e); prog(0,'Erreur : '+e.message); toast('Erreur'); }
+  $('go').disabled=false;
+};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// ---------- forme d'onde ----------
+function drawWave(){
+  const cv=$('wave'), r=cv.getBoundingClientRect(), dpr=devicePixelRatio||1; cv.width=r.width*dpr; cv.height=r.height*dpr;
+  const g=cv.getContext('2d'); g.scale(dpr,dpr); const W=r.width,H=r.height, d=st.audio.getChannelData(0), dur=st.audio.duration;
+  g.fillStyle='#020617'; g.fillRect(0,0,W,H);
+  const kept=t=>st.segs.some(s=>t>=s.s&&t<=s.e), step=Math.max(1,Math.floor(d.length/W));
+  for(let x=0;x<W;x++){ let mx=0; for(let i=0;i<step;i+=Math.ceil(step/50)) mx=Math.max(mx,Math.abs(d[x*step+i]||0));
+    g.fillStyle=kept(x/W*dur)?'#10b981':'#f59e0b'; const h=Math.max(1,mx*H*.9); g.fillRect(x,(H-h)/2,1,h); }
+}
+addEventListener('resize',()=>{ if(st.audio&&st.segs.length) drawWave(); });
+
+// ---------- lecture / export ----------
+$('playCut').onclick=()=>{ stopPlay(); const ctx=new AudioContext(), s=ctx.createBufferSource(); s.buffer=st.cutBuf; s.connect(ctx.destination); s.start(); st.src={s,ctx}; };
+function stopPlay(){ if(st.src){ try{st.src.s.stop();st.src.ctx.close();}catch{} st.src=null; } }
+$('stop').onclick=stopPlay;
+$('dlWav').onclick=()=>download(wavBlob(st.cutBuf),st.name+'_coupe.wav');
+$('dlSrt').onclick=()=>download(new Blob([st.srt],{type:'text/plain'}),st.name+'_coupe.srt');
+$('cpTxt').onclick=async()=>{ await navigator.clipboard.writeText(st.cleaned); toast('Texte nettoyé copié'); };
+</script>
+</body>
+</html>
