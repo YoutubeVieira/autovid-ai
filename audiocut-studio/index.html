@@ -55,6 +55,9 @@
       <label class="flex items-center gap-2"><input id="optDenoise" type="checkbox" checked class="accent-teal-500"> Réduire le bruit de fond</label>
       <label class="flex items-center gap-2"><input id="optVoice" type="checkbox" checked class="accent-teal-500"> Clarté de la voix (filtre graves, présence, compression)</label>
       <label class="flex items-center gap-2"><input id="optLoud" type="checkbox" checked class="accent-teal-500"> Volume homogène et confortable</label>
+      <label class="flex items-center gap-2"><input id="optStrict" type="checkbox" checked class="accent-teal-500"> Couper TOUS les mots absents de mon texte</label>
+      <label class="flex flex-col gap-1">Fin de phrase préservée (évite de couper trop vite) : <b id="tailV">0.25 s</b>
+        <input id="tail" type="range" min="0" max="0.6" step="0.05" value="0.25"></label>
       <label class="flex flex-col gap-1">Pause entre les phrases : <b id="pauseV">0.65 s</b>
         <input id="pause" type="range" min="0.2" max="1.2" step="0.05" value="0.65"></label>
     </div>
@@ -122,6 +125,7 @@ function toast(t){ status(t); }
 function download(blob,name){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); }
 
 $('gap').oninput=()=>$('gapV').textContent=(+$('gap').value).toFixed(2)+' s';
+$('tail').oninput=()=>$('tailV').textContent=(+$('tail').value).toFixed(2)+' s';
 $('pause').oninput=()=>$('pauseV').textContent=(+$('pause').value).toFixed(2)+' s';
 $('pad').oninput=()=>$('padV').textContent=(+$('pad').value).toFixed(2)+' s';
 
@@ -252,6 +256,7 @@ function applyRepeats(words,removed,stok,info){
   info.sort((x,y)=>x.t-y.t);
 }
 
+const softEq=(a,b)=>a.length>=4&&b.length>=4&&lev(a,b)/Math.max(a.length,b.length)<=0.5;
 // ---------- alignement avec le script ----------
 function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spoken index (ou -1)
   const n=spoken.length, m=scriptTok.length, W=m+1;
@@ -265,7 +270,7 @@ function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spok
   let i=n,j=0,best=1e9; for(let q=0;q<=m;q++){ if(prev[q]<best){best=prev[q];j=q;} } // fin du texte libre
   const map=new Array(m).fill(-1);
   while(i>0||j>0){ const d=tb[i*W+j];
-    if(i>0&&j>0&&d===0){ if(feq(spoken[i-1],scriptTok[j-1])) map[j-1]=i-1; i--;j--; } else if(i>0&&(d===1||j===0)) i--; else j--; }
+    if(i>0&&j>0&&d===0){ if(feq(spoken[i-1],scriptTok[j-1])||softEq(spoken[i-1],scriptTok[j-1])) map[j-1]=i-1; i--;j--; } else if(i>0&&(d===1||j===0)) i--; else j--; }
   return map;
 }
 
@@ -274,7 +279,9 @@ function buildSegs(words,keep,dur,wordLabel){
   const pad=+$('pad').value, maxGap=+$('gap').value, raw=[];
   words.forEach((w,i)=>{ if(!keep[i]) return;
     const pe=i>0?words[i-1].e:0, ns=i<words.length-1?words[i+1].s:dur;
-    const s=Math.max(w.s-pad,(w.s+Math.min(pe,w.s))/2), e=Math.min(w.e+pad,(w.e+Math.max(ns,w.e))/2);
+    const lab=wordLabel[i]||w.t, sentEnd=/[.!?…:]["')»]*$/.test(lab), tl=$('senior').checked?+$('tail').value:0;
+    const s=Math.max(w.s-pad,(w.s+Math.min(pe,w.s))/2);
+    const lim=sentEnd?ns-0.03:(w.e+Math.max(ns,w.e))/2, e=Math.min(w.e+pad+(sentEnd?tl:tl*0.4),Math.max(w.e,lim));
     raw.push({s:Math.max(0,s),e:Math.min(dur,e),cut:i>0&&!keep[i-1],i}); });
   const segs=[];
   for(const r of raw){ const l=segs[segs.length-1];
@@ -290,10 +297,10 @@ const mapT = (t,segs)=>{ for(const g of segs){ if(t>=g.s&&t<=g.e) return g.o+(t-
 function buildBuffer(buf,segs){
   const sr=buf.sampleRate, ch=Math.min(2,buf.numberOfChannels), L=segs[segs.length-1], total=Math.max(1,Math.round((L.o+L.e-L.s)*sr)+Math.round(0.3*sr));
   const ctx=new (window.AudioContext||window.webkitAudioContext)(), out=ctx.createBuffer(ch,total,sr); ctx.close();
-  const fade=Math.round(0.012*sr);
+  const fade=Math.round(0.012*sr), fadeOut=Math.round(0.035*sr);
   for(const g of segs){ const pos=Math.round(g.o*sr), a=Math.round(g.s*sr), b=Math.min(buf.length,Math.round(g.e*sr)), n=b-a;
     for(let c=0;c<ch;c++){ const src=buf.getChannelData(c), dst=out.getChannelData(c);
-      for(let i=0;i<n&&pos+i<total;i++){ let v=src[a+i]; if(i<fade) v*=i/fade; else if(n-i<fade) v*=(n-i)/fade; dst[pos+i]=v; } }
+      for(let i=0;i<n&&pos+i<total;i++){ let v=src[a+i]; if(i<fade) v*=i/fade; else if(n-i<fadeOut) v*=(n-i)/fadeOut; dst[pos+i]=v; } }
   }
   return out;
 }
@@ -413,12 +420,18 @@ $('go').onclick=async()=>{
       const ms=[...spokenToScript.keys()]; const lo=Math.min(...ms), hi=Math.max(...ms); let prevN='';
       // longueur de chaque série de mots consécutifs non retrouvés dans le texte
       const run=new Map(); for(let a=0;a<idx.length;){ if(spokenToScript.has(idx[a])){a++;continue;} let b=a; while(b<idx.length&&!spokenToScript.has(idx[b])) b++; for(let q=a;q<b;q++) run.set(idx[q],b-a); a=b; }
+      // substitution : série de mots non reconnus coincée entre deux mots reconnus, alors que des mots du script manquent à cet endroit
+      // (ex. « dip » entendu pour « Dead ») -> mot mal transcrit, pas un mot en trop
+      const subst=new Set(); for(let a=0;a<idx.length;){ if(spokenToScript.has(idx[a])){a++;continue;} let b=a; while(b<idx.length&&!spokenToScript.has(idx[b])) b++;
+        if(a>0&&b<idx.length){ const gapS=spokenToScript.get(idx[b])-spokenToScript.get(idx[a-1])-1; if(gapS>=1&&(b-a)<=gapS+1) for(let q=a;q<b;q++) subst.add(idx[q]); } a=b; }
       idx.forEach((i,ix)=>{ const w=words[i];
         if(w.n==='parte'&&!spokenToScript.has(i)&&idx[ix+1]!==undefined&&/^(\d+|um|uma|dois|duas|tres|quatro|cinco|seis|sete|oito|nove|dez)$/.test(words[idx[ix+1]].n)){ keep[i]=false; keep[idx[ix+1]]=false; dropped.push(w.t+' '+words[idx[ix+1]].t); prevN=''; return; }
         if(!keep[i]) return;
         if(!spokenToScript.has(i)){ const inside=i>=lo&&i<=hi;
           const nxt=idx[idx.indexOf(i)+1], nextN=nxt!==undefined?words[nxt].n:'';
-          if(FILL.has(w.n)||w.n===prevN||w.n===nextN||!inside||run.get(i)>=4){ keep[i]=false; dropped.push(w.t); } else suspects.push(w.t); }
+          const pv=ix>0?words[idx[ix-1]]:null, nx=idx[ix+1]!==undefined?words[idx[ix+1]]:null;
+          const glued=run.get(i)===1&&pv&&nx&&(w.s-pv.e)<0.06&&(nx.s-w.e)<0.06&&(w.e-w.s)<0.3; // morceau d'un mot mal découpé par Whisper
+          if(FILL.has(w.n)||w.n===prevN||w.n===nextN||!inside||(!subst.has(i)&&(run.get(i)>=4||($('optStrict').checked&&!glued)))){ keep[i]=false; dropped.push(w.t); } else suspects.push(w.t); }
         prevN=w.n; });
     }
 
