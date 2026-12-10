@@ -37,8 +37,8 @@
       <label class="flex flex-col gap-1">Modèle de transcription
         <select id="model" class="bg-slate-950 border border-slate-700 rounded-lg px-2 py-1.5">
           <option value="Xenova/whisper-tiny">Tiny (rapide, ~40 Mo)</option>
-          <option value="Xenova/whisper-base" selected>Base (~75 Mo)</option>
-          <option value="Xenova/whisper-small">Small (précis, ~250 Mo)</option>
+          <option value="Xenova/whisper-base">Base (~75 Mo)</option>
+          <option value="Xenova/whisper-small" selected>Small (précis, ~250 Mo)</option>
         </select></label>
     </div>
     <label class="flex flex-col gap-1 text-xs">Mots de commande (séparés par des virgules)
@@ -188,13 +188,14 @@ function applyRetakes(words){
 function align(spoken,scriptTok){ // Needleman-Wunsch ; renvoie map script->spoken index (ou -1)
   const n=spoken.length, m=scriptTok.length, W=m+1;
   const tb=new Uint8Array((n+1)*W); let prev=new Int32Array(W), cur=new Int32Array(W);
-  for(let j=1;j<=m;j++){ prev[j]=j; tb[j]=2; }
+  for(let j=1;j<=m;j++){ prev[j]=0; tb[j]=2; } // début du texte libre
   for(let i=1;i<=n;i++){ cur[0]=i; tb[i*W]=1;
     for(let j=1;j<=m;j++){
       const d=prev[j-1]+(feq(spoken[i-1],scriptTok[j-1])?0:2), u=prev[j]+1, l=cur[j-1]+1;
       if(d<=u&&d<=l){cur[j]=d;tb[i*W+j]=0;} else if(u<=l){cur[j]=u;tb[i*W+j]=1;} else {cur[j]=l;tb[i*W+j]=2;}
     } [prev,cur]=[cur,prev]; }
-  const map=new Array(m).fill(-1); let i=n,j=m;
+  let i=n,j=0,best=1e9; for(let q=0;q<=m;q++){ if(prev[q]<best){best=prev[q];j=q;} } // fin du texte libre
+  const map=new Array(m).fill(-1);
   while(i>0||j>0){ const d=tb[i*W+j];
     if(i>0&&j>0&&d===0){ if(feq(spoken[i-1],scriptTok[j-1])) map[j-1]=i-1; i--;j--; } else if(i>0&&(d===1||j===0)) i--; else j--; }
   return map;
@@ -248,6 +249,15 @@ function buildSrt(words,keep,segs,wordLabel){
   return cues.map((c,i)=>`${i+1}\n${srtT(c.s)} --> ${srtT(Math.max(c.e,c.s+0.2))}\n${c.txt.join(' ')}\n`).join('\n');
 }
 
+// ---------- nettoyage du script ----------
+function cleanScript(s){
+  return s.split(/\r?\n/).filter(l=>{ l=l.trim(); if(!l) return false;
+    if(/\(\d{1,2}:\d{2}\s*[–—-]\s*\d{1,2}:\d{2}\)/.test(l)) return false;           // PARTE 1 – … (0:50 – 1:40)
+    if(/^(parte|partie|part|exerc[ií]cio|exercice)\s*\d+\s*[–—-]/i.test(l) && l.length<90) return false; // titres de section
+    if(l===l.toUpperCase() && /[A-ZÀ-Ý]{4}/.test(l) && !/[.!?]$/.test(l)) return false;    // titre tout en majuscules
+    return true; }).join(' ');
+}
+
 // ---------- pipeline ----------
 $('go').onclick=async()=>{
   const f=$('file').files[0], script=$('script').value.trim();
@@ -265,7 +275,7 @@ $('go').onclick=async()=>{
     const keep=removed.map(r=>!r); st.keep=keep;
 
     // alignement script <-> prises conservées
-    const tokens=script.split(/\s+/).filter(Boolean).map(t=>({t,n:norm(t)}));
+    const tokens=cleanScript(script).split(/\s+/).filter(Boolean).map(t=>({t,n:norm(t)}));
     const stok=tokens.filter(t=>t.n);
     const idx=[]; words.forEach((w,i)=>{ if(keep[i]) idx.push(i); });
     const map=align(idx.map(i=>words[i].n), stok.map(t=>t.n));
