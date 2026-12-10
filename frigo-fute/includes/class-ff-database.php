@@ -10,12 +10,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 class FF_Database {
 
-	const DB_VERSION = 1;
+	const DB_VERSION = 2;
 	const OPTION     = 'ff_db_version';
 
 	/** Noms de tables sans préfixe, dans l'ordre de création. */
 	public static function table_names() {
-		return array( 'categories', 'items', 'preferences' );
+		return array( 'categories', 'items', 'preferences', 'shopping_lists', 'shopping_items' );
 	}
 
 	public static function table( $short ) {
@@ -28,6 +28,8 @@ class FF_Database {
 		$cat   = self::table( 'categories' );
 		$items = self::table( 'items' );
 		$pref  = self::table( 'preferences' );
+		$sl    = self::table( 'shopping_lists' );
+		$si    = self::table( 'shopping_items' );
 
 		return array(
 			'categories'  => "CREATE TABLE {$cat} (
@@ -75,6 +77,35 @@ class FF_Database {
   consents text NULL,
   updated_at datetime NOT NULL,
   PRIMARY KEY  (user_id)
+) {$charset_collate};",
+			'shopping_lists' => "CREATE TABLE {$sl} (
+  id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  user_id bigint(20) unsigned NOT NULL,
+  name varchar(100) NOT NULL,
+  is_default tinyint(1) NOT NULL DEFAULT 0,
+  created_at datetime NOT NULL,
+  updated_at datetime NOT NULL,
+  deleted_at datetime NULL,
+  PRIMARY KEY  (id),
+  KEY user_id (user_id)
+) {$charset_collate};",
+			'shopping_items' => "CREATE TABLE {$si} (
+  id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  user_id bigint(20) unsigned NOT NULL,
+  list_id bigint(20) unsigned NOT NULL,
+  name varchar(120) NOT NULL,
+  quantity decimal(10,2) NOT NULL DEFAULT 1.00,
+  unit varchar(20) NOT NULL DEFAULT '',
+  category varchar(20) NOT NULL DEFAULT 'other',
+  est_price decimal(10,2) NULL,
+  checked tinyint(1) NOT NULL DEFAULT 0,
+  source varchar(12) NOT NULL DEFAULT 'manual',
+  created_at datetime NOT NULL,
+  updated_at datetime NOT NULL,
+  deleted_at datetime NULL,
+  PRIMARY KEY  (id),
+  KEY user_list (user_id,list_id),
+  KEY user_updated (user_id,updated_at)
 ) {$charset_collate};",
 		);
 	}

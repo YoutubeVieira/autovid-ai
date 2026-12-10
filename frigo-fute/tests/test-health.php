@@ -4,7 +4,7 @@
  * Vérifie la route /health avec de petits doubles de WordPress.
  */
 define( 'ABSPATH', __DIR__ );
-define( 'FF_VERSION', '0.0.6' );
+define( 'FF_VERSION', '0.0.7' );
 
 class WP_REST_Response {
 	public $data; public $status; public $headers = array();
@@ -21,6 +21,7 @@ require __DIR__ . '/../includes/class-ff-rate-limit.php';
 require __DIR__ . '/../includes/class-ff-auth.php';
 require __DIR__ . '/../includes/class-ff-database.php';
 require __DIR__ . '/../includes/class-ff-items.php';
+require __DIR__ . '/../includes/class-ff-shopping.php';
 require __DIR__ . '/../includes/class-ff-api.php';
 
 $fail = 0;

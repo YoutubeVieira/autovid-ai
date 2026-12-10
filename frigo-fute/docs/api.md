@@ -17,3 +17,7 @@ Corps `{email, password, device}` → `{data:{user_id, username, app_password}}`
 
 ## Synchronisation de l'application Android
 `app/www/sync.js` : le plus récent gagne, aliment par aliment ; suppressions propagées dans les deux sens. Limite connue : l'heure du téléphone et celle du serveur sont comparées, un téléphone très décalé peut perdre une modification récente. Seuls les aliments sont synchronisés (courses, budget : plus tard). Tests : `node app/tools/test-sync.js`.
+
+## Courses (v0.0.7)
+GET/POST `/shopping-lists` · GET/POST `/shopping-items` (`list_id`, `page`, `per_page`) · PUT/DELETE `/shopping-items/{id}`.
+Article : name*, quantity, unit, category (produce|meat|dairy|grocery|frozen|drinks|hygiene|cleaning|other), est_price, checked, source (manual|recipe|missing), list_id (sinon liste par défaut créée automatiquement). Même isolation que les aliments (404 pour l'objet d'autrui). La synchronisation des courses dans l'appli Android n'est pas encore faite.

@@ -25,6 +25,8 @@ class FakeWpdb {
 		$this->pdo->exec( 'CREATE TABLE wp_ff_categories (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INT, slug TEXT, label TEXT, sort_order INT, created_at TEXT, updated_at TEXT)' );
 		$this->pdo->exec( 'CREATE TABLE wp_ff_items (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INT, name TEXT, category_id INT NULL, quantity REAL, unit TEXT, location TEXT, date_value TEXT NULL, date_type TEXT, price REAL NULL, currency TEXT, brand TEXT, barcode TEXT, photo_id INT NULL, notes TEXT NULL, created_at TEXT, updated_at TEXT, deleted_at TEXT NULL)' );
 		$this->pdo->exec( 'CREATE TABLE wp_ff_preferences (user_id INT PRIMARY KEY, lang TEXT, currency TEXT, units TEXT, diet_flags TEXT NULL, consents TEXT NULL, updated_at TEXT)' );
+		$this->pdo->exec( 'CREATE TABLE wp_ff_shopping_lists (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INT, name TEXT, is_default INT, created_at TEXT, updated_at TEXT, deleted_at TEXT NULL)' );
+		$this->pdo->exec( 'CREATE TABLE wp_ff_shopping_items (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INT, list_id INT, name TEXT, quantity REAL, unit TEXT, category TEXT, est_price REAL NULL, checked INT, source TEXT, created_at TEXT, updated_at TEXT, deleted_at TEXT NULL)' );
 	}
 	public function esc_like( $s ) { return addcslashes( $s, '_%\\' ); }
 	public function prepare( $q, ...$a ) {
