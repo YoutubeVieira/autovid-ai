@@ -11,3 +11,9 @@ Toutes les routes sauf `/health`, `/auth/register|login|forgot` exigent une sess
 
 Règles : `user_id` n'est jamais lu depuis la requête ; l'objet d'un autre utilisateur répond 404.
 Restent à faire : recettes, courses, dépenses, synchronisation `GET /sync?since=`.
+
+## Applications mobiles : POST /auth/app-token (v0.0.6)
+Corps `{email, password, device}` → `{data:{user_id, username, app_password}}` (HTTPS obligatoire, 8 essais/15 min). Le `app_password` est un « mot de passe d'application » WordPress, affiché une seule fois et révocable dans Utilisateurs > Profil. L'application l'envoie ensuite en `Authorization: Basic base64(username:app_password)`. Prérequis : site en HTTPS, mots de passe d'application activés (par défaut dans WordPress 5.6+).
+
+## Synchronisation de l'application Android
+`app/www/sync.js` : le plus récent gagne, aliment par aliment ; suppressions propagées dans les deux sens. Limite connue : l'heure du téléphone et celle du serveur sont comparées, un téléphone très décalé peut perdre une modification récente. Seuls les aliments sont synchronisés (courses, budget : plus tard). Tests : `node app/tools/test-sync.js`.

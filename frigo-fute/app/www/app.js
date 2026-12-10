@@ -9,7 +9,7 @@ const norm=s=>String(s||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae'
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const today=()=>new Date().toISOString().slice(0,10);
 
-function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[]};}
+function defaults(){const l=(navigator.language||'fr').slice(0,2);return{lang:['fr','en','pt'].includes(l)?l:'en',currency:l==='pt'?'BRL':l==='fr'?'EUR':'USD',budget:400,items:[],shop:[],expenses:[],gone:[],cloud:null};}
 let D=load(); let tab='fridge'; let loc='fridge'; let q=''; let rtab='cook';
 function load(){try{return Object.assign(defaults(),JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){return defaults();}}
 function save(){localStorage.setItem(KEY,JSON.stringify(D));}
@@ -94,9 +94,19 @@ function vBud(){
  <form id="ef" class="card"><div class="row"><input name="amount" type="number" min="0.01" step="0.01" required placeholder="${esc(T('spent'))}" style="margin:0"><select name="cat" style="width:auto;margin:0">${CATS.map(c=>`<option value="${c}">${esc(T('cats')[c])}</option>`).join('')}</select><button class="btn">+</button></div></form>
  <div class="disc">${esc(T('estNote'))}</div>`;
 }
+function vCloud(){
+ if(D.cloud)return`<div class="card"><b>☁️ ${esc(T('cloud'))}</b><p class="small">${esc(D.cloud.user)} · ${esc(D.cloud.base)}${D.cloud.last?'<br>'+esc(T('lastSync'))+' : '+esc(new Date(D.cloud.last).toLocaleString()):''}</p><p id="cmsg" class="small" role="status">${esc(cmsg)}</p><div class="row"><button class="btn" data-act="sync">${esc(T('syncNow'))}</button><button class="btn alt" data-act="disconnect">${esc(T('disconnect'))}</button></div></div>`;
+ return`<form id="cf" class="card"><b>☁️ ${esc(T('cloud'))}</b><p class="small">${esc(T('cloudHelp'))}</p>
+ <label>${esc(T('server'))}<input name="base" type="url" required placeholder="https://" autocomplete="url"></label>
+ <label>E-mail<input name="email" type="email" required autocomplete="username"></label>
+ <label>${esc(T('password'))}<input name="password" type="password" required autocomplete="current-password"></label>
+ <p id="cmsg" class="small" role="status">${esc(cmsg)}</p><button class="btn">${esc(T('connect'))}</button></form>`;
+}
+let cmsg='';
 function vProf(){
  return`<div class="card"><label>${esc(T('language'))}<select id="lang"><option value="fr" ${D.lang==='fr'?'selected':''}>Français</option><option value="en" ${D.lang==='en'?'selected':''}>English</option><option value="pt" ${D.lang==='pt'?'selected':''}>Português (BR)</option></select></label>
  <label>${esc(T('currency'))}<select id="cur">${Object.keys(CUR).map(c=>`<option ${D.currency===c?'selected':''}>${c}</option>`).join('')}</select></label></div>
+ ${vCloud()}
  <div class="disc">${esc(T('privacy'))}</div>
  <p><button class="btn alt" data-act="export">${esc(T('export'))}</button></p><p><button class="btn danger" data-act="wipe">${esc(T('wipe'))}</button></p>
  <p class="small">${esc(T('slogan'))}<br>${esc(T('version'))} 0.1.0</p>`;
@@ -112,12 +122,14 @@ document.addEventListener('click',e=>{
   case'new':return itemForm();
   case'edit':return itemForm(it);
   case'close':return closeModal();
-  case'del':D.items=D.items.filter(x=>x.id!==id);save();closeModal();return render();
-  case'inc':it.qty=Math.round((it.qty+1)*100)/100;save();return render();
-  case'dec':it.qty=Math.max(0,Math.round((it.qty-1)*100)/100);save();return render();
+  case'del':if(it&&it.rid)D.gone.push(it.rid);D.items=D.items.filter(x=>x.id!==id);save();closeModal();return render();
+  case'inc':it.qty=Math.round((it.qty+1)*100)/100;it.updated=Date.now();save();return render();
+  case'dec':it.qty=Math.max(0,Math.round((it.qty-1)*100)/100);it.updated=Date.now();save();return render();
   case'addmiss':{const r=RECIPES.find(x=>x.id===id);const st=stock();r.ing.filter(k=>!st.has(k)).forEach(k=>{const n=ING[k][D.lang];if(!D.shop.some(s=>!s.done&&norm(s.name)===norm(n)))D.shop.push({id:uid(),name:n,cat:'other',done:false});});save();tab='shopping';return render();}
   case'clear':D.shop=D.shop.filter(s=>!s.done);save();return render();
-  case'export':{const b=new Blob([JSON.stringify(D,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='frigo-fute-export.json';a.click();return;}
+  case'sync':return doSync();
+  case'disconnect':D.cloud=null;D.items.forEach(i=>{delete i.rid;delete i.sat;});D.gone=[];save();return render();
+  case'export':{const b=new Blob([JSON.stringify(Object.assign({},D,{cloud:D.cloud?{base:D.cloud.base,user:D.cloud.user}:null}),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='frigo-fute-export.json';a.click();return;}
   case'wipe':if(confirm(T('wipeAsk'))){const l=D.lang,c=D.currency;D=defaults();D.lang=l;D.currency=c;save();render();}return;
  }});
 document.addEventListener('change',e=>{
@@ -127,7 +139,19 @@ document.addEventListener('change',e=>{
  if(e.target.id==='bud'){D.budget=Math.max(0,Number(e.target.value)||0);save();render();}
 });
 document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;const p=e.target.selectionStart;render();const n=$('#q');n.focus();n.setSelectionRange(p,p);}});
-document.addEventListener('submit',e=>{
+async function doSync(){
+ cmsg=T('syncing');render();
+ try{const st=await FFSync.run(D,{base:D.cloud.base,cred:{user:D.cloud.user,pass:D.cloud.pass},fetch:(u,o)=>fetch(u,o),currency:D.currency});
+  D.cloud.last=Date.now();save();cmsg=T('syncOk').replace('{a}',st.pushed).replace('{b}',st.pulled);
+ }catch(e){cmsg=e.code==='auth'?T('syncAuth'):T('syncFail');}
+ render();
+}
+document.addEventListener('submit',async e=>{
+ if(e.target.id==='cf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+  if(!/^https:\/\//i.test(f.base)){cmsg=T('httpsOnly');return render();}
+  try{cmsg=T('syncing');const c=await FFSync.connect(f.base,f.email,f.password,'Android',(u,o)=>fetch(u,o));D.cloud={base:f.base.replace(/\/+$/,''),user:c.user,pass:c.pass,last:0};save();cmsg='';render();doSync();}
+  catch(x){cmsg=x.code==='auth'?T('syncAuth'):x.code==='rate'?T('syncRate'):T('syncFail');render();}
+  return;}
  if(e.target.id==='sf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.shop.push({id:uid(),name:f.name.trim(),cat:f.cat,done:false});save();render();}
  if(e.target.id==='ef'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.expenses.push({id:uid(),date:today(),amount:Number(f.amount),cat:f.cat,label:''});save();render();}
 });
