@@ -38,7 +38,7 @@ async function png(page,html,w,h,out,transparent){await page.setViewportSize({wi
  const dt=n=>new Date(Date.now()+n*864e5).toISOString().slice(0,10);
  for(const [lg,cfg] of Object.entries(lang)){
   const ctx=await b.newContext({viewport:{width:360,height:640},deviceScaleFactor:3,locale:cfg.l});const a=await ctx.newPage();
-  await a.goto('file://'+path.join(ROOT,'www/index.html'));await a.evaluate(()=>localStorage.clear());await a.reload();
+  await a.goto('file://'+path.join(ROOT,'www/index.html'));await a.evaluate(()=>localStorage.clear());await a.reload();if(await a.isVisible('#wgo'))await a.click('#wgo');
   const add=async(n,q,l,d)=>{await a.click('.fab');await a.fill('[name=name]',n);await a.fill('[name=qty]',q);await a.selectOption('[name=loc]',l);if(d)await a.fill('[name=date]',d);await a.click('#f [type=submit]');};
   const N={fr:['Œufs','Tomates','Oignon','Riz','Fromage','Yaourt grec','Épinards'],en:['Eggs','Tomatoes','Onion','Rice','Cheese','Greek yogurt','Spinach'],pt:['Ovos','Tomates','Cebola','Arroz','Queijo','Iogurte grego','Espinafre']}[lg];
   await add(N[0],'6','fridge',dt(2));await add(N[5],'1','fridge',dt(3));await add(N[1],'4','fridge',dt(6));await add(N[6],'1','fridge',dt(1));await add(N[4],'1','fridge',dt(12));await add(N[2],'2','pantry','');await add(N[3],'500','pantry','');

@@ -9,6 +9,7 @@ const dt=n=>new Date(Date.now()+n*864e5).toISOString().slice(0,10);
  const st=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('ff_data_v1')||'{}'));
  const add=async(n,q,l,d,t)=>{await p.click('.fab');await p.fill('[name=name]',n);await p.fill('[name=qty]',String(q));await p.selectOption('[name=loc]',l);if(t)await p.selectOption('[name=dtype]',t);if(d)await p.fill('[name=date]',d);await p.click('#f [type=submit]');};
  await p.goto(URL);await p.evaluate(()=>localStorage.clear());await p.reload();
+ ok('écran de bienvenue au premier lancement',await p.isVisible('#welcome'));await p.click('#wgo');ok('bienvenue fermé et mémorisé',!(await p.isVisible('#welcome'))&&(await st()).welcomed===true);
  ok('langue du téléphone (fr) détectée',(await p.textContent('.tabs'))?.includes('Recettes'));
  ok('écran vide au départ',(await p.textContent('#view')).includes('Rien ici'));
  // Inventaire

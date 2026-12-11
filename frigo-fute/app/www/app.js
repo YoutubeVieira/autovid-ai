@@ -156,4 +156,7 @@ document.addEventListener('submit',async e=>{
  if(e.target.id==='sf'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.shop.push({id:uid(),name:f.name.trim(),cat:f.cat,done:false,updated:Date.now()});save();render();}
  if(e.target.id==='ef'){e.preventDefault();const f=Object.fromEntries(new FormData(e.target));D.expenses.push({id:uid(),date:today(),amount:Number(f.amount),cat:f.cat,label:''});save();render();}
 });
-render();
+function welcome(){if(D.welcomed||D.items.length)return;const d=document.createElement('div');d.id='welcome';
+ d.innerHTML=`<div class="wbox" style="background-image:linear-gradient(rgba(255,247,233,.55),rgba(255,247,233,.9) 55%),url(img/accueil.jpg)"><h1>${esc(T('wTitle'))}</h1><p>${esc(T('wText'))}</p><button class="btn" id="wgo">${esc(T('wGo'))}</button></div>`;
+ document.body.appendChild(d);$('#wgo').onclick=()=>{D.welcomed=true;save();d.remove();};}
+render();welcome();

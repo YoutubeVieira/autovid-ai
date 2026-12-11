@@ -30,3 +30,4 @@ label{font-size:14px;font-weight:600}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 
 .emptyx{text-align:center;padding:14px 0}.emptyx img{border-radius:24px;display:block;margin:0 auto 8px;max-width:60%;height:auto}
+#welcome{position:fixed;inset:0;z-index:99;background:#FFF7E9}#welcome .wbox{height:100%;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;text-align:center;padding:12vh 28px 0;gap:14px;color:#173F35}#welcome h1{font-size:34px;margin:0}#welcome p{max-width:320px;font-size:17px;line-height:1.4;margin:0}#welcome .btn{margin-top:10px;font-size:18px;padding:14px 36px}
