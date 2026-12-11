@@ -45,4 +45,6 @@ jobs:
           script: bash frigo-fute/app/tools/emulator-test.sh apk/app-debug.apk emulator-out
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: emulateur-api-${{ matrix.api }}, path: emulator-out }
+        with:
+          name: emulateur-api-${{ matrix.api }}
+          path: emulator-out
