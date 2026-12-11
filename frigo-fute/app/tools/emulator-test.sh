@@ -25,6 +25,7 @@ adb shell settings put system accelerometer_rotation 0; adb shell settings put s
 adb shell settings put system user_rotation 0; sleep 2
 # Robot Android : 300 événements aléatoires (reproductible avec --seed)
 adb shell monkey -p $PKG --seed 42 --throttle 80 --pct-syskeys 0 --pct-appswitch 0 300 > "$OUT/monkey.txt" 2>&1; ok "robot monkey : 300 événements sans plantage" $(grep -q "Monkey finished" "$OUT/monkey.txt" && ! grep -qE "CRASH|ANR" "$OUT/monkey.txt" && echo 1 || echo 0)
+echo "--- fin de la sortie monkey ---"; tail -12 "$OUT/monkey.txt"; echo "---"
 adb shell pidof $PKG >/dev/null 2>&1; ok "application toujours en cours d'exécution" $([ $? -eq 0 ] && echo 1 || echo 0)
 adb logcat -d > "$OUT/logcat.txt"
 grep -E "FATAL EXCEPTION|ANR in $PKG" "$OUT/logcat.txt" | head -5
