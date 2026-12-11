@@ -1,0 +1,292 @@
+{
+  "slug": "yt-equilibre-seniors",
+  "titre_youtube": "Better Balance After 60: 8 Gentle Exercises to Stay Steady (Do-Along With Coach Arthur)",
+  "voix": "Coach Arthur (voix humaine enregistrée, aucune IA)",
+  "format": "1920x1080, 30 i/s, plans de 1 à 5 s",
+  "sources": {
+    "cdc": "CDC, Older Adult Falls Data — https://www.cdc.gov/falls/data-research/index.html",
+    "cochrane": "Sherrington C. et al., Exercise for preventing falls in older people living in the community, Cochrane Database of Systematic Reviews 2019 — https://pubmed.ncbi.nlm.nih.gov/30703272/"
+  },
+  "chapitres": [
+    {
+      "id": "C00", "titre": "Hook",
+      "blocs": [
+        {"voix": "Have you ever stood up from a chair and felt the room tilt, just for a second? Or caught your toe on a rug and grabbed the wall?",
+         "ecran": {"style": "accroche", "texte": "That wobbly moment?"},
+         "recherches": ["senior man standing up from chair", "elderly woman holding wall hallway", "senior woman walking home living room"]},
+        {"voix": "You are not alone. And the good news is, balance is a skill. You can train it, at any age, a few minutes at a time.",
+         "ecran": {"style": "accroche", "texte": "Balance is a skill"},
+         "recherches": ["senior couple exercising together home", "older woman smiling exercise"]},
+        {"voix": "Today I'll show you eight gentle exercises, all done next to a sturdy chair, so you can follow along safely from your living room.",
+         "carte": "titre",
+         "recherches": ["senior chair exercise living room", "senior woman holding chair exercise"]}
+      ]
+    },
+    {
+      "id": "C01", "titre": "Welcome & safety",
+      "blocs": [
+        {"voix": "Hi, I'm Coach Arthur, and welcome to Gentle Senior Fitness. This whole session takes about fifteen minutes, and you can pause it any time.",
+         "ecran": {"style": "bas", "texte": "Coach Arthur • Gentle Senior Fitness"},
+         "recherches": ["senior fitness class instructor smiling", "older adults exercise class"]},
+        {"voix": "Here's what you need. A sturdy chair without wheels, pushed against a wall or next to a kitchen counter. Supportive shoes, or bare feet on a non-slip floor. And a little space around you.",
+         "carte": "materiel",
+         "recherches": ["wooden chair against wall", "kitchen counter home", "sneakers on floor close up"]},
+        {"voix": "Keep one hand on the chair or the counter whenever you stand. If you feel pain, dizziness, or unusual shortness of breath, stop and sit down. And if you've had a recent fall, surgery, or a heart condition, check with your doctor before you start.",
+         "carte": "securite",
+         "recherches": ["senior hand holding chair back", "senior woman sitting down chair resting"]}
+      ]
+    },
+    {
+      "id": "C02", "titre": "Why balance changes",
+      "blocs": [
+        {"voix": "First, a quick look at why this matters. According to the CDC, about one in four Americans aged sixty-five and older reports a fall every year.",
+         "carte": "stat-cdc",
+         "recherches": ["elderly man walking stairs", "senior woman walking street"]},
+        {"voix": "Falls are not a normal part of aging. And here's the encouraging part: a large Cochrane review of fifty-nine studies found that exercise programs cut the rate of falls by about twenty-three percent.",
+         "carte": "stat-cochrane",
+         "recherches": ["senior group exercise park", "older people doing balance exercise"]},
+        {"voix": "Your balance comes from three teams working together. Your inner ear senses tilt and motion. Your eyes tell you where the horizon is. And the nerves and muscles in your feet and legs feel the ground under you.",
+         "carte": "trois-systemes",
+         "recherches": ["senior man looking at horizon", "close up feet walking on grass", "senior woman eyes close up"]},
+        {"voix": "With age, each team can get a little quieter. Our exercises today wake up all three, and they build the leg and hip strength that catches you when you trip.",
+         "ecran": {"style": "bas", "texte": "Wake up all 3 • build leg strength"},
+         "recherches": ["senior legs exercise close up", "older woman stretching legs"]}
+      ]
+    },
+    {
+      "id": "C03", "titre": "Warm-up 1: Seated march",
+      "badge": "WARM-UP 1/2",
+      "blocs": [
+        {"voix": "Let's warm up. Sit near the front of your chair, feet flat, back tall. Hold the sides of the seat if you like.",
+         "ecran": {"style": "etape", "texte": "Sit tall, feet flat"},
+         "recherches": ["senior seated marching chair exercise", "senior woman sitting on chair exercise"]},
+        {"voix": "Now march. Lift one knee, then the other, nice and easy. Swing your arms if that feels good. Breathe normally.",
+         "ecran": {"style": "etape", "texte": "Lift one knee, then the other"},
+         "recherches": ["senior seated marching chair exercise", "elderly chair exercise legs"]},
+        {"voix": "Let's do twenty together. One, two, three, four, five, six, seven, eight, nine, ten. Halfway. Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, and twenty. Nice work.",
+         "ecran": {"style": "compteur", "texte": "20 marches"},
+         "recherches": ["senior seated marching chair exercise", "senior woman chair workout"]}
+      ]
+    },
+    {
+      "id": "C04", "titre": "Warm-up 2: Ankle circles & toe taps",
+      "badge": "WARM-UP 2/2",
+      "blocs": [
+        {"voix": "Still seated, stretch your right leg out a little and lift the foot just off the floor. Draw slow circles with your ankle, like you're stirring a pot with your toes.",
+         "ecran": {"style": "etape", "texte": "Slow ankle circles"},
+         "recherches": ["ankle rotation exercise", "senior foot ankle exercise seated"]},
+        {"voix": "Five circles one way. Now five the other way. Then switch to the left foot. Five circles. And reverse.",
+         "ecran": {"style": "compteur", "texte": "5 each way, each foot"},
+         "recherches": ["ankle rotation exercise", "foot exercise close up"]},
+        {"voix": "Now toe taps. Keep your heels down and tap your toes up and down, quick and light, for about ten seconds. This wakes up the small muscles that keep you from catching your toes on a rug.",
+         "ecran": {"style": "etape", "texte": "Heels down, tap toes"},
+         "recherches": ["feet tapping floor close up", "senior feet exercise"]}
+      ]
+    },
+    {
+      "id": "C05", "titre": "Exercise 1: Heel raises",
+      "badge": "EXERCISE 1/8",
+      "carte_chapitre": "1 • Heel raises",
+      "blocs": [
+        {"voix": "Exercise one, heel raises. Stand up behind your chair, hold the top with both hands, feet hip width apart.",
+         "ecran": {"style": "etape", "texte": "Stand behind the chair, both hands on top"},
+         "recherches": ["senior heel raises holding chair", "senior woman standing behind chair exercise"]},
+        {"voix": "Slowly rise up onto the balls of your feet, as high as is comfortable. Pause. Then lower your heels slowly back down. Up for two, down for two.",
+         "ecran": {"style": "etape", "texte": "Rise up slowly • lower slowly"},
+         "recherches": ["calf raises exercise", "senior heel raises holding chair"]},
+        {"voix": "This strengthens your calves and ankles, your first line of defense when you start to sway forward.",
+         "ecran": {"style": "muscles", "texte": "Calves • ankles"},
+         "recherches": ["calf muscles close up exercise", "calf raises exercise"]},
+        {"voix": "Ten together. Up, and down. One. Up, and down. Two. Three. Four. Five. Keep breathing. Six. Seven. Eight. Nine. And ten.",
+         "ecran": {"style": "compteur", "texte": "10 reps"},
+         "recherches": ["senior heel raises holding chair", "calf raises exercise"]},
+        {"voix": "Easier: stay seated and lift your heels from the chair. Harder: try it holding with just one hand.",
+         "ecran": {"style": "options", "texte": "Easier: seated • Harder: one hand"},
+         "recherches": ["senior seated heel raise", "senior woman sitting chair exercise legs"]}
+      ]
+    },
+    {
+      "id": "C06", "titre": "Exercise 2: Toe raises",
+      "badge": "EXERCISE 2/8",
+      "carte_chapitre": "2 • Toe raises",
+      "blocs": [
+        {"voix": "Exercise two, toe raises. Same position, both hands on the chair. This time, rock back onto your heels and lift your toes off the floor.",
+         "ecran": {"style": "etape", "texte": "Rock back, lift your toes"},
+         "recherches": ["toe raises exercise standing", "senior standing holding chair exercise"]},
+        {"voix": "Keep your hips over your feet. Don't lean back. It's a small movement, and that's perfect. This works the shin muscles that stop you from tipping backward and help you clear your toes when you walk.",
+         "ecran": {"style": "muscles", "texte": "Shins • front of ankle"},
+         "recherches": ["feet close up exercise floor", "toe raises exercise standing"]},
+        {"voix": "Ten together. Toes up, and down. One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. Good.",
+         "ecran": {"style": "compteur", "texte": "10 reps"},
+         "recherches": ["toe raises exercise standing", "senior standing holding chair exercise"]},
+        {"voix": "Easier: do it sitting down. Harder: alternate, heels up, then toes up, in a slow rocking motion.",
+         "ecran": {"style": "options", "texte": "Easier: seated • Harder: rock heel-toe"},
+         "recherches": ["senior seated foot exercise", "rocking heel toe exercise"]}
+      ]
+    },
+    {
+      "id": "C07", "titre": "Exercise 3: Side leg raise",
+      "badge": "EXERCISE 3/8",
+      "carte_chapitre": "3 • Side leg raise",
+      "blocs": [
+        {"voix": "Exercise three, side leg raises. Stand tall behind your chair. Keep your toes pointing forward.",
+         "ecran": {"style": "etape", "texte": "Stand tall, toes forward"},
+         "recherches": ["senior side leg raise holding chair", "senior woman leg lift chair"]},
+        {"voix": "Slowly lift your right leg out to the side, just a few inches. Keep your back straight and don't lean the other way. Then lower it with control.",
+         "ecran": {"style": "etape", "texte": "Lift to the side • lower slowly"},
+         "recherches": ["side leg raise exercise", "senior side leg raise holding chair"]},
+        {"voix": "This builds the muscles on the side of your hip. They keep your pelvis level every time you take a step, and they're your best friend when you get bumped sideways.",
+         "ecran": {"style": "muscles", "texte": "Side of the hip"},
+         "recherches": ["hip exercise woman", "side leg raise exercise"]},
+        {"voix": "Eight on the right. One. Two. Three. Four. Five. Six. Seven. Eight. Now the left leg. One. Two. Three. Four. Five. Six. Seven. And eight.",
+         "ecran": {"style": "compteur", "texte": "8 each leg"},
+         "recherches": ["senior side leg raise holding chair", "senior leg exercise standing"]},
+        {"voix": "Easier: seated, slide your foot out to the side and back. Harder: hold the top of the lift for two seconds.",
+         "ecran": {"style": "options", "texte": "Easier: seated slide • Harder: hold 2 s"},
+         "recherches": ["senior seated leg exercise", "senior woman sitting chair exercise legs"]}
+      ]
+    },
+    {
+      "id": "C08", "titre": "Exercise 4: Back leg raise",
+      "badge": "EXERCISE 4/8",
+      "carte_chapitre": "4 • Back leg raise",
+      "blocs": [
+        {"voix": "Exercise four, back leg raises. Hands on the chair. Squeeze your seat and slowly move your right leg straight back, a few inches.",
+         "ecran": {"style": "etape", "texte": "Leg straight back, a few inches"},
+         "recherches": ["senior back leg raise holding chair", "glute kickback standing chair"]},
+        {"voix": "Keep your knee straight, your chest tall, and don't arch your lower back. Then bring the leg back in.",
+         "ecran": {"style": "etape", "texte": "Chest tall • don't arch"},
+         "recherches": ["glute kickback standing chair", "senior standing exercise chair"]},
+        {"voix": "This strengthens your buttock muscles, the big engine that pushes you up stairs and out of a chair.",
+         "ecran": {"style": "muscles", "texte": "Glutes • back of the hip"},
+         "recherches": ["senior climbing stairs", "elderly man walking upstairs"]},
+        {"voix": "Eight on the right. One. Two. Three. Four. Five. Six. Seven. Eight. Switch to the left. One. Two. Three. Four. Five. Six. Seven. Eight. Well done.",
+         "ecran": {"style": "compteur", "texte": "8 each leg"},
+         "recherches": ["senior back leg raise holding chair", "senior leg exercise standing"]}
+      ]
+    },
+    {
+      "id": "C09", "titre": "Exercise 5: Weight shifts",
+      "badge": "EXERCISE 5/8",
+      "carte_chapitre": "5 • Side-to-side weight shift",
+      "blocs": [
+        {"voix": "Exercise five, weight shifts. Stand with your feet a little wider than your hips, hands on the chair.",
+         "ecran": {"style": "etape", "texte": "Feet a little wide"},
+         "recherches": ["senior weight shift balance exercise", "senior woman standing feet apart"]},
+        {"voix": "Slowly shift your weight over your right foot, until your left foot feels light. Hold for three seconds. Then shift over to the left.",
+         "ecran": {"style": "etape", "texte": "Shift right • hold 3 s • shift left"},
+         "recherches": ["weight shifting balance exercise", "senior balance exercise standing"]},
+        {"voix": "This teaches your body where its center is. It's the exact skill you use when you turn around in the kitchen or step off a curb.",
+         "ecran": {"style": "muscles", "texte": "Balance control • hips"},
+         "recherches": ["senior woman cooking kitchen", "senior stepping off curb"]},
+        {"voix": "Let's do five each side. Right, two, three. Left, two, three. Right, two, three. Left, two, three. Right. Left. Right. Left. Right. And left.",
+         "ecran": {"style": "compteur", "texte": "5 each side"},
+         "recherches": ["senior weight shift balance exercise", "senior balance exercise standing"]},
+        {"voix": "Harder: when your weight is on one foot, gently lift the other heel. Keep the toes on the floor.",
+         "ecran": {"style": "options", "texte": "Harder: lift the light heel"},
+         "recherches": ["senior balance exercise standing", "senior heel lift"]}
+      ]
+    },
+    {
+      "id": "C10", "titre": "Exercise 6: Sit-to-stand",
+      "badge": "EXERCISE 6/8",
+      "carte_chapitre": "6 • Sit-to-stand",
+      "blocs": [
+        {"voix": "Exercise six, the sit-to-stand. If you only do one exercise every day, make it this one. Turn your chair so it's against the wall, and sit near the front edge.",
+         "ecran": {"style": "etape", "texte": "Sit near the front edge"},
+         "recherches": ["senior sit to stand exercise chair", "elderly man sitting on chair"]},
+        {"voix": "Feet flat, a little behind your knees. Lean your chest forward, nose over toes, and push through your heels to stand up. Use your hands on your thighs or the armrests if you need them.",
+         "ecran": {"style": "etape", "texte": "Nose over toes • push through heels"},
+         "recherches": ["senior sit to stand exercise chair", "older woman standing up from chair"]},
+        {"voix": "Then reach back, and sit down slowly, like you're lowering onto a very fragile chair. No plopping.",
+         "ecran": {"style": "etape", "texte": "Sit down slowly • no plopping"},
+         "recherches": ["senior sitting down slowly chair", "senior sit to stand exercise chair"]},
+        {"voix": "This builds the thighs and hips you need for every chair, car seat, and toilet in your life.",
+         "ecran": {"style": "muscles", "texte": "Thighs • glutes • core"},
+         "recherches": ["senior getting out of car", "senior woman standing up sofa"]},
+        {"voix": "Let's do eight, slow and steady. Stand. And sit. One. Stand, and sit. Two. Three. Four. Take a breath. Five. Six. Seven. And eight. Excellent.",
+         "ecran": {"style": "compteur", "texte": "8 reps"},
+         "recherches": ["senior sit to stand exercise chair", "older woman standing up from chair"]},
+        {"voix": "Easier: use your hands and a firm cushion on the seat. Harder: cross your arms over your chest.",
+         "ecran": {"style": "options", "texte": "Easier: cushion + hands • Harder: arms crossed"},
+         "recherches": ["senior chair squat exercise", "older man exercise chair"]}
+      ]
+    },
+    {
+      "id": "C11", "titre": "Exercise 7: Single-leg stand",
+      "badge": "EXERCISE 7/8",
+      "carte_chapitre": "7 • Single-leg stand",
+      "blocs": [
+        {"voix": "Exercise seven, the single-leg stand. Stand behind your chair, both hands on top, and stand tall.",
+         "ecran": {"style": "etape", "texte": "Both hands on the chair"},
+         "recherches": ["senior standing on one leg holding chair", "senior balance one leg"]},
+        {"voix": "Shift your weight onto your left foot and lift your right foot just off the floor. Look at something still in front of you. Hold for up to ten seconds.",
+         "ecran": {"style": "etape", "texte": "Lift one foot • eyes on a fixed point"},
+         "recherches": ["senior balance one leg", "older woman balancing on one leg"]},
+        {"voix": "Hold. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. And down. Now the other side. Lift. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. And down.",
+         "ecran": {"style": "compteur", "texte": "Hold up to 10 s, each leg"},
+         "recherches": ["senior standing on one leg holding chair", "senior balance one leg"]},
+        {"voix": "As you get steadier, hold with one hand, then one finger. Only let go if you feel completely safe and the chair is right there.",
+         "ecran": {"style": "options", "texte": "Progress: 2 hands → 1 hand → 1 finger"},
+         "recherches": ["older woman balancing on one leg", "senior yoga tree pose chair"]},
+        {"voix": "Twice a day, while you brush your teeth or wait for the kettle, is a wonderful habit. Just keep a hand on the counter.",
+         "ecran": {"style": "bas", "texte": "Habit: brushing teeth • kettle"},
+         "recherches": ["senior man brushing teeth bathroom", "senior woman making tea kitchen"]}
+      ]
+    },
+    {
+      "id": "C12", "titre": "Exercise 8: Heel-to-toe walk",
+      "badge": "EXERCISE 8/8",
+      "carte_chapitre": "8 • Heel-to-toe walk",
+      "blocs": [
+        {"voix": "Exercise eight, the heel-to-toe walk. Move to your kitchen counter or a hallway wall, so you can touch it the whole time.",
+         "ecran": {"style": "etape", "texte": "Next to a counter or wall"},
+         "recherches": ["senior walking hallway hand on wall", "kitchen counter home interior"]},
+        {"voix": "Place your right heel right in front of your left toes, like walking on a tightrope. Then the left heel in front of the right toes. Eyes forward, not down at your feet.",
+         "ecran": {"style": "etape", "texte": "Heel touches toes • eyes forward"},
+         "recherches": ["heel to toe walk balance", "tandem walking feet line"]},
+        {"voix": "This trains all three balance teams at once: your inner ear, your eyes, and your feet.",
+         "ecran": {"style": "muscles", "texte": "Inner ear • eyes • feet"},
+         "recherches": ["feet walking line close up", "heel to toe walk balance"]},
+        {"voix": "Ten steps forward. One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten. Turn around carefully, holding on, and walk ten steps back.",
+         "ecran": {"style": "compteur", "texte": "10 steps, there and back"},
+         "recherches": ["senior walking hallway hand on wall", "senior woman walking slowly home"]},
+        {"voix": "Easier: leave a small gap between heel and toe. You'll close that gap over the weeks.",
+         "ecran": {"style": "options", "texte": "Easier: small gap between feet"},
+         "recherches": ["feet walking indoors close up", "senior walking slowly indoors"]}
+      ]
+    },
+    {
+      "id": "C13", "titre": "Cool-down & weekly plan",
+      "badge": "COOL-DOWN",
+      "blocs": [
+        {"voix": "Beautiful work. Have a seat. Let's slow everything down. Breathe in through your nose for four, and out through your mouth for six.",
+         "ecran": {"style": "etape", "texte": "In for 4 • out for 6"},
+         "recherches": ["senior woman breathing relax chair", "senior man relaxing deep breath"]},
+        {"voix": "Gently roll your shoulders back three times. Turn your head slowly to the right, then to the left. Shake out your hands.",
+         "ecran": {"style": "etape", "texte": "Shoulder rolls • gentle head turns"},
+         "recherches": ["senior shoulder rolls seated", "senior neck stretch seated"]},
+        {"voix": "Here's your plan. Do this routine three days a week, for example Monday, Wednesday, and Friday. And do the single-leg stand at the counter every day.",
+         "carte": "plan",
+         "recherches": ["calendar on wall kitchen", "senior woman writing notebook"]},
+        {"voix": "Most people feel steadier within a few weeks. Write down how long you can hold the single-leg stand today, and check again in a month.",
+         "ecran": {"style": "bas", "texte": "Track it: write your time today"},
+         "recherches": ["senior writing notes", "older man smiling home"]},
+        {"voix": "Three quick home tips. Keep a night light between your bed and the bathroom. Move loose rugs and cords out of your walking path. And get your eyes checked every year.",
+         "carte": "astuces",
+         "recherches": ["night light hallway", "living room rug floor", "senior eye exam glasses"]}
+      ]
+    },
+    {
+      "id": "C14", "titre": "Outro",
+      "blocs": [
+        {"voix": "Balance isn't about being perfect. It's about giving your body a little practice, so it knows what to do when life gets wobbly.",
+         "ecran": {"style": "accroche", "texte": "A little practice, every day"},
+         "recherches": ["happy senior couple walking park", "senior woman gardening"]},
+        {"voix": "If this helped, subscribe, and tell me in the comments how many seconds you held your single-leg stand. I read every one. I'm Coach Arthur. Move today, stay independent tomorrow. See you next time.",
+         "carte": "fin",
+         "recherches": ["senior man waving smiling", "senior grandparents playing with grandchildren"]}
+      ]
+    }
+  ]
+}

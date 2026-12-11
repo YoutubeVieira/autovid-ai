@@ -1,0 +1,15 @@
+{
+ "sujet": "Equilíbrio para pessoas idosas: 5 exercícios com cadeira (aula 15-20 min)",
+ "mode": "A",
+ "exercices": ["Elevação de calcanhares", "Transferência de peso lateral", "Sentar e levantar", "Apoio em uma perna só", "Marcha calcanhar-ponta"],
+ "aquecimento": ["Respiração", "Marcha sentada", "Círculos de tornozelo"],
+ "etape": "1-recherche + 2-roteiro v1",
+ "notes": {"hook": null, "roteiro": null, "faits": null, "cadence": null},
+ "attend_utilisateur": ["Valider les 5 exercices (vous ou un professionnel de l'activité physique adaptée)", "Enregistrer la voix pt-BR (script à venir)"],
+ "clips_utilises": [],
+ "sources": [],
+ "decisions": [
+  "2026-12-11 : durée 15-20 min (demande utilisateur), plans de 1 à 5 s, clips Pexels/Pixabay + cartes Canva Pro + zooms",
+  "2026-12-11 : voix réelle de l'utilisateur en pt-BR, zéro IA ; public brésilien"
+ ]
+}
