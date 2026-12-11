@@ -28,3 +28,5 @@ label{font-size:14px;font-weight:600}
 .bar{height:10px;background:#e6e0d2;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--forest)}
 .chk{display:flex;gap:12px;align-items:center}.chk input{width:26px;height:26px;margin:0}.done span.n{text-decoration:line-through;opacity:.55}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+
+.emptyx{text-align:center;padding:14px 0}.emptyx img{border-radius:24px;display:block;margin:0 auto 8px;max-width:60%;height:auto}

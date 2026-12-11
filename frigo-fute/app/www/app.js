@@ -38,7 +38,7 @@ function vInv(){
  <input id="q" type="search" placeholder="${esc(T('search'))}" value="${esc(q)}" aria-label="${esc(T('search'))}" style="margin-top:10px">
  ${list.length?list.map(i=>`<div class="card"><div class="row"><div><b>${esc(i.name)}</b><div class="small">${esc(i.qty)} ${esc(i.unit)}${i.date?' · '+esc(i.date):''}</div></div>${badge(i)}</div>
  <div class="row" style="margin-top:8px"><span class="q"><button data-act="dec" data-id="${i.id}" aria-label="−">−</button> <button data-act="inc" data-id="${i.id}" aria-label="+">+</button></span>
- <span><button class="btn alt" data-act="edit" data-id="${i.id}">${esc(T('edit'))}</button></span></div></div>`).join(''):`<p class="small">${esc(T('empty'))}</p>`}
+ <span><button class="btn alt" data-act="edit" data-id="${i.id}">${esc(T('edit'))}</button></span></div></div>`).join(''):`<div class="emptyx"><img src="img/vide-frigo.jpg" alt="" width="160" height="160"><p class="small">${esc(T('empty'))}</p></div>`}
  <div class="disc">${esc(T('safety'))}</div><button class="fab" data-act="new" aria-label="${esc(T('add'))}">+</button>`;
 }
 function itemForm(it){it=it||{name:'',qty:1,unit:'',loc,dtype:'useby',date:'',price:'',notes:''};
@@ -72,13 +72,13 @@ function vRec(){
  ${sel.length?sel.map(({r,have,miss,urg})=>`<div class="card"><div class="row"><b>${esc(r.n[D.lang])}</b>${urg<=3?`<span class="badge warn">${esc(T('useSoon'))}</span>`:''}</div>
  <div class="small">${r.serv} ${esc(T('servings'))} · ${r.prep+r.cook} ${esc(T('min'))}</div>
  <p>✅ ${esc(have.map(k=>ING[k][D.lang]).join(', '))}</p>${miss.length?`<p>❌ ${esc(T('missing'))} : ${esc(miss.map(k=>ING[k][D.lang]).join(', '))}</p><button class="btn alt" data-act="addmiss" data-id="${r.id}">${esc(T('addMissing'))}</button>`:''}
- <details><summary>${esc(T('steps'))}</summary><ol>${r.s[D.lang].map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details></div>`).join(''):`<p class="small">${esc(T('empty'))}</p>`}
+ <details><summary>${esc(T('steps'))}</summary><ol>${r.s[D.lang].map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details></div>`).join(''):`<div class="emptyx"><img src="img/vide-recettes.jpg" alt="" width="160" height="160"><p class="small">${esc(T('empty'))}</p></div>`}
  <div class="disc">${esc(T('allergen'))}</div>`;
 }
 function vShop(){
  const groups=CATS.map(c=>[c,D.shop.filter(s=>s.cat===c)]).filter(g=>g[1].length);
  return`<form id="sf" class="card"><div class="row"><input name="name" required maxlength="80" placeholder="${esc(T('quickAdd'))}" aria-label="${esc(T('quickAdd'))}" style="margin:0"><select name="cat" style="width:auto;margin:0" aria-label="${esc(T('category'))}">${CATS.map(c=>`<option value="${c}">${esc(T('cats')[c])}</option>`).join('')}</select><button class="btn" aria-label="${esc(T('add'))}">+</button></div></form>
- ${groups.map(([c,l])=>`<h3>${esc(T('cats')[c])}</h3>`+l.map(s=>`<div class="card chk ${s.done?'done':''}"><input type="checkbox" data-act="tick" data-id="${s.id}" ${s.done?'checked':''} aria-label="${esc(s.name)}"><span class="n" style="flex:1">${esc(s.name)}</span></div>`).join('')).join('')||`<p class="small">${esc(T('empty'))}</p>`}
+ ${groups.map(([c,l])=>`<h3>${esc(T('cats')[c])}</h3>`+l.map(s=>`<div class="card chk ${s.done?'done':''}"><input type="checkbox" data-act="tick" data-id="${s.id}" ${s.done?'checked':''} aria-label="${esc(s.name)}"><span class="n" style="flex:1">${esc(s.name)}</span></div>`).join('')).join('')||`<div class="emptyx"><img src="img/vide-courses.jpg" alt="" width="160" height="160"><p class="small">${esc(T('empty'))}</p></div>`}
  ${D.shop.some(s=>s.done)?`<button class="btn" data-act="clear">${esc(T('clearBought'))}</button>`:''}`;
 }
 const monthKey=d=>d.slice(0,7);
