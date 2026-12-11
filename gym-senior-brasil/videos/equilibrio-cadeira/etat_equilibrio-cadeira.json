@@ -1,15 +1,47 @@
 {
  "sujet": "Equilíbrio para pessoas idosas: 5 exercícios com cadeira (aula 15-20 min)",
  "mode": "A",
- "exercices": ["Elevação de calcanhares", "Transferência de peso lateral", "Sentar e levantar", "Apoio em uma perna só", "Marcha calcanhar-ponta"],
- "aquecimento": ["Respiração", "Marcha sentada", "Círculos de tornozelo"],
- "etape": "1-recherche + 2-roteiro v1",
- "notes": {"hook": null, "roteiro": null, "faits": null, "cadence": null},
- "attend_utilisateur": ["Valider les 5 exercices (vous ou un professionnel de l'activité physique adaptée)", "Enregistrer la voix pt-BR (script à venir)"],
+ "exercices": [
+  "Elevação de calcanhares",
+  "Transferência de peso lateral",
+  "Sentar e levantar",
+  "Apoio em uma perna só",
+  "Marcha calcanhar-ponta"
+ ],
+ "aquecimento": [
+  "Respiração",
+  "Marcha sentada",
+  "Círculos de tornozelo"
+ ],
+ "etape": "3-portail OK (v3) — attente de la voix",
+ "notes": {
+  "hook": 19,
+  "roteiro": {
+   "retencao": [
+    19,
+    19,
+    19,
+    "18→19 après alignement C09.8",
+    19,
+    19,
+    19
+   ],
+   "conformidade": 20,
+   "seguranca": 20
+  },
+  "faits": "aucun chiffre (sources officielles inaccessibles : anti-robot)",
+  "cadence": null
+ },
+ "attend_utilisateur": [
+  "Valider les 5 exercices (vous ou un professionnel de l'activité physique adaptée)",
+  "Enregistrer ROTEIRO-PARA-GRAVAR.txt : un fichier par chapitre C00 à C12, et me les envoyer",
+  "Choisir : uniquement des clips libres + cartes, ou tourner aussi quelques plans de vous (règle chaîne : clips libres < 15 % de la durée)"
+ ],
  "clips_utilises": [],
  "sources": [],
  "decisions": [
   "2026-12-11 : durée 15-20 min (demande utilisateur), plans de 1 à 5 s, clips Pexels/Pixabay + cartes Canva Pro + zooms",
-  "2026-12-11 : voix réelle de l'utilisateur en pt-BR, zéro IA ; public brésilien"
+  "2026-12-11 : voix réelle de l'utilisateur en pt-BR, zéro IA ; public brésilien",
+  "2026-12-11 : chiffres retirés (IBGE, SciELO, BVS bloquent les robots) ; portail qualité 3 tours, v3 retenue"
  ]
 }

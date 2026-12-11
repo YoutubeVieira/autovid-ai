@@ -83,7 +83,7 @@ Leitura: calma, ritmo de conversa. « … » = pausa curta. Grave **um arquivo p
 5. Agora o retorno. Pare e coloque os pés lado a lado. Vire com passinhos curtos, passando de frente para a parede, com as duas mãos nela, até a parede ficar do outro lado. Sem cruzar as pernas.
 6. E volta. Um. Dois. Três. Quatro. Cinco. Seis. Sete. Oito. Nove. Dez.
 7. Mais fácil: deixe um espacinho entre o calcanhar e a ponta. Com mais segurança, você pode diminuir esse espaço, sem pressa.
-8. Mais uma ida e volta, com calma. Um. Dois. Três. Quatro. Cinco. Seis. Sete. Oito. Nove. Dez. Pés lado a lado, vira devagar passando de frente pra parede, a outra mão na parede… e volta. Um. Dois. Três. Quatro. Cinco. Seis. Sete. Oito. Nove. Dez. Muito bem.
+8. Mais uma ida e volta, com calma. Um. Dois. Três. Quatro. Cinco. Seis. Sete. Oito. Nove. Dez. Pés lado a lado, vira com passinhos curtos, as duas mãos na parede… e volta. Um. Dois. Três. Quatro. Cinco. Seis. Sete. Oito. Nove. Dez. Muito bem.
 
 ## C10 — O teste de novo
 1. Lembra do teste do começo? Vamos refazer. Atrás da cadeira, as duas mãos no encosto.
