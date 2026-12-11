@@ -15,7 +15,7 @@ Conseil du cahier des charges : essaie d'abord sur une copie de test du site. La
 Le site doit être en HTTPS. Cela ne touche ni WordPress, ni le thème, ni tes recettes.
 
 ## 3. APK à télécharger (GitHub)
-Le dépôt est déjà public. Une release est créée automatiquement quand l'étiquette `frigo-fute-v0.0.8` est poussée (workflow `frigo-fute-release.yml`). Adresse : `https://github.com/YoutubeVieira/autovid-ai/releases`.
+Le dépôt est déjà public. Une release est créée automatiquement quand le fichier `RELEASE.txt` (numéro de version) est modifié (workflow `frigo-fute-release.yml`). Adresse : `https://github.com/YoutubeVieira/autovid-ai/releases`.
 Sur le téléphone : ouvrir le fichier .apk, autoriser « sources inconnues » pour ce navigateur. Cet APK est signé avec une clé de TEST : plus tard, la version du Play Store (autre clé) ne s'installera pas par-dessus ; il faudra désinstaller l'ancienne.
 
 ## 4. Play Store : test interne (aujourd'hui) puis production (plus tard)
