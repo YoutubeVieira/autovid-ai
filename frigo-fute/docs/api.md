@@ -21,3 +21,17 @@ Corps `{email, password, device}` → `{data:{user_id, username, app_password}}`
 ## Courses (v0.0.7)
 GET/POST `/shopping-lists` · GET/POST `/shopping-items` (`list_id`, `page`, `per_page`) · PUT/DELETE `/shopping-items/{id}`.
 Article : name*, quantity, unit, category (produce|meat|dairy|grocery|frozen|drinks|hygiene|cleaning|other), est_price, checked, source (manual|recipe|missing), list_id (sinon liste par défaut créée automatiquement). Même isolation que les aliments (404 pour l'objet d'autrui). Les courses sont aussi synchronisées par l’appli Android.
+
+## Dépenses, budget, recettes, vie privée (v0.0.8)
+
+Toutes ces routes exigent la connexion (`401` sinon) ; l'objet d'un autre utilisateur répond `404`.
+
+| Route | Rôle |
+|---|---|
+| `GET/POST /expenses` | liste (`?month=AAAA-MM`, pagination) / ajout (`amount` > 0, `currency` EUR/USD/BRL, `category`, `store`, `spent_on`, `note`) |
+| `PUT/PATCH/DELETE /expenses/{id}` | modifier / supprimer (suppression douce) |
+| `GET /budget/summary?month=AAAA-MM` | totaux RÉELS saisis par l'utilisateur, par devise et par catégorie. Aucune conversion de devise, aucune économie estimée. |
+| `GET/POST /recipes`, `GET/PUT/PATCH/DELETE /recipes/{id}` | recettes personnelles (titre, portions, minutes, ingrédients, étapes, favori ; 500 maximum) |
+| `GET /recipes/match` | classe ses recettes selon les ingrédients déjà dans SON inventaire (comparaison par mots entiers sur les noms ; ne juge ni la sécurité ni les allergènes) |
+| `GET /privacy/export` | export JSON de toutes ses données (5 par heure) |
+| `DELETE /privacy/data` avec `{"confirm": true}` | effacement DÉFINITIF de toutes ses données Frigo Futé (ne supprime pas le compte WordPress) |
