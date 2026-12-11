@@ -15,6 +15,8 @@
 
 **Santé et sécurité alimentaire.** Les dates et allergènes affichés sont indicatifs et ne remplacent ni les étiquettes ni votre jugement.
 
-**Évolutions.** Si une synchronisation en ligne est ajoutée, cette politique sera mise à jour et votre consentement demandé.
+**Synchronisation facultative.** Dans Profil, vous pouvez choisir de relier l'application à un compte sur un site WordPress équipé du plugin Frigo Futé (adresse en HTTPS que vous saisissez). Dans ce cas seulement, vos aliments et listes de courses sont envoyés à ce site et rattachés à votre compte ; vous pouvez exporter ou effacer ces données côté serveur. Sans cette action, rien n'est envoyé.
+
+**Évolutions.** Toute modification importante de cette politique sera indiquée ici.
 
 **Contact** : [E-MAIL].
