@@ -1,7 +1,7 @@
 === Frigo Futé – Smart Kitchen ===
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 0.0.7
+Stable tag: 0.0.8
 License: GPLv2 or later
 
 Assistant alimentaire (inventaire, recettes, courses, budget). Étape 2 : squelette + route GET /wp-json/frigo-fute/v1/health.
