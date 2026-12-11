@@ -7,6 +7,11 @@ License: GPLv2 or later
 Assistant alimentaire (inventaire, recettes, courses, budget). Étape 2 : squelette + route GET /wp-json/frigo-fute/v1/health.
 
 == Changelog ==
+= 0.0.8 =
+* Dépenses (montants réels), résumé de budget par devise, recettes personnelles avec correspondance à l'inventaire.
+* Export et effacement définitif de ses données (RGPD).
+* Base de données version 3 (7 tables).
+
 = 0.0.7 = Courses : listes et articles (base v2).
 = 0.0.6 = Route /auth/app-token (applications mobiles).
 = 0.0.5 = API aliments, catégories, préférences (isolation par utilisateur).
