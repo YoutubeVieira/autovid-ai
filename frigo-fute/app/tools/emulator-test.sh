@@ -11,7 +11,8 @@ adb logcat -c
 adb install -r "$APK" >/dev/null 2>&1; ok "installation de l'APK" $([ $? -eq 0 ] && echo 1 || echo 0)
 adb shell pm list packages | grep -q "$PKG"; ok "paquet $PKG présent" $([ $? -eq 0 ] && echo 1 || echo 0)
 adb shell monkey -p $PKG -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
-wait_text "Bienvenue|Welcome|Bem-vindo" welcome; ok "écran de bienvenue affiché" $([ $? -eq 0 ] && echo 1 || echo 0)
+wait_text "Bienvenue|Welcome|Bem-vindo" welcome; w=$?; ok "écran de bienvenue affiché" $([ $w -eq 0 ] && echo 1 || echo 0)
+[ $w -ne 0 ] && { echo "--- textes vus à l'écran (diagnostic) ---"; grep -oE '(text|content-desc)="[^"]+"' "$OUT/welcome.xml" | head -25; echo "---"; }
 adb exec-out screencap -p > "$OUT/1-bienvenue.png"
 # Appui sur « Commencer » : coordonnées lues dans l'arbre d'accessibilité
 b=$(grep -oE 'text="(Commencer|Get started|Começar)"[^>]*bounds="\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]"' "$OUT/welcome.xml" | head -1 | grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]')
@@ -24,7 +25,7 @@ adb shell input keyevent KEYCODE_HOME; sleep 1; adb shell monkey -p $PKG -c andr
 adb shell settings put system accelerometer_rotation 0; adb shell settings put system user_rotation 1; sleep 2; adb exec-out screencap -p > "$OUT/3-paysage.png"
 adb shell settings put system user_rotation 0; sleep 2
 # Robot Android : 300 événements aléatoires (reproductible avec --seed)
-adb shell monkey -p $PKG -s 42 --throttle 80 --pct-syskeys 0 --pct-appswitch 0 300 > "$OUT/monkey.txt" 2>&1; ok "robot monkey : 300 événements sans plantage" $(grep -q "Monkey finished" "$OUT/monkey.txt" && ! grep -qE "CRASH|ANR" "$OUT/monkey.txt" && echo 1 || echo 0)
+adb shell monkey -p $PKG -s 42 --throttle 80 --pct-syskeys 0 --pct-appswitch 0 300 > "$OUT/monkey.txt" 2>&1; ok "robot monkey : 300 événements sans plantage" $(grep -q "Events injected: 300" "$OUT/monkey.txt" && ! grep -qE "CRASH|ANR" "$OUT/monkey.txt" && echo 1 || echo 0)
 echo "--- fin de la sortie monkey ---"; tail -12 "$OUT/monkey.txt"; echo "---"
 adb shell pidof $PKG >/dev/null 2>&1; ok "application toujours en cours d'exécution" $([ $? -eq 0 ] && echo 1 || echo 0)
 adb logcat -d > "$OUT/logcat.txt"
