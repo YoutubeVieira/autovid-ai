@@ -27,7 +27,7 @@ $fail = 0;
 function check( $l, $c ) { global $fail; echo ( $c ? 'OK   ' : 'FAIL ' ) . $l . "\n"; if ( ! $c ) { $fail++; } }
 
 $schema = FF_Database::schema( $wpdb->get_charset_collate() );
-check( '5 tables définies', 5 === count( $schema ) );
+check( '7 tables définies', 7 === count( $schema ) );
 foreach ( $schema as $name => $sql ) {
 	check( "$name : préfixe dynamique wp_ff_$name", false !== strpos( $sql, "CREATE TABLE wp_ff_$name (" ) );
 	check( "$name : clé primaire (2 espaces, requis par dbDelta)", false !== strpos( $sql, 'PRIMARY KEY  (' ) );
@@ -39,13 +39,13 @@ check( 'items : suppression douce deleted_at', false !== strpos( $schema['items'
 check( 'preferences : une ligne par utilisateur (PK user_id)', false !== strpos( $schema['preferences'], 'PRIMARY KEY  (user_id)' ) );
 
 FF_Database::maybe_upgrade();
-check( 'maybe_upgrade installe 5 tables', 5 === count( $GLOBALS['ran'] ) );
+check( 'maybe_upgrade installe 7 tables', 7 === count( $GLOBALS['ran'] ) );
 check( 'version DB enregistrée', FF_Database::DB_VERSION === get_option( 'ff_db_version' ) );
 check( '9 catégories système', 9 === count( $wpdb->rows ) );
 FF_Database::maybe_upgrade();
-check( 'idempotent : pas de 2e installation', 5 === count( $GLOBALS['ran'] ) );
+check( 'idempotent : pas de 2e installation', 7 === count( $GLOBALS['ran'] ) );
 FF_Database::seed_categories();
 check( 'seed idempotent', 9 === count( $wpdb->rows ) );
 FF_Database::drop_all();
-check( 'drop_all : 5 DROP TABLE, version effacée', 5 === count( $wpdb->dropped ) && null === ( $GLOBALS['opts']['ff_db_version'] ?? null ) );
+check( 'drop_all : 7 DROP TABLE, version effacée', 7 === count( $wpdb->dropped ) && null === ( $GLOBALS['opts']['ff_db_version'] ?? null ) );
 exit( $fail ? 1 : 0 );

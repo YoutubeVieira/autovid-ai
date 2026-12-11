@@ -22,6 +22,9 @@ require __DIR__ . '/../includes/class-ff-auth.php';
 require __DIR__ . '/../includes/class-ff-database.php';
 require __DIR__ . '/../includes/class-ff-items.php';
 require __DIR__ . '/../includes/class-ff-shopping.php';
+require __DIR__ . '/../includes/class-ff-expenses.php';
+require __DIR__ . '/../includes/class-ff-recipes.php';
+require __DIR__ . '/../includes/class-ff-privacy.php';
 require __DIR__ . '/../includes/class-ff-api.php';
 
 $fail = 0;

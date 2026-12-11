@@ -11,6 +11,9 @@ class FF_API {
 		( new FF_Auth() )->register_routes();
 		( new FF_Items() )->register_routes();
 		( new FF_Shopping() )->register_routes();
+		( new FF_Expenses() )->register_routes();
+		( new FF_Recipes() )->register_routes();
+		( new FF_Privacy() )->register_routes();
 		register_rest_route(
 			self::NAMESPACE_V1,
 			'/health',

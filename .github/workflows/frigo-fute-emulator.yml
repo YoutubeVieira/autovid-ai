@@ -1,0 +1,48 @@
+name: Frigo Futé – émulateur Android
+on:
+  workflow_dispatch:
+  push:
+    paths: ['frigo-fute/app/**', '.github/workflows/frigo-fute-emulator.yml']
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frigo-fute/app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm install --no-audit --no-fund
+      - run: npx cap sync android
+      - working-directory: frigo-fute/app/android
+        run: ./gradlew assembleDebug
+      - uses: actions/upload-artifact@v4
+        with: { name: apk-debug, path: frigo-fute/app/android/app/build/outputs/apk/debug/app-debug.apk }
+  emulateur:
+    needs: apk
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [29, 34]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: apk-debug, path: apk }
+      - name: Autoriser KVM (accélération de l'émulateur)
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Émulateur Android API ${{ matrix.api }} + tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash frigo-fute/app/tools/emulator-test.sh apk/app-debug.apk emulator-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: emulateur-api-${{ matrix.api }}, path: emulator-out }

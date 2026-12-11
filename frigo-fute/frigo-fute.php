@@ -26,6 +26,9 @@ require_once FF_DIR . 'includes/class-ff-rate-limit.php';
 require_once FF_DIR . 'includes/class-ff-auth.php';
 require_once FF_DIR . 'includes/class-ff-items.php';
 require_once FF_DIR . 'includes/class-ff-shopping.php';
+require_once FF_DIR . 'includes/class-ff-expenses.php';
+require_once FF_DIR . 'includes/class-ff-recipes.php';
+require_once FF_DIR . 'includes/class-ff-privacy.php';
 require_once FF_DIR . 'includes/class-ff-api.php';
 require_once FF_DIR . 'includes/class-ff-core.php';
 

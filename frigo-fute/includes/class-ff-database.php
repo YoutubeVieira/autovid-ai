@@ -10,12 +10,12 @@ if ( ! defined( 'ABSPATH' ) ) {
  */
 class FF_Database {
 
-	const DB_VERSION = 2;
+	const DB_VERSION = 3;
 	const OPTION     = 'ff_db_version';
 
 	/** Noms de tables sans préfixe, dans l'ordre de création. */
 	public static function table_names() {
-		return array( 'categories', 'items', 'preferences', 'shopping_lists', 'shopping_items' );
+		return array( 'categories', 'items', 'preferences', 'shopping_lists', 'shopping_items', 'expenses', 'recipes' );
 	}
 
 	public static function table( $short ) {
@@ -30,6 +30,8 @@ class FF_Database {
 		$pref  = self::table( 'preferences' );
 		$sl    = self::table( 'shopping_lists' );
 		$si    = self::table( 'shopping_items' );
+		$ex    = self::table( 'expenses' );
+		$rc    = self::table( 'recipes' );
 
 		return array(
 			'categories'  => "CREATE TABLE {$cat} (
@@ -105,6 +107,37 @@ class FF_Database {
   deleted_at datetime NULL,
   PRIMARY KEY  (id),
   KEY user_list (user_id,list_id),
+  KEY user_updated (user_id,updated_at)
+) {$charset_collate};",
+			'expenses'    => "CREATE TABLE {$ex} (
+  id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  user_id bigint(20) unsigned NOT NULL,
+  amount decimal(10,2) NOT NULL,
+  currency varchar(3) NOT NULL DEFAULT 'EUR',
+  category varchar(20) NOT NULL DEFAULT 'other',
+  store varchar(80) NOT NULL DEFAULT '',
+  spent_on date NOT NULL,
+  note varchar(200) NOT NULL DEFAULT '',
+  created_at datetime NOT NULL,
+  updated_at datetime NOT NULL,
+  deleted_at datetime NULL,
+  PRIMARY KEY  (id),
+  KEY user_date (user_id,spent_on),
+  KEY user_updated (user_id,updated_at)
+) {$charset_collate};",
+			'recipes'     => "CREATE TABLE {$rc} (
+  id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  user_id bigint(20) unsigned NOT NULL,
+  title varchar(120) NOT NULL,
+  servings smallint(5) unsigned NOT NULL DEFAULT 2,
+  minutes smallint(5) unsigned NOT NULL DEFAULT 0,
+  ingredients longtext NOT NULL,
+  steps longtext NOT NULL,
+  favorite tinyint(1) NOT NULL DEFAULT 0,
+  created_at datetime NOT NULL,
+  updated_at datetime NOT NULL,
+  deleted_at datetime NULL,
+  PRIMARY KEY  (id),
   KEY user_updated (user_id,updated_at)
 ) {$charset_collate};",
 		);
