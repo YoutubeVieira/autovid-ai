@@ -6,6 +6,9 @@ A = ("a friendly Brazilian woman about 68 years old, short wavy grey hair, light
      "t-shirt, grey leggings and white sneakers")
 B = ("a friendly Brazilian man about 70 years old, short grey hair and short grey beard, tanned skin, wearing a white "
      "polo shirt, navy blue trousers and grey sneakers")
+SALA_PE = ("Setting: bright warm Brazilian living room, plain white wall, light wooden floor, a sturdy wooden chair with "
+        "armrests and no wheels standing sideways with one side touching the wall, so the person can stand behind the chair "
+        "back, a green plant on the left, soft daylight from a window on the right.")
 SALA = ("Setting: bright warm Brazilian living room, plain white wall, light wooden floor, a sturdy wooden chair with "
         "armrests and no wheels placed with its back against the wall, a green plant on the left, soft daylight from a "
         "window on the right.")
@@ -77,7 +80,8 @@ L += ["Dans chaque tranche de 10 s, je coupe toutes les 2 à 4 s entre les angle
 for code, (p, cam, act) in P.items():
     who = A if p == 'A' else B
     sujet = ("She" if p == 'A' else "He")
-    txt = (f"10-second video. Subject: {who}. {SALA} Action: {act} " + FIM.format(cam=CAM[cam]))
+    sala = SALA_PE if code.split('-')[0] in ('TESTE', 'EX2', 'EX4') or code in ('EX1-A', 'EX1-B', 'EX1-C') else SALA
+    txt = (f"10-second video. Subject: {who}. {sala} Action: {act} " + FIM.format(cam=CAM[cam]))
     L += [f"### `{code}` ({'Dona A' if p=='A' else 'Seu B'}, caméra : {cam})", "", "```", txt, "```", ""]
 out = Path(__file__).resolve().parent.parent / 'videos' / 'equilibrio-cadeira' / 'PROMPTS-FLOW-10s.md'
 out.write_text('\n'.join(L), encoding='utf-8')
