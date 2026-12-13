@@ -13,7 +13,7 @@
   "Marcha sentada",
   "Círculos de tornozelo"
  ],
- "etape": "3-portail OK (v3) — attente de la voix",
+ "etape": "4-images : utilisateur génère les 23 clips Flow ; préparation montage (ambiances Pexels, cartes Canva)",
  "notes": {
   "hook": 19,
   "roteiro": {
@@ -33,15 +33,16 @@
   "cadence": null
  },
  "attend_utilisateur": [
-  "Valider les 5 exercices (vous ou un professionnel de l'activité physique adaptée)",
-  "Enregistrer ROTEIRO-PARA-GRAVAR.txt : un fichier par chapitre C00 à C12, et me les envoyer",
-  "Choisir : uniquement des clips libres + cartes, ou tourner aussi quelques plans de vous (règle chaîne : clips libres < 15 % de la durée)"
+  "23 clips Flow (codes de PROMPTS-FLOW-10s.md) + 2 images de référence",
+  "Voix : C00.mp3 à C12.mp3 (ROTEIRO-PARA-GRAVAR.txt)",
+  "Valider les 5 exercices (professionnel)"
  ],
  "clips_utilises": [],
  "sources": [],
  "decisions": [
   "2026-12-11 : durée 15-20 min (demande utilisateur), plans de 1 à 5 s, clips Pexels/Pixabay + cartes Canva Pro + zooms",
   "2026-12-11 : voix réelle de l'utilisateur en pt-BR, zéro IA ; public brésilien",
-  "2026-12-11 : chiffres retirés (IBGE, SciELO, BVS bloquent les robots) ; portail qualité 3 tours, v3 retenue"
+  "2026-12-11 : chiffres retirés (IBGE, SciELO, BVS bloquent les robots) ; portail qualité 3 tours, v3 retenue",
+  "2026-12-13 : démonstrations des exercices générées sur Flow par l'utilisateur (aucune démonstration exacte sur Pexels/Pixabay) ; déclaration YouTube « contenu modifié ou synthétique » obligatoire"
  ]
 }
