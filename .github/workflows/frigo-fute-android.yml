@@ -31,7 +31,10 @@ jobs:
             echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/ff.keystore"
             FF_KEYSTORE="$RUNNER_TEMP/ff.keystore" ./gradlew bundleRelease
           else
-            echo "Pas de clé de signature : AAB non produit."
+            echo "Pas de clé de signature réelle : AAB de VÉRIFICATION avec une clé jetable (à ne jamais envoyer au Play Store)."
+            keytool -genkeypair -keystore "$RUNNER_TEMP/jetable.keystore" -alias jetable -keyalg RSA -keysize 2048 -validity 30 -storepass jetable123 -keypass jetable123 -dname "CN=verification"
+            FF_KEYSTORE="$RUNNER_TEMP/jetable.keystore" FF_KEYSTORE_PASSWORD=jetable123 FF_KEY_ALIAS=jetable FF_KEY_PASSWORD=jetable123 ./gradlew bundleRelease
+            mv app/build/outputs/bundle/release/app-release.aab app/build/outputs/bundle/release/VERIFICATION-NE-PAS-PUBLIER.aab
           fi
       - uses: actions/upload-artifact@v4
         with:
