@@ -1,0 +1,901 @@
+[
+ {
+  "id": "omelette-legumes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Omelette aux restes de légumes",
+   "en": "Leftover vegetable omelette",
+   "pt": "Omelete de sobras de legumes"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "oeuf",
+    240
+   ],
+   [
+    "courgette",
+    150
+   ],
+   [
+    "oignon",
+    60
+   ],
+   [
+    "huile_dolive",
+    10
+   ],
+   [
+    "herbes_de_provence",
+    1
+   ]
+  ],
+  "min": 10,
+  "s": {
+   "fr": [
+    "Faire revenir l'oignon et la courgette émincés dans l'huile.",
+    "Battre les œufs, verser, cuire 5 min à feu doux."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 121.35,
+   "graisses": 8.35,
+   "sucres": 1.81,
+   "sel": 0.23,
+   "lactose": 0.0,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-saute-legumes",
+  "cat": "placard",
+  "n": {
+   "fr": "Riz sauté aux légumes",
+   "en": "Vegetable fried rice",
+   "pt": "Arroz salteado com legumes"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "riz",
+    240
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "petits_pois",
+    100
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ],
+   [
+    "curry",
+    2
+   ]
+  ],
+  "min": 25,
+  "s": {
+   "fr": [
+    "Cuire le riz.",
+    "Faire revenir légumes et curry, mélanger au riz."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 293.12,
+   "graisses": 4.38,
+   "sucres": 3.96,
+   "sel": 0.05,
+   "lactose": 0.0,
+   "cout": 0.32
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-fond-de-frigo",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de fond de frigo",
+   "en": "Clear-the-fridge soup",
+   "pt": "Sopa de legumes"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pomme_de_terre",
+    400
+   ],
+   [
+    "carotte",
+    200
+   ],
+   [
+    "poireau",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    10
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "min": 35,
+  "s": {
+   "fr": [
+    "Couper les légumes, les couvrir d'eau.",
+    "Cuire 25 min, mixer, parsemer de persil."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 140.2,
+   "graisses": 2.84,
+   "sucres": 5.61,
+   "sel": 0.08,
+   "lactose": 0.0,
+   "cout": 0.43
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gratin-pates",
+  "cat": "frigo",
+  "n": {
+   "fr": "Gratin de pâtes de la veille",
+   "en": "Leftover pasta bake",
+   "pt": "Gratinado de massa"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pates",
+    280
+   ],
+   [
+    "fromage_rape",
+    80
+   ],
+   [
+    "lait",
+    200
+   ],
+   [
+    "oeuf",
+    110
+   ]
+  ],
+  "min": 30,
+  "s": {
+   "fr": [
+    "Mélanger pâtes cuites, lait, œufs.",
+    "Couvrir de fromage, gratiner 20 min à 200 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 386.82,
+   "graisses": 10.21,
+   "sucres": 4.5,
+   "sel": 0.46,
+   "lactose": 2.5,
+   "cout": 0.52
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pates-gf-tomate",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes sans gluten tomate-ail",
+   "en": "Gluten-free tomato garlic pasta",
+   "pt": "Macarrão sem glúten ao tomate"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pates_sans_gluten",
+    280
+   ],
+   [
+    "tomate",
+    400
+   ],
+   [
+    "ail",
+    8
+   ],
+   [
+    "huile_dolive",
+    15
+   ],
+   [
+    "basilic",
+    5
+   ]
+  ],
+  "min": 20,
+  "s": {
+   "fr": [
+    "Cuire les pâtes.",
+    "Faire compoter tomates et ail, mélanger, ajouter le basilic."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 304.54,
+   "graisses": 5.02,
+   "sucres": 3.67,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.75
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "galettes-patate",
+  "cat": "frigo",
+  "n": {
+   "fr": "Galettes de pommes de terre",
+   "en": "Potato patties",
+   "pt": "Bolinhos de batata"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pomme_de_terre",
+    500
+   ],
+   [
+    "oeuf",
+    55
+   ],
+   [
+    "farine_de_riz",
+    30
+   ],
+   [
+    "oignon",
+    50
+   ],
+   [
+    "huile_de_tournesol",
+    20
+   ]
+  ],
+  "min": 25,
+  "s": {
+   "fr": [
+    "Râper les pommes de terre, presser.",
+    "Mélanger avec œuf, farine, oignon. Dorer à la poêle."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 196.66,
+   "graisses": 6.55,
+   "sucres": 1.59,
+   "sel": 0.06,
+   "lactose": 0.0,
+   "cout": 0.35
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gateau-banane",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Gâteau aux bananes trop mûres (sans gluten, sans lactose, sans sucre ajouté)",
+   "en": "Overripe banana cake (gluten-free, dairy-free, no added sugar)",
+   "pt": "Bolo de banana madura sem glúten e sem lactose"
+  },
+  "serv": 6,
+  "ing": [
+   [
+    "banane",
+    300
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "farine_de_riz",
+    120
+   ],
+   [
+    "huile_de_tournesol",
+    40
+   ],
+   [
+    "levure_chimique",
+    8
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "min": 45,
+  "s": {
+   "fr": [
+    "Écraser les bananes, mélanger aux autres ingrédients.",
+    "Cuire 35 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 217.33,
+   "graisses": 9.71,
+   "sucres": 6.24,
+   "sel": 0.21,
+   "lactose": 0.0,
+   "cout": 0.38
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "compote-pomme-poire",
+  "cat": "dessert",
+  "n": {
+   "fr": "Compote pomme-poire sans sucre",
+   "en": "No-sugar apple pear compote",
+   "pt": "Compota de maçã e pera sem açúcar"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pomme",
+    500
+   ],
+   [
+    "poire",
+    300
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "min": 30,
+  "s": {
+   "fr": [
+    "Couper les fruits, cuire 20 min avec un peu d'eau.",
+    "Écraser, parfumer à la cannelle."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 109.0,
+   "graisses": 0.33,
+   "sucres": 20.36,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "crepes-sarrasin",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Crêpes de sarrasin sans lactose",
+   "en": "Dairy-free buckwheat crêpes",
+   "pt": "Crepes de trigo-sarraceno sem lactose"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "farine_de_sarrasin",
+    150
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "lait_de_riz",
+    300
+   ],
+   [
+    "huile_de_tournesol",
+    10
+   ]
+  ],
+  "min": 20,
+  "s": {
+   "fr": [
+    "Mélanger farine, œufs, lait de riz.",
+    "Cuire de fines crêpes à la poêle."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 224.95,
+   "graisses": 7.14,
+   "sucres": 3.48,
+   "sel": 0.18,
+   "lactose": 0.0,
+   "cout": 0.47
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-pois-chiches",
+  "cat": "placard",
+  "n": {
+   "fr": "Salade de pois chiches",
+   "en": "Chickpea salad",
+   "pt": "Salada de grão-de-bico"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pois_chiches",
+    120
+   ],
+   [
+    "concombre",
+    200
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "oignon",
+    40
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "citron",
+    30
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "min": 20,
+  "s": {
+   "fr": [
+    "Cuire les pois chiches (trempés la veille).",
+    "Mélanger aux légumes, huile et citron."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 167.12,
+   "graisses": 6.99,
+   "sucres": 5.77,
+   "sel": 0.03,
+   "lactose": 0.0,
+   "cout": 0.47
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "quiche-sans-pate",
+  "cat": "frigo",
+  "n": {
+   "fr": "Quiche sans pâte aux épinards",
+   "en": "Crustless spinach quiche",
+   "pt": "Quiche sem massa de espinafre"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "epinards",
+    300
+   ],
+   [
+    "lait",
+    200
+   ],
+   [
+    "fromage_rape",
+    60
+   ],
+   [
+    "oignon",
+    50
+   ]
+  ],
+  "min": 40,
+  "s": {
+   "fr": [
+    "Faire tomber les épinards et l'oignon.",
+    "Verser l'appareil œufs-lait-fromage, cuire 30 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 180.9,
+   "graisses": 10.64,
+   "sucres": 3.52,
+   "sel": 0.62,
+   "lactose": 2.48,
+   "cout": 0.9
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "tartines-gratinees",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Tartines de pain rassis gratinées",
+   "en": "Baked stale-bread toasts",
+   "pt": "Torradas gratinadas"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "pain",
+    160
+   ],
+   [
+    "mozzarella",
+    120
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "basilic",
+    4
+   ]
+  ],
+  "min": 15,
+  "s": {
+   "fr": [
+    "Garnir le pain de tomate et mozzarella.",
+    "Gratiner 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 190.23,
+   "graisses": 6.11,
+   "sucres": 2.8,
+   "sel": 0.7,
+   "lactose": 0.3,
+   "cout": 0.58
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "curry-lentilles",
+  "cat": "placard",
+  "n": {
+   "fr": "Curry de lentilles au lait de coco",
+   "en": "Coconut lentil curry",
+   "pt": "Curry de lentilhas com leite de coco"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "lentilles",
+    200
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "lait_de_coco",
+    200
+   ],
+   [
+    "curry",
+    6
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "huile_de_tournesol",
+    10
+   ]
+  ],
+  "min": 40,
+  "s": {
+   "fr": [
+    "Faire revenir oignon, ail, carotte, curry.",
+    "Ajouter lentilles, lait de coco, eau; cuire 25 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 312.82,
+   "graisses": 12.57,
+   "sucres": 4.97,
+   "sel": 0.08,
+   "lactose": 0.0,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-au-lait",
+  "cat": "dessert",
+  "n": {
+   "fr": "Riz au lait sans sucre ajouté",
+   "en": "No-added-sugar rice pudding",
+   "pt": "Arroz-doce sem açúcar adicionado"
+  },
+  "serv": 4,
+  "ing": [
+   [
+    "riz",
+    120
+   ],
+   [
+    "lait",
+    600
+   ],
+   [
+    "cannelle",
+    1
+   ],
+   [
+    "raisins_secs",
+    30
+   ]
+  ],
+  "min": 40,
+  "s": {
+   "fr": [
+    "Cuire le riz dans le lait à feu doux 30 min.",
+    "Ajouter raisins secs et cannelle."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 200.12,
+   "graisses": 2.47,
+   "sucres": 11.73,
+   "sel": 0.16,
+   "lactose": 7.2,
+   "cout": 0.28
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ }
+]
