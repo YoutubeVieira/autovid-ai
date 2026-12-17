@@ -897,5 +897,6140 @@
    "peu gras",
    "peu salé"
   ]
+ },
+ {
+  "id": "frittata-pommes-de-terre",
+  "cat": "frigo",
+  "n": {
+   "fr": "Frittata aux pommes de terre",
+   "en": "Potato frittata",
+   "pt": "Frittata de batata"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "pomme_de_terre",
+    300
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les pommes de terre en rondelles à la poêle avec l'oignon.",
+    "Verser les œufs battus et cuire à couvert 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 180.4,
+   "graisses": 9.07,
+   "sucres": 1.66,
+   "sel": 0.21,
+   "lactose": 0.0,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pain-perdu-sale",
+  "cat": "frigo",
+  "n": {
+   "fr": "Pain perdu salé",
+   "en": "Savory French toast",
+   "pt": "Rabanada salgada"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pain",
+    200
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "lait",
+    200
+   ],
+   [
+    "fromage_rape",
+    60
+   ],
+   [
+    "herbes_de_provence",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Tremper le pain rassis dans les œufs battus avec le lait.",
+    "Dorer à la poêle et parsemer de fromage."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 252.5,
+   "graisses": 8.48,
+   "sucres": 4.09,
+   "sel": 0.97,
+   "lactose": 2.48,
+   "cout": 0.55
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pain-perdu-sucre",
+  "cat": "dessert",
+  "n": {
+   "fr": "Pain perdu du goûter",
+   "en": "Classic French toast",
+   "pt": "Rabanada doce"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pain",
+    200
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "lait",
+    250
+   ],
+   [
+    "sucre",
+    30
+   ],
+   [
+    "cannelle",
+    1
+   ],
+   [
+    "beurre",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Tremper le pain dans le mélange œufs, lait, sucre et cannelle.",
+    "Dorer au beurre des deux côtés."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 258.95,
+   "graisses": 7.38,
+   "sucres": 12.14,
+   "sel": 0.76,
+   "lactose": 3.02,
+   "cout": 0.47
+  },
+  "labels": [
+   "léger",
+   "peu gras"
+  ]
+ },
+ {
+  "id": "pain-perdu-banane-gf",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pain perdu à la banane (sans gluten, sans lactose)",
+   "en": "Banana French toast (gluten-free, dairy-free)",
+   "pt": "Rabanada de banana sem glúten e sem lactose"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pain_sans_gluten",
+    200
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "lait_de_riz",
+    250
+   ],
+   [
+    "banane",
+    150
+   ],
+   [
+    "cannelle",
+    2
+   ],
+   [
+    "huile_de_tournesol",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Écraser la banane, la mélanger aux œufs et au lait de riz.",
+    "Tremper le pain et dorer à la poêle huilée."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 252.7,
+   "graisses": 8.36,
+   "sucres": 8.69,
+   "sel": 0.76,
+   "lactose": 0.0,
+   "cout": 0.82
+  },
+  "labels": [
+   "léger",
+   "peu gras"
+  ]
+ },
+ {
+  "id": "gratin-courgettes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Gratin de courgettes",
+   "en": "Zucchini gratin",
+   "pt": "Gratinado de abobrinha"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "courgette",
+    600
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "creme_fraiche",
+    100
+   ],
+   [
+    "fromage_rape",
+    60
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Couper les courgettes en rondelles.",
+    "Verser œufs et crème, fromage dessus, cuire 30 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 196.82,
+   "graisses": 14.91,
+   "sucres": 4.68,
+   "sel": 0.38,
+   "lactose": 0.82,
+   "cout": 0.85
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gratin-chou-fleur",
+  "cat": "frigo",
+  "n": {
+   "fr": "Gratin de chou-fleur",
+   "en": "Cauliflower gratin",
+   "pt": "Gratinado de couve-flor"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "chou_fleur",
+    600
+   ],
+   [
+    "lait",
+    250
+   ],
+   [
+    "farine_de_ble",
+    25
+   ],
+   [
+    "beurre",
+    25
+   ],
+   [
+    "fromage_rape",
+    60
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire le chou-fleur à la vapeur.",
+    "Faire une béchamel, napper, gratiner 20 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 190.75,
+   "graisses": 10.94,
+   "sucres": 6.77,
+   "sel": 0.37,
+   "lactose": 3.11,
+   "cout": 0.69
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gratin-dauphinois-leger",
+  "cat": "frigo",
+  "n": {
+   "fr": "Gratin dauphinois allégé",
+   "en": "Light potato gratin",
+   "pt": "Gratinado de batata leve"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "pomme_de_terre",
+    700
+   ],
+   [
+    "lait",
+    300
+   ],
+   [
+    "creme_fraiche",
+    80
+   ],
+   [
+    "ail",
+    6
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Trancher finement les pommes de terre.",
+    "Cuire 45 min dans le lait, la crème et l'ail."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 236.45,
+   "graisses": 7.31,
+   "sucres": 5.61,
+   "sel": 0.11,
+   "lactose": 4.2,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "clafoutis-legumes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Clafoutis de légumes (sans gluten)",
+   "en": "Vegetable clafoutis (gluten-free)",
+   "pt": "Clafouti de legumes sem glúten"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "courgette",
+    300
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "lait",
+    200
+   ],
+   [
+    "farine_de_riz",
+    60
+   ],
+   [
+    "herbes_de_provence",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Disposer les légumes dans un plat.",
+    "Verser la pâte œufs-lait-farine de riz, cuire 30 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 158.41,
+   "graisses": 5.22,
+   "sucres": 5.76,
+   "sel": 0.22,
+   "lactose": 2.4,
+   "cout": 0.76
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "poele-legumes-restes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Poêlée de légumes de fond de frigo",
+   "en": "Clear-the-fridge vegetable sauté",
+   "pt": "Refogado de legumes"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "pomme_de_terre",
+    400
+   ],
+   [
+    "courgette",
+    200
+   ],
+   [
+    "poivron",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "paprika",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Précuire les pommes de terre en dés.",
+    "Ajouter les autres légumes, dorer 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 153.4,
+   "graisses": 5.45,
+   "sucres": 4.63,
+   "sel": 0.03,
+   "lactose": 0.0,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "ratatouille",
+  "cat": "frigo",
+  "n": {
+   "fr": "Ratatouille",
+   "en": "Ratatouille",
+   "pt": "Ratatouille"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "aubergine",
+    300
+   ],
+   [
+    "courgette",
+    300
+   ],
+   [
+    "tomate",
+    400
+   ],
+   [
+    "poivron",
+    200
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "ail",
+    8
+   ],
+   [
+    "huile_dolive",
+    30
+   ],
+   [
+    "herbes_de_provence",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir les légumes séparément.",
+    "Réunir et mijoter 30 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 144.2,
+   "graisses": 8.29,
+   "sucres": 10.05,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 1.15
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "tian-legumes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Tian de légumes",
+   "en": "Vegetable tian",
+   "pt": "Tian de legumes"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "courgette",
+    300
+   ],
+   [
+    "tomate",
+    300
+   ],
+   [
+    "aubergine",
+    250
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "herbes_de_provence",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Ranger les légumes en rondelles dans un plat.",
+    "Arroser d'huile, cuire 45 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 95.6,
+   "graisses": 5.55,
+   "sucres": 6.55,
+   "sel": 0.03,
+   "lactose": 0.0,
+   "cout": 0.77
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "puree-patate-douce",
+  "cat": "frigo",
+  "n": {
+   "fr": "Purée de patate douce",
+   "en": "Sweet potato mash",
+   "pt": "Purê de batata-doce"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "patate_douce",
+    700
+   ],
+   [
+    "lait_de_riz",
+    100
+   ],
+   [
+    "huile_dolive",
+    15
+   ],
+   [
+    "paprika",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les patates douces à l'eau.",
+    "Écraser avec le lait de riz et l'huile."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 197.45,
+   "graisses": 4.21,
+   "sucres": 8.38,
+   "sel": 0.2,
+   "lactose": 0.0,
+   "cout": 0.64
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-potiron-coco",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de potiron au lait de coco",
+   "en": "Pumpkin coconut soup",
+   "pt": "Sopa de abóbora com leite de coco"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "potiron",
+    700
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "lait_de_coco",
+    150
+   ],
+   [
+    "gingembre",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire potiron et oignon dans de l'eau.",
+    "Mixer avec le lait de coco et le gingembre."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 124.0,
+   "graisses": 6.96,
+   "sucres": 6.72,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 0.5
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-lentilles",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de lentilles",
+   "en": "Lentil soup",
+   "pt": "Sopa de lentilhas"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "lentilles",
+    200
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir oignon et carotte.",
+    "Ajouter lentilles, tomate et eau, cuire 35 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 238.12,
+   "graisses": 4.81,
+   "sucres": 5.23,
+   "sel": 0.06,
+   "lactose": 0.0,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "veloute-champignons",
+  "cat": "soupe",
+  "n": {
+   "fr": "Velouté de champignons",
+   "en": "Mushroom soup",
+   "pt": "Creme de cogumelos"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "champignon",
+    400
+   ],
+   [
+    "pomme_de_terre",
+    200
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "creme_fraiche",
+    80
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire champignons, pomme de terre et oignon dans de l'eau.",
+    "Mixer, ajouter la crème et le persil."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 130.45,
+   "graisses": 6.38,
+   "sucres": 2.85,
+   "sel": 0.05,
+   "lactose": 0.6,
+   "cout": 0.74
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-chou-lardons",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de chou aux lardons",
+   "en": "Cabbage bacon soup",
+   "pt": "Sopa de repolho com bacon"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "chou",
+    500
+   ],
+   [
+    "pomme_de_terre",
+    250
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "lardons",
+    80
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire dorer les lardons.",
+    "Ajouter légumes et eau, cuire 35 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 156.75,
+   "graisses": 4.88,
+   "sucres": 7.31,
+   "sel": 0.71,
+   "lactose": 0.0,
+   "cout": 0.62
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "soupe-poireaux-pommes-de-terre",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe poireaux-pommes de terre",
+   "en": "Leek and potato soup",
+   "pt": "Sopa de alho-poró e batata"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "poireau",
+    400
+   ],
+   [
+    "pomme_de_terre",
+    400
+   ],
+   [
+    "oignon",
+    50
+   ],
+   [
+    "huile_dolive",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire suer les légumes dans l'huile.",
+    "Couvrir d'eau, cuire 25 min, mixer."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 137.5,
+   "graisses": 2.91,
+   "sucres": 5.23,
+   "sel": 0.06,
+   "lactose": 0.0,
+   "cout": 0.51
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-tomate-basilic",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de tomates au basilic",
+   "en": "Tomato basil soup",
+   "pt": "Sopa de tomate com manjericão"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "tomate",
+    800
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "basilic",
+    5
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir oignon et ail.",
+    "Ajouter tomates, cuire 20 min, mixer avec le basilic."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 81.99,
+   "graisses": 4.19,
+   "sucres": 6.27,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.82
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-betterave-yaourt",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de betterave au yaourt",
+   "en": "Beetroot soup with yogurt",
+   "pt": "Sopa de beterraba com iogurte"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "betterave",
+    500
+   ],
+   [
+    "pomme_de_terre",
+    200
+   ],
+   [
+    "oignon",
+    60
+   ],
+   [
+    "yaourt_nature",
+    125
+   ],
+   [
+    "ciboulette",
+    4
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire betterave, pomme de terre et oignon.",
+    "Mixer, servir avec yaourt et ciboulette."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 117.24,
+   "graisses": 0.79,
+   "sucres": 10.95,
+   "sel": 0.29,
+   "lactose": 1.25,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "soupe-haricots-blancs",
+  "cat": "soupe",
+  "n": {
+   "fr": "Soupe de haricots blancs",
+   "en": "White bean soup",
+   "pt": "Sopa de feijão branco"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "haricots_blancs",
+    150
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "tomate",
+    150
+   ],
+   [
+    "herbes_de_provence",
+    2
+   ],
+   [
+    "huile_dolive",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Tremper les haricots la veille.",
+    "Cuire avec légumes et herbes 45 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 177.72,
+   "graisses": 3.27,
+   "sucres": 4.82,
+   "sel": 0.06,
+   "lactose": 0.0,
+   "cout": 0.37
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-tomate-paprika",
+  "cat": "placard",
+  "n": {
+   "fr": "Riz à la tomate et au paprika",
+   "en": "Tomato paprika rice",
+   "pt": "Arroz de tomate com páprica"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "riz",
+    240
+   ],
+   [
+    "tomate",
+    300
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    15
+   ],
+   [
+    "paprika",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir l'oignon, ajouter le riz et les tomates.",
+    "Couvrir d'eau, cuire 15 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 272.65,
+   "graisses": 4.35,
+   "sucres": 2.9,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-poulet-poivron",
+  "cat": "placard",
+  "n": {
+   "fr": "Riz au poulet et aux poivrons",
+   "en": "Chicken pepper rice",
+   "pt": "Arroz com frango e pimentão"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "riz",
+    240
+   ],
+   [
+    "poulet",
+    300
+   ],
+   [
+    "poivron",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "curry",
+    3
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer le poulet en dés avec l'oignon.",
+    "Ajouter poivron, riz, curry et eau, cuire 15 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 360.69,
+   "graisses": 6.6,
+   "sucres": 2.6,
+   "sel": 0.12,
+   "lactose": 0.0,
+   "cout": 0.95
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-cantonais",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Riz cantonais",
+   "en": "Egg fried rice",
+   "pt": "Arroz cantonês"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "riz",
+    240
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "petits_pois",
+    100
+   ],
+   [
+    "carotte",
+    100
+   ],
+   [
+    "jambon",
+    100
+   ],
+   [
+    "sauce_soja",
+    20
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire le riz.",
+    "Sauter légumes, jambon, œufs brouillés, puis le riz et la sauce soja."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "soja"
+   ]
+  },
+  "par_portion": {
+   "kcal": 348.82,
+   "graisses": 7.75,
+   "sucres": 2.87,
+   "sel": 1.38,
+   "lactose": 0.0,
+   "cout": 0.76
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "riz-cremeux-champignons",
+  "cat": "placard",
+  "n": {
+   "fr": "Riz crémeux aux champignons",
+   "en": "Creamy mushroom rice",
+   "pt": "Arroz cremoso com cogumelos"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "riz",
+    240
+   ],
+   [
+    "champignon",
+    300
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "creme_fraiche",
+    60
+   ],
+   [
+    "persil",
+    5
+   ],
+   [
+    "bouillon_cube",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir champignons et oignon.",
+    "Ajouter riz, bouillon et eau, finir à la crème."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "céleri",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 289.07,
+   "graisses": 5.27,
+   "sucres": 2.15,
+   "sel": 0.6,
+   "lactose": 0.45,
+   "cout": 0.66
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pates-carbonara",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes à la carbonara de frigo",
+   "en": "Leftover carbonara",
+   "pt": "Macarrão carbonara"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates",
+    320
+   ],
+   [
+    "lardons",
+    120
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "fromage_rape",
+    50
+   ],
+   [
+    "poivre",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les pâtes, dorer les lardons.",
+    "Mélanger hors du feu avec œufs et fromage."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 452.45,
+   "graisses": 14.35,
+   "sucres": 2.48,
+   "sel": 1.19,
+   "lactose": 0.06,
+   "cout": 0.72
+  },
+  "labels": [
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pates-sauce-tomate",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes sauce tomate maison",
+   "en": "Pasta with homemade tomato sauce",
+   "pt": "Macarrão com molho de tomate"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "pates",
+    320
+   ],
+   [
+    "tomate",
+    500
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "basilic",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mijoter oignon, ail et tomates 15 min.",
+    "Mélanger aux pâtes avec le basilic."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 361.74,
+   "graisses": 6.49,
+   "sucres": 6.27,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.68
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pates-thon-tomate",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes au thon et à la tomate",
+   "en": "Tuna tomato pasta",
+   "pt": "Macarrão com atum e tomate"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates",
+    320
+   ],
+   [
+    "thon_en_boite",
+    160
+   ],
+   [
+    "tomate",
+    300
+   ],
+   [
+    "oignon",
+    60
+   ],
+   [
+    "huile_dolive",
+    10
+   ],
+   [
+    "capres",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir l'oignon, ajouter tomates et thon.",
+    "Mélanger aux pâtes cuites."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "poisson",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 373.02,
+   "graisses": 4.21,
+   "sucres": 4.75,
+   "sel": 0.53,
+   "lactose": 0.0,
+   "cout": 0.84
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pates-brocoli-ail",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes au brocoli et à l'ail",
+   "en": "Broccoli garlic pasta",
+   "pt": "Macarrão com brócolis e alho"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates",
+    320
+   ],
+   [
+    "brocoli",
+    400
+   ],
+   [
+    "ail",
+    8
+   ],
+   [
+    "huile_dolive",
+    25
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire pâtes et brocoli ensemble.",
+    "Mélanger à l'ail doré dans l'huile."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 376.85,
+   "graisses": 7.86,
+   "sucres": 3.88,
+   "sel": 0.08,
+   "lactose": 0.0,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pates-pesto-maison",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes au pesto maison",
+   "en": "Pasta with homemade pesto",
+   "pt": "Macarrão com pesto caseiro"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates",
+    320
+   ],
+   [
+    "basilic",
+    30
+   ],
+   [
+    "huile_dolive",
+    50
+   ],
+   [
+    "ail",
+    4
+   ],
+   [
+    "graines_de_tournesol",
+    30
+   ],
+   [
+    "fromage_rape",
+    40
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mixer basilic, huile, ail, graines et fromage.",
+    "Mélanger aux pâtes chaudes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 481.03,
+   "graisses": 20.25,
+   "sucres": 2.39,
+   "sel": 0.16,
+   "lactose": 0.05,
+   "cout": 0.56
+  },
+  "labels": [
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pates-gf-courgettes",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pâtes sans gluten aux courgettes",
+   "en": "Gluten-free zucchini pasta",
+   "pt": "Macarrão sem glúten com abobrinha"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates_sans_gluten",
+    320
+   ],
+   [
+    "courgette",
+    300
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "citron",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Poêler les courgettes avec l'ail.",
+    "Mélanger aux pâtes avec un trait de citron."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 346.75,
+   "graisses": 6.45,
+   "sucres": 3.22,
+   "sel": 0.03,
+   "lactose": 0.0,
+   "cout": 0.64
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "couscous-legumes",
+  "cat": "placard",
+  "n": {
+   "fr": "Couscous de légumes",
+   "en": "Vegetable couscous",
+   "pt": "Cuscuz de legumes"
+  },
+  "serv": 4,
+  "min": 50,
+  "ing": [
+   [
+    "semoule",
+    240
+   ],
+   [
+    "pois_chiches",
+    100
+   ],
+   [
+    "carotte",
+    200
+   ],
+   [
+    "navet",
+    150
+   ],
+   [
+    "courgette",
+    200
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "tomate",
+    150
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "paprika",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mijoter les légumes avec les épices 30 min.",
+    "Gonfler la semoule à l'eau chaude et servir."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 399.77,
+   "graisses": 7.72,
+   "sucres": 10.15,
+   "sel": 0.16,
+   "lactose": 0.0,
+   "cout": 0.72
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "polenta-tomate-mozzarella",
+  "cat": "placard",
+  "n": {
+   "fr": "Polenta gratinée tomate-mozzarella",
+   "en": "Baked polenta with tomato and mozzarella",
+   "pt": "Polenta gratinada"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "polenta",
+    200
+   ],
+   [
+    "tomate",
+    300
+   ],
+   [
+    "mozzarella",
+    100
+   ],
+   [
+    "basilic",
+    4
+   ],
+   [
+    "huile_dolive",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire la polenta, l'étaler.",
+    "Garnir de tomate et mozzarella, gratiner 15 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 276.23,
+   "graisses": 7.76,
+   "sucres": 2.7,
+   "sel": 0.19,
+   "lactose": 0.25,
+   "cout": 0.64
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "polenta-champignons",
+  "cat": "placard",
+  "n": {
+   "fr": "Polenta aux champignons",
+   "en": "Polenta with mushrooms",
+   "pt": "Polenta com cogumelos"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "polenta",
+    200
+   ],
+   [
+    "champignon",
+    300
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "persil",
+    5
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire la polenta à l'eau.",
+    "Poêler champignons et ail, servir dessus."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 230.15,
+   "graisses": 4.59,
+   "sucres": 1.28,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.57
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "quinoa-legumes",
+  "cat": "placard",
+  "n": {
+   "fr": "Quinoa aux légumes du frigo",
+   "en": "Quinoa with fridge vegetables",
+   "pt": "Quinoa com legumes"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "quinoa",
+    200
+   ],
+   [
+    "courgette",
+    200
+   ],
+   [
+    "poivron",
+    150
+   ],
+   [
+    "pois_chiches",
+    60
+   ],
+   [
+    "citron",
+    30
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire le quinoa.",
+    "Mélanger aux légumes sautés, citron et persil."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 300.88,
+   "graisses": 9.19,
+   "sucres": 5.64,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 0.77
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "taboule-semoule",
+  "cat": "placard",
+  "n": {
+   "fr": "Taboulé de semoule",
+   "en": "Tabbouleh",
+   "pt": "Tabule"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "semoule",
+    200
+   ],
+   [
+    "tomate",
+    300
+   ],
+   [
+    "concombre",
+    200
+   ],
+   [
+    "persil",
+    20
+   ],
+   [
+    "citron",
+    50
+   ],
+   [
+    "huile_dolive",
+    30
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Gonfler la semoule à l'eau chaude.",
+    "Mélanger avec légumes, persil, citron et huile."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 272.43,
+   "graisses": 8.33,
+   "sucres": 3.66,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.66
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "chili-sans-viande",
+  "cat": "placard",
+  "n": {
+   "fr": "Chili sin carne",
+   "en": "Veggie chili",
+   "pt": "Chili sem carne"
+  },
+  "serv": 4,
+  "min": 50,
+  "ing": [
+   [
+    "haricots_rouges",
+    160
+   ],
+   [
+    "mais",
+    100
+   ],
+   [
+    "tomate",
+    400
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "poivron",
+    100
+   ],
+   [
+    "paprika",
+    3
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir oignon, poivron, épices.",
+    "Ajouter haricots trempés, maïs, tomates, mijoter 40 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 229.22,
+   "graisses": 5.12,
+   "sucres": 7.16,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 0.76
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "haricots-blancs-tomate",
+  "cat": "placard",
+  "n": {
+   "fr": "Haricots blancs à la tomate",
+   "en": "White beans in tomato sauce",
+   "pt": "Feijão branco ao molho de tomate"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "haricots_blancs",
+    200
+   ],
+   [
+    "tomate",
+    400
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "herbes_de_provence",
+    2
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Tremper et cuire les haricots.",
+    "Mijoter avec tomates, ail et herbes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 230.55,
+   "graisses": 4.76,
+   "sucres": 4.96,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 0.6
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "dahl-lentilles",
+  "cat": "placard",
+  "n": {
+   "fr": "Dahl de lentilles",
+   "en": "Lentil dahl",
+   "pt": "Dahl de lentilhas"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "lentilles",
+    200
+   ],
+   [
+    "oignon",
+    100
+   ],
+   [
+    "ail",
+    8
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "curry",
+    6
+   ],
+   [
+    "gingembre",
+    5
+   ],
+   [
+    "lait_de_coco",
+    100
+   ],
+   [
+    "huile_de_tournesol",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir oignon, ail, gingembre, curry.",
+    "Ajouter lentilles, tomate, eau, finir au lait de coco."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 264.98,
+   "graisses": 8.11,
+   "sucres": 3.92,
+   "sel": 0.03,
+   "lactose": 0.0,
+   "cout": 0.53
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "houmous-maison",
+  "cat": "placard",
+  "n": {
+   "fr": "Houmous maison",
+   "en": "Homemade hummus",
+   "pt": "Homus caseiro"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "pois_chiches",
+    150
+   ],
+   [
+    "citron",
+    40
+   ],
+   [
+    "ail",
+    4
+   ],
+   [
+    "huile_dolive",
+    30
+   ],
+   [
+    "graines_de_sesame",
+    20
+   ],
+   [
+    "cumin",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les pois chiches (trempés la veille).",
+    "Mixer avec le reste."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "sésame"
+   ]
+  },
+  "par_portion": {
+   "kcal": 227.7,
+   "graisses": 12.39,
+   "sucres": 4.04,
+   "sel": 0.02,
+   "lactose": 0.0,
+   "cout": 0.27
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "falafels-four",
+  "cat": "placard",
+  "n": {
+   "fr": "Falafels au four",
+   "en": "Baked falafel",
+   "pt": "Falafel assado"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "pois_chiches",
+    200
+   ],
+   [
+    "oignon",
+    60
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "persil",
+    15
+   ],
+   [
+    "cumin",
+    3
+   ],
+   [
+    "farine_de_pois_chiche",
+    30
+   ],
+   [
+    "huile_dolive",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mixer pois chiches trempés, oignon, ail, persil, cumin.",
+    "Former des boules, cuire 25 min à 200 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 253.64,
+   "graisses": 8.72,
+   "sucres": 6.44,
+   "sel": 0.04,
+   "lactose": 0.0,
+   "cout": 0.36
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "socca",
+  "cat": "placard",
+  "n": {
+   "fr": "Socca (galette de pois chiche)",
+   "en": "Socca chickpea flatbread",
+   "pt": "Socca"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "farine_de_pois_chiche",
+    200
+   ],
+   [
+    "huile_dolive",
+    30
+   ],
+   [
+    "herbes_de_provence",
+    1
+   ],
+   [
+    "poivre",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Délayer la farine dans de l'eau, laisser reposer.",
+    "Cuire en fine couche au four très chaud."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 262.3,
+   "graisses": 10.88,
+   "sucres": 5.01,
+   "sel": 0.05,
+   "lactose": 0.0,
+   "cout": 0.31
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-lentilles",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de lentilles",
+   "en": "Lentil salad",
+   "pt": "Salada de lentilhas"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "lentilles",
+    200
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "oignon",
+    40
+   ],
+   [
+    "vinaigre",
+    15
+   ],
+   [
+    "moutarde",
+    10
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les lentilles.",
+    "Mélanger avec la vinaigrette et les légumes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "moutarde"
+   ]
+  },
+  "par_portion": {
+   "kcal": 235.45,
+   "graisses": 5.94,
+   "sucres": 3.35,
+   "sel": 0.18,
+   "lactose": 0.0,
+   "cout": 0.31
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-riz-thon",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de riz au thon",
+   "en": "Tuna rice salad",
+   "pt": "Salada de arroz com atum"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "riz",
+    200
+   ],
+   [
+    "thon_en_boite",
+    160
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "mais",
+    100
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "citron",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire et refroidir le riz.",
+    "Mélanger avec les autres ingrédients."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "poisson"
+   ]
+  },
+  "par_portion": {
+   "kcal": 304.35,
+   "graisses": 6.03,
+   "sucres": 2.98,
+   "sel": 0.37,
+   "lactose": 0.0,
+   "cout": 0.78
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-pates-mozzarella",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de pâtes à la mozzarella",
+   "en": "Pasta mozzarella salad",
+   "pt": "Salada de macarrão com mussarela"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pates",
+    240
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "concombre",
+    150
+   ],
+   [
+    "mozzarella",
+    100
+   ],
+   [
+    "basilic",
+    4
+   ],
+   [
+    "huile_dolive",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire et refroidir les pâtes.",
+    "Ajouter les légumes et la mozzarella."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 334.23,
+   "graisses": 10.54,
+   "sucres": 3.81,
+   "sel": 0.19,
+   "lactose": 0.25,
+   "cout": 0.61
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-pommes-de-terre",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de pommes de terre",
+   "en": "Potato salad",
+   "pt": "Salada de batata"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "pomme_de_terre",
+    600
+   ],
+   [
+    "oignon",
+    50
+   ],
+   [
+    "moutarde",
+    10
+   ],
+   [
+    "vinaigre",
+    15
+   ],
+   [
+    "huile_de_tournesol",
+    20
+   ],
+   [
+    "ciboulette",
+    4
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les pommes de terre, les couper.",
+    "Assaisonner tièdes avec la vinaigrette."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "moutarde"
+   ]
+  },
+  "par_portion": {
+   "kcal": 172.8,
+   "graisses": 5.27,
+   "sucres": 1.78,
+   "sel": 0.14,
+   "lactose": 0.0,
+   "cout": 0.32
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-carottes-rapees",
+  "cat": "salade",
+  "n": {
+   "fr": "Carottes râpées au citron",
+   "en": "Grated carrot salad",
+   "pt": "Salada de cenoura ralada"
+  },
+  "serv": 4,
+  "min": 10,
+  "ing": [
+   [
+    "carotte",
+    500
+   ],
+   [
+    "citron",
+    40
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "graines_de_tournesol",
+    20
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Râper les carottes.",
+    "Assaisonner de citron et d'huile, parsemer de graines."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 122.35,
+   "graisses": 7.69,
+   "sucres": 6.61,
+   "sel": 0.13,
+   "lactose": 0.0,
+   "cout": 0.32
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-chou-pomme",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de chou, pomme et noix",
+   "en": "Cabbage apple walnut salad",
+   "pt": "Salada de repolho, maçã e nozes"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "chou",
+    300
+   ],
+   [
+    "pomme",
+    200
+   ],
+   [
+    "yaourt_nature",
+    125
+   ],
+   [
+    "moutarde",
+    10
+   ],
+   [
+    "noix",
+    20
+   ],
+   [
+    "citron",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Émincer chou et pomme.",
+    "Mélanger avec la sauce yaourt-moutarde, ajouter les noix."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": false,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "lait",
+    "moutarde",
+    "fruits à coque"
+   ]
+  },
+  "par_portion": {
+   "kcal": 97.64,
+   "graisses": 4.01,
+   "sucres": 9.31,
+   "sel": 0.19,
+   "lactose": 1.25,
+   "cout": 0.45
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-betterave-noix",
+  "cat": "salade",
+  "n": {
+   "fr": "Salade de betterave aux noix",
+   "en": "Beetroot walnut salad",
+   "pt": "Salada de beterraba com nozes"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "betterave",
+    500
+   ],
+   [
+    "noix",
+    40
+   ],
+   [
+    "vinaigre",
+    15
+   ],
+   [
+    "huile_dolive",
+    20
+   ],
+   [
+    "persil",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Couper la betterave cuite en dés.",
+    "Assaisonner et ajouter les noix."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": false,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "fruits à coque"
+   ]
+  },
+  "par_portion": {
+   "kcal": 164.95,
+   "graisses": 11.76,
+   "sucres": 8.83,
+   "sel": 0.25,
+   "lactose": 0.0,
+   "cout": 0.52
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "crepes-classiques",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Crêpes classiques",
+   "en": "Classic crêpes",
+   "pt": "Crepes clássicas"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "farine_de_ble",
+    200
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "lait",
+    500
+   ],
+   [
+    "beurre",
+    20
+   ],
+   [
+    "sucre",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger farine, œufs, lait, beurre fondu et sucre.",
+    "Cuire de fines crêpes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 343.49,
+   "graisses": 10.49,
+   "sucres": 11.7,
+   "sel": 0.28,
+   "lactose": 6.03,
+   "cout": 0.51
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "crepes-gf-sans-lactose",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Crêpes sans gluten, sans lactose",
+   "en": "Gluten-free dairy-free crêpes",
+   "pt": "Crepes sem glúten e sem lactose"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "farine_de_riz",
+    100
+   ],
+   [
+    "farine_de_sarrasin",
+    100
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "lait_de_riz",
+    500
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger les farines, œufs, lait de riz, huile.",
+    "Cuire de fines crêpes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 328.99,
+   "graisses": 10.12,
+   "sucres": 5.44,
+   "sel": 0.28,
+   "lactose": 0.0,
+   "cout": 0.67
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "galettes-sarrasin-garnies",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Galettes de sarrasin jambon-œuf-fromage",
+   "en": "Savory buckwheat galettes",
+   "pt": "Galettes de trigo-sarraceno"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "farine_de_sarrasin",
+    200
+   ],
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "jambon",
+    100
+   ],
+   [
+    "fromage_rape",
+    60
+   ],
+   [
+    "beurre",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Préparer la pâte avec eau et farine.",
+    "Garnir de jambon, œuf et fromage."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 367.65,
+   "graisses": 16.25,
+   "sucres": 0.95,
+   "sel": 0.93,
+   "lactose": 0.1,
+   "cout": 1.05
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "omelette-champignons",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Omelette aux champignons",
+   "en": "Mushroom omelette",
+   "pt": "Omelete de cogumelos"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "champignon",
+    200
+   ],
+   [
+    "persil",
+    5
+   ],
+   [
+    "huile_dolive",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Poêler les champignons.",
+    "Verser les œufs battus, plier."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 112.6,
+   "graisses": 7.89,
+   "sucres": 0.73,
+   "sel": 0.21,
+   "lactose": 0.0,
+   "cout": 0.65
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "omelette-tomate-basilic",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Omelette tomate-basilic",
+   "en": "Tomato basil omelette",
+   "pt": "Omelete de tomate e manjericão"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "basilic",
+    4
+   ],
+   [
+    "huile_dolive",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire revenir les tomates en dés.",
+    "Verser les œufs, cuire, parsemer de basilic."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 110.38,
+   "graisses": 7.83,
+   "sucres": 1.52,
+   "sel": 0.2,
+   "lactose": 0.0,
+   "cout": 0.57
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "oeufs-cocotte-epinards",
+  "cat": "frigo",
+  "n": {
+   "fr": "Œufs cocotte aux épinards",
+   "en": "Baked eggs with spinach",
+   "pt": "Ovos no ramequin com espinafre"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "epinards",
+    250
+   ],
+   [
+    "creme_fraiche",
+    60
+   ],
+   [
+    "fromage_rape",
+    30
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire tomber les épinards.",
+    "Casser les œufs dessus avec crème et fromage, cuire 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 166.53,
+   "graisses": 12.15,
+   "sucres": 0.96,
+   "sel": 0.45,
+   "lactose": 0.49,
+   "cout": 0.77
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "shakshuka",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Shakshuka",
+   "en": "Shakshuka",
+   "pt": "Shakshuka"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "tomate",
+    500
+   ],
+   [
+    "poivron",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "paprika",
+    2
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mijoter oignon, poivron, tomate et épices.",
+    "Casser les œufs dessus, cuire à couvert 8 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 156.68,
+   "graisses": 9.53,
+   "sucres": 6.06,
+   "sel": 0.22,
+   "lactose": 0.0,
+   "cout": 1.03
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "oeufs-brouilles-tartine",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Œufs brouillés sur tartine",
+   "en": "Scrambled eggs on toast",
+   "pt": "Ovos mexidos na torrada"
+  },
+  "serv": 4,
+  "min": 10,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "pain",
+    120
+   ],
+   [
+    "beurre",
+    15
+   ],
+   [
+    "ciboulette",
+    4
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Brouiller les œufs au beurre à feu doux.",
+    "Servir sur le pain grillé."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 186.2,
+   "graisses": 8.76,
+   "sucres": 1.15,
+   "sel": 0.56,
+   "lactose": 0.02,
+   "cout": 0.51
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "croque-pain-rassis",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Croque-monsieur au pain rassis",
+   "en": "Stale-bread croque-monsieur",
+   "pt": "Croque-monsieur de pão amanhecido"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "pain",
+    200
+   ],
+   [
+    "jambon",
+    120
+   ],
+   [
+    "fromage_rape",
+    80
+   ],
+   [
+    "lait",
+    100
+   ],
+   [
+    "farine_de_ble",
+    15
+   ],
+   [
+    "beurre",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire une béchamel légère.",
+    "Assembler pain, jambon, fromage, napper, gratiner."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 293.5,
+   "graisses": 11.1,
+   "sucres": 3.01,
+   "sel": 1.53,
+   "lactose": 1.32,
+   "cout": 0.78
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pizza-pain",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pizza sur pain de la veille",
+   "en": "Stale-bread pizza",
+   "pt": "Pizza de pão"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "pain",
+    200
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "mozzarella",
+    120
+   ],
+   [
+    "olives",
+    40
+   ],
+   [
+    "herbes_de_provence",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Couvrir le pain tranché de tomate, mozzarella, olives.",
+    "Cuire 12 min à 200 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 231.68,
+   "graisses": 7.77,
+   "sucres": 3.1,
+   "sel": 1.17,
+   "lactose": 0.3,
+   "cout": 0.69
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "boulettes-boeuf",
+  "cat": "frigo",
+  "n": {
+   "fr": "Boulettes de bœuf",
+   "en": "Beef meatballs",
+   "pt": "Almôndegas"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "boeuf_hache",
+    400
+   ],
+   [
+    "oignon",
+    60
+   ],
+   [
+    "chapelure",
+    40
+   ],
+   [
+    "oeuf",
+    55
+   ],
+   [
+    "persil",
+    5
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger tous les ingrédients, former des boulettes.",
+    "Dorer à la poêle 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 317.36,
+   "graisses": 20.58,
+   "sucres": 1.2,
+   "sel": 0.35,
+   "lactose": 0.0,
+   "cout": 1.38
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "saucisses-lentilles",
+  "cat": "placard",
+  "n": {
+   "fr": "Saucisses aux lentilles",
+   "en": "Sausages with lentils",
+   "pt": "Salsichas com lentilhas"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "saucisse",
+    300
+   ],
+   [
+    "lentilles",
+    200
+   ],
+   [
+    "carotte",
+    100
+   ],
+   [
+    "oignon",
+    80
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les lentilles avec carotte et oignon.",
+    "Ajouter les saucisses dorées, mijoter 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 404.5,
+   "graisses": 19.57,
+   "sucres": 3.46,
+   "sel": 1.54,
+   "lactose": 0.0,
+   "cout": 0.9
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "emince-poulet-legumes",
+  "cat": "frigo",
+  "n": {
+   "fr": "Émincé de poulet aux légumes",
+   "en": "Chicken and vegetable stir-fry",
+   "pt": "Frango com legumes"
+  },
+  "serv": 4,
+  "min": 25,
+  "ing": [
+   [
+    "poulet",
+    400
+   ],
+   [
+    "courgette",
+    200
+   ],
+   [
+    "poivron",
+    150
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "huile_dolive",
+    15
+   ],
+   [
+    "herbes_de_provence",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer le poulet en lanières.",
+    "Ajouter les légumes, cuire 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 182.1,
+   "graisses": 7.07,
+   "sucres": 3.79,
+   "sel": 0.17,
+   "lactose": 0.0,
+   "cout": 1.17
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "poulet-curry-coco",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Poulet curry coco",
+   "en": "Coconut chicken curry",
+   "pt": "Frango ao curry e coco"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "poulet",
+    400
+   ],
+   [
+    "lait_de_coco",
+    200
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "curry",
+    6
+   ],
+   [
+    "riz",
+    200
+   ],
+   [
+    "gingembre",
+    5
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer poulet et oignon avec les épices.",
+    "Ajouter le lait de coco, mijoter 15 min, servir avec le riz."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 403.88,
+   "graisses": 12.54,
+   "sucres": 1.94,
+   "sel": 0.18,
+   "lactose": 0.0,
+   "cout": 1.17
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "poulet-citron-riz",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Poulet au citron et riz",
+   "en": "Lemon chicken with rice",
+   "pt": "Frango ao limão com arroz"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "poulet",
+    400
+   ],
+   [
+    "citron",
+    60
+   ],
+   [
+    "riz",
+    200
+   ],
+   [
+    "ail",
+    6
+   ],
+   [
+    "huile_dolive",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer le poulet avec l'ail.",
+    "Ajouter citron, riz et eau, cuire 15 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 340.05,
+   "graisses": 7.1,
+   "sucres": 0.44,
+   "sel": 0.16,
+   "lactose": 0.0,
+   "cout": 1.0
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "saumon-poireaux-creme",
+  "cat": "frigo",
+  "n": {
+   "fr": "Saumon aux poireaux",
+   "en": "Salmon with leeks",
+   "pt": "Salmão com alho-poró"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "saumon",
+    300
+   ],
+   [
+    "poireau",
+    400
+   ],
+   [
+    "creme_fraiche",
+    80
+   ],
+   [
+    "pomme_de_terre",
+    300
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire les pommes de terre.",
+    "Fondre les poireaux à la crème, poser le saumon, cuire 10 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": [
+    "poisson",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 300.0,
+   "graisses": 16.12,
+   "sucres": 5.1,
+   "sel": 0.19,
+   "lactose": 0.6,
+   "cout": 2.02
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "croquettes-thon-pdt",
+  "cat": "frigo",
+  "n": {
+   "fr": "Croquettes de thon et pommes de terre",
+   "en": "Tuna potato croquettes",
+   "pt": "Croquetes de atum e batata"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "thon_en_boite",
+    160
+   ],
+   [
+    "pomme_de_terre",
+    400
+   ],
+   [
+    "oeuf",
+    55
+   ],
+   [
+    "chapelure",
+    40
+   ],
+   [
+    "persil",
+    5
+   ],
+   [
+    "huile_de_tournesol",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Écraser pommes de terre cuites avec thon et œuf.",
+    "Former, paner, dorer à la poêle."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "poisson",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 229.01,
+   "graisses": 7.24,
+   "sucres": 1.37,
+   "sel": 0.57,
+   "lactose": 0.0,
+   "cout": 0.68
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "tartines-sardines",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Tartines de sardines",
+   "en": "Sardine toasts",
+   "pt": "Torradas de sardinha"
+  },
+  "serv": 4,
+  "min": 10,
+  "ing": [
+   [
+    "sardines_en_boite",
+    200
+   ],
+   [
+    "pain",
+    160
+   ],
+   [
+    "tomate",
+    200
+   ],
+   [
+    "citron",
+    20
+   ],
+   [
+    "persil",
+    4
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Griller le pain.",
+    "Garnir de tomate, sardines, citron et persil."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "poisson",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 221.81,
+   "graisses": 7.72,
+   "sucres": 2.63,
+   "sel": 0.99,
+   "lactose": 0.0,
+   "cout": 0.85
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "tofu-saute-riz",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Tofu sauté aux légumes et riz",
+   "en": "Stir-fried tofu with rice",
+   "pt": "Tofu salteado com arroz"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "tofu",
+    300
+   ],
+   [
+    "brocoli",
+    300
+   ],
+   [
+    "carotte",
+    150
+   ],
+   [
+    "sauce_soja",
+    25
+   ],
+   [
+    "gingembre",
+    5
+   ],
+   [
+    "riz",
+    200
+   ],
+   [
+    "huile_de_tournesol",
+    15
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer le tofu en cubes.",
+    "Ajouter légumes, gingembre, sauce soja; servir avec le riz."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "soja"
+   ]
+  },
+  "par_portion": {
+   "kcal": 347.5,
+   "graisses": 9.68,
+   "sucres": 3.78,
+   "sel": 1.06,
+   "lactose": 0.0,
+   "cout": 1.09
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "hachis-parmentier",
+  "cat": "frigo",
+  "n": {
+   "fr": "Hachis parmentier",
+   "en": "Shepherd's pie",
+   "pt": "Escondidinho de carne"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "boeuf_hache",
+    400
+   ],
+   [
+    "pomme_de_terre",
+    700
+   ],
+   [
+    "oignon",
+    80
+   ],
+   [
+    "lait",
+    100
+   ],
+   [
+    "beurre",
+    30
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire et écraser les pommes de terre avec lait et beurre.",
+    "Couvrir la viande revenue à l'oignon, gratiner 20 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": false,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 435.0,
+   "graisses": 21.72,
+   "sucres": 3.49,
+   "sel": 0.2,
+   "lactose": 1.24,
+   "cout": 1.61
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gratin-pdt-jambon",
+  "cat": "frigo",
+  "n": {
+   "fr": "Gratin de pommes de terre au jambon",
+   "en": "Ham potato gratin",
+   "pt": "Gratinado de batata e presunto"
+  },
+  "serv": 4,
+  "min": 60,
+  "ing": [
+   [
+    "pomme_de_terre",
+    700
+   ],
+   [
+    "jambon",
+    120
+   ],
+   [
+    "creme_fraiche",
+    100
+   ],
+   [
+    "lait",
+    150
+   ],
+   [
+    "fromage_rape",
+    50
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Alterner pommes de terre et jambon.",
+    "Verser lait-crème, fromage, cuire 45 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 312.75,
+   "graisses": 12.91,
+   "sucres": 4.16,
+   "sel": 0.87,
+   "lactose": 2.61,
+   "cout": 0.92
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "quiche-lorraine-sans-pate",
+  "cat": "frigo",
+  "n": {
+   "fr": "Quiche lorraine sans pâte",
+   "en": "Crustless quiche lorraine",
+   "pt": "Quiche lorraine sem massa"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "oeuf",
+    220
+   ],
+   [
+    "lardons",
+    120
+   ],
+   [
+    "lait",
+    200
+   ],
+   [
+    "creme_fraiche",
+    60
+   ],
+   [
+    "fromage_rape",
+    40
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Dorer les lardons.",
+    "Mélanger avec l'appareil, cuire 30 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": false,
+   "vegetarien": false,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 265.65,
+   "graisses": 20.27,
+   "sucres": 3.27,
+   "sel": 1.31,
+   "lactose": 2.9,
+   "cout": 0.87
+  },
+  "labels": [
+   "léger",
+   "peu sucré"
+  ]
+ },
+ {
+  "id": "pancakes-banane-avoine",
+  "cat": "plat rapide",
+  "n": {
+   "fr": "Pancakes banane-avoine",
+   "en": "Banana oat pancakes",
+   "pt": "Panquecas de banana e aveia"
+  },
+  "serv": 4,
+  "min": 20,
+  "ing": [
+   [
+    "banane",
+    250
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "flocons_davoine",
+    100
+   ],
+   [
+    "huile_de_tournesol",
+    10
+   ],
+   [
+    "cannelle",
+    1
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Écraser la banane, mélanger aux œufs et flocons.",
+    "Cuire de petits pancakes."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 210.57,
+   "graisses": 7.05,
+   "sucres": 7.99,
+   "sel": 0.1,
+   "lactose": 0.0,
+   "cout": 0.37
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "porridge-pomme",
+  "cat": "dessert",
+  "n": {
+   "fr": "Porridge à la pomme",
+   "en": "Apple porridge",
+   "pt": "Mingau de maçã"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "flocons_davoine",
+    120
+   ],
+   [
+    "lait",
+    500
+   ],
+   [
+    "pomme",
+    200
+   ],
+   [
+    "cannelle",
+    2
+   ],
+   [
+    "raisins_secs",
+    30
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Chauffer flocons et lait 8 min.",
+    "Ajouter la pomme râpée, cannelle et raisins."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 218.25,
+   "graisses": 4.12,
+   "sucres": 16.01,
+   "sel": 0.13,
+   "lactose": 6.0,
+   "cout": 0.4
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gateau-yaourt",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Gâteau au yaourt",
+   "en": "Yogurt cake",
+   "pt": "Bolo de iogurte"
+  },
+  "serv": 8,
+  "min": 45,
+  "ing": [
+   [
+    "yaourt_nature",
+    125
+   ],
+   [
+    "farine_de_ble",
+    250
+   ],
+   [
+    "sucre",
+    150
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "huile_de_tournesol",
+    100
+   ],
+   [
+    "levure_chimique",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger yaourt, sucre, œufs, huile, puis farine et levure.",
+    "Cuire 35 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 332.46,
+   "graisses": 15.07,
+   "sucres": 19.85,
+   "sel": 0.19,
+   "lactose": 0.62,
+   "cout": 0.29
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gateau-pommes",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Gâteau aux pommes",
+   "en": "Apple cake",
+   "pt": "Bolo de maçã"
+  },
+  "serv": 8,
+  "min": 55,
+  "ing": [
+   [
+    "pomme",
+    500
+   ],
+   [
+    "farine_de_ble",
+    150
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "sucre",
+    80
+   ],
+   [
+    "beurre",
+    60
+   ],
+   [
+    "levure_chimique",
+    8
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger pâte, ajouter les pommes en dés.",
+    "Cuire 40 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 212.54,
+   "graisses": 7.81,
+   "sucres": 16.79,
+   "sel": 0.14,
+   "lactose": 0.04,
+   "cout": 0.36
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gateau-chocolat-sans-farine",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Gâteau au chocolat sans farine",
+   "en": "Flourless chocolate cake",
+   "pt": "Bolo de chocolate sem farinha"
+  },
+  "serv": 8,
+  "min": 35,
+  "ing": [
+   [
+    "chocolat_noir",
+    200
+   ],
+   [
+    "beurre",
+    100
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "sucre",
+    80
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Fondre chocolat et beurre.",
+    "Incorporer sucre et œufs, cuire 20 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 296.99,
+   "graisses": 20.96,
+   "sucres": 17.66,
+   "sel": 0.09,
+   "lactose": 0.07,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "muffins-pommes-gf",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Muffins aux pommes sans gluten, sans sucre ajouté",
+   "en": "Gluten-free apple muffins, no added sugar",
+   "pt": "Muffins de maçã sem glúten"
+  },
+  "serv": 6,
+  "min": 35,
+  "ing": [
+   [
+    "farine_de_riz",
+    150
+   ],
+   [
+    "pomme",
+    300
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "huile_de_tournesol",
+    50
+   ],
+   [
+    "levure_chimique",
+    8
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger tous les ingrédients, la pomme râpée en dernier.",
+    "Cuire 25 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 218.72,
+   "graisses": 10.53,
+   "sucres": 5.31,
+   "sel": 0.18,
+   "lactose": 0.0,
+   "cout": 0.37
+  },
+  "labels": [
+   "léger",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "cake-courgette-citron",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Cake courgette-citron",
+   "en": "Zucchini lemon loaf",
+   "pt": "Bolo de abobrinha e limão"
+  },
+  "serv": 8,
+  "min": 55,
+  "ing": [
+   [
+    "courgette",
+    300
+   ],
+   [
+    "farine_de_ble",
+    200
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "huile_dolive",
+    60
+   ],
+   [
+    "citron",
+    40
+   ],
+   [
+    "sucre",
+    80
+   ],
+   [
+    "levure_chimique",
+    10
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Râper les courgettes, mélanger aux autres ingrédients.",
+    "Cuire 40 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 220.61,
+   "graisses": 9.23,
+   "sucres": 11.37,
+   "sel": 0.16,
+   "lactose": 0.0,
+   "cout": 0.33
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "cake-carottes-noix",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Cake aux carottes et aux noix",
+   "en": "Carrot walnut loaf",
+   "pt": "Bolo de cenoura e nozes"
+  },
+  "serv": 8,
+  "min": 55,
+  "ing": [
+   [
+    "carotte",
+    300
+   ],
+   [
+    "farine_de_ble",
+    150
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "huile_de_tournesol",
+    80
+   ],
+   [
+    "sucre",
+    100
+   ],
+   [
+    "noix",
+    40
+   ],
+   [
+    "cannelle",
+    3
+   ],
+   [
+    "levure_chimique",
+    8
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mélanger carottes râpées et ingrédients.",
+    "Cuire 40 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": false,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "fruits à coque"
+   ]
+  },
+  "par_portion": {
+   "kcal": 280.68,
+   "graisses": 15.51,
+   "sucres": 14.8,
+   "sel": 0.2,
+   "lactose": 0.0,
+   "cout": 0.34
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "brownie-patate-douce",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Brownie à la patate douce",
+   "en": "Sweet potato brownie",
+   "pt": "Brownie de batata-doce"
+  },
+  "serv": 8,
+  "min": 45,
+  "ing": [
+   [
+    "patate_douce",
+    300
+   ],
+   [
+    "cacao_en_poudre",
+    40
+   ],
+   [
+    "oeuf",
+    110
+   ],
+   [
+    "farine_de_riz",
+    50
+   ],
+   [
+    "huile_de_tournesol",
+    30
+   ],
+   [
+    "miel",
+    60
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire et écraser la patate douce.",
+    "Mélanger au reste, cuire 25 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 143.66,
+   "graisses": 5.78,
+   "sucres": 7.69,
+   "sel": 0.09,
+   "lactose": 0.0,
+   "cout": 0.37
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "cookies-banane-flocons",
+  "cat": "gâteau",
+  "n": {
+   "fr": "Cookies banane-flocons sans sucre ajouté",
+   "en": "Banana oat cookies, no added sugar",
+   "pt": "Cookies de banana e aveia"
+  },
+  "serv": 8,
+  "min": 25,
+  "ing": [
+   [
+    "banane",
+    200
+   ],
+   [
+    "flocons_davoine",
+    200
+   ],
+   [
+    "raisins_secs",
+    50
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Écraser les bananes, mélanger aux flocons et raisins.",
+    "Cuire 15 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten"
+   ]
+  },
+  "par_portion": {
+   "kcal": 134.12,
+   "graisses": 1.86,
+   "sucres": 7.05,
+   "sel": 0.01,
+   "lactose": 0.0,
+   "cout": 0.16
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "gateau-semoule-lait",
+  "cat": "dessert",
+  "n": {
+   "fr": "Gâteau de semoule au lait",
+   "en": "Semolina milk pudding",
+   "pt": "Pudim de sêmola"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "semoule",
+    100
+   ],
+   [
+    "lait",
+    500
+   ],
+   [
+    "sucre",
+    50
+   ],
+   [
+    "vanille",
+    1
+   ],
+   [
+    "raisins_secs",
+    30
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Verser la semoule dans le lait chaud.",
+    "Cuire 5 min, ajouter sucre et vanille, laisser prendre."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 220.72,
+   "graisses": 2.19,
+   "sucres": 23.28,
+   "sel": 0.13,
+   "lactose": 6.0,
+   "cout": 0.34
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "crumble-pommes",
+  "cat": "dessert",
+  "n": {
+   "fr": "Crumble aux pommes",
+   "en": "Apple crumble",
+   "pt": "Crumble de maçã"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "pomme",
+    600
+   ],
+   [
+    "flocons_davoine",
+    80
+   ],
+   [
+    "beurre",
+    40
+   ],
+   [
+    "sucre",
+    30
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Disposer les pommes en dés.",
+    "Émietter flocons, beurre et sucre dessus, cuire 30 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 257.25,
+   "graisses": 9.91,
+   "sucres": 23.37,
+   "sel": 0.01,
+   "lactose": 0.06,
+   "cout": 0.54
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "crumble-gf-sans-lactose",
+  "cat": "dessert",
+  "n": {
+   "fr": "Crumble pomme-poire sans gluten ni lactose",
+   "en": "Gluten-free dairy-free apple pear crumble",
+   "pt": "Crumble de maçã e pera sem glúten"
+  },
+  "serv": 4,
+  "min": 45,
+  "ing": [
+   [
+    "pomme",
+    600
+   ],
+   [
+    "poire",
+    200
+   ],
+   [
+    "amandes",
+    60
+   ],
+   [
+    "farine_de_riz",
+    40
+   ],
+   [
+    "huile_de_tournesol",
+    30
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Disposer les fruits.",
+    "Émietter amandes, farine et huile dessus, cuire 30 min."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": false,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "fruits à coque"
+   ]
+  },
+  "par_portion": {
+   "kcal": 301.25,
+   "graisses": 15.95,
+   "sucres": 21.12,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.8
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "salade-fruits-frais",
+  "cat": "dessert",
+  "n": {
+   "fr": "Salade de fruits sans sucre",
+   "en": "Fresh fruit salad",
+   "pt": "Salada de frutas"
+  },
+  "serv": 4,
+  "min": 15,
+  "ing": [
+   [
+    "orange",
+    300
+   ],
+   [
+    "pomme",
+    200
+   ],
+   [
+    "banane",
+    150
+   ],
+   [
+    "kiwi",
+    100
+   ],
+   [
+    "raisin",
+    100
+   ],
+   [
+    "citron",
+    20
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Couper les fruits en morceaux.",
+    "Arroser de citron et de jus d'orange."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 128.57,
+   "graisses": 0.48,
+   "sucres": 23.07,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.58
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pommes-au-four",
+  "cat": "fruits",
+  "n": {
+   "fr": "Pommes au four",
+   "en": "Baked apples",
+   "pt": "Maçãs assadas"
+  },
+  "serv": 4,
+  "min": 35,
+  "ing": [
+   [
+    "pomme",
+    600
+   ],
+   [
+    "cannelle",
+    2
+   ],
+   [
+    "raisins_secs",
+    40
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Évider les pommes, les garnir de raisins.",
+    "Cuire 30 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 109.25,
+   "graisses": 0.36,
+   "sucres": 21.61,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.45
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "poires-chocolat",
+  "cat": "fruits",
+  "n": {
+   "fr": "Poires au chocolat",
+   "en": "Pears with chocolate",
+   "pt": "Peras com chocolate"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "poire",
+    600
+   ],
+   [
+    "chocolat_noir",
+    60
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Pocher les poires.",
+    "Napper de chocolat fondu."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 166.5,
+   "graisses": 5.4,
+   "sucres": 19.2,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.55
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "smoothie-banane-fraise",
+  "cat": "fruits",
+  "n": {
+   "fr": "Smoothie banane-fraise",
+   "en": "Banana strawberry smoothie",
+   "pt": "Vitamina de banana e morango"
+  },
+  "serv": 2,
+  "min": 5,
+  "ing": [
+   [
+    "banane",
+    200
+   ],
+   [
+    "fraise",
+    200
+   ],
+   [
+    "lait",
+    200
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Mixer tous les ingrédients."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 167.0,
+   "graisses": 2.1,
+   "sucres": 21.9,
+   "sel": 0.1,
+   "lactose": 4.8,
+   "cout": 1.1
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "glace-banane",
+  "cat": "fruits",
+  "n": {
+   "fr": "Glace express à la banane",
+   "en": "Banana nice cream",
+   "pt": "Sorvete de banana"
+  },
+  "serv": 4,
+  "min": 10,
+  "ing": [
+   [
+    "banane",
+    500
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Congeler les bananes en rondelles.",
+    "Mixer jusqu'à texture crémeuse."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 111.25,
+   "graisses": 0.38,
+   "sucres": 15.25,
+   "sel": 0.0,
+   "lactose": 0.0,
+   "cout": 0.24
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "yaourt-framboises",
+  "cat": "fruits",
+  "n": {
+   "fr": "Yaourt aux framboises",
+   "en": "Yogurt with raspberries",
+   "pt": "Iogurte com framboesas"
+  },
+  "serv": 4,
+  "min": 5,
+  "ing": [
+   [
+    "yaourt_nature",
+    500
+   ],
+   [
+    "framboise",
+    200
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Écraser légèrement les framboises.",
+    "Les mélanger au yaourt."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": false,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 94.75,
+   "graisses": 2.23,
+   "sucres": 7.83,
+   "sel": 0.12,
+   "lactose": 5.0,
+   "cout": 1.1
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu sucré",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "mousse-chocolat",
+  "cat": "dessert",
+  "n": {
+   "fr": "Mousse au chocolat",
+   "en": "Chocolate mousse",
+   "pt": "Mousse de chocolate"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "chocolat_noir",
+    200
+   ],
+   [
+    "oeuf",
+    220
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Fondre le chocolat, ajouter les jaunes.",
+    "Incorporer les blancs montés, réfrigérer 3 h."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf"
+   ]
+  },
+  "par_portion": {
+   "kcal": 348.65,
+   "graisses": 22.73,
+   "sucres": 15.22,
+   "sel": 0.21,
+   "lactose": 0.0,
+   "cout": 0.8
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "riz-au-lait-coco-mangue",
+  "cat": "dessert",
+  "n": {
+   "fr": "Riz au lait de coco et mangue",
+   "en": "Coconut rice pudding with mango",
+   "pt": "Arroz de coco com manga"
+  },
+  "serv": 4,
+  "min": 40,
+  "ing": [
+   [
+    "riz",
+    120
+   ],
+   [
+    "lait_de_coco",
+    300
+   ],
+   [
+    "lait_de_riz",
+    300
+   ],
+   [
+    "vanille",
+    1
+   ],
+   [
+    "mangue",
+    150
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire le riz dans les laits 30 min.",
+    "Servir avec la mangue en dés."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 303.73,
+   "graisses": 14.58,
+   "sucres": 9.7,
+   "sel": 0.12,
+   "lactose": 0.0,
+   "cout": 0.8
+  },
+  "labels": [
+   "léger",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "perles-coco-mangue",
+  "cat": "dessert",
+  "n": {
+   "fr": "Perles du Japon au lait de coco",
+   "en": "Tapioca coconut pudding",
+   "pt": "Pudim de tapioca com coco"
+  },
+  "serv": 4,
+  "min": 30,
+  "ing": [
+   [
+    "tapioca",
+    80
+   ],
+   [
+    "lait_de_coco",
+    200
+   ],
+   [
+    "lait_de_riz",
+    300
+   ],
+   [
+    "mangue",
+    150
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Cuire le tapioca dans les laits 20 min.",
+    "Servir avec la mangue."
+   ]
+  },
+  "tags": {
+   "sans_gluten": true,
+   "sans_lactose": true,
+   "sans_oeuf": true,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": true,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": []
+  },
+  "par_portion": {
+   "kcal": 221.6,
+   "graisses": 9.9,
+   "sucres": 9.74,
+   "sel": 0.1,
+   "lactose": 0.0,
+   "cout": 0.65
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "clafoutis-prunes",
+  "cat": "dessert",
+  "n": {
+   "fr": "Clafoutis aux prunes",
+   "en": "Plum clafoutis",
+   "pt": "Clafouti de ameixa"
+  },
+  "serv": 4,
+  "min": 50,
+  "ing": [
+   [
+    "prune",
+    500
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "lait",
+    250
+   ],
+   [
+    "farine_de_ble",
+    80
+   ],
+   [
+    "sucre",
+    50
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Disposer les prunes dans un plat.",
+    "Verser la pâte, cuire 35 min à 180 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 263.24,
+   "graisses": 5.47,
+   "sucres": 28.24,
+   "sel": 0.21,
+   "lactose": 3.0,
+   "cout": 0.87
+  },
+  "labels": [
+   "léger",
+   "peu gras",
+   "peu salé"
+  ]
+ },
+ {
+  "id": "pudding-pain-rassis",
+  "cat": "dessert",
+  "n": {
+   "fr": "Pudding de pain rassis",
+   "en": "Bread pudding",
+   "pt": "Pudim de pão"
+  },
+  "serv": 6,
+  "min": 55,
+  "ing": [
+   [
+    "pain",
+    250
+   ],
+   [
+    "lait",
+    500
+   ],
+   [
+    "oeuf",
+    165
+   ],
+   [
+    "raisins_secs",
+    50
+   ],
+   [
+    "sucre",
+    50
+   ],
+   [
+    "cannelle",
+    2
+   ]
+  ],
+  "s": {
+   "fr": [
+    "Faire tremper le pain dans lait et œufs.",
+    "Ajouter raisins et sucre, cuire 40 min à 170 °C."
+   ]
+  },
+  "tags": {
+   "sans_gluten": false,
+   "sans_lactose": false,
+   "sans_oeuf": false,
+   "sans_fruits_a_coque": true,
+   "sans_sucre_ajoute": false,
+   "sans_sel_ajoute": true,
+   "vegetarien": true,
+   "allergenes": [
+    "œuf",
+    "gluten",
+    "lait"
+   ]
+  },
+  "par_portion": {
+   "kcal": 247.24,
+   "graisses": 4.53,
+   "sucres": 18.7,
+   "sel": 0.69,
+   "lactose": 4.0,
+   "cout": 0.48
+  },
+  "labels": [
+   "léger",
+   "peu gras"
+  ]
  }
 ]
