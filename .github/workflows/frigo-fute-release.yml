@@ -1,0 +1,33 @@
+name: Frigo Futé – publier l'APK (GitHub Release)
+# Se déclenche UNIQUEMENT quand le fichier frigo-fute/RELEASE.txt change (il contient le numéro de version, ex. 0.0.8).
+on:
+  push:
+    paths: ['frigo-fute/RELEASE.txt']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frigo-fute/app } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm install --no-audit --no-fund
+      - run: npx cap sync android
+      - working-directory: frigo-fute/app/android
+        run: ./gradlew assembleDebug
+      - name: Version et nom du fichier
+        run: |
+          V="$(tr -d ' \n\r' < ../RELEASE.txt)"
+          echo "VERSION=$V" >> "$GITHUB_ENV"
+          cp android/app/build/outputs/apk/debug/app-debug.apk "frigo-fute-v$V.apk"
+      - name: Publier la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "frigo-fute-v$VERSION" frigo-fute-*.apk --target "$GITHUB_SHA" \
+            --title "Frigo Futé v$VERSION" \
+            --notes "Version de test installable sur Android (APK signé avec une clé de test). Pour l'installer : téléchargez le fichier .apk sur votre téléphone, ouvrez-le et autorisez l'installation depuis cette source. Les données restent sur votre téléphone. La date inscrite sur l'emballage est une information, pas une garantie : vérifiez toujours l'aspect, l'odeur et les conditions de conservation."

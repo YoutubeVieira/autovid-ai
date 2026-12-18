@@ -1,0 +1,1182 @@
+{
+ "tomate": {
+  "id": "tomate",
+  "fr": "tomate",
+  "en": "tomato",
+  "pt": "tomate",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.5,
+  "unit": "kg"
+ },
+ "oignon": {
+  "id": "oignon",
+  "fr": "oignon",
+  "en": "onion",
+  "pt": "cebola",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.8,
+  "unit": "kg"
+ },
+ "ail": {
+  "id": "ail",
+  "fr": "ail",
+  "en": "garlic",
+  "pt": "alho",
+  "cat": "legumes",
+  "flags": "",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "carotte": {
+  "id": "carotte",
+  "fr": "carotte",
+  "en": "carrot",
+  "pt": "cenoura",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.5,
+  "unit": "kg"
+ },
+ "pomme_de_terre": {
+  "id": "pomme_de_terre",
+  "fr": "pomme de terre",
+  "en": "potato",
+  "pt": "batata",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.6,
+  "unit": "kg"
+ },
+ "patate_douce": {
+  "id": "patate_douce",
+  "fr": "patate douce",
+  "en": "sweet potato",
+  "pt": "batata-doce",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.2,
+  "unit": "kg"
+ },
+ "courgette": {
+  "id": "courgette",
+  "fr": "courgette",
+  "en": "zucchini",
+  "pt": "abobrinha",
+  "cat": "legumes",
+  "flags": "",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "aubergine": {
+  "id": "aubergine",
+  "fr": "aubergine",
+  "en": "eggplant",
+  "pt": "berinjela",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.2,
+  "unit": "kg"
+ },
+ "poivron": {
+  "id": "poivron",
+  "fr": "poivron",
+  "en": "bell pepper",
+  "pt": "pimentão",
+  "cat": "legumes",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "champignon": {
+  "id": "champignon",
+  "fr": "champignon",
+  "en": "mushroom",
+  "pt": "cogumelo",
+  "cat": "legumes",
+  "flags": "",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "epinards": {
+  "id": "epinards",
+  "fr": "épinards",
+  "en": "spinach",
+  "pt": "espinafre",
+  "cat": "legumes",
+  "flags": "",
+  "price": 4.5,
+  "unit": "kg"
+ },
+ "poireau": {
+  "id": "poireau",
+  "fr": "poireau",
+  "en": "leek",
+  "pt": "alho-poró",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "chou": {
+  "id": "chou",
+  "fr": "chou",
+  "en": "cabbage",
+  "pt": "repolho",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.8,
+  "unit": "kg"
+ },
+ "chou_fleur": {
+  "id": "chou_fleur",
+  "fr": "chou-fleur",
+  "en": "cauliflower",
+  "pt": "couve-flor",
+  "cat": "legumes",
+  "flags": "",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "brocoli": {
+  "id": "brocoli",
+  "fr": "brocoli",
+  "en": "broccoli",
+  "pt": "brócolis",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.5,
+  "unit": "kg"
+ },
+ "potiron": {
+  "id": "potiron",
+  "fr": "potiron",
+  "en": "pumpkin",
+  "pt": "abóbora",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.8,
+  "unit": "kg"
+ },
+ "concombre": {
+  "id": "concombre",
+  "fr": "concombre",
+  "en": "cucumber",
+  "pt": "pepino",
+  "cat": "legumes",
+  "flags": "",
+  "price": 2.0,
+  "unit": "kg"
+ },
+ "salade": {
+  "id": "salade",
+  "fr": "salade",
+  "en": "lettuce",
+  "pt": "alface",
+  "cat": "legumes",
+  "flags": "",
+  "price": 1.2,
+  "unit": "u"
+ },
+ "haricots_verts": {
+  "id": "haricots_verts",
+  "fr": "haricots verts",
+  "en": "green beans",
+  "pt": "vagem",
+  "cat": "legumes",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "petits_pois": {
+  "id": "petits_pois",
+  "fr": "petits pois",
+  "en": "peas",
+  "pt": "ervilha",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "betterave": {
+  "id": "betterave",
+  "fr": "betterave",
+  "en": "beetroot",
+  "pt": "beterraba",
+  "cat": "legumes",
+  "flags": "",
+  "price": 2.5,
+  "unit": "kg"
+ },
+ "navet": {
+  "id": "navet",
+  "fr": "navet",
+  "en": "turnip",
+  "pt": "nabo",
+  "cat": "legumes",
+  "flags": "",
+  "price": 2.2,
+  "unit": "kg"
+ },
+ "celeri_rave": {
+  "id": "celeri_rave",
+  "fr": "céleri-rave",
+  "en": "celeriac",
+  "pt": "aipo-rábano",
+  "cat": "legumes",
+  "flags": "K",
+  "price": 2.5,
+  "unit": "kg"
+ },
+ "fenouil": {
+  "id": "fenouil",
+  "fr": "fenouil",
+  "en": "fennel",
+  "pt": "funcho",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "mais": {
+  "id": "mais",
+  "fr": "maïs",
+  "en": "corn",
+  "pt": "milho",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "radis": {
+  "id": "radis",
+  "fr": "radis",
+  "en": "radish",
+  "pt": "rabanete",
+  "cat": "legumes",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "pomme": {
+  "id": "pomme",
+  "fr": "pomme",
+  "en": "apple",
+  "pt": "maçã",
+  "cat": "fruits",
+  "flags": "",
+  "price": 2.5,
+  "unit": "kg"
+ },
+ "poire": {
+  "id": "poire",
+  "fr": "poire",
+  "en": "pear",
+  "pt": "pera",
+  "cat": "fruits",
+  "flags": "",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "banane": {
+  "id": "banane",
+  "fr": "banane",
+  "en": "banana",
+  "pt": "banana",
+  "cat": "fruits",
+  "flags": "",
+  "price": 1.9,
+  "unit": "kg"
+ },
+ "orange": {
+  "id": "orange",
+  "fr": "orange",
+  "en": "orange",
+  "pt": "laranja",
+  "cat": "fruits",
+  "flags": "",
+  "price": 2.2,
+  "unit": "kg"
+ },
+ "citron": {
+  "id": "citron",
+  "fr": "citron",
+  "en": "lemon",
+  "pt": "limão",
+  "cat": "fruits",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "fraise": {
+  "id": "fraise",
+  "fr": "fraise",
+  "en": "strawberry",
+  "pt": "morango",
+  "cat": "fruits",
+  "flags": "",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "raisin": {
+  "id": "raisin",
+  "fr": "raisin",
+  "en": "grapes",
+  "pt": "uva",
+  "cat": "fruits",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "peche": {
+  "id": "peche",
+  "fr": "pêche",
+  "en": "peach",
+  "pt": "pêssego",
+  "cat": "fruits",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "abricot": {
+  "id": "abricot",
+  "fr": "abricot",
+  "en": "apricot",
+  "pt": "damasco",
+  "cat": "fruits",
+  "flags": "",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "prune": {
+  "id": "prune",
+  "fr": "prune",
+  "en": "plum",
+  "pt": "ameixa",
+  "cat": "fruits",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "kiwi": {
+  "id": "kiwi",
+  "fr": "kiwi",
+  "en": "kiwi",
+  "pt": "kiwi",
+  "cat": "fruits",
+  "flags": "",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "ananas": {
+  "id": "ananas",
+  "fr": "ananas",
+  "en": "pineapple",
+  "pt": "abacaxi",
+  "cat": "fruits",
+  "flags": "",
+  "price": 2.0,
+  "unit": "u"
+ },
+ "mangue": {
+  "id": "mangue",
+  "fr": "mangue",
+  "en": "mango",
+  "pt": "manga",
+  "cat": "fruits",
+  "flags": "",
+  "price": 2.0,
+  "unit": "u"
+ },
+ "framboise": {
+  "id": "framboise",
+  "fr": "framboise",
+  "en": "raspberry",
+  "pt": "framboesa",
+  "cat": "fruits",
+  "flags": "",
+  "price": 14.0,
+  "unit": "kg"
+ },
+ "figue": {
+  "id": "figue",
+  "fr": "figue",
+  "en": "fig",
+  "pt": "figo",
+  "cat": "fruits",
+  "flags": "",
+  "price": 7.0,
+  "unit": "kg"
+ },
+ "riz": {
+  "id": "riz",
+  "fr": "riz",
+  "en": "rice",
+  "pt": "arroz",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.2,
+  "unit": "kg"
+ },
+ "riz_complet": {
+  "id": "riz_complet",
+  "fr": "riz complet",
+  "en": "brown rice",
+  "pt": "arroz integral",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "pates": {
+  "id": "pates",
+  "fr": "pâtes",
+  "en": "pasta",
+  "pt": "macarrão",
+  "cat": "placard",
+  "flags": "G",
+  "price": 1.5,
+  "unit": "kg"
+ },
+ "pates_sans_gluten": {
+  "id": "pates_sans_gluten",
+  "fr": "pâtes sans gluten",
+  "en": "gluten-free pasta",
+  "pt": "macarrão sem glúten",
+  "cat": "placard",
+  "flags": "",
+  "price": 4.5,
+  "unit": "kg"
+ },
+ "semoule": {
+  "id": "semoule",
+  "fr": "semoule",
+  "en": "semolina",
+  "pt": "sêmola",
+  "cat": "placard",
+  "flags": "G",
+  "price": 1.8,
+  "unit": "kg"
+ },
+ "pain": {
+  "id": "pain",
+  "fr": "pain",
+  "en": "bread",
+  "pt": "pão",
+  "cat": "placard",
+  "flags": "G",
+  "price": 3.5,
+  "unit": "kg"
+ },
+ "pain_sans_gluten": {
+  "id": "pain_sans_gluten",
+  "fr": "pain sans gluten",
+  "en": "gluten-free bread",
+  "pt": "pão sem glúten",
+  "cat": "placard",
+  "flags": "",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "farine_de_ble": {
+  "id": "farine_de_ble",
+  "fr": "farine de blé",
+  "en": "wheat flour",
+  "pt": "farinha de trigo",
+  "cat": "placard",
+  "flags": "G",
+  "price": 1.2,
+  "unit": "kg"
+ },
+ "farine_de_riz": {
+  "id": "farine_de_riz",
+  "fr": "farine de riz",
+  "en": "rice flour",
+  "pt": "farinha de arroz",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.5,
+  "unit": "kg"
+ },
+ "farine_de_sarrasin": {
+  "id": "farine_de_sarrasin",
+  "fr": "farine de sarrasin",
+  "en": "buckwheat flour",
+  "pt": "farinha de trigo-sarraceno",
+  "cat": "placard",
+  "flags": "",
+  "price": 4.5,
+  "unit": "kg"
+ },
+ "farine_de_pois_chiche": {
+  "id": "farine_de_pois_chiche",
+  "fr": "farine de pois chiche",
+  "en": "chickpea flour",
+  "pt": "farinha de grão-de-bico",
+  "cat": "placard",
+  "flags": "",
+  "price": 4.5,
+  "unit": "kg"
+ },
+ "maizena": {
+  "id": "maizena",
+  "fr": "maïzena",
+  "en": "cornstarch",
+  "pt": "amido de milho",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "polenta": {
+  "id": "polenta",
+  "fr": "polenta",
+  "en": "polenta",
+  "pt": "polenta",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.5,
+  "unit": "kg"
+ },
+ "lentilles": {
+  "id": "lentilles",
+  "fr": "lentilles",
+  "en": "lentils",
+  "pt": "lentilhas",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "pois_chiches": {
+  "id": "pois_chiches",
+  "fr": "pois chiches",
+  "en": "chickpeas",
+  "pt": "grão-de-bico",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "haricots_rouges": {
+  "id": "haricots_rouges",
+  "fr": "haricots rouges",
+  "en": "kidney beans",
+  "pt": "feijão vermelho",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "haricots_blancs": {
+  "id": "haricots_blancs",
+  "fr": "haricots blancs",
+  "en": "white beans",
+  "pt": "feijão branco",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.0,
+  "unit": "kg"
+ },
+ "flocons_davoine": {
+  "id": "flocons_davoine",
+  "fr": "flocons d'avoine",
+  "en": "rolled oats",
+  "pt": "aveia em flocos",
+  "cat": "placard",
+  "flags": "G",
+  "price": 2.5,
+  "unit": "kg"
+ },
+ "quinoa": {
+  "id": "quinoa",
+  "fr": "quinoa",
+  "en": "quinoa",
+  "pt": "quinoa",
+  "cat": "placard",
+  "flags": "",
+  "price": 7.0,
+  "unit": "kg"
+ },
+ "chapelure": {
+  "id": "chapelure",
+  "fr": "chapelure",
+  "en": "breadcrumbs",
+  "pt": "farinha de rosca",
+  "cat": "placard",
+  "flags": "G",
+  "price": 3.5,
+  "unit": "kg"
+ },
+ "biscottes": {
+  "id": "biscottes",
+  "fr": "biscottes",
+  "en": "rusks",
+  "pt": "torradas",
+  "cat": "placard",
+  "flags": "G",
+  "price": 4.0,
+  "unit": "kg"
+ },
+ "tapioca": {
+  "id": "tapioca",
+  "fr": "tapioca",
+  "en": "tapioca",
+  "pt": "tapioca",
+  "cat": "placard",
+  "flags": "",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "oeuf": {
+  "id": "oeuf",
+  "fr": "oeuf",
+  "en": "egg",
+  "pt": "ovo",
+  "cat": "frigo",
+  "flags": "E",
+  "price": 0.35,
+  "unit": "u"
+ },
+ "lait": {
+  "id": "lait",
+  "fr": "lait",
+  "en": "milk",
+  "pt": "leite",
+  "cat": "frigo",
+  "flags": "L",
+  "price": 1.1,
+  "unit": "L"
+ },
+ "yaourt_nature": {
+  "id": "yaourt_nature",
+  "fr": "yaourt nature",
+  "en": "plain yogurt",
+  "pt": "iogurte natural",
+  "cat": "frigo",
+  "flags": "L",
+  "price": 0.4,
+  "unit": "u"
+ },
+ "fromage_blanc": {
+  "id": "fromage_blanc",
+  "fr": "fromage blanc",
+  "en": "fromage blanc",
+  "pt": "queijo fresco",
+  "cat": "frigo",
+  "flags": "L",
+  "price": 2.8,
+  "unit": "kg"
+ },
+ "fromage_rape": {
+  "id": "fromage_rape",
+  "fr": "fromage râpé",
+  "en": "grated cheese",
+  "pt": "queijo ralado",
+  "cat": "frigo",
+  "flags": "LT",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "mozzarella": {
+  "id": "mozzarella",
+  "fr": "mozzarella",
+  "en": "mozzarella",
+  "pt": "mussarela",
+  "cat": "frigo",
+  "flags": "LT",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "beurre": {
+  "id": "beurre",
+  "fr": "beurre",
+  "en": "butter",
+  "pt": "manteiga",
+  "cat": "frigo",
+  "flags": "L",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "creme_fraiche": {
+  "id": "creme_fraiche",
+  "fr": "crème fraîche",
+  "en": "crème fraîche",
+  "pt": "creme de leite fresco",
+  "cat": "frigo",
+  "flags": "L",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "jambon": {
+  "id": "jambon",
+  "fr": "jambon",
+  "en": "ham",
+  "pt": "presunto",
+  "cat": "frigo",
+  "flags": "T",
+  "price": 12.0,
+  "unit": "kg"
+ },
+ "lardons": {
+  "id": "lardons",
+  "fr": "lardons",
+  "en": "bacon bits",
+  "pt": "bacon em cubos",
+  "cat": "frigo",
+  "flags": "T",
+  "price": 10.0,
+  "unit": "kg"
+ },
+ "saucisse": {
+  "id": "saucisse",
+  "fr": "saucisse",
+  "en": "sausage",
+  "pt": "salsicha",
+  "cat": "frigo",
+  "flags": "T",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "poulet": {
+  "id": "poulet",
+  "fr": "poulet",
+  "en": "chicken",
+  "pt": "frango",
+  "cat": "frigo",
+  "flags": "",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "boeuf_hache": {
+  "id": "boeuf_hache",
+  "fr": "boeuf haché",
+  "en": "ground beef",
+  "pt": "carne moída",
+  "cat": "frigo",
+  "flags": "",
+  "price": 12.0,
+  "unit": "kg"
+ },
+ "saumon": {
+  "id": "saumon",
+  "fr": "saumon",
+  "en": "salmon",
+  "pt": "salmão",
+  "cat": "frigo",
+  "flags": "F",
+  "price": 20.0,
+  "unit": "kg"
+ },
+ "thon_en_boite": {
+  "id": "thon_en_boite",
+  "fr": "thon en boîte",
+  "en": "canned tuna",
+  "pt": "atum em lata",
+  "cat": "placard",
+  "flags": "FT",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "sardines_en_boite": {
+  "id": "sardines_en_boite",
+  "fr": "sardines en boîte",
+  "en": "canned sardines",
+  "pt": "sardinha em lata",
+  "cat": "placard",
+  "flags": "FT",
+  "price": 10.0,
+  "unit": "kg"
+ },
+ "tofu": {
+  "id": "tofu",
+  "fr": "tofu",
+  "en": "tofu",
+  "pt": "tofu",
+  "cat": "frigo",
+  "flags": "S",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "lait_davoine": {
+  "id": "lait_davoine",
+  "fr": "lait d'avoine",
+  "en": "oat drink",
+  "pt": "bebida de aveia",
+  "cat": "placard",
+  "flags": "G",
+  "price": 1.4,
+  "unit": "L"
+ },
+ "lait_de_coco": {
+  "id": "lait_de_coco",
+  "fr": "lait de coco",
+  "en": "coconut milk",
+  "pt": "leite de coco",
+  "cat": "placard",
+  "flags": "",
+  "price": 3.5,
+  "unit": "L"
+ },
+ "lait_de_riz": {
+  "id": "lait_de_riz",
+  "fr": "lait de riz",
+  "en": "rice drink",
+  "pt": "bebida de arroz",
+  "cat": "placard",
+  "flags": "",
+  "price": 1.6,
+  "unit": "L"
+ },
+ "huile_dolive": {
+  "id": "huile_dolive",
+  "fr": "huile d'olive",
+  "en": "olive oil",
+  "pt": "azeite",
+  "cat": "placard",
+  "flags": "",
+  "price": 9.0,
+  "unit": "L"
+ },
+ "huile_de_tournesol": {
+  "id": "huile_de_tournesol",
+  "fr": "huile de tournesol",
+  "en": "sunflower oil",
+  "pt": "óleo de girassol",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.8,
+  "unit": "L"
+ },
+ "amandes": {
+  "id": "amandes",
+  "fr": "amandes",
+  "en": "almonds",
+  "pt": "amêndoas",
+  "cat": "placard",
+  "flags": "N",
+  "price": 14.0,
+  "unit": "kg"
+ },
+ "noix": {
+  "id": "noix",
+  "fr": "noix",
+  "en": "walnuts",
+  "pt": "nozes",
+  "cat": "placard",
+  "flags": "N",
+  "price": 13.0,
+  "unit": "kg"
+ },
+ "noisettes": {
+  "id": "noisettes",
+  "fr": "noisettes",
+  "en": "hazelnuts",
+  "pt": "avelãs",
+  "cat": "placard",
+  "flags": "N",
+  "price": 14.0,
+  "unit": "kg"
+ },
+ "cacahuetes": {
+  "id": "cacahuetes",
+  "fr": "cacahuètes",
+  "en": "peanuts",
+  "pt": "amendoim",
+  "cat": "placard",
+  "flags": "P",
+  "price": 6.0,
+  "unit": "kg"
+ },
+ "raisins_secs": {
+  "id": "raisins_secs",
+  "fr": "raisins secs",
+  "en": "raisins",
+  "pt": "uvas-passas",
+  "cat": "placard",
+  "flags": "",
+  "price": 6.0,
+  "unit": "kg"
+ },
+ "graines_de_sesame": {
+  "id": "graines_de_sesame",
+  "fr": "graines de sésame",
+  "en": "sesame seeds",
+  "pt": "sementes de gergelim",
+  "cat": "placard",
+  "flags": "W",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "graines_de_courge": {
+  "id": "graines_de_courge",
+  "fr": "graines de courge",
+  "en": "pumpkin seeds",
+  "pt": "sementes de abóbora",
+  "cat": "placard",
+  "flags": "",
+  "price": 12.0,
+  "unit": "kg"
+ },
+ "graines_de_tournesol": {
+  "id": "graines_de_tournesol",
+  "fr": "graines de tournesol",
+  "en": "sunflower seeds",
+  "pt": "sementes de girassol",
+  "cat": "placard",
+  "flags": "",
+  "price": 6.0,
+  "unit": "kg"
+ },
+ "sel": {
+  "id": "sel",
+  "fr": "sel",
+  "en": "salt",
+  "pt": "sal",
+  "cat": "placard",
+  "flags": "T",
+  "price": 0.8,
+  "unit": "kg"
+ },
+ "sucre": {
+  "id": "sucre",
+  "fr": "sucre",
+  "en": "sugar",
+  "pt": "açúcar",
+  "cat": "placard",
+  "flags": "U",
+  "price": 1.2,
+  "unit": "kg"
+ },
+ "miel": {
+  "id": "miel",
+  "fr": "miel",
+  "en": "honey",
+  "pt": "mel",
+  "cat": "placard",
+  "flags": "U",
+  "price": 10.0,
+  "unit": "kg"
+ },
+ "moutarde": {
+  "id": "moutarde",
+  "fr": "moutarde",
+  "en": "mustard",
+  "pt": "mostarda",
+  "cat": "placard",
+  "flags": "MT",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "vinaigre": {
+  "id": "vinaigre",
+  "fr": "vinaigre",
+  "en": "vinegar",
+  "pt": "vinagre",
+  "cat": "placard",
+  "flags": "",
+  "price": 2.0,
+  "unit": "L"
+ },
+ "sauce_soja": {
+  "id": "sauce_soja",
+  "fr": "sauce soja",
+  "en": "soy sauce",
+  "pt": "molho de soja",
+  "cat": "placard",
+  "flags": "SGT",
+  "price": 6.0,
+  "unit": "L"
+ },
+ "concentre_de_tomate": {
+  "id": "concentre_de_tomate",
+  "fr": "concentré de tomate",
+  "en": "tomato paste",
+  "pt": "extrato de tomate",
+  "cat": "placard",
+  "flags": "T",
+  "price": 4.5,
+  "unit": "kg"
+ },
+ "bouillon_cube": {
+  "id": "bouillon_cube",
+  "fr": "bouillon cube",
+  "en": "stock cube",
+  "pt": "caldo em cubo",
+  "cat": "placard",
+  "flags": "TK",
+  "price": 10.0,
+  "unit": "kg"
+ },
+ "levure_chimique": {
+  "id": "levure_chimique",
+  "fr": "levure chimique",
+  "en": "baking powder",
+  "pt": "fermento em pó",
+  "cat": "placard",
+  "flags": "",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "cannelle": {
+  "id": "cannelle",
+  "fr": "cannelle",
+  "en": "cinnamon",
+  "pt": "canela",
+  "cat": "placard",
+  "flags": "",
+  "price": 30.0,
+  "unit": "kg"
+ },
+ "curry": {
+  "id": "curry",
+  "fr": "curry",
+  "en": "curry powder",
+  "pt": "curry",
+  "cat": "placard",
+  "flags": "",
+  "price": 25.0,
+  "unit": "kg"
+ },
+ "paprika": {
+  "id": "paprika",
+  "fr": "paprika",
+  "en": "paprika",
+  "pt": "páprica",
+  "cat": "placard",
+  "flags": "",
+  "price": 25.0,
+  "unit": "kg"
+ },
+ "herbes_de_provence": {
+  "id": "herbes_de_provence",
+  "fr": "herbes de Provence",
+  "en": "herbes de Provence",
+  "pt": "ervas de Provença",
+  "cat": "placard",
+  "flags": "",
+  "price": 30.0,
+  "unit": "kg"
+ },
+ "persil": {
+  "id": "persil",
+  "fr": "persil",
+  "en": "parsley",
+  "pt": "salsa",
+  "cat": "legumes",
+  "flags": "",
+  "price": 20.0,
+  "unit": "kg"
+ },
+ "basilic": {
+  "id": "basilic",
+  "fr": "basilic",
+  "en": "basil",
+  "pt": "manjericão",
+  "cat": "legumes",
+  "flags": "",
+  "price": 25.0,
+  "unit": "kg"
+ },
+ "ciboulette": {
+  "id": "ciboulette",
+  "fr": "ciboulette",
+  "en": "chives",
+  "pt": "cebolinha",
+  "cat": "legumes",
+  "flags": "",
+  "price": 25.0,
+  "unit": "kg"
+ },
+ "gingembre": {
+  "id": "gingembre",
+  "fr": "gingembre",
+  "en": "ginger",
+  "pt": "gengibre",
+  "cat": "legumes",
+  "flags": "",
+  "price": 8.0,
+  "unit": "kg"
+ },
+ "cumin": {
+  "id": "cumin",
+  "fr": "cumin",
+  "en": "cumin",
+  "pt": "cominho",
+  "cat": "placard",
+  "flags": "",
+  "price": 30.0,
+  "unit": "kg"
+ },
+ "poivre": {
+  "id": "poivre",
+  "fr": "poivre",
+  "en": "pepper",
+  "pt": "pimenta-do-reino",
+  "cat": "placard",
+  "flags": "",
+  "price": 40.0,
+  "unit": "kg"
+ },
+ "vanille": {
+  "id": "vanille",
+  "fr": "vanille",
+  "en": "vanilla",
+  "pt": "baunilha",
+  "cat": "placard",
+  "flags": "U",
+  "price": 400.0,
+  "unit": "kg"
+ },
+ "chocolat_noir": {
+  "id": "chocolat_noir",
+  "fr": "chocolat noir",
+  "en": "dark chocolate",
+  "pt": "chocolate amargo",
+  "cat": "placard",
+  "flags": "U",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "cacao_en_poudre": {
+  "id": "cacao_en_poudre",
+  "fr": "cacao en poudre",
+  "en": "cocoa powder",
+  "pt": "cacau em pó",
+  "cat": "placard",
+  "flags": "",
+  "price": 12.0,
+  "unit": "kg"
+ },
+ "confiture": {
+  "id": "confiture",
+  "fr": "confiture",
+  "en": "jam",
+  "pt": "geleia",
+  "cat": "placard",
+  "flags": "U",
+  "price": 5.0,
+  "unit": "kg"
+ },
+ "olives": {
+  "id": "olives",
+  "fr": "olives",
+  "en": "olives",
+  "pt": "azeitonas",
+  "cat": "placard",
+  "flags": "T",
+  "price": 9.0,
+  "unit": "kg"
+ },
+ "capres": {
+  "id": "capres",
+  "fr": "câpres",
+  "en": "capers",
+  "pt": "alcaparras",
+  "cat": "placard",
+  "flags": "T",
+  "price": 18.0,
+  "unit": "kg"
+ }
+}
