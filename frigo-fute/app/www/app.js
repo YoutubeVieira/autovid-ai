@@ -59,21 +59,36 @@ function itemForm(it){it=it||{name:'',qty:1,unit:'',loc,dtype:'useby',date:'',pr
 }
 function closeModal(){$('#modal').hidden=true;$('#modal').innerHTML='';}
 
-function matchKey(name){const n=norm(name);return Object.keys(ING).filter(k=>ING[k].w.some(w=>n.includes(w)));}
+const STOPW=new Set(['de','d','du','des','la','le','les','en','a','au','aux','et']);
+const stemW=t=>t.length>3&&/[sx]$/.test(t)?t.slice(0,-1):t;
+const toks=s=>new Set(String(s||'').toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(t=>t&&!STOPW.has(t)).map(stemW));
+const INGSETS=Object.keys(ING).map(k=>[k,['fr','en','pt'].map(l=>toks(ING[k][l]))]);
+function matchKey(name){const it=toks(name);let best=null,size=0;INGSETS.forEach(([k,sets])=>sets.forEach(s=>{if(s.size&&s.size>size&&[...s].every(t=>it.has(t))){best=k;size=s.size;}}));return best?[best]:[];}
 function stock(){const s=new Map();D.items.forEach(i=>{if(i.qty>0)matchKey(i.name).forEach(k=>s.set(k,Math.min(s.get(k)??9e9,days(i.date)??9e9)));});return s;}
+const DIETS=[['all',0],['gf',1],['lf',2],['ef',4],['sf',16],['nf',32],['veg',64],['light',128]];
+const SAMPLE=['carotte','pomme_de_terre','oignon','courgette','tomate','oeuf','riz','pomme','banane'];
+let shown=40;
+function recCard(x){const {r,have,miss,urg}=x;const L=D.lang,st=r.s[L]||r.s.fr,k=r.k;
+ return`<div class="card"><div class="row"><b>${esc(r.n[L])}</b>${urg<=3?`<span class="badge warn">${esc(T('useSoon'))}</span>`:''}</div>
+ <div class="small">${esc(RCAT[r.c]?RCAT[r.c][L]:r.c)} · ${r.serv} ${esc(T('servings'))} · ${r.min} ${esc(T('min'))} · ~${esc(money(r.cost*(D.currency==='EUR'?1:D.currency==='USD'?1.1:6)))} ${esc(T('perPortion'))}</div>
+ <div class="small">🔥 ${k[0]} kcal · ${esc(T('fat'))} ${k[1]} g · ${esc(T('sugar'))} ${k[2]} g · ${esc(T('salt'))} ${k[3]} g · ${esc(T('lactose'))} ${k[4]} g <i>(${esc(T('perPortion'))})</i></div>
+ ${have.length?`<p>✅ ${esc(have.map(i=>ING[i][L]).join(', '))}</p>`:''}${miss.length?`<p>❌ ${esc(T('missing'))} : ${esc(miss.map(i=>ING[i][L]).join(', '))}</p><button class="btn alt" data-act="addmiss" data-id="${r.id}">${esc(T('addMissing'))}</button>`:''}
+ <details><summary>${esc(T('steps'))}</summary>${r.s[L]?'':`<p class="small">${esc(T('frOnly'))}</p>`}<ol>${st.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details></div>`;}
 function vRec(){
- if(!D.items.length)return`<p class="small">${esc(T('noRecipes'))}</p>`;
- const st=stock();
- const rows=RECIPES.map(r=>{const have=r.ing.filter(k=>st.has(k)),miss=r.ing.filter(k=>!st.has(k));const urg=Math.min(...have.map(k=>st.get(k)),9e9);return{r,have,miss,urg};})
-  .filter(x=>x.have.length);
- const cook=rows.filter(x=>!x.miss.length).sort((a,b)=>a.urg-b.urg),alm=rows.filter(x=>x.miss.length).sort((a,b)=>a.miss.length-b.miss.length);
- const sel=rtab==='cook'?cook:alm;
- return`<div class="seg"><button data-rtab="cook" aria-pressed="${rtab==='cook'}">${esc(T('cookable'))} (${cook.length})</button><button data-rtab="almost" aria-pressed="${rtab==='almost'}">${esc(T('almost'))} (${alm.length})</button></div>
- ${sel.length?sel.map(({r,have,miss,urg})=>`<div class="card"><div class="row"><b>${esc(r.n[D.lang])}</b>${urg<=3?`<span class="badge warn">${esc(T('useSoon'))}</span>`:''}</div>
- <div class="small">${r.serv} ${esc(T('servings'))} · ${r.prep+r.cook} ${esc(T('min'))}</div>
- <p>✅ ${esc(have.map(k=>ING[k][D.lang]).join(', '))}</p>${miss.length?`<p>❌ ${esc(T('missing'))} : ${esc(miss.map(k=>ING[k][D.lang]).join(', '))}</p><button class="btn alt" data-act="addmiss" data-id="${r.id}">${esc(T('addMissing'))}</button>`:''}
- <details><summary>${esc(T('steps'))}</summary><ol>${r.s[D.lang].map(s=>`<li>${esc(s)}</li>`).join('')}</ol></details></div>`).join(''):`<div class="emptyx"><img src="img/vide-recettes.jpg" alt="" width="160" height="160"><p class="small">${esc(T('empty'))}</p></div>`}
- <div class="disc">${esc(T('allergen'))}</div>`;
+ const st=stock(),diet=D.diet||'all',mk=(DIETS.find(d=>d[0]===diet)||[0,0])[1];
+ let rows=RECIPES.filter(r=>(r.tg&mk)===mk).map(r=>{const have=r.ing.filter(k=>st.has(k)),miss=r.ing.filter(k=>!st.has(k));return{r,have,miss,urg:Math.min(...have.map(k=>st.get(k)),9e9)};});
+ const cook=rows.filter(x=>x.have.length&&!x.miss.length).sort((a,b)=>a.urg-b.urg||b.have.length-a.have.length);
+ const alm=rows.filter(x=>x.have.length&&x.miss.length&&x.miss.length<=2).sort((a,b)=>a.miss.length-b.miss.length||a.urg-b.urg);
+ const all=rows.slice().sort((a,b)=>a.r.cost-b.r.cost);
+ const sel=rtab==='cook'?cook:rtab==='almost'?alm:all;
+ const q2=norm(q);const list=(rtab==='all'&&q2?sel.filter(x=>norm(x.r.n[D.lang]).includes(q2)):sel);
+ const chips=DIETS.map(([id])=>`<button class="chip" data-diet="${id}" aria-pressed="${diet===id}">${esc(T('diet_'+id))}</button>`).join('');
+ return`<div class="seg"><button data-rtab="cook" aria-pressed="${rtab==='cook'}">${esc(T('cookable'))} (${cook.length})</button><button data-rtab="almost" aria-pressed="${rtab==='almost'}">${esc(T('almost'))} (${alm.length})</button><button data-rtab="all" aria-pressed="${rtab==='all'}">${esc(T('allRec'))} (${all.length})</button></div>
+ <div class="chips" role="group" aria-label="${esc(T('diet'))}">${chips}</div>
+ ${rtab==='all'?`<input id="q" type="search" placeholder="${esc(T('search'))}" value="${esc(q)}" aria-label="${esc(T('search'))}" style="margin-top:8px">`:''}
+ ${!D.items.length&&rtab!=='all'?`<div class="card"><p class="small">${esc(T('noRecipes'))}</p><button class="btn" data-act="sample">${esc(T('sample'))}</button> <button class="btn alt" data-rtab="all">${esc(T('seeAll'))}</button></div>`:
+ list.length?list.slice(0,shown).map(recCard).join('')+(list.length>shown?`<button class="btn alt" data-act="more">${esc(T('more'))} (${list.length-shown})</button>`:''):`<div class="emptyx"><img src="img/vide-recettes.jpg" alt="" width="160" height="160"><p class="small">${esc(T('empty'))}</p></div>`}
+ <div class="disc">${esc(T('allergen'))}<br>${esc(T('estNote2'))}</div>`;
 }
 function vShop(){
  const groups=CATS.map(c=>[c,D.shop.filter(s=>s.cat===c)]).filter(g=>g[1].length);
@@ -114,10 +129,11 @@ function vProf(){
 }
 
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-tab],[data-loc],[data-rtab],[data-act]');if(!t)return;
+ const t=e.target.closest('[data-tab],[data-loc],[data-rtab],[data-diet],[data-act]');if(!t)return;
  if(t.dataset.tab){tab=t.dataset.tab;return render();}
  if(t.dataset.loc){loc=t.dataset.loc;return render();}
- if(t.dataset.rtab){rtab=t.dataset.rtab;return render();}
+ if(t.dataset.rtab){rtab=t.dataset.rtab;shown=40;return render();}
+ if(t.dataset.diet){D.diet=t.dataset.diet;shown=40;save();return render();}
  const id=t.dataset.id,it=D.items.find(x=>x.id===id);
  switch(t.dataset.act){
   case'new':return itemForm();
@@ -126,6 +142,8 @@ document.addEventListener('click',e=>{
   case'del':if(it&&it.rid)D.gone.push(it.rid);D.items=D.items.filter(x=>x.id!==id);save();closeModal();return render();
   case'inc':it.qty=Math.round((it.qty+1)*100)/100;it.updated=Date.now();save();return render();
   case'dec':it.qty=Math.max(0,Math.round((it.qty-1)*100)/100);it.updated=Date.now();save();return render();
+  case'more':shown+=40;return render();
+  case'sample':{SAMPLE.forEach(n=>{const nm=ING[n][D.lang];if(!D.items.some(i=>norm(i.name)===norm(nm)))D.items.push({id:uid(),created:Date.now(),updated:Date.now(),name:nm,qty:1,unit:'',loc:'fridge',dtype:'unknown',date:'',price:'',notes:''});});save();return render();}
   case'addmiss':{const r=RECIPES.find(x=>x.id===id);const st=stock();r.ing.filter(k=>!st.has(k)).forEach(k=>{const n=ING[k][D.lang];if(!D.shop.some(s=>!s.done&&norm(s.name)===norm(n)))D.shop.push({id:uid(),name:n,cat:'other',done:false,updated:Date.now()});});save();tab='shopping';return render();}
   case'clear':D.shop.filter(s=>s.done&&s.rid).forEach(s=>D.goneShop.push(s.rid));D.shop=D.shop.filter(s=>!s.done);save();return render();
   case'sync':return doSync();
