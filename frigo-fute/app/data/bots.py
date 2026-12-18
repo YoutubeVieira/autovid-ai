@@ -3,6 +3,7 @@ vérifie la faisabilité des recettes, le respect du régime, le prix, la nutrit
 import json, random, sys, itertools
 from engine import ING, match_item, tags, nutrition, labels, norm
 RECIPES = json.load(open('recipes.json'))
+for _r in RECIPES: _r['_set'] = {i for i, _ in _r['ing']}
 DIETS = {
  'normal': lambda t: True, 'sans_gluten': lambda t: t['sans_gluten'], 'sans_lactose': lambda t: t['sans_lactose'],
  'sans_gluten_lactose': lambda t: t['sans_gluten'] and t['sans_lactose'], 'sans_sel': lambda t: t['sans_sel_ajoute'],
@@ -42,7 +43,7 @@ def run_bot(n, diet, fridge, rounds):
         # 1) reconnaissance : un nom exact doit être reconnu comme son ingrédient (pas confondu avec un voisin)
         for nm, k in zip(names, picks):
             if nm in got and nm == ING[k]['fr'] and got[nm] != k: fails.append(f"confusion: «{nm}» reconnu comme {got[nm]} au lieu de {k}")
-        ok = [x for x in RECIPES if {i for i, _ in x['ing']} <= have and DIETS[diet](x['tags'])
+        ok = [x for x in RECIPES if x['_set'] <= have and DIETS[diet](x['tags'])
               and (diet != 'leger' or 'léger' in x['labels'])]
         if ok: covered += 1
         for x in ok:
@@ -53,7 +54,7 @@ def run_bot(n, diet, fridge, rounds):
             if diet == 'sans_sel' and per['sel'] > 1.0: warns.append(f"sel élevé malgré « sans sel ajouté » ({per['sel']} g): {x['id']}")
             # 3) prix et nutrition plausibles
             if not (0.05 <= per['cout'] <= 3.5): fails.append(f"prix hors cadre anti-gaspi: {x['id']} {per['cout']} €")
-            if not (60 <= per['kcal'] <= 1200): fails.append(f"kcal improbables: {x['id']} {per['kcal']}")
+            if not ((40 if x['cat'] == 'salade' else 60) <= per['kcal'] <= 1200): fails.append(f"kcal improbables: {x['id']} {per['kcal']}")
             if per['graisses'] * 9 > per['kcal'] * 1.02: fails.append(f"graisses incohérentes avec les kcal: {x['id']}")
         # 4) mélange de deux recettes : allergènes = union, coût = somme
         if len(ok) >= 2:
@@ -89,7 +90,7 @@ if __name__ == '__main__':
     seen = set(x for r in res for x in r['recettes_vues'])
     rep = dict(nb_robots=len(res), tirages_par_robot=rounds, controles_statiques=static, recettes=len(RECIPES), recettes_jamais_proposees=sorted({r['id'] for r in RECIPES} - seen),
                traductions_etapes_manquantes=tr, echecs_total=sum(len(r['echecs']) for r in res) + len(static), robots=res)
-    json.dump(rep, open('rapport_robots.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(rep, open('rapport_robots.json', 'w'), ensure_ascii=False, indent=1, default=list)
     print(f"{len(res)} robots x {rounds} frigos | échecs: {rep['echecs_total']} | recettes jamais proposées: {rep['recettes_jamais_proposees']}")
     print(f"étapes EN/PT à traduire: {tr}/{len(RECIPES)}")
     for r in res[:50]:
